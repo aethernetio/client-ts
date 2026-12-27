@@ -1522,6 +1522,7 @@ describe('collapsible methods', () => {
                             ],
                         ),
                     ]),
+                    [],
                 );
 
             expect(
