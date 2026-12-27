@@ -19,7 +19,7 @@ export namespace ClientActivityType  {
     
 }
 export enum CryptoLib  {
-    SODIUM = 'SODIUM', HYDROGEN = 'HYDROGEN' 
+    SODIUM = 'SODIUM', HYDROGEN = 'HYDROGEN', P256_AES_GCM = 'P256_AES_GCM' 
 }
 export namespace CryptoLib  {
     export const META: FastMetaType<CryptoLib> = new Impl.CryptoLibMetaImpl();
@@ -44,72 +44,6 @@ export enum Status  {
 }
 export namespace Status  {
     export const META: FastMetaType<Status> = new Impl.StatusMetaImpl();
-    
-}
-/**
- * Represents the abstract AetherTypeDescriptor structure.
- */
-export abstract class AetherTypeDescriptor implements ToString, FastMetaHierarchyType  {
-    public abstract getKind(): string;
-    public readonly id: bigint;
-    public readonly docId: bigint | null;
-    public getAetherTypeId(): number  {
-        return -1;
-        
-    }
-    public static readonly META: FastMetaType<AetherTypeDescriptor> = new Impl.AetherTypeDescriptorMetaImpl();
-    /**
-     * Creates an instance of AetherTypeDescriptor.
-     * @param id - bigint
-     * @param docId - bigint | null
-     */
-    constructor(id: bigint, docId: bigint | null)  {
-        this.id = id;
-        this.docId = docId;
-        
-    }
-    public getId(): bigint  {
-        return this.id;
-        
-    }
-    public getDocId(): bigint | null  {
-        return this.docId;
-        
-    }
-    /**
-     * Calculates a hash code for a static instance of AetherTypeDescriptor.
-     * @param {AetherTypeDescriptor | null | undefined} obj - The object to hash.
-     * @returns {number} The hash code.
-     */
-    public static staticHashCode(obj: AetherTypeDescriptor | null | undefined): number  {
-        if (obj === null || obj === undefined) return 0;
-        return (obj.constructor as any).META.metaHashCode(obj);
-        
-    }
-    /**
-     * Compares a static instance of AetherTypeDescriptor with another object.
-     * @param {AetherTypeDescriptor | null | undefined} v1 - The first object.
-     * @param {any | null | undefined} v2 - The second object.
-     * @returns {boolean} True if the objects are equal.
-     */
-    public static staticEquals(v1: AetherTypeDescriptor | null | undefined, v2: any | null | undefined): boolean  {
-        if (v1 === v2) return true;
-        if (v1 === null || v1 === undefined) return (v2 === null || v2 === undefined);
-        return (v1.constructor as any).META.metaEquals(v1, v2);
-        
-    }
-    /**
-     * Calculates a hash code for this object.
-     * @returns {number} The hash code.
-     */
-    public abstract hashCode(): number;
-    /**
-     * Checks if this object is equal to another.
-     * @param {any} other - The object to compare with.
-     * @returns {boolean} True if the objects are equal, false otherwise.
-     */
-    public abstract equals(other: any): boolean;
-    public abstract toAString(result: AString): AString;
     
 }
 /**
@@ -1028,832 +962,6 @@ export class AccessGroup implements ToString  {
     }
     public toAString(result: AString): AString  {
         AccessGroup.META.metaToString(this, result);
-        return result;
-        
-    }
-    
-}
-/**
- * Represents the AetherApiDefinition structure.
- */
-export class AetherApiDefinition implements ToString  {
-    public readonly id: bigint;
-    public readonly nameId: bigint;
-    public readonly methods: AetherMethodDescriptor[];
-    public readonly docId: bigint | null;
-    public static readonly META_BODY: FastMetaType<AetherApiDefinition> = new Impl.AetherApiDefinitionMetaBodyImpl();
-    public static readonly META: FastMetaType<AetherApiDefinition> = AetherApiDefinition.META_BODY;
-    /**
-     * Creates an instance of AetherApiDefinition.
-     * @param id - bigint
-     * @param nameId - bigint
-     * @param methods - AetherMethodDescriptor[]
-     * @param docId - bigint | null
-     */
-    constructor(id: bigint, nameId: bigint, methods: AetherMethodDescriptor[], docId: bigint | null)  {
-        this.id = id;
-        this.nameId = nameId;
-        this.methods = methods;
-        this.docId = docId;
-        if (methods === null || methods === undefined) throw new Error(`Field 'methods' cannot be null for type AetherApiDefinition.`);
-        
-    }
-    public getId(): bigint  {
-        return this.id;
-        
-    }
-    public getNameId(): bigint  {
-        return this.nameId;
-        
-    }
-    public getMethods(): AetherMethodDescriptor[]  {
-        return this.methods;
-        
-    }
-    public methodsContains(el: AetherMethodDescriptor): boolean  {
-        return (this.methods as AetherMethodDescriptor[]).includes(el as any);
-        
-    }
-    public getDocId(): bigint | null  {
-        return this.docId;
-        
-    }
-    /**
-     * Calculates a hash code for a static instance of AetherApiDefinition.
-     * @param {AetherApiDefinition | null | undefined} obj - The object to hash.
-     * @returns {number} The hash code.
-     */
-    public static staticHashCode(obj: AetherApiDefinition | null | undefined): number  {
-        return AetherApiDefinition.META.metaHashCode(obj);
-        
-    }
-    /**
-     * Compares a static instance of AetherApiDefinition with another object.
-     * @param {AetherApiDefinition | null | undefined} v1 - The first object.
-     * @param {any | null | undefined} v2 - The second object.
-     * @returns {boolean} True if the objects are equal.
-     */
-    public static staticEquals(v1: AetherApiDefinition | null | undefined, v2: any | null | undefined): boolean  {
-        return AetherApiDefinition.META.metaEquals(v1, v2);
-        
-    }
-    /**
-     * Calculates a hash code for this object.
-     * @returns {number} The hash code.
-     */
-    public hashCode(): number  {
-        return AetherApiDefinition.staticHashCode(this);
-        
-    }
-    /**
-     * Checks if this object is equal to another.
-     * @param {any} other - The object to compare with.
-     * @returns {boolean} True if the objects are equal, false otherwise.
-     */
-    public equals(other: any): boolean  {
-        return AetherApiDefinition.staticEquals(this, other);
-        
-    }
-    public toAString(result: AString): AString  {
-        AetherApiDefinition.META.metaToString(this, result);
-        return result;
-        
-    }
-    
-}
-/**
- * Represents the AetherArgumentDescriptor structure.
- */
-export class AetherArgumentDescriptor implements ToString  {
-    public readonly nameId: bigint;
-    public readonly typeId: bigint;
-    public readonly docId: bigint | null;
-    public static readonly META_BODY: FastMetaType<AetherArgumentDescriptor> = new Impl.AetherArgumentDescriptorMetaBodyImpl();
-    public static readonly META: FastMetaType<AetherArgumentDescriptor> = AetherArgumentDescriptor.META_BODY;
-    /**
-     * Creates an instance of AetherArgumentDescriptor.
-     * @param nameId - bigint
-     * @param typeId - bigint
-     * @param docId - bigint | null
-     */
-    constructor(nameId: bigint, typeId: bigint, docId: bigint | null)  {
-        this.nameId = nameId;
-        this.typeId = typeId;
-        this.docId = docId;
-        
-    }
-    public getNameId(): bigint  {
-        return this.nameId;
-        
-    }
-    public getTypeId(): bigint  {
-        return this.typeId;
-        
-    }
-    public getDocId(): bigint | null  {
-        return this.docId;
-        
-    }
-    /**
-     * Calculates a hash code for a static instance of AetherArgumentDescriptor.
-     * @param {AetherArgumentDescriptor | null | undefined} obj - The object to hash.
-     * @returns {number} The hash code.
-     */
-    public static staticHashCode(obj: AetherArgumentDescriptor | null | undefined): number  {
-        return AetherArgumentDescriptor.META.metaHashCode(obj);
-        
-    }
-    /**
-     * Compares a static instance of AetherArgumentDescriptor with another object.
-     * @param {AetherArgumentDescriptor | null | undefined} v1 - The first object.
-     * @param {any | null | undefined} v2 - The second object.
-     * @returns {boolean} True if the objects are equal.
-     */
-    public static staticEquals(v1: AetherArgumentDescriptor | null | undefined, v2: any | null | undefined): boolean  {
-        return AetherArgumentDescriptor.META.metaEquals(v1, v2);
-        
-    }
-    /**
-     * Calculates a hash code for this object.
-     * @returns {number} The hash code.
-     */
-    public hashCode(): number  {
-        return AetherArgumentDescriptor.staticHashCode(this);
-        
-    }
-    /**
-     * Checks if this object is equal to another.
-     * @param {any} other - The object to compare with.
-     * @returns {boolean} True if the objects are equal, false otherwise.
-     */
-    public equals(other: any): boolean  {
-        return AetherArgumentDescriptor.staticEquals(this, other);
-        
-    }
-    public toAString(result: AString): AString  {
-        AetherArgumentDescriptor.META.metaToString(this, result);
-        return result;
-        
-    }
-    
-}
-/**
- * Represents the AetherArrayType structure.
- *
- * @aetherTypeId 2
- */
-export class AetherArrayType extends AetherTypeDescriptor implements ToString, FastMetaHierarchyType  {
-    public readonly elementTypeId: bigint;
-    public override getKind(): string  {
-        return "ARRAY";
-        
-    }
-    public override getAetherTypeId(): number  {
-        return 2;
-        
-    }
-    public static readonly META_BODY: FastMetaType<AetherArrayType> = new Impl.AetherArrayTypeMetaBodyImpl();
-    public static readonly META: FastMetaType<AetherArrayType> = new Impl.AetherArrayTypeMetaImpl();
-    /**
-     * Creates an instance of AetherArrayType.
-     * @param id - bigint
-     * @param docId - bigint | null
-     * @param elementTypeId - bigint
-     */
-    constructor(id: bigint, docId: bigint | null, elementTypeId: bigint)  {
-        super(id, docId);
-        this.elementTypeId = elementTypeId;
-        
-    }
-    public getElementTypeId(): bigint  {
-        return this.elementTypeId;
-        
-    }
-    /**
-     * Calculates a hash code for a static instance of AetherArrayType.
-     * @param {AetherArrayType | null | undefined} obj - The object to hash.
-     * @returns {number} The hash code.
-     */
-    public static staticHashCode(obj: AetherArrayType | null | undefined): number  {
-        return AetherArrayType.META.metaHashCode(obj);
-        
-    }
-    /**
-     * Compares a static instance of AetherArrayType with another object.
-     * @param {AetherArrayType | null | undefined} v1 - The first object.
-     * @param {any | null | undefined} v2 - The second object.
-     * @returns {boolean} True if the objects are equal.
-     */
-    public static staticEquals(v1: AetherArrayType | null | undefined, v2: any | null | undefined): boolean  {
-        return AetherArrayType.META.metaEquals(v1, v2);
-        
-    }
-    /**
-     * Calculates a hash code for this object.
-     * @returns {number} The hash code.
-     */
-    public hashCode(): number  {
-        return AetherArrayType.staticHashCode(this);
-        
-    }
-    /**
-     * Checks if this object is equal to another.
-     * @param {any} other - The object to compare with.
-     * @returns {boolean} True if the objects are equal, false otherwise.
-     */
-    public equals(other: any): boolean  {
-        return AetherArrayType.staticEquals(this, other);
-        
-    }
-    public toAString(result: AString): AString  {
-        AetherArrayType.META.metaToString(this, result);
-        return result;
-        
-    }
-    
-}
-/**
- * Represents the AetherBaseType structure.
- *
- * @aetherTypeId 1
- */
-export class AetherBaseType extends AetherTypeDescriptor implements ToString, FastMetaHierarchyType  {
-    public readonly nameId: bigint;
-    public override getKind(): string  {
-        return "BASE";
-        
-    }
-    public override getAetherTypeId(): number  {
-        return 1;
-        
-    }
-    public static readonly META_BODY: FastMetaType<AetherBaseType> = new Impl.AetherBaseTypeMetaBodyImpl();
-    public static readonly META: FastMetaType<AetherBaseType> = new Impl.AetherBaseTypeMetaImpl();
-    /**
-     * Creates an instance of AetherBaseType.
-     * @param id - bigint
-     * @param docId - bigint | null
-     * @param nameId - bigint
-     */
-    constructor(id: bigint, docId: bigint | null, nameId: bigint)  {
-        super(id, docId);
-        this.nameId = nameId;
-        
-    }
-    public getNameId(): bigint  {
-        return this.nameId;
-        
-    }
-    /**
-     * Calculates a hash code for a static instance of AetherBaseType.
-     * @param {AetherBaseType | null | undefined} obj - The object to hash.
-     * @returns {number} The hash code.
-     */
-    public static staticHashCode(obj: AetherBaseType | null | undefined): number  {
-        return AetherBaseType.META.metaHashCode(obj);
-        
-    }
-    /**
-     * Compares a static instance of AetherBaseType with another object.
-     * @param {AetherBaseType | null | undefined} v1 - The first object.
-     * @param {any | null | undefined} v2 - The second object.
-     * @returns {boolean} True if the objects are equal.
-     */
-    public static staticEquals(v1: AetherBaseType | null | undefined, v2: any | null | undefined): boolean  {
-        return AetherBaseType.META.metaEquals(v1, v2);
-        
-    }
-    /**
-     * Calculates a hash code for this object.
-     * @returns {number} The hash code.
-     */
-    public hashCode(): number  {
-        return AetherBaseType.staticHashCode(this);
-        
-    }
-    /**
-     * Checks if this object is equal to another.
-     * @param {any} other - The object to compare with.
-     * @returns {boolean} True if the objects are equal, false otherwise.
-     */
-    public equals(other: any): boolean  {
-        return AetherBaseType.staticEquals(this, other);
-        
-    }
-    public toAString(result: AString): AString  {
-        AetherBaseType.META.metaToString(this, result);
-        return result;
-        
-    }
-    
-}
-/**
- * Represents the AetherFieldDescriptor structure.
- */
-export class AetherFieldDescriptor implements ToString  {
-    public readonly nameId: bigint;
-    public readonly typeId: bigint;
-    public readonly docId: bigint | null;
-    public static readonly META_BODY: FastMetaType<AetherFieldDescriptor> = new Impl.AetherFieldDescriptorMetaBodyImpl();
-    public static readonly META: FastMetaType<AetherFieldDescriptor> = AetherFieldDescriptor.META_BODY;
-    /**
-     * Creates an instance of AetherFieldDescriptor.
-     * @param nameId - bigint
-     * @param typeId - bigint
-     * @param docId - bigint | null
-     */
-    constructor(nameId: bigint, typeId: bigint, docId: bigint | null)  {
-        this.nameId = nameId;
-        this.typeId = typeId;
-        this.docId = docId;
-        
-    }
-    public getNameId(): bigint  {
-        return this.nameId;
-        
-    }
-    public getTypeId(): bigint  {
-        return this.typeId;
-        
-    }
-    public getDocId(): bigint | null  {
-        return this.docId;
-        
-    }
-    /**
-     * Calculates a hash code for a static instance of AetherFieldDescriptor.
-     * @param {AetherFieldDescriptor | null | undefined} obj - The object to hash.
-     * @returns {number} The hash code.
-     */
-    public static staticHashCode(obj: AetherFieldDescriptor | null | undefined): number  {
-        return AetherFieldDescriptor.META.metaHashCode(obj);
-        
-    }
-    /**
-     * Compares a static instance of AetherFieldDescriptor with another object.
-     * @param {AetherFieldDescriptor | null | undefined} v1 - The first object.
-     * @param {any | null | undefined} v2 - The second object.
-     * @returns {boolean} True if the objects are equal.
-     */
-    public static staticEquals(v1: AetherFieldDescriptor | null | undefined, v2: any | null | undefined): boolean  {
-        return AetherFieldDescriptor.META.metaEquals(v1, v2);
-        
-    }
-    /**
-     * Calculates a hash code for this object.
-     * @returns {number} The hash code.
-     */
-    public hashCode(): number  {
-        return AetherFieldDescriptor.staticHashCode(this);
-        
-    }
-    /**
-     * Checks if this object is equal to another.
-     * @param {any} other - The object to compare with.
-     * @returns {boolean} True if the objects are equal, false otherwise.
-     */
-    public equals(other: any): boolean  {
-        return AetherFieldDescriptor.staticEquals(this, other);
-        
-    }
-    public toAString(result: AString): AString  {
-        AetherFieldDescriptor.META.metaToString(this, result);
-        return result;
-        
-    }
-    
-}
-/**
- * Represents the AetherMethodDescriptor structure.
- */
-export class AetherMethodDescriptor implements ToString  {
-    public readonly nameId: bigint;
-    public readonly args: AetherArgumentDescriptor[];
-    public readonly returnTypeId: bigint;
-    public readonly docId: bigint | null;
-    public static readonly META_BODY: FastMetaType<AetherMethodDescriptor> = new Impl.AetherMethodDescriptorMetaBodyImpl();
-    public static readonly META: FastMetaType<AetherMethodDescriptor> = AetherMethodDescriptor.META_BODY;
-    /**
-     * Creates an instance of AetherMethodDescriptor.
-     * @param nameId - bigint
-     * @param args - AetherArgumentDescriptor[]
-     * @param returnTypeId - bigint
-     * @param docId - bigint | null
-     */
-    constructor(nameId: bigint, args: AetherArgumentDescriptor[], returnTypeId: bigint, docId: bigint | null)  {
-        this.nameId = nameId;
-        this.args = args;
-        this.returnTypeId = returnTypeId;
-        this.docId = docId;
-        if (args === null || args === undefined) throw new Error(`Field 'args' cannot be null for type AetherMethodDescriptor.`);
-        
-    }
-    public getNameId(): bigint  {
-        return this.nameId;
-        
-    }
-    public getArgs(): AetherArgumentDescriptor[]  {
-        return this.args;
-        
-    }
-    public argsContains(el: AetherArgumentDescriptor): boolean  {
-        return (this.args as AetherArgumentDescriptor[]).includes(el as any);
-        
-    }
-    public getReturnTypeId(): bigint  {
-        return this.returnTypeId;
-        
-    }
-    public getDocId(): bigint | null  {
-        return this.docId;
-        
-    }
-    /**
-     * Calculates a hash code for a static instance of AetherMethodDescriptor.
-     * @param {AetherMethodDescriptor | null | undefined} obj - The object to hash.
-     * @returns {number} The hash code.
-     */
-    public static staticHashCode(obj: AetherMethodDescriptor | null | undefined): number  {
-        return AetherMethodDescriptor.META.metaHashCode(obj);
-        
-    }
-    /**
-     * Compares a static instance of AetherMethodDescriptor with another object.
-     * @param {AetherMethodDescriptor | null | undefined} v1 - The first object.
-     * @param {any | null | undefined} v2 - The second object.
-     * @returns {boolean} True if the objects are equal.
-     */
-    public static staticEquals(v1: AetherMethodDescriptor | null | undefined, v2: any | null | undefined): boolean  {
-        return AetherMethodDescriptor.META.metaEquals(v1, v2);
-        
-    }
-    /**
-     * Calculates a hash code for this object.
-     * @returns {number} The hash code.
-     */
-    public hashCode(): number  {
-        return AetherMethodDescriptor.staticHashCode(this);
-        
-    }
-    /**
-     * Checks if this object is equal to another.
-     * @param {any} other - The object to compare with.
-     * @returns {boolean} True if the objects are equal, false otherwise.
-     */
-    public equals(other: any): boolean  {
-        return AetherMethodDescriptor.staticEquals(this, other);
-        
-    }
-    public toAString(result: AString): AString  {
-        AetherMethodDescriptor.META.metaToString(this, result);
-        return result;
-        
-    }
-    
-}
-/**
- * Represents the AetherModuleDescriptor structure.
- */
-export class AetherModuleDescriptor implements ToString  {
-    public readonly stringPool: string[];
-    public readonly typeRegistry: AetherTypeDescriptor[];
-    public readonly structs: AetherStructDescriptor[];
-    public readonly apis: AetherApiDefinition[];
-    public static readonly META_BODY: FastMetaType<AetherModuleDescriptor> = new Impl.AetherModuleDescriptorMetaBodyImpl();
-    public static readonly META: FastMetaType<AetherModuleDescriptor> = AetherModuleDescriptor.META_BODY;
-    /**
-     * Creates an instance of AetherModuleDescriptor.
-     * @param stringPool - string[]
-     * @param typeRegistry - AetherTypeDescriptor[]
-     * @param structs - AetherStructDescriptor[]
-     * @param apis - AetherApiDefinition[]
-     */
-    constructor(stringPool: string[], typeRegistry: AetherTypeDescriptor[], structs: AetherStructDescriptor[], apis: AetherApiDefinition[])  {
-        this.stringPool = stringPool;
-        this.typeRegistry = typeRegistry;
-        this.structs = structs;
-        this.apis = apis;
-        if (stringPool === null || stringPool === undefined) throw new Error(`Field 'stringPool' cannot be null for type AetherModuleDescriptor.`);
-        if (typeRegistry === null || typeRegistry === undefined) throw new Error(`Field 'typeRegistry' cannot be null for type AetherModuleDescriptor.`);
-        if (structs === null || structs === undefined) throw new Error(`Field 'structs' cannot be null for type AetherModuleDescriptor.`);
-        if (apis === null || apis === undefined) throw new Error(`Field 'apis' cannot be null for type AetherModuleDescriptor.`);
-        
-    }
-    public getStringPool(): string[]  {
-        return this.stringPool;
-        
-    }
-    public stringPoolContains(el: string): boolean  {
-        return (this.stringPool as string[]).includes(el as any);
-        
-    }
-    public getTypeRegistry(): AetherTypeDescriptor[]  {
-        return this.typeRegistry;
-        
-    }
-    public typeRegistryContains(el: AetherTypeDescriptor): boolean  {
-        return (this.typeRegistry as AetherTypeDescriptor[]).includes(el as any);
-        
-    }
-    public getStructs(): AetherStructDescriptor[]  {
-        return this.structs;
-        
-    }
-    public structsContains(el: AetherStructDescriptor): boolean  {
-        return (this.structs as AetherStructDescriptor[]).includes(el as any);
-        
-    }
-    public getApis(): AetherApiDefinition[]  {
-        return this.apis;
-        
-    }
-    public apisContains(el: AetherApiDefinition): boolean  {
-        return (this.apis as AetherApiDefinition[]).includes(el as any);
-        
-    }
-    /**
-     * Calculates a hash code for a static instance of AetherModuleDescriptor.
-     * @param {AetherModuleDescriptor | null | undefined} obj - The object to hash.
-     * @returns {number} The hash code.
-     */
-    public static staticHashCode(obj: AetherModuleDescriptor | null | undefined): number  {
-        return AetherModuleDescriptor.META.metaHashCode(obj);
-        
-    }
-    /**
-     * Compares a static instance of AetherModuleDescriptor with another object.
-     * @param {AetherModuleDescriptor | null | undefined} v1 - The first object.
-     * @param {any | null | undefined} v2 - The second object.
-     * @returns {boolean} True if the objects are equal.
-     */
-    public static staticEquals(v1: AetherModuleDescriptor | null | undefined, v2: any | null | undefined): boolean  {
-        return AetherModuleDescriptor.META.metaEquals(v1, v2);
-        
-    }
-    /**
-     * Calculates a hash code for this object.
-     * @returns {number} The hash code.
-     */
-    public hashCode(): number  {
-        return AetherModuleDescriptor.staticHashCode(this);
-        
-    }
-    /**
-     * Checks if this object is equal to another.
-     * @param {any} other - The object to compare with.
-     * @returns {boolean} True if the objects are equal, false otherwise.
-     */
-    public equals(other: any): boolean  {
-        return AetherModuleDescriptor.staticEquals(this, other);
-        
-    }
-    public toAString(result: AString): AString  {
-        AetherModuleDescriptor.META.metaToString(this, result);
-        return result;
-        
-    }
-    
-}
-/**
- * Represents the AetherNullableType structure.
- *
- * @aetherTypeId 4
- */
-export class AetherNullableType extends AetherTypeDescriptor implements ToString, FastMetaHierarchyType  {
-    public readonly wrappedTypeId: bigint;
-    public override getKind(): string  {
-        return "NULLABLE";
-        
-    }
-    public override getAetherTypeId(): number  {
-        return 4;
-        
-    }
-    public static readonly META_BODY: FastMetaType<AetherNullableType> = new Impl.AetherNullableTypeMetaBodyImpl();
-    public static readonly META: FastMetaType<AetherNullableType> = new Impl.AetherNullableTypeMetaImpl();
-    /**
-     * Creates an instance of AetherNullableType.
-     * @param id - bigint
-     * @param docId - bigint | null
-     * @param wrappedTypeId - bigint
-     */
-    constructor(id: bigint, docId: bigint | null, wrappedTypeId: bigint)  {
-        super(id, docId);
-        this.wrappedTypeId = wrappedTypeId;
-        
-    }
-    public getWrappedTypeId(): bigint  {
-        return this.wrappedTypeId;
-        
-    }
-    /**
-     * Calculates a hash code for a static instance of AetherNullableType.
-     * @param {AetherNullableType | null | undefined} obj - The object to hash.
-     * @returns {number} The hash code.
-     */
-    public static staticHashCode(obj: AetherNullableType | null | undefined): number  {
-        return AetherNullableType.META.metaHashCode(obj);
-        
-    }
-    /**
-     * Compares a static instance of AetherNullableType with another object.
-     * @param {AetherNullableType | null | undefined} v1 - The first object.
-     * @param {any | null | undefined} v2 - The second object.
-     * @returns {boolean} True if the objects are equal.
-     */
-    public static staticEquals(v1: AetherNullableType | null | undefined, v2: any | null | undefined): boolean  {
-        return AetherNullableType.META.metaEquals(v1, v2);
-        
-    }
-    /**
-     * Calculates a hash code for this object.
-     * @returns {number} The hash code.
-     */
-    public hashCode(): number  {
-        return AetherNullableType.staticHashCode(this);
-        
-    }
-    /**
-     * Checks if this object is equal to another.
-     * @param {any} other - The object to compare with.
-     * @returns {boolean} True if the objects are equal, false otherwise.
-     */
-    public equals(other: any): boolean  {
-        return AetherNullableType.staticEquals(this, other);
-        
-    }
-    public toAString(result: AString): AString  {
-        AetherNullableType.META.metaToString(this, result);
-        return result;
-        
-    }
-    
-}
-/**
- * Represents the AetherStreamType structure.
- *
- * @aetherTypeId 3
- */
-export class AetherStreamType extends AetherTypeDescriptor implements ToString, FastMetaHierarchyType  {
-    public readonly apiId: bigint;
-    public readonly isCrypto: boolean;
-    public override getKind(): string  {
-        return "STREAM";
-        
-    }
-    public override getAetherTypeId(): number  {
-        return 3;
-        
-    }
-    public static readonly META_BODY: FastMetaType<AetherStreamType> = new Impl.AetherStreamTypeMetaBodyImpl();
-    public static readonly META: FastMetaType<AetherStreamType> = new Impl.AetherStreamTypeMetaImpl();
-    /**
-     * Creates an instance of AetherStreamType.
-     * @param id - bigint
-     * @param docId - bigint | null
-     * @param apiId - bigint
-     * @param isCrypto - boolean
-     */
-    constructor(id: bigint, docId: bigint | null, apiId: bigint, isCrypto: boolean)  {
-        super(id, docId);
-        this.apiId = apiId;
-        this.isCrypto = isCrypto;
-        
-    }
-    public getApiId(): bigint  {
-        return this.apiId;
-        
-    }
-    public isIsCrypto(): boolean  {
-        return this.isCrypto;
-        
-    }
-    /**
-     * Calculates a hash code for a static instance of AetherStreamType.
-     * @param {AetherStreamType | null | undefined} obj - The object to hash.
-     * @returns {number} The hash code.
-     */
-    public static staticHashCode(obj: AetherStreamType | null | undefined): number  {
-        return AetherStreamType.META.metaHashCode(obj);
-        
-    }
-    /**
-     * Compares a static instance of AetherStreamType with another object.
-     * @param {AetherStreamType | null | undefined} v1 - The first object.
-     * @param {any | null | undefined} v2 - The second object.
-     * @returns {boolean} True if the objects are equal.
-     */
-    public static staticEquals(v1: AetherStreamType | null | undefined, v2: any | null | undefined): boolean  {
-        return AetherStreamType.META.metaEquals(v1, v2);
-        
-    }
-    /**
-     * Calculates a hash code for this object.
-     * @returns {number} The hash code.
-     */
-    public hashCode(): number  {
-        return AetherStreamType.staticHashCode(this);
-        
-    }
-    /**
-     * Checks if this object is equal to another.
-     * @param {any} other - The object to compare with.
-     * @returns {boolean} True if the objects are equal, false otherwise.
-     */
-    public equals(other: any): boolean  {
-        return AetherStreamType.staticEquals(this, other);
-        
-    }
-    public toAString(result: AString): AString  {
-        AetherStreamType.META.metaToString(this, result);
-        return result;
-        
-    }
-    
-}
-/**
- * Represents the AetherStructDescriptor structure.
- */
-export class AetherStructDescriptor implements ToString  {
-    public readonly baseTypeId: bigint;
-    public readonly parentTypeId: bigint | null;
-    public readonly fields: AetherFieldDescriptor[];
-    public readonly docId: bigint | null;
-    public static readonly META_BODY: FastMetaType<AetherStructDescriptor> = new Impl.AetherStructDescriptorMetaBodyImpl();
-    public static readonly META: FastMetaType<AetherStructDescriptor> = AetherStructDescriptor.META_BODY;
-    /**
-     * Creates an instance of AetherStructDescriptor.
-     * @param baseTypeId - bigint
-     * @param parentTypeId - bigint | null
-     * @param fields - AetherFieldDescriptor[]
-     * @param docId - bigint | null
-     */
-    constructor(baseTypeId: bigint, parentTypeId: bigint | null, fields: AetherFieldDescriptor[], docId: bigint | null)  {
-        this.baseTypeId = baseTypeId;
-        this.parentTypeId = parentTypeId;
-        this.fields = fields;
-        this.docId = docId;
-        if (fields === null || fields === undefined) throw new Error(`Field 'fields' cannot be null for type AetherStructDescriptor.`);
-        
-    }
-    public getBaseTypeId(): bigint  {
-        return this.baseTypeId;
-        
-    }
-    public getParentTypeId(): bigint | null  {
-        return this.parentTypeId;
-        
-    }
-    public getFields(): AetherFieldDescriptor[]  {
-        return this.fields;
-        
-    }
-    public fieldsContains(el: AetherFieldDescriptor): boolean  {
-        return (this.fields as AetherFieldDescriptor[]).includes(el as any);
-        
-    }
-    public getDocId(): bigint | null  {
-        return this.docId;
-        
-    }
-    /**
-     * Calculates a hash code for a static instance of AetherStructDescriptor.
-     * @param {AetherStructDescriptor | null | undefined} obj - The object to hash.
-     * @returns {number} The hash code.
-     */
-    public static staticHashCode(obj: AetherStructDescriptor | null | undefined): number  {
-        return AetherStructDescriptor.META.metaHashCode(obj);
-        
-    }
-    /**
-     * Compares a static instance of AetherStructDescriptor with another object.
-     * @param {AetherStructDescriptor | null | undefined} v1 - The first object.
-     * @param {any | null | undefined} v2 - The second object.
-     * @returns {boolean} True if the objects are equal.
-     */
-    public static staticEquals(v1: AetherStructDescriptor | null | undefined, v2: any | null | undefined): boolean  {
-        return AetherStructDescriptor.META.metaEquals(v1, v2);
-        
-    }
-    /**
-     * Calculates a hash code for this object.
-     * @returns {number} The hash code.
-     */
-    public hashCode(): number  {
-        return AetherStructDescriptor.staticHashCode(this);
-        
-    }
-    /**
-     * Checks if this object is equal to another.
-     * @param {any} other - The object to compare with.
-     * @returns {boolean} True if the objects are equal, false otherwise.
-     */
-    public equals(other: any): boolean  {
-        return AetherStructDescriptor.staticEquals(this, other);
-        
-    }
-    public toAString(result: AString): AString  {
-        AetherStructDescriptor.META.metaToString(this, result);
         return result;
         
     }
@@ -2869,83 +1977,6 @@ export class FinishResult implements ToString  {
     }
     public toAString(result: AString): AString  {
         FinishResult.META.metaToString(this, result);
-        return result;
-        
-    }
-    
-}
-/**
- * Represents the FinishResultGlobalRegServerApi structure.
- */
-export class FinishResultGlobalRegServerApi implements ToString  {
-    public readonly alias: UUID;
-    public readonly uid: UUID;
-    public readonly cloud: Cloud;
-    public static readonly META_BODY: FastMetaType<FinishResultGlobalRegServerApi> = new Impl.FinishResultGlobalRegServerApiMetaBodyImpl();
-    public static readonly META: FastMetaType<FinishResultGlobalRegServerApi> = FinishResultGlobalRegServerApi.META_BODY;
-    /**
-     * Creates an instance of FinishResultGlobalRegServerApi.
-     * @param alias - UUID
-     * @param uid - UUID
-     * @param cloud - Cloud
-     */
-    constructor(alias: UUID, uid: UUID, cloud: Cloud)  {
-        this.alias = alias;
-        this.uid = uid;
-        this.cloud = cloud;
-        if (cloud === null || cloud === undefined) throw new Error(`Field 'cloud' cannot be null for type FinishResultGlobalRegServerApi.`);
-        
-    }
-    public getAlias(): UUID  {
-        return this.alias;
-        
-    }
-    public getUid(): UUID  {
-        return this.uid;
-        
-    }
-    public getCloud(): Cloud  {
-        return this.cloud;
-        
-    }
-    /**
-     * Calculates a hash code for a static instance of FinishResultGlobalRegServerApi.
-     * @param {FinishResultGlobalRegServerApi | null | undefined} obj - The object to hash.
-     * @returns {number} The hash code.
-     */
-    public static staticHashCode(obj: FinishResultGlobalRegServerApi | null | undefined): number  {
-        return FinishResultGlobalRegServerApi.META.metaHashCode(obj);
-        
-    }
-    /**
-     * Compares a static instance of FinishResultGlobalRegServerApi with another object.
-     * @param {FinishResultGlobalRegServerApi | null | undefined} v1 - The first object.
-     * @param {any | null | undefined} v2 - The second object.
-     * @returns {boolean} True if the objects are equal.
-     */
-    public static staticEquals(v1: FinishResultGlobalRegServerApi | null | undefined, v2: any | null | undefined): boolean  {
-        return FinishResultGlobalRegServerApi.META.metaEquals(v1, v2);
-        
-    }
-    /**
-     * Calculates a hash code for this object.
-     * @returns {number} The hash code.
-     */
-    public hashCode(): number  {
-        return FinishResultGlobalRegServerApi.staticHashCode(this);
-        
-    }
-    /**
-     * Checks if this object is equal to another.
-     * @param {any} other - The object to compare with.
-     * @returns {boolean} True if the objects are equal, false otherwise.
-     */
-    public equals(other: any): boolean  {
-        return FinishResultGlobalRegServerApi.staticEquals(this, other);
-        
-    }
-    public toAString(result: AString): AString  {
-        FinishResultGlobalRegServerApi.META.metaToString(this, result);
         return result;
         
     }
@@ -4182,6 +3213,381 @@ export class MoneyOperation implements ToString  {
     
 }
 /**
+ * Represents the P256AesGcmCurvePrivate structure.
+ *
+ * @aetherTypeId 12
+ */
+export class P256AesGcmCurvePrivate extends KeyAsymmetricPrivate implements ToString, FastMetaHierarchyType  {
+    public readonly data: Uint8Array;
+    public override getAetherTypeId(): number  {
+        return 12;
+        
+    }
+    public static readonly META_BODY: FastMetaType<P256AesGcmCurvePrivate> = new Impl.P256AesGcmCurvePrivateMetaBodyImpl();
+    public static readonly META: FastMetaType<P256AesGcmCurvePrivate> = new Impl.P256AesGcmCurvePrivateMetaImpl();
+    /**
+     * Creates an instance of P256AesGcmCurvePrivate.
+     * @param data - Uint8Array
+     */
+    constructor(data: Uint8Array)  {
+        super();
+        this.data = data;
+        if (data === null || data === undefined) throw new Error(`Field 'data' cannot be null for type P256AesGcmCurvePrivate.`);
+        if (data.length !== 32) throw new Error(`Array length for field 'data' in type P256AesGcmCurvePrivate must be 32 but was ${data ? data.length : 'null/undefined'}.`);
+        
+    }
+    public getData(): Uint8Array  {
+        return this.data;
+        
+    }
+    public dataContains(el: number): boolean  {
+        return (this.data as Uint8Array).includes(el as any);
+        
+    }
+    /**
+     * Calculates a hash code for a static instance of P256AesGcmCurvePrivate.
+     * @param {P256AesGcmCurvePrivate | null | undefined} obj - The object to hash.
+     * @returns {number} The hash code.
+     */
+    public static staticHashCode(obj: P256AesGcmCurvePrivate | null | undefined): number  {
+        return P256AesGcmCurvePrivate.META.metaHashCode(obj);
+        
+    }
+    /**
+     * Compares a static instance of P256AesGcmCurvePrivate with another object.
+     * @param {P256AesGcmCurvePrivate | null | undefined} v1 - The first object.
+     * @param {any | null | undefined} v2 - The second object.
+     * @returns {boolean} True if the objects are equal.
+     */
+    public static staticEquals(v1: P256AesGcmCurvePrivate | null | undefined, v2: any | null | undefined): boolean  {
+        return P256AesGcmCurvePrivate.META.metaEquals(v1, v2);
+        
+    }
+    /**
+     * Calculates a hash code for this object.
+     * @returns {number} The hash code.
+     */
+    public hashCode(): number  {
+        return P256AesGcmCurvePrivate.staticHashCode(this);
+        
+    }
+    /**
+     * Checks if this object is equal to another.
+     * @param {any} other - The object to compare with.
+     * @returns {boolean} True if the objects are equal, false otherwise.
+     */
+    public equals(other: any): boolean  {
+        return P256AesGcmCurvePrivate.staticEquals(this, other);
+        
+    }
+    public toAString(result: AString): AString  {
+        P256AesGcmCurvePrivate.META.metaToString(this, result);
+        return result;
+        
+    }
+    
+}
+/**
+ * Represents the P256AesGcmCurvePublic structure.
+ *
+ * @aetherTypeId 13
+ */
+export class P256AesGcmCurvePublic extends KeyAsymmetricPublic implements ToString, FastMetaHierarchyType  {
+    public readonly data: Uint8Array;
+    public override getAetherTypeId(): number  {
+        return 13;
+        
+    }
+    public static readonly META_BODY: FastMetaType<P256AesGcmCurvePublic> = new Impl.P256AesGcmCurvePublicMetaBodyImpl();
+    public static readonly META: FastMetaType<P256AesGcmCurvePublic> = new Impl.P256AesGcmCurvePublicMetaImpl();
+    /**
+     * Creates an instance of P256AesGcmCurvePublic.
+     * @param data - Uint8Array
+     */
+    constructor(data: Uint8Array)  {
+        super();
+        this.data = data;
+        if (data === null || data === undefined) throw new Error(`Field 'data' cannot be null for type P256AesGcmCurvePublic.`);
+        if (data.length !== 64) throw new Error(`Array length for field 'data' in type P256AesGcmCurvePublic must be 64 but was ${data ? data.length : 'null/undefined'}.`);
+        
+    }
+    public getData(): Uint8Array  {
+        return this.data;
+        
+    }
+    public dataContains(el: number): boolean  {
+        return (this.data as Uint8Array).includes(el as any);
+        
+    }
+    /**
+     * Calculates a hash code for a static instance of P256AesGcmCurvePublic.
+     * @param {P256AesGcmCurvePublic | null | undefined} obj - The object to hash.
+     * @returns {number} The hash code.
+     */
+    public static staticHashCode(obj: P256AesGcmCurvePublic | null | undefined): number  {
+        return P256AesGcmCurvePublic.META.metaHashCode(obj);
+        
+    }
+    /**
+     * Compares a static instance of P256AesGcmCurvePublic with another object.
+     * @param {P256AesGcmCurvePublic | null | undefined} v1 - The first object.
+     * @param {any | null | undefined} v2 - The second object.
+     * @returns {boolean} True if the objects are equal.
+     */
+    public static staticEquals(v1: P256AesGcmCurvePublic | null | undefined, v2: any | null | undefined): boolean  {
+        return P256AesGcmCurvePublic.META.metaEquals(v1, v2);
+        
+    }
+    /**
+     * Calculates a hash code for this object.
+     * @returns {number} The hash code.
+     */
+    public hashCode(): number  {
+        return P256AesGcmCurvePublic.staticHashCode(this);
+        
+    }
+    /**
+     * Checks if this object is equal to another.
+     * @param {any} other - The object to compare with.
+     * @returns {boolean} True if the objects are equal, false otherwise.
+     */
+    public equals(other: any): boolean  {
+        return P256AesGcmCurvePublic.staticEquals(this, other);
+        
+    }
+    public toAString(result: AString): AString  {
+        P256AesGcmCurvePublic.META.metaToString(this, result);
+        return result;
+        
+    }
+    
+}
+/**
+ * Represents the P256AesGcmSignPrivate structure.
+ *
+ * @aetherTypeId 14
+ */
+export class P256AesGcmSignPrivate extends KeySignPrivate implements ToString, FastMetaHierarchyType  {
+    public readonly data: Uint8Array;
+    public override getAetherTypeId(): number  {
+        return 14;
+        
+    }
+    public static readonly META_BODY: FastMetaType<P256AesGcmSignPrivate> = new Impl.P256AesGcmSignPrivateMetaBodyImpl();
+    public static readonly META: FastMetaType<P256AesGcmSignPrivate> = new Impl.P256AesGcmSignPrivateMetaImpl();
+    /**
+     * Creates an instance of P256AesGcmSignPrivate.
+     * @param data - Uint8Array
+     */
+    constructor(data: Uint8Array)  {
+        super();
+        this.data = data;
+        if (data === null || data === undefined) throw new Error(`Field 'data' cannot be null for type P256AesGcmSignPrivate.`);
+        if (data.length !== 32) throw new Error(`Array length for field 'data' in type P256AesGcmSignPrivate must be 32 but was ${data ? data.length : 'null/undefined'}.`);
+        
+    }
+    public getData(): Uint8Array  {
+        return this.data;
+        
+    }
+    public dataContains(el: number): boolean  {
+        return (this.data as Uint8Array).includes(el as any);
+        
+    }
+    /**
+     * Calculates a hash code for a static instance of P256AesGcmSignPrivate.
+     * @param {P256AesGcmSignPrivate | null | undefined} obj - The object to hash.
+     * @returns {number} The hash code.
+     */
+    public static staticHashCode(obj: P256AesGcmSignPrivate | null | undefined): number  {
+        return P256AesGcmSignPrivate.META.metaHashCode(obj);
+        
+    }
+    /**
+     * Compares a static instance of P256AesGcmSignPrivate with another object.
+     * @param {P256AesGcmSignPrivate | null | undefined} v1 - The first object.
+     * @param {any | null | undefined} v2 - The second object.
+     * @returns {boolean} True if the objects are equal.
+     */
+    public static staticEquals(v1: P256AesGcmSignPrivate | null | undefined, v2: any | null | undefined): boolean  {
+        return P256AesGcmSignPrivate.META.metaEquals(v1, v2);
+        
+    }
+    /**
+     * Calculates a hash code for this object.
+     * @returns {number} The hash code.
+     */
+    public hashCode(): number  {
+        return P256AesGcmSignPrivate.staticHashCode(this);
+        
+    }
+    /**
+     * Checks if this object is equal to another.
+     * @param {any} other - The object to compare with.
+     * @returns {boolean} True if the objects are equal, false otherwise.
+     */
+    public equals(other: any): boolean  {
+        return P256AesGcmSignPrivate.staticEquals(this, other);
+        
+    }
+    public toAString(result: AString): AString  {
+        P256AesGcmSignPrivate.META.metaToString(this, result);
+        return result;
+        
+    }
+    
+}
+/**
+ * Represents the P256AesGcmSignPublic structure.
+ *
+ * @aetherTypeId 15
+ */
+export class P256AesGcmSignPublic extends KeySignPublic implements ToString, FastMetaHierarchyType  {
+    public readonly data: Uint8Array;
+    public override getAetherTypeId(): number  {
+        return 15;
+        
+    }
+    public static readonly META_BODY: FastMetaType<P256AesGcmSignPublic> = new Impl.P256AesGcmSignPublicMetaBodyImpl();
+    public static readonly META: FastMetaType<P256AesGcmSignPublic> = new Impl.P256AesGcmSignPublicMetaImpl();
+    /**
+     * Creates an instance of P256AesGcmSignPublic.
+     * @param data - Uint8Array
+     */
+    constructor(data: Uint8Array)  {
+        super();
+        this.data = data;
+        if (data === null || data === undefined) throw new Error(`Field 'data' cannot be null for type P256AesGcmSignPublic.`);
+        if (data.length !== 64) throw new Error(`Array length for field 'data' in type P256AesGcmSignPublic must be 64 but was ${data ? data.length : 'null/undefined'}.`);
+        
+    }
+    public getData(): Uint8Array  {
+        return this.data;
+        
+    }
+    public dataContains(el: number): boolean  {
+        return (this.data as Uint8Array).includes(el as any);
+        
+    }
+    /**
+     * Calculates a hash code for a static instance of P256AesGcmSignPublic.
+     * @param {P256AesGcmSignPublic | null | undefined} obj - The object to hash.
+     * @returns {number} The hash code.
+     */
+    public static staticHashCode(obj: P256AesGcmSignPublic | null | undefined): number  {
+        return P256AesGcmSignPublic.META.metaHashCode(obj);
+        
+    }
+    /**
+     * Compares a static instance of P256AesGcmSignPublic with another object.
+     * @param {P256AesGcmSignPublic | null | undefined} v1 - The first object.
+     * @param {any | null | undefined} v2 - The second object.
+     * @returns {boolean} True if the objects are equal.
+     */
+    public static staticEquals(v1: P256AesGcmSignPublic | null | undefined, v2: any | null | undefined): boolean  {
+        return P256AesGcmSignPublic.META.metaEquals(v1, v2);
+        
+    }
+    /**
+     * Calculates a hash code for this object.
+     * @returns {number} The hash code.
+     */
+    public hashCode(): number  {
+        return P256AesGcmSignPublic.staticHashCode(this);
+        
+    }
+    /**
+     * Checks if this object is equal to another.
+     * @param {any} other - The object to compare with.
+     * @returns {boolean} True if the objects are equal, false otherwise.
+     */
+    public equals(other: any): boolean  {
+        return P256AesGcmSignPublic.staticEquals(this, other);
+        
+    }
+    public toAString(result: AString): AString  {
+        P256AesGcmSignPublic.META.metaToString(this, result);
+        return result;
+        
+    }
+    
+}
+/**
+ * Represents the P256AesGcmSymmetric structure.
+ *
+ * @aetherTypeId 11
+ */
+export class P256AesGcmSymmetric extends KeySymmetric implements ToString, FastMetaHierarchyType  {
+    public readonly data: Uint8Array;
+    public override getAetherTypeId(): number  {
+        return 11;
+        
+    }
+    public static readonly META_BODY: FastMetaType<P256AesGcmSymmetric> = new Impl.P256AesGcmSymmetricMetaBodyImpl();
+    public static readonly META: FastMetaType<P256AesGcmSymmetric> = new Impl.P256AesGcmSymmetricMetaImpl();
+    /**
+     * Creates an instance of P256AesGcmSymmetric.
+     * @param data - Uint8Array
+     */
+    constructor(data: Uint8Array)  {
+        super();
+        this.data = data;
+        if (data === null || data === undefined) throw new Error(`Field 'data' cannot be null for type P256AesGcmSymmetric.`);
+        if (data.length !== 32) throw new Error(`Array length for field 'data' in type P256AesGcmSymmetric must be 32 but was ${data ? data.length : 'null/undefined'}.`);
+        
+    }
+    public getData(): Uint8Array  {
+        return this.data;
+        
+    }
+    public dataContains(el: number): boolean  {
+        return (this.data as Uint8Array).includes(el as any);
+        
+    }
+    /**
+     * Calculates a hash code for a static instance of P256AesGcmSymmetric.
+     * @param {P256AesGcmSymmetric | null | undefined} obj - The object to hash.
+     * @returns {number} The hash code.
+     */
+    public static staticHashCode(obj: P256AesGcmSymmetric | null | undefined): number  {
+        return P256AesGcmSymmetric.META.metaHashCode(obj);
+        
+    }
+    /**
+     * Compares a static instance of P256AesGcmSymmetric with another object.
+     * @param {P256AesGcmSymmetric | null | undefined} v1 - The first object.
+     * @param {any | null | undefined} v2 - The second object.
+     * @returns {boolean} True if the objects are equal.
+     */
+    public static staticEquals(v1: P256AesGcmSymmetric | null | undefined, v2: any | null | undefined): boolean  {
+        return P256AesGcmSymmetric.META.metaEquals(v1, v2);
+        
+    }
+    /**
+     * Calculates a hash code for this object.
+     * @returns {number} The hash code.
+     */
+    public hashCode(): number  {
+        return P256AesGcmSymmetric.staticHashCode(this);
+        
+    }
+    /**
+     * Checks if this object is equal to another.
+     * @param {any} other - The object to compare with.
+     * @returns {boolean} True if the objects are equal, false otherwise.
+     */
+    public equals(other: any): boolean  {
+        return P256AesGcmSymmetric.staticEquals(this, other);
+        
+    }
+    public toAString(result: AString): AString  {
+        P256AesGcmSymmetric.META.metaToString(this, result);
+        return result;
+        
+    }
+    
+}
+/**
  * Represents the PairKeysAsym structure.
  *
  * @aetherTypeId 1
@@ -4651,22 +4057,185 @@ export class ProbeSample implements ToString  {
     
 }
 /**
+ * Represents the RecoveryResult structure.
+ */
+export class RecoveryResult implements ToString  {
+    public readonly alias: UUID;
+    public readonly cloud: Cloud;
+    public readonly servers: ServerDescriptor[];
+    public static readonly META_BODY: FastMetaType<RecoveryResult> = new Impl.RecoveryResultMetaBodyImpl();
+    public static readonly META: FastMetaType<RecoveryResult> = RecoveryResult.META_BODY;
+    /**
+     * Creates an instance of RecoveryResult.
+     * @param alias - UUID
+     * @param cloud - Cloud
+     * @param servers - ServerDescriptor[]
+     */
+    constructor(alias: UUID, cloud: Cloud, servers: ServerDescriptor[])  {
+        this.alias = alias;
+        this.cloud = cloud;
+        this.servers = servers;
+        if (cloud === null || cloud === undefined) throw new Error(`Field 'cloud' cannot be null for type RecoveryResult.`);
+        if (servers === null || servers === undefined) throw new Error(`Field 'servers' cannot be null for type RecoveryResult.`);
+        
+    }
+    public getAlias(): UUID  {
+        return this.alias;
+        
+    }
+    public getCloud(): Cloud  {
+        return this.cloud;
+        
+    }
+    public getServers(): ServerDescriptor[]  {
+        return this.servers;
+        
+    }
+    public serversContains(el: ServerDescriptor): boolean  {
+        return (this.servers as ServerDescriptor[]).includes(el as any);
+        
+    }
+    /**
+     * Calculates a hash code for a static instance of RecoveryResult.
+     * @param {RecoveryResult | null | undefined} obj - The object to hash.
+     * @returns {number} The hash code.
+     */
+    public static staticHashCode(obj: RecoveryResult | null | undefined): number  {
+        return RecoveryResult.META.metaHashCode(obj);
+        
+    }
+    /**
+     * Compares a static instance of RecoveryResult with another object.
+     * @param {RecoveryResult | null | undefined} v1 - The first object.
+     * @param {any | null | undefined} v2 - The second object.
+     * @returns {boolean} True if the objects are equal.
+     */
+    public static staticEquals(v1: RecoveryResult | null | undefined, v2: any | null | undefined): boolean  {
+        return RecoveryResult.META.metaEquals(v1, v2);
+        
+    }
+    /**
+     * Calculates a hash code for this object.
+     * @returns {number} The hash code.
+     */
+    public hashCode(): number  {
+        return RecoveryResult.staticHashCode(this);
+        
+    }
+    /**
+     * Checks if this object is equal to another.
+     * @param {any} other - The object to compare with.
+     * @returns {boolean} True if the objects are equal, false otherwise.
+     */
+    public equals(other: any): boolean  {
+        return RecoveryResult.staticEquals(this, other);
+        
+    }
+    public toAString(result: AString): AString  {
+        RecoveryResult.META.metaToString(this, result);
+        return result;
+        
+    }
+    
+}
+/**
+ * Represents the RegistrationDirectResult structure.
+ */
+export class RegistrationDirectResult implements ToString  {
+    public readonly alias: UUID;
+    public readonly uid: UUID;
+    public readonly cloud: Cloud;
+    public static readonly META_BODY: FastMetaType<RegistrationDirectResult> = new Impl.RegistrationDirectResultMetaBodyImpl();
+    public static readonly META: FastMetaType<RegistrationDirectResult> = RegistrationDirectResult.META_BODY;
+    /**
+     * Creates an instance of RegistrationDirectResult.
+     * @param alias - UUID
+     * @param uid - UUID
+     * @param cloud - Cloud
+     */
+    constructor(alias: UUID, uid: UUID, cloud: Cloud)  {
+        this.alias = alias;
+        this.uid = uid;
+        this.cloud = cloud;
+        if (cloud === null || cloud === undefined) throw new Error(`Field 'cloud' cannot be null for type RegistrationDirectResult.`);
+        
+    }
+    public getAlias(): UUID  {
+        return this.alias;
+        
+    }
+    public getUid(): UUID  {
+        return this.uid;
+        
+    }
+    public getCloud(): Cloud  {
+        return this.cloud;
+        
+    }
+    /**
+     * Calculates a hash code for a static instance of RegistrationDirectResult.
+     * @param {RegistrationDirectResult | null | undefined} obj - The object to hash.
+     * @returns {number} The hash code.
+     */
+    public static staticHashCode(obj: RegistrationDirectResult | null | undefined): number  {
+        return RegistrationDirectResult.META.metaHashCode(obj);
+        
+    }
+    /**
+     * Compares a static instance of RegistrationDirectResult with another object.
+     * @param {RegistrationDirectResult | null | undefined} v1 - The first object.
+     * @param {any | null | undefined} v2 - The second object.
+     * @returns {boolean} True if the objects are equal.
+     */
+    public static staticEquals(v1: RegistrationDirectResult | null | undefined, v2: any | null | undefined): boolean  {
+        return RegistrationDirectResult.META.metaEquals(v1, v2);
+        
+    }
+    /**
+     * Calculates a hash code for this object.
+     * @returns {number} The hash code.
+     */
+    public hashCode(): number  {
+        return RegistrationDirectResult.staticHashCode(this);
+        
+    }
+    /**
+     * Checks if this object is equal to another.
+     * @param {any} other - The object to compare with.
+     * @returns {boolean} True if the objects are equal, false otherwise.
+     */
+    public equals(other: any): boolean  {
+        return RegistrationDirectResult.staticEquals(this, other);
+        
+    }
+    public toAString(result: AString): AString  {
+        RegistrationDirectResult.META.metaToString(this, result);
+        return result;
+        
+    }
+    
+}
+/**
  * Represents the ServerDescriptor structure.
  */
 export class ServerDescriptor implements ToString  {
     public readonly id: number;
     public readonly ipAddress: IPAddressAndPortsList;
+    public readonly signingKeys: SignedKey[];
     public static readonly META_BODY: FastMetaType<ServerDescriptor> = new Impl.ServerDescriptorMetaBodyImpl();
     public static readonly META: FastMetaType<ServerDescriptor> = ServerDescriptor.META_BODY;
     /**
      * Creates an instance of ServerDescriptor.
      * @param id - number
      * @param ipAddress - IPAddressAndPortsList
+     * @param signingKeys - SignedKey[]
      */
-    constructor(id: number, ipAddress: IPAddressAndPortsList)  {
+    constructor(id: number, ipAddress: IPAddressAndPortsList, signingKeys: SignedKey[])  {
         this.id = id;
         this.ipAddress = ipAddress;
+        this.signingKeys = signingKeys;
         if (ipAddress === null || ipAddress === undefined) throw new Error(`Field 'ipAddress' cannot be null for type ServerDescriptor.`);
+        if (signingKeys === null || signingKeys === undefined) throw new Error(`Field 'signingKeys' cannot be null for type ServerDescriptor.`);
         
     }
     public getId(): number  {
@@ -4675,6 +4244,14 @@ export class ServerDescriptor implements ToString  {
     }
     public getIpAddress(): IPAddressAndPortsList  {
         return this.ipAddress;
+        
+    }
+    public getSigningKeys(): SignedKey[]  {
+        return this.signingKeys;
+        
+    }
+    public signingKeysContains(el: SignedKey): boolean  {
+        return (this.signingKeys as SignedKey[]).includes(el as any);
         
     }
     /**
@@ -4730,6 +4307,7 @@ export class ServerDescriptorWithGeo implements ToString  {
     public readonly latitude: number;
     public readonly longitude: number;
     public readonly type: ServerType;
+    public readonly signingKeys: SignedKey[];
     public static readonly META_BODY: FastMetaType<ServerDescriptorWithGeo> = new Impl.ServerDescriptorWithGeoMetaBodyImpl();
     public static readonly META: FastMetaType<ServerDescriptorWithGeo> = ServerDescriptorWithGeo.META_BODY;
     /**
@@ -4740,16 +4318,19 @@ export class ServerDescriptorWithGeo implements ToString  {
      * @param latitude - number
      * @param longitude - number
      * @param type - ServerType
+     * @param signingKeys - SignedKey[]
      */
-    constructor(id: number, time: number, ipAddress: IPAddressAndPortsList, latitude: number, longitude: number, type: ServerType)  {
+    constructor(id: number, time: number, ipAddress: IPAddressAndPortsList, latitude: number, longitude: number, type: ServerType, signingKeys: SignedKey[])  {
         this.id = id;
         this.time = time;
         this.ipAddress = ipAddress;
         this.latitude = latitude;
         this.longitude = longitude;
         this.type = type;
+        this.signingKeys = signingKeys;
         if (ipAddress === null || ipAddress === undefined) throw new Error(`Field 'ipAddress' cannot be null for type ServerDescriptorWithGeo.`);
         if (type === null || type === undefined) throw new Error(`Field 'type' cannot be null for type ServerDescriptorWithGeo.`);
+        if (signingKeys === null || signingKeys === undefined) throw new Error(`Field 'signingKeys' cannot be null for type ServerDescriptorWithGeo.`);
         
     }
     public getId(): number  {
@@ -4774,6 +4355,14 @@ export class ServerDescriptorWithGeo implements ToString  {
     }
     public getType(): ServerType  {
         return this.type;
+        
+    }
+    public getSigningKeys(): SignedKey[]  {
+        return this.signingKeys;
+        
+    }
+    public signingKeysContains(el: SignedKey): boolean  {
+        return (this.signingKeys as SignedKey[]).includes(el as any);
         
     }
     /**
@@ -5035,6 +4624,81 @@ export class SignHYDROGEN extends Sign implements ToString, FastMetaHierarchyTyp
     }
     public toAString(result: AString): AString  {
         SignHYDROGEN.META.metaToString(this, result);
+        return result;
+        
+    }
+    
+}
+/**
+ * Represents the SignP256AesGcm structure.
+ *
+ * @aetherTypeId 3
+ */
+export class SignP256AesGcm extends Sign implements ToString, FastMetaHierarchyType  {
+    public readonly data: Uint8Array;
+    public override getAetherTypeId(): number  {
+        return 3;
+        
+    }
+    public static readonly META_BODY: FastMetaType<SignP256AesGcm> = new Impl.SignP256AesGcmMetaBodyImpl();
+    public static readonly META: FastMetaType<SignP256AesGcm> = new Impl.SignP256AesGcmMetaImpl();
+    /**
+     * Creates an instance of SignP256AesGcm.
+     * @param data - Uint8Array
+     */
+    constructor(data: Uint8Array)  {
+        super();
+        this.data = data;
+        if (data === null || data === undefined) throw new Error(`Field 'data' cannot be null for type SignP256AesGcm.`);
+        if (data.length !== 64) throw new Error(`Array length for field 'data' in type SignP256AesGcm must be 64 but was ${data ? data.length : 'null/undefined'}.`);
+        
+    }
+    public getData(): Uint8Array  {
+        return this.data;
+        
+    }
+    public dataContains(el: number): boolean  {
+        return (this.data as Uint8Array).includes(el as any);
+        
+    }
+    /**
+     * Calculates a hash code for a static instance of SignP256AesGcm.
+     * @param {SignP256AesGcm | null | undefined} obj - The object to hash.
+     * @returns {number} The hash code.
+     */
+    public static staticHashCode(obj: SignP256AesGcm | null | undefined): number  {
+        return SignP256AesGcm.META.metaHashCode(obj);
+        
+    }
+    /**
+     * Compares a static instance of SignP256AesGcm with another object.
+     * @param {SignP256AesGcm | null | undefined} v1 - The first object.
+     * @param {any | null | undefined} v2 - The second object.
+     * @returns {boolean} True if the objects are equal.
+     */
+    public static staticEquals(v1: SignP256AesGcm | null | undefined, v2: any | null | undefined): boolean  {
+        return SignP256AesGcm.META.metaEquals(v1, v2);
+        
+    }
+    /**
+     * Calculates a hash code for this object.
+     * @returns {number} The hash code.
+     */
+    public hashCode(): number  {
+        return SignP256AesGcm.staticHashCode(this);
+        
+    }
+    /**
+     * Checks if this object is equal to another.
+     * @param {any} other - The object to compare with.
+     * @returns {boolean} True if the objects are equal, false otherwise.
+     */
+    public equals(other: any): boolean  {
+        return SignP256AesGcm.staticEquals(this, other);
+        
+    }
+    public toAString(result: AString): AString  {
+        SignP256AesGcm.META.metaToString(this, result);
         return result;
         
     }
@@ -6345,160 +6009,6 @@ export class ClientInteractionClientStream implements ToString  {
     }
     
 }
-export class GlobalApiStream implements ToString  {
-    public data: Uint8Array;
-    constructor(data: Uint8Array)  {
-        this.data = data;
-        
-    }
-    public asIn(): any  {
-        return this as any;
-        
-    }
-    public static readonly V0 = class V0  {
-        static api(source: MetaContext | RemoteApi): GlobalRegServerApiRemote  {
-            const ctx = typeof (source as any).getFastMetaContext === "function" ? (source as RemoteApi).getFastMetaContext() : source as MetaContext;
-            return ctx.makeRemote((GlobalRegServerApi as any).META) as GlobalRegServerApiRemote;
-            
-        }
-        static switchLocalApi(ctx: MetaContext, localApi: GlobalRegServerApi): void  {
-            ctx.switchLocalApi(localApi, (GlobalRegServerApi as any).META);
-            
-        }
-        
-    };
-    public static readonly In = class In extends GlobalApiStream  {
-        public parentContext: MetaContext | null = null;
-        public activeContext: MetaContext | null = null;
-        public factory: ((ctx: MetaContext) => any) | null = null;
-        public localMeta: FastMetaApi<any, any> = (GlobalRegServerApi as any).META;
-        public _streamKeys: any[] | null = null;
-        public onFlushC: ((cc: MetaContext) => void) | null = null;
-        public cryptoConverter: ((data: Uint8Array) => Uint8Array) | null = null;
-        constructor(data: Uint8Array, parentContext: MetaContext)  {
-            super(data);
-            this.parentContext = parentContext;
-            
-        }
-        onFlush(c: (cc: MetaContext, data: Uint8Array) => void): this  {
-            this.onFlushC = (cc) =>  {
-                const d = cc.remoteDataToArrayAsArray();
-                if (d.length > 0) c(cc, d);
-                
-            };
-            return this;
-            
-        }
-        onFlushWithLocal<LT extends GlobalRegServerApi>(c: (cc: MetaContext, data: Uint8Array, localApi: LT) => void): this  {
-            this.onFlushC = (cc) =>  {
-                const d = cc.remoteDataToArrayAsArray();
-                if (d.length > 0) c(cc, d, cc.getLocalApi() as LT);
-                
-            };
-            return this;
-            
-        }
-        onFlushCtx(c: (cc: MetaContext) => void): this  {
-            this.onFlushC = c;
-            return this;
-            
-        }
-        onFlushData(c: (data: Uint8Array) => void): this  {
-            this.onFlushC = (cc) =>  {
-                const d = cc.remoteDataToArrayAsArray();
-                if (d.length > 0) c(d);
-                
-            };
-            return this;
-            
-        }
-        keys(factory: (ctx: MetaContext) => GlobalRegServerApi, ...keys: any[]): this  {
-            this.factory = factory;
-            this._streamKeys = keys;
-            return this;
-            
-        }
-        remoteParentApi<RT extends RemoteApi>(meta: FastMetaApi<any, RT>): RT  {
-            return this.parentContext!.makeRemote(meta) as RT;
-            
-        }
-        convert(converter: (data: Uint8Array) => Uint8Array): this  {
-            this.cryptoConverter = converter;
-            return this;
-            
-        }
-        ctx(c: MetaContext): this  {
-            this.activeContext = c;
-            return this;
-            
-        }
-        accept(): void  {
-            let targetData = this.data;
-            if (this.cryptoConverter) targetData = this.cryptoConverter(targetData);
-            if (!this.activeContext)  {
-                if (!this.factory) throw new Error("factory is null");
-                let effectiveFactory = this.factory;
-                if (this.onFlushC)  {
-                    const flushCallback = this.onFlushC;
-                    effectiveFactory = (ctx: MetaContext) =>  {
-                        ctx.onFlush(() => flushCallback(ctx));
-                        return this.factory!(ctx);
-                        
-                    };
-                    
-                }
-                this.activeContext = this.parentContext!.findContext(effectiveFactory, ...(this._streamKeys || []));
-                
-            }
-            this.localMeta.makeLocal(this.activeContext!, new DataInOutStatic(targetData));
-            
-        }
-        
-    };
-    public static readonly Out = class Out extends GlobalApiStream  {
-        public deferredRemoteGenerator: ((api: any) => void) | null = null;
-        public deferredApiMeta: FastMetaApi<any, any> = (GlobalRegServerApi as any).META;
-        public deferredFactory: ((ctx: MetaContext) => any) | null = null;
-        public deferredKeys: any[] | null = null;
-        public cryptoConverter: ((data: Uint8Array) => Uint8Array) | null = null;
-        constructor()  {
-            super(new Uint8Array(0));
-            
-        }
-        static send(rawData: Uint8Array): Out  {
-            const out = new Out();
-            (out as any).data = rawData;
-            return out;
-            
-        }
-        static sendWithApi(remoteGenerator: (api: GlobalRegServerApiRemote) => void, factory: (ctx: MetaContext) => any, ...keys: any[]): Out  {
-            return this.sendWithMeta((GlobalRegServerApi as any).META, remoteGenerator, factory, ...keys);
-            
-        }
-        static sendWithMeta(meta: FastMetaApi<any, any>, remoteGenerator: (api: any) => void, factory: (ctx: MetaContext) => any, ...keys: any[]): Out  {
-            const out = new Out();
-            out.deferredApiMeta = meta;
-            out.deferredRemoteGenerator = remoteGenerator;
-            out.deferredFactory = factory;
-            out.deferredKeys = keys;
-            return out;
-            
-        }
-        convert(converter: (data: Uint8Array) => Uint8Array): this  {
-            this.cryptoConverter = converter;
-            return this;
-            
-        }
-        
-    };
-    public static readonly META: FastMetaType<GlobalApiStream> = new Impl.GlobalApiStreamMetaImpl();
-    public toAString(result: AString): AString  {
-        GlobalApiStream.META.metaToString(this, result);
-        return result;
-        
-    }
-    
-}
 export class GlobalRegClientApiStream implements ToString  {
     public data: Uint8Array;
     constructor(data: Uint8Array)  {
@@ -7286,6 +6796,520 @@ export class ClientApiUnsafeSendSafeApiDataArguments implements ToString  {
     }
     
 }
+/**
+ * Represents the ClientApiUnsafeSendCurrentTimeUtcArguments structure.
+ */
+export class ClientApiUnsafeSendCurrentTimeUtcArguments implements ToString  {
+    public readonly time: bigint;
+    public static readonly META_BODY: FastMetaType<ClientApiUnsafeSendCurrentTimeUtcArguments> = new Impl.ClientApiUnsafeSendCurrentTimeUtcArgumentsMetaBodyImpl();
+    public static readonly META: FastMetaType<ClientApiUnsafeSendCurrentTimeUtcArguments> = ClientApiUnsafeSendCurrentTimeUtcArguments.META_BODY;
+    /**
+     * Creates an instance of ClientApiUnsafeSendCurrentTimeUtcArguments.
+     * @param time - bigint
+     */
+    constructor(time: bigint)  {
+        this.time = time;
+        
+    }
+    public getTime(): bigint  {
+        return this.time;
+        
+    }
+    /**
+     * Calculates a hash code for a static instance of ClientApiUnsafeSendCurrentTimeUtcArguments.
+     * @param {ClientApiUnsafeSendCurrentTimeUtcArguments | null | undefined} obj - The object to hash.
+     * @returns {number} The hash code.
+     */
+    public static staticHashCode(obj: ClientApiUnsafeSendCurrentTimeUtcArguments | null | undefined): number  {
+        return ClientApiUnsafeSendCurrentTimeUtcArguments.META.metaHashCode(obj);
+        
+    }
+    /**
+     * Compares a static instance of ClientApiUnsafeSendCurrentTimeUtcArguments with another object.
+     * @param {ClientApiUnsafeSendCurrentTimeUtcArguments | null | undefined} v1 - The first object.
+     * @param {any | null | undefined} v2 - The second object.
+     * @returns {boolean} True if the objects are equal.
+     */
+    public static staticEquals(v1: ClientApiUnsafeSendCurrentTimeUtcArguments | null | undefined, v2: any | null | undefined): boolean  {
+        return ClientApiUnsafeSendCurrentTimeUtcArguments.META.metaEquals(v1, v2);
+        
+    }
+    /**
+     * Calculates a hash code for this object.
+     * @returns {number} The hash code.
+     */
+    public hashCode(): number  {
+        return ClientApiUnsafeSendCurrentTimeUtcArguments.staticHashCode(this);
+        
+    }
+    /**
+     * Checks if this object is equal to another.
+     * @param {any} other - The object to compare with.
+     * @returns {boolean} True if the objects are equal, false otherwise.
+     */
+    public equals(other: any): boolean  {
+        return ClientApiUnsafeSendCurrentTimeUtcArguments.staticEquals(this, other);
+        
+    }
+    public toAString(result: AString): AString  {
+        ClientApiUnsafeSendCurrentTimeUtcArguments.META.metaToString(this, result);
+        return result;
+        
+    }
+    
+}
+/**
+ * Represents the ClientApiUnsafeSendMyIpInfoArguments structure.
+ */
+export class ClientApiUnsafeSendMyIpInfoArguments implements ToString  {
+    public readonly info: IpInfo;
+    public static readonly META_BODY: FastMetaType<ClientApiUnsafeSendMyIpInfoArguments> = new Impl.ClientApiUnsafeSendMyIpInfoArgumentsMetaBodyImpl();
+    public static readonly META: FastMetaType<ClientApiUnsafeSendMyIpInfoArguments> = ClientApiUnsafeSendMyIpInfoArguments.META_BODY;
+    /**
+     * Creates an instance of ClientApiUnsafeSendMyIpInfoArguments.
+     * @param info - IpInfo
+     */
+    constructor(info: IpInfo)  {
+        this.info = info;
+        if (info === null || info === undefined) throw new Error(`Field 'info' cannot be null for type ClientApiUnsafeSendMyIpInfoArguments.`);
+        
+    }
+    public getInfo(): IpInfo  {
+        return this.info;
+        
+    }
+    /**
+     * Calculates a hash code for a static instance of ClientApiUnsafeSendMyIpInfoArguments.
+     * @param {ClientApiUnsafeSendMyIpInfoArguments | null | undefined} obj - The object to hash.
+     * @returns {number} The hash code.
+     */
+    public static staticHashCode(obj: ClientApiUnsafeSendMyIpInfoArguments | null | undefined): number  {
+        return ClientApiUnsafeSendMyIpInfoArguments.META.metaHashCode(obj);
+        
+    }
+    /**
+     * Compares a static instance of ClientApiUnsafeSendMyIpInfoArguments with another object.
+     * @param {ClientApiUnsafeSendMyIpInfoArguments | null | undefined} v1 - The first object.
+     * @param {any | null | undefined} v2 - The second object.
+     * @returns {boolean} True if the objects are equal.
+     */
+    public static staticEquals(v1: ClientApiUnsafeSendMyIpInfoArguments | null | undefined, v2: any | null | undefined): boolean  {
+        return ClientApiUnsafeSendMyIpInfoArguments.META.metaEquals(v1, v2);
+        
+    }
+    /**
+     * Calculates a hash code for this object.
+     * @returns {number} The hash code.
+     */
+    public hashCode(): number  {
+        return ClientApiUnsafeSendMyIpInfoArguments.staticHashCode(this);
+        
+    }
+    /**
+     * Checks if this object is equal to another.
+     * @param {any} other - The object to compare with.
+     * @returns {boolean} True if the objects are equal, false otherwise.
+     */
+    public equals(other: any): boolean  {
+        return ClientApiUnsafeSendMyIpInfoArguments.staticEquals(this, other);
+        
+    }
+    public toAString(result: AString): AString  {
+        ClientApiUnsafeSendMyIpInfoArguments.META.metaToString(this, result);
+        return result;
+        
+    }
+    
+}
+/**
+ * Represents the ClientApiUnsafeEnterRegistrationArguments structure.
+ */
+export class ClientApiUnsafeEnterRegistrationArguments implements ToString  {
+    public readonly stream: ClientApiRegSafeStream;
+    public static readonly META_BODY: FastMetaType<ClientApiUnsafeEnterRegistrationArguments> = new Impl.ClientApiUnsafeEnterRegistrationArgumentsMetaBodyImpl();
+    public static readonly META: FastMetaType<ClientApiUnsafeEnterRegistrationArguments> = ClientApiUnsafeEnterRegistrationArguments.META_BODY;
+    /**
+     * Creates an instance of ClientApiUnsafeEnterRegistrationArguments.
+     * @param stream - ClientApiRegSafeStream
+     */
+    constructor(stream: ClientApiRegSafeStream)  {
+        this.stream = stream;
+        if (stream === null || stream === undefined) throw new Error(`Field 'stream' cannot be null for type ClientApiUnsafeEnterRegistrationArguments.`);
+        
+    }
+    public getStream(): ClientApiRegSafeStream  {
+        return this.stream;
+        
+    }
+    /**
+     * Calculates a hash code for a static instance of ClientApiUnsafeEnterRegistrationArguments.
+     * @param {ClientApiUnsafeEnterRegistrationArguments | null | undefined} obj - The object to hash.
+     * @returns {number} The hash code.
+     */
+    public static staticHashCode(obj: ClientApiUnsafeEnterRegistrationArguments | null | undefined): number  {
+        return ClientApiUnsafeEnterRegistrationArguments.META.metaHashCode(obj);
+        
+    }
+    /**
+     * Compares a static instance of ClientApiUnsafeEnterRegistrationArguments with another object.
+     * @param {ClientApiUnsafeEnterRegistrationArguments | null | undefined} v1 - The first object.
+     * @param {any | null | undefined} v2 - The second object.
+     * @returns {boolean} True if the objects are equal.
+     */
+    public static staticEquals(v1: ClientApiUnsafeEnterRegistrationArguments | null | undefined, v2: any | null | undefined): boolean  {
+        return ClientApiUnsafeEnterRegistrationArguments.META.metaEquals(v1, v2);
+        
+    }
+    /**
+     * Calculates a hash code for this object.
+     * @returns {number} The hash code.
+     */
+    public hashCode(): number  {
+        return ClientApiUnsafeEnterRegistrationArguments.staticHashCode(this);
+        
+    }
+    /**
+     * Checks if this object is equal to another.
+     * @param {any} other - The object to compare with.
+     * @returns {boolean} True if the objects are equal, false otherwise.
+     */
+    public equals(other: any): boolean  {
+        return ClientApiUnsafeEnterRegistrationArguments.staticEquals(this, other);
+        
+    }
+    public toAString(result: AString): AString  {
+        ClientApiUnsafeEnterRegistrationArguments.META.metaToString(this, result);
+        return result;
+        
+    }
+    
+}
+/**
+ * Represents the ClientApiUnsafeSendAsymmetricPublicKeyArguments structure.
+ */
+export class ClientApiUnsafeSendAsymmetricPublicKeyArguments implements ToString  {
+    public readonly key: SignedKey;
+    public static readonly META_BODY: FastMetaType<ClientApiUnsafeSendAsymmetricPublicKeyArguments> = new Impl.ClientApiUnsafeSendAsymmetricPublicKeyArgumentsMetaBodyImpl();
+    public static readonly META: FastMetaType<ClientApiUnsafeSendAsymmetricPublicKeyArguments> = ClientApiUnsafeSendAsymmetricPublicKeyArguments.META_BODY;
+    /**
+     * Creates an instance of ClientApiUnsafeSendAsymmetricPublicKeyArguments.
+     * @param key - SignedKey
+     */
+    constructor(key: SignedKey)  {
+        this.key = key;
+        if (key === null || key === undefined) throw new Error(`Field 'key' cannot be null for type ClientApiUnsafeSendAsymmetricPublicKeyArguments.`);
+        
+    }
+    public getKey(): SignedKey  {
+        return this.key;
+        
+    }
+    /**
+     * Calculates a hash code for a static instance of ClientApiUnsafeSendAsymmetricPublicKeyArguments.
+     * @param {ClientApiUnsafeSendAsymmetricPublicKeyArguments | null | undefined} obj - The object to hash.
+     * @returns {number} The hash code.
+     */
+    public static staticHashCode(obj: ClientApiUnsafeSendAsymmetricPublicKeyArguments | null | undefined): number  {
+        return ClientApiUnsafeSendAsymmetricPublicKeyArguments.META.metaHashCode(obj);
+        
+    }
+    /**
+     * Compares a static instance of ClientApiUnsafeSendAsymmetricPublicKeyArguments with another object.
+     * @param {ClientApiUnsafeSendAsymmetricPublicKeyArguments | null | undefined} v1 - The first object.
+     * @param {any | null | undefined} v2 - The second object.
+     * @returns {boolean} True if the objects are equal.
+     */
+    public static staticEquals(v1: ClientApiUnsafeSendAsymmetricPublicKeyArguments | null | undefined, v2: any | null | undefined): boolean  {
+        return ClientApiUnsafeSendAsymmetricPublicKeyArguments.META.metaEquals(v1, v2);
+        
+    }
+    /**
+     * Calculates a hash code for this object.
+     * @returns {number} The hash code.
+     */
+    public hashCode(): number  {
+        return ClientApiUnsafeSendAsymmetricPublicKeyArguments.staticHashCode(this);
+        
+    }
+    /**
+     * Checks if this object is equal to another.
+     * @param {any} other - The object to compare with.
+     * @returns {boolean} True if the objects are equal, false otherwise.
+     */
+    public equals(other: any): boolean  {
+        return ClientApiUnsafeSendAsymmetricPublicKeyArguments.staticEquals(this, other);
+        
+    }
+    public toAString(result: AString): AString  {
+        ClientApiUnsafeSendAsymmetricPublicKeyArguments.META.metaToString(this, result);
+        return result;
+        
+    }
+    
+}
+/**
+ * Represents the ClientApiUnsafeSendRegistrationDirectArguments structure.
+ */
+export class ClientApiUnsafeSendRegistrationDirectArguments implements ToString  {
+    public readonly result: RegistrationDirectResult;
+    public static readonly META_BODY: FastMetaType<ClientApiUnsafeSendRegistrationDirectArguments> = new Impl.ClientApiUnsafeSendRegistrationDirectArgumentsMetaBodyImpl();
+    public static readonly META: FastMetaType<ClientApiUnsafeSendRegistrationDirectArguments> = ClientApiUnsafeSendRegistrationDirectArguments.META_BODY;
+    /**
+     * Creates an instance of ClientApiUnsafeSendRegistrationDirectArguments.
+     * @param result - RegistrationDirectResult
+     */
+    constructor(result: RegistrationDirectResult)  {
+        this.result = result;
+        if (result === null || result === undefined) throw new Error(`Field 'result' cannot be null for type ClientApiUnsafeSendRegistrationDirectArguments.`);
+        
+    }
+    public getResult(): RegistrationDirectResult  {
+        return this.result;
+        
+    }
+    /**
+     * Calculates a hash code for a static instance of ClientApiUnsafeSendRegistrationDirectArguments.
+     * @param {ClientApiUnsafeSendRegistrationDirectArguments | null | undefined} obj - The object to hash.
+     * @returns {number} The hash code.
+     */
+    public static staticHashCode(obj: ClientApiUnsafeSendRegistrationDirectArguments | null | undefined): number  {
+        return ClientApiUnsafeSendRegistrationDirectArguments.META.metaHashCode(obj);
+        
+    }
+    /**
+     * Compares a static instance of ClientApiUnsafeSendRegistrationDirectArguments with another object.
+     * @param {ClientApiUnsafeSendRegistrationDirectArguments | null | undefined} v1 - The first object.
+     * @param {any | null | undefined} v2 - The second object.
+     * @returns {boolean} True if the objects are equal.
+     */
+    public static staticEquals(v1: ClientApiUnsafeSendRegistrationDirectArguments | null | undefined, v2: any | null | undefined): boolean  {
+        return ClientApiUnsafeSendRegistrationDirectArguments.META.metaEquals(v1, v2);
+        
+    }
+    /**
+     * Calculates a hash code for this object.
+     * @returns {number} The hash code.
+     */
+    public hashCode(): number  {
+        return ClientApiUnsafeSendRegistrationDirectArguments.staticHashCode(this);
+        
+    }
+    /**
+     * Checks if this object is equal to another.
+     * @param {any} other - The object to compare with.
+     * @returns {boolean} True if the objects are equal, false otherwise.
+     */
+    public equals(other: any): boolean  {
+        return ClientApiUnsafeSendRegistrationDirectArguments.staticEquals(this, other);
+        
+    }
+    public toAString(result: AString): AString  {
+        ClientApiUnsafeSendRegistrationDirectArguments.META.metaToString(this, result);
+        return result;
+        
+    }
+    
+}
+/**
+ * Represents the ClientApiUnsafeSendWorkProofDataArguments structure.
+ */
+export class ClientApiUnsafeSendWorkProofDataArguments implements ToString  {
+    public readonly parent: UUID;
+    public readonly dto: WorkProofDTO;
+    public static readonly META_BODY: FastMetaType<ClientApiUnsafeSendWorkProofDataArguments> = new Impl.ClientApiUnsafeSendWorkProofDataArgumentsMetaBodyImpl();
+    public static readonly META: FastMetaType<ClientApiUnsafeSendWorkProofDataArguments> = ClientApiUnsafeSendWorkProofDataArguments.META_BODY;
+    /**
+     * Creates an instance of ClientApiUnsafeSendWorkProofDataArguments.
+     * @param parent - UUID
+     * @param dto - WorkProofDTO
+     */
+    constructor(parent: UUID, dto: WorkProofDTO)  {
+        this.parent = parent;
+        this.dto = dto;
+        if (dto === null || dto === undefined) throw new Error(`Field 'dto' cannot be null for type ClientApiUnsafeSendWorkProofDataArguments.`);
+        
+    }
+    public getParent(): UUID  {
+        return this.parent;
+        
+    }
+    public getDto(): WorkProofDTO  {
+        return this.dto;
+        
+    }
+    /**
+     * Calculates a hash code for a static instance of ClientApiUnsafeSendWorkProofDataArguments.
+     * @param {ClientApiUnsafeSendWorkProofDataArguments | null | undefined} obj - The object to hash.
+     * @returns {number} The hash code.
+     */
+    public static staticHashCode(obj: ClientApiUnsafeSendWorkProofDataArguments | null | undefined): number  {
+        return ClientApiUnsafeSendWorkProofDataArguments.META.metaHashCode(obj);
+        
+    }
+    /**
+     * Compares a static instance of ClientApiUnsafeSendWorkProofDataArguments with another object.
+     * @param {ClientApiUnsafeSendWorkProofDataArguments | null | undefined} v1 - The first object.
+     * @param {any | null | undefined} v2 - The second object.
+     * @returns {boolean} True if the objects are equal.
+     */
+    public static staticEquals(v1: ClientApiUnsafeSendWorkProofDataArguments | null | undefined, v2: any | null | undefined): boolean  {
+        return ClientApiUnsafeSendWorkProofDataArguments.META.metaEquals(v1, v2);
+        
+    }
+    /**
+     * Calculates a hash code for this object.
+     * @returns {number} The hash code.
+     */
+    public hashCode(): number  {
+        return ClientApiUnsafeSendWorkProofDataArguments.staticHashCode(this);
+        
+    }
+    /**
+     * Checks if this object is equal to another.
+     * @param {any} other - The object to compare with.
+     * @returns {boolean} True if the objects are equal, false otherwise.
+     */
+    public equals(other: any): boolean  {
+        return ClientApiUnsafeSendWorkProofDataArguments.staticEquals(this, other);
+        
+    }
+    public toAString(result: AString): AString  {
+        ClientApiUnsafeSendWorkProofDataArguments.META.metaToString(this, result);
+        return result;
+        
+    }
+    
+}
+/**
+ * Represents the ClientApiUnsafeSendResolvedServersArguments structure.
+ */
+export class ClientApiUnsafeSendResolvedServersArguments implements ToString  {
+    public readonly servers: ServerDescriptor[];
+    public static readonly META_BODY: FastMetaType<ClientApiUnsafeSendResolvedServersArguments> = new Impl.ClientApiUnsafeSendResolvedServersArgumentsMetaBodyImpl();
+    public static readonly META: FastMetaType<ClientApiUnsafeSendResolvedServersArguments> = ClientApiUnsafeSendResolvedServersArguments.META_BODY;
+    /**
+     * Creates an instance of ClientApiUnsafeSendResolvedServersArguments.
+     * @param servers - ServerDescriptor[]
+     */
+    constructor(servers: ServerDescriptor[])  {
+        this.servers = servers;
+        if (servers === null || servers === undefined) throw new Error(`Field 'servers' cannot be null for type ClientApiUnsafeSendResolvedServersArguments.`);
+        
+    }
+    public getServers(): ServerDescriptor[]  {
+        return this.servers;
+        
+    }
+    public serversContains(el: ServerDescriptor): boolean  {
+        return (this.servers as ServerDescriptor[]).includes(el as any);
+        
+    }
+    /**
+     * Calculates a hash code for a static instance of ClientApiUnsafeSendResolvedServersArguments.
+     * @param {ClientApiUnsafeSendResolvedServersArguments | null | undefined} obj - The object to hash.
+     * @returns {number} The hash code.
+     */
+    public static staticHashCode(obj: ClientApiUnsafeSendResolvedServersArguments | null | undefined): number  {
+        return ClientApiUnsafeSendResolvedServersArguments.META.metaHashCode(obj);
+        
+    }
+    /**
+     * Compares a static instance of ClientApiUnsafeSendResolvedServersArguments with another object.
+     * @param {ClientApiUnsafeSendResolvedServersArguments | null | undefined} v1 - The first object.
+     * @param {any | null | undefined} v2 - The second object.
+     * @returns {boolean} True if the objects are equal.
+     */
+    public static staticEquals(v1: ClientApiUnsafeSendResolvedServersArguments | null | undefined, v2: any | null | undefined): boolean  {
+        return ClientApiUnsafeSendResolvedServersArguments.META.metaEquals(v1, v2);
+        
+    }
+    /**
+     * Calculates a hash code for this object.
+     * @returns {number} The hash code.
+     */
+    public hashCode(): number  {
+        return ClientApiUnsafeSendResolvedServersArguments.staticHashCode(this);
+        
+    }
+    /**
+     * Checks if this object is equal to another.
+     * @param {any} other - The object to compare with.
+     * @returns {boolean} True if the objects are equal, false otherwise.
+     */
+    public equals(other: any): boolean  {
+        return ClientApiUnsafeSendResolvedServersArguments.staticEquals(this, other);
+        
+    }
+    public toAString(result: AString): AString  {
+        ClientApiUnsafeSendResolvedServersArguments.META.metaToString(this, result);
+        return result;
+        
+    }
+    
+}
+/**
+ * Represents the ClientApiUnsafeSendRecoveredClientStateArguments structure.
+ */
+export class ClientApiUnsafeSendRecoveredClientStateArguments implements ToString  {
+    public readonly result: RecoveryResult;
+    public static readonly META_BODY: FastMetaType<ClientApiUnsafeSendRecoveredClientStateArguments> = new Impl.ClientApiUnsafeSendRecoveredClientStateArgumentsMetaBodyImpl();
+    public static readonly META: FastMetaType<ClientApiUnsafeSendRecoveredClientStateArguments> = ClientApiUnsafeSendRecoveredClientStateArguments.META_BODY;
+    /**
+     * Creates an instance of ClientApiUnsafeSendRecoveredClientStateArguments.
+     * @param result - RecoveryResult
+     */
+    constructor(result: RecoveryResult)  {
+        this.result = result;
+        if (result === null || result === undefined) throw new Error(`Field 'result' cannot be null for type ClientApiUnsafeSendRecoveredClientStateArguments.`);
+        
+    }
+    public getResult(): RecoveryResult  {
+        return this.result;
+        
+    }
+    /**
+     * Calculates a hash code for a static instance of ClientApiUnsafeSendRecoveredClientStateArguments.
+     * @param {ClientApiUnsafeSendRecoveredClientStateArguments | null | undefined} obj - The object to hash.
+     * @returns {number} The hash code.
+     */
+    public static staticHashCode(obj: ClientApiUnsafeSendRecoveredClientStateArguments | null | undefined): number  {
+        return ClientApiUnsafeSendRecoveredClientStateArguments.META.metaHashCode(obj);
+        
+    }
+    /**
+     * Compares a static instance of ClientApiUnsafeSendRecoveredClientStateArguments with another object.
+     * @param {ClientApiUnsafeSendRecoveredClientStateArguments | null | undefined} v1 - The first object.
+     * @param {any | null | undefined} v2 - The second object.
+     * @returns {boolean} True if the objects are equal.
+     */
+    public static staticEquals(v1: ClientApiUnsafeSendRecoveredClientStateArguments | null | undefined, v2: any | null | undefined): boolean  {
+        return ClientApiUnsafeSendRecoveredClientStateArguments.META.metaEquals(v1, v2);
+        
+    }
+    /**
+     * Calculates a hash code for this object.
+     * @returns {number} The hash code.
+     */
+    public hashCode(): number  {
+        return ClientApiUnsafeSendRecoveredClientStateArguments.staticHashCode(this);
+        
+    }
+    /**
+     * Checks if this object is equal to another.
+     * @param {any} other - The object to compare with.
+     * @returns {boolean} True if the objects are equal, false otherwise.
+     */
+    public equals(other: any): boolean  {
+        return ClientApiUnsafeSendRecoveredClientStateArguments.staticEquals(this, other);
+        
+    }
+    public toAString(result: AString): AString  {
+        ClientApiUnsafeSendRecoveredClientStateArguments.META.metaToString(this, result);
+        return result;
+        
+    }
+    
+}
 export interface ClientApiUnsafe  {
     /**
      * @param backId - number
@@ -7302,6 +7326,63 @@ export interface ClientApiUnsafe  {
      */
     sendSafeApiData(data: LoginClientStream): void;
     sendSafeApiDataArguments?(args: ClientApiUnsafeSendSafeApiDataArguments): void;
+    /**
+     * @param time - bigint
+     *
+     * @aetherMethodId 46
+     */
+    sendCurrentTimeUtc(time: bigint): void;
+    sendCurrentTimeUtcArguments?(args: ClientApiUnsafeSendCurrentTimeUtcArguments): void;
+    /**
+     * @param info - IpInfo
+     *
+     * @aetherMethodId 47
+     */
+    sendMyIpInfo(info: IpInfo): void;
+    sendMyIpInfoArguments?(args: ClientApiUnsafeSendMyIpInfoArguments): void;
+    /**
+     * @param stream - ClientApiRegSafeStream
+     *
+     * @aetherMethodId 5
+     */
+    enterRegistration(stream: ClientApiRegSafeStream): void;
+    enterRegistrationArguments?(args: ClientApiUnsafeEnterRegistrationArguments): void;
+    /**
+     * @param key - SignedKey
+     *
+     * @aetherMethodId 70
+     */
+    sendAsymmetricPublicKey(key: SignedKey): void;
+    sendAsymmetricPublicKeyArguments?(args: ClientApiUnsafeSendAsymmetricPublicKeyArguments): void;
+    /**
+     * @param result - RegistrationDirectResult
+     *
+     * @aetherMethodId 66
+     */
+    sendRegistrationDirect(result: RegistrationDirectResult): void;
+    sendRegistrationDirectArguments?(args: ClientApiUnsafeSendRegistrationDirectArguments): void;
+    /**
+     * @param parent - UUID
+     * @param dto - WorkProofDTO
+     *
+     * @aetherMethodId 67
+     */
+    sendWorkProofData(parent: UUID, dto: WorkProofDTO): void;
+    sendWorkProofDataArguments?(args: ClientApiUnsafeSendWorkProofDataArguments): void;
+    /**
+     * @param servers - ServerDescriptor[]
+     *
+     * @aetherMethodId 68
+     */
+    sendResolvedServers(servers: ServerDescriptor[]): void;
+    sendResolvedServersArguments?(args: ClientApiUnsafeSendResolvedServersArguments): void;
+    /**
+     * @param result - RecoveryResult
+     *
+     * @aetherMethodId 69
+     */
+    sendRecoveredClientState(result: RecoveryResult): void;
+    sendRecoveredClientStateArguments?(args: ClientApiUnsafeSendRecoveredClientStateArguments): void;
     
 }
 export namespace ClientApiUnsafe  {
@@ -7311,6 +7392,7 @@ export namespace ClientApiUnsafe  {
 export interface ClientApiUnsafeRemote extends ClientApiUnsafe, RemoteApi  {
     openSendSafeApiDataMulti(backId: number, factory: (api: ClientApiSafeRemote) => any, converter: BytesConverter, ...keys: any[]): ClientApiSafeRemote;
     openSendSafeApiData(factory: (api: ClientApiSafeRemote) => any, converter: BytesConverter, ...keys: any[]): ClientApiSafeRemote;
+    openEnterRegistration(factory: (api: ClientApiRegSafeRemote) => any, converter: BytesConverter, ...keys: any[]): ClientApiRegSafeRemote;
     
 }
 export abstract class ClientApiUnsafeLocal<RT extends RemoteApi> implements ClientApiUnsafe  {
@@ -7342,6 +7424,142 @@ export abstract class ClientApiUnsafeLocal<RT extends RemoteApi> implements Clie
     public abstract sendSafeApiData(data: LoginClientStream): void;
     public sendSafeApiDataArguments(args: ClientApiUnsafeSendSafeApiDataArguments): void  {
         this.sendSafeApiData(args.data);
+        
+    }
+    /**
+     * @param time - bigint
+     *
+     * @aetherMethodId 46
+     */
+    public abstract sendCurrentTimeUtc(time: bigint): void;
+    public sendCurrentTimeUtcArguments(args: ClientApiUnsafeSendCurrentTimeUtcArguments): void  {
+        this.sendCurrentTimeUtc(args.time);
+        
+    }
+    /**
+     * @param info - IpInfo
+     *
+     * @aetherMethodId 47
+     */
+    public abstract sendMyIpInfo(info: IpInfo): void;
+    public sendMyIpInfoArguments(args: ClientApiUnsafeSendMyIpInfoArguments): void  {
+        this.sendMyIpInfo(args.info);
+        
+    }
+    /**
+     * @param stream - ClientApiRegSafeStream
+     *
+     * @aetherMethodId 5
+     */
+    public abstract enterRegistration(stream: ClientApiRegSafeStream): void;
+    public enterRegistrationArguments(args: ClientApiUnsafeEnterRegistrationArguments): void  {
+        this.enterRegistration(args.stream);
+        
+    }
+    /**
+     * @param key - SignedKey
+     *
+     * @aetherMethodId 70
+     */
+    public abstract sendAsymmetricPublicKey(key: SignedKey): void;
+    public sendAsymmetricPublicKeyArguments(args: ClientApiUnsafeSendAsymmetricPublicKeyArguments): void  {
+        this.sendAsymmetricPublicKey(args.key);
+        
+    }
+    /**
+     * @param result - RegistrationDirectResult
+     *
+     * @aetherMethodId 66
+     */
+    public abstract sendRegistrationDirect(result: RegistrationDirectResult): void;
+    public sendRegistrationDirectArguments(args: ClientApiUnsafeSendRegistrationDirectArguments): void  {
+        this.sendRegistrationDirect(args.result);
+        
+    }
+    /**
+     * @param parent - UUID
+     * @param dto - WorkProofDTO
+     *
+     * @aetherMethodId 67
+     */
+    public abstract sendWorkProofData(parent: UUID, dto: WorkProofDTO): void;
+    public sendWorkProofDataArguments(args: ClientApiUnsafeSendWorkProofDataArguments): void  {
+        this.sendWorkProofData(args.parent, args.dto);
+        
+    }
+    /**
+     * @param servers - ServerDescriptor[]
+     *
+     * @aetherMethodId 68
+     */
+    public abstract sendResolvedServers(servers: ServerDescriptor[]): void;
+    public sendResolvedServersArguments(args: ClientApiUnsafeSendResolvedServersArguments): void  {
+        this.sendResolvedServers(args.servers);
+        
+    }
+    /**
+     * @param result - RecoveryResult
+     *
+     * @aetherMethodId 69
+     */
+    public abstract sendRecoveredClientState(result: RecoveryResult): void;
+    public sendRecoveredClientStateArguments(args: ClientApiUnsafeSendRecoveredClientStateArguments): void  {
+        this.sendRecoveredClientState(args.result);
+        
+    }
+    
+}
+/**
+ * Represents the ClientApiSafeSendPingAckArguments structure.
+ */
+export class ClientApiSafeSendPingAckArguments implements ToString  {
+    public static readonly META_BODY: FastMetaType<ClientApiSafeSendPingAckArguments> = new Impl.ClientApiSafeSendPingAckArgumentsMetaBodyImpl();
+    public static readonly META: FastMetaType<ClientApiSafeSendPingAckArguments> = ClientApiSafeSendPingAckArguments.META_BODY;
+    /**
+     * Creates an instance of ClientApiSafeSendPingAckArguments.
+     */
+    constructor()  {
+        
+    }
+    /**
+     * Calculates a hash code for a static instance of ClientApiSafeSendPingAckArguments.
+     * @param {ClientApiSafeSendPingAckArguments | null | undefined} obj - The object to hash.
+     * @returns {number} The hash code.
+     */
+    public static staticHashCode(obj: ClientApiSafeSendPingAckArguments | null | undefined): number  {
+        return ClientApiSafeSendPingAckArguments.META.metaHashCode(obj);
+        
+    }
+    /**
+     * Compares a static instance of ClientApiSafeSendPingAckArguments with another object.
+     * @param {ClientApiSafeSendPingAckArguments | null | undefined} v1 - The first object.
+     * @param {any | null | undefined} v2 - The second object.
+     * @returns {boolean} True if the objects are equal.
+     */
+    public static staticEquals(v1: ClientApiSafeSendPingAckArguments | null | undefined, v2: any | null | undefined): boolean  {
+        return ClientApiSafeSendPingAckArguments.META.metaEquals(v1, v2);
+        
+    }
+    /**
+     * Calculates a hash code for this object.
+     * @returns {number} The hash code.
+     */
+    public hashCode(): number  {
+        return ClientApiSafeSendPingAckArguments.staticHashCode(this);
+        
+    }
+    /**
+     * Checks if this object is equal to another.
+     * @param {any} other - The object to compare with.
+     * @returns {boolean} True if the objects are equal, false otherwise.
+     */
+    public equals(other: any): boolean  {
+        return ClientApiSafeSendPingAckArguments.staticEquals(this, other);
+        
+    }
+    public toAString(result: AString): AString  {
+        ClientApiSafeSendPingAckArguments.META.metaToString(this, result);
+        return result;
         
     }
     
@@ -8762,6 +8980,11 @@ export class ClientApiSafeProbeReportArguments implements ToString  {
 }
 export interface ClientApiSafe  {
     /**
+     * @aetherMethodId 24
+     */
+    sendPingAck(): void;
+    sendPingAckArguments?(args: ClientApiSafeSendPingAckArguments): void;
+    /**
      * @param uid - UUID
      *
      * @aetherMethodId 3
@@ -8931,6 +9154,14 @@ export abstract class ClientApiSafeLocal<RT extends RemoteApi> implements Client
     }
     protected constructor(remoteApi: RT)  {
         this.remoteApi = remoteApi;
+        
+    }
+    /**
+     * @aetherMethodId 24
+     */
+    public abstract sendPingAck(): void;
+    public sendPingAckArguments(args: ClientApiSafeSendPingAckArguments): void  {
+        this.sendPingAck();
         
     }
     /**
@@ -12150,8 +12381,8 @@ export interface AuthorizedApi  {
      *
      * @aetherMethodId 4
      */
-    ping(nextConnectMsDuration: bigint, rxWindowMs: bigint): AFuture;
-    pingArguments?(args: AuthorizedApiPingArguments): AFuture;
+    ping(nextConnectMsDuration: bigint, rxWindowMs: bigint): void;
+    pingArguments?(args: AuthorizedApiPingArguments): void;
     /**
      * @param uid - UUID
      * @param stream - ClientApiStream
@@ -12187,8 +12418,8 @@ export interface AuthorizedApi  {
      *
      * @aetherMethodId 39
      */
-    sendMessageWithResult(msg: Message): AFuture;
-    sendMessageWithResultArguments?(args: AuthorizedApiSendMessageWithResultArguments): AFuture;
+    sendMessageWithResult(msg: Message): void;
+    sendMessageWithResultArguments?(args: AuthorizedApiSendMessageWithResultArguments): void;
     /**
      * @param owner - UUID
      * @param uids - UUID[]
@@ -12519,9 +12750,9 @@ export abstract class AuthorizedApiLocal<RT extends RemoteApi> implements Author
      *
      * @aetherMethodId 4
      */
-    public abstract ping(nextConnectMsDuration: bigint, rxWindowMs: bigint): AFuture;
-    public pingArguments(args: AuthorizedApiPingArguments): AFuture  {
-        return this.ping(args.nextConnectMsDuration, args.rxWindowMs);
+    public abstract ping(nextConnectMsDuration: bigint, rxWindowMs: bigint): void;
+    public pingArguments(args: AuthorizedApiPingArguments): void  {
+        this.ping(args.nextConnectMsDuration, args.rxWindowMs);
         
     }
     /**
@@ -12571,9 +12802,9 @@ export abstract class AuthorizedApiLocal<RT extends RemoteApi> implements Author
      *
      * @aetherMethodId 39
      */
-    public abstract sendMessageWithResult(msg: Message): AFuture;
-    public sendMessageWithResultArguments(args: AuthorizedApiSendMessageWithResultArguments): AFuture  {
-        return this.sendMessageWithResult(args.msg);
+    public abstract sendMessageWithResult(msg: Message): void;
+    public sendMessageWithResultArguments(args: AuthorizedApiSendMessageWithResultArguments): void  {
+        this.sendMessageWithResult(args.msg);
         
     }
     /**
@@ -13329,13 +13560,1128 @@ export abstract class LoginApiLocal<RT extends RemoteApi> implements LoginApi  {
     }
     
 }
+/**
+ * Represents the ServerApiByUidClientSendBalanceArguments structure.
+ */
+export class ServerApiByUidClientSendBalanceArguments implements ToString  {
+    public readonly balance: bigint;
+    public static readonly META_BODY: FastMetaType<ServerApiByUidClientSendBalanceArguments> = new Impl.ServerApiByUidClientSendBalanceArgumentsMetaBodyImpl();
+    public static readonly META: FastMetaType<ServerApiByUidClientSendBalanceArguments> = ServerApiByUidClientSendBalanceArguments.META_BODY;
+    /**
+     * Creates an instance of ServerApiByUidClientSendBalanceArguments.
+     * @param balance - bigint
+     */
+    constructor(balance: bigint)  {
+        this.balance = balance;
+        
+    }
+    public getBalance(): bigint  {
+        return this.balance;
+        
+    }
+    /**
+     * Calculates a hash code for a static instance of ServerApiByUidClientSendBalanceArguments.
+     * @param {ServerApiByUidClientSendBalanceArguments | null | undefined} obj - The object to hash.
+     * @returns {number} The hash code.
+     */
+    public static staticHashCode(obj: ServerApiByUidClientSendBalanceArguments | null | undefined): number  {
+        return ServerApiByUidClientSendBalanceArguments.META.metaHashCode(obj);
+        
+    }
+    /**
+     * Compares a static instance of ServerApiByUidClientSendBalanceArguments with another object.
+     * @param {ServerApiByUidClientSendBalanceArguments | null | undefined} v1 - The first object.
+     * @param {any | null | undefined} v2 - The second object.
+     * @returns {boolean} True if the objects are equal.
+     */
+    public static staticEquals(v1: ServerApiByUidClientSendBalanceArguments | null | undefined, v2: any | null | undefined): boolean  {
+        return ServerApiByUidClientSendBalanceArguments.META.metaEquals(v1, v2);
+        
+    }
+    /**
+     * Calculates a hash code for this object.
+     * @returns {number} The hash code.
+     */
+    public hashCode(): number  {
+        return ServerApiByUidClientSendBalanceArguments.staticHashCode(this);
+        
+    }
+    /**
+     * Checks if this object is equal to another.
+     * @param {any} other - The object to compare with.
+     * @returns {boolean} True if the objects are equal, false otherwise.
+     */
+    public equals(other: any): boolean  {
+        return ServerApiByUidClientSendBalanceArguments.staticEquals(this, other);
+        
+    }
+    public toAString(result: AString): AString  {
+        ServerApiByUidClientSendBalanceArguments.META.metaToString(this, result);
+        return result;
+        
+    }
+    
+}
+/**
+ * Represents the ServerApiByUidClientSendSetParentAckArguments structure.
+ */
+export class ServerApiByUidClientSendSetParentAckArguments implements ToString  {
+    public static readonly META_BODY: FastMetaType<ServerApiByUidClientSendSetParentAckArguments> = new Impl.ServerApiByUidClientSendSetParentAckArgumentsMetaBodyImpl();
+    public static readonly META: FastMetaType<ServerApiByUidClientSendSetParentAckArguments> = ServerApiByUidClientSendSetParentAckArguments.META_BODY;
+    /**
+     * Creates an instance of ServerApiByUidClientSendSetParentAckArguments.
+     */
+    constructor()  {
+        
+    }
+    /**
+     * Calculates a hash code for a static instance of ServerApiByUidClientSendSetParentAckArguments.
+     * @param {ServerApiByUidClientSendSetParentAckArguments | null | undefined} obj - The object to hash.
+     * @returns {number} The hash code.
+     */
+    public static staticHashCode(obj: ServerApiByUidClientSendSetParentAckArguments | null | undefined): number  {
+        return ServerApiByUidClientSendSetParentAckArguments.META.metaHashCode(obj);
+        
+    }
+    /**
+     * Compares a static instance of ServerApiByUidClientSendSetParentAckArguments with another object.
+     * @param {ServerApiByUidClientSendSetParentAckArguments | null | undefined} v1 - The first object.
+     * @param {any | null | undefined} v2 - The second object.
+     * @returns {boolean} True if the objects are equal.
+     */
+    public static staticEquals(v1: ServerApiByUidClientSendSetParentAckArguments | null | undefined, v2: any | null | undefined): boolean  {
+        return ServerApiByUidClientSendSetParentAckArguments.META.metaEquals(v1, v2);
+        
+    }
+    /**
+     * Calculates a hash code for this object.
+     * @returns {number} The hash code.
+     */
+    public hashCode(): number  {
+        return ServerApiByUidClientSendSetParentAckArguments.staticHashCode(this);
+        
+    }
+    /**
+     * Checks if this object is equal to another.
+     * @param {any} other - The object to compare with.
+     * @returns {boolean} True if the objects are equal, false otherwise.
+     */
+    public equals(other: any): boolean  {
+        return ServerApiByUidClientSendSetParentAckArguments.staticEquals(this, other);
+        
+    }
+    public toAString(result: AString): AString  {
+        ServerApiByUidClientSendSetParentAckArguments.META.metaToString(this, result);
+        return result;
+        
+    }
+    
+}
+/**
+ * Represents the ServerApiByUidClientSendBlockAckArguments structure.
+ */
+export class ServerApiByUidClientSendBlockAckArguments implements ToString  {
+    public static readonly META_BODY: FastMetaType<ServerApiByUidClientSendBlockAckArguments> = new Impl.ServerApiByUidClientSendBlockAckArgumentsMetaBodyImpl();
+    public static readonly META: FastMetaType<ServerApiByUidClientSendBlockAckArguments> = ServerApiByUidClientSendBlockAckArguments.META_BODY;
+    /**
+     * Creates an instance of ServerApiByUidClientSendBlockAckArguments.
+     */
+    constructor()  {
+        
+    }
+    /**
+     * Calculates a hash code for a static instance of ServerApiByUidClientSendBlockAckArguments.
+     * @param {ServerApiByUidClientSendBlockAckArguments | null | undefined} obj - The object to hash.
+     * @returns {number} The hash code.
+     */
+    public static staticHashCode(obj: ServerApiByUidClientSendBlockAckArguments | null | undefined): number  {
+        return ServerApiByUidClientSendBlockAckArguments.META.metaHashCode(obj);
+        
+    }
+    /**
+     * Compares a static instance of ServerApiByUidClientSendBlockAckArguments with another object.
+     * @param {ServerApiByUidClientSendBlockAckArguments | null | undefined} v1 - The first object.
+     * @param {any | null | undefined} v2 - The second object.
+     * @returns {boolean} True if the objects are equal.
+     */
+    public static staticEquals(v1: ServerApiByUidClientSendBlockAckArguments | null | undefined, v2: any | null | undefined): boolean  {
+        return ServerApiByUidClientSendBlockAckArguments.META.metaEquals(v1, v2);
+        
+    }
+    /**
+     * Calculates a hash code for this object.
+     * @returns {number} The hash code.
+     */
+    public hashCode(): number  {
+        return ServerApiByUidClientSendBlockAckArguments.staticHashCode(this);
+        
+    }
+    /**
+     * Checks if this object is equal to another.
+     * @param {any} other - The object to compare with.
+     * @returns {boolean} True if the objects are equal, false otherwise.
+     */
+    public equals(other: any): boolean  {
+        return ServerApiByUidClientSendBlockAckArguments.staticEquals(this, other);
+        
+    }
+    public toAString(result: AString): AString  {
+        ServerApiByUidClientSendBlockAckArguments.META.metaToString(this, result);
+        return result;
+        
+    }
+    
+}
+/**
+ * Represents the ServerApiByUidClientSendCloudPositionArguments structure.
+ */
+export class ServerApiByUidClientSendCloudPositionArguments implements ToString  {
+    public readonly config: CloudConfig;
+    public static readonly META_BODY: FastMetaType<ServerApiByUidClientSendCloudPositionArguments> = new Impl.ServerApiByUidClientSendCloudPositionArgumentsMetaBodyImpl();
+    public static readonly META: FastMetaType<ServerApiByUidClientSendCloudPositionArguments> = ServerApiByUidClientSendCloudPositionArguments.META_BODY;
+    /**
+     * Creates an instance of ServerApiByUidClientSendCloudPositionArguments.
+     * @param config - CloudConfig
+     */
+    constructor(config: CloudConfig)  {
+        this.config = config;
+        if (config === null || config === undefined) throw new Error(`Field 'config' cannot be null for type ServerApiByUidClientSendCloudPositionArguments.`);
+        
+    }
+    public getConfig(): CloudConfig  {
+        return this.config;
+        
+    }
+    /**
+     * Calculates a hash code for a static instance of ServerApiByUidClientSendCloudPositionArguments.
+     * @param {ServerApiByUidClientSendCloudPositionArguments | null | undefined} obj - The object to hash.
+     * @returns {number} The hash code.
+     */
+    public static staticHashCode(obj: ServerApiByUidClientSendCloudPositionArguments | null | undefined): number  {
+        return ServerApiByUidClientSendCloudPositionArguments.META.metaHashCode(obj);
+        
+    }
+    /**
+     * Compares a static instance of ServerApiByUidClientSendCloudPositionArguments with another object.
+     * @param {ServerApiByUidClientSendCloudPositionArguments | null | undefined} v1 - The first object.
+     * @param {any | null | undefined} v2 - The second object.
+     * @returns {boolean} True if the objects are equal.
+     */
+    public static staticEquals(v1: ServerApiByUidClientSendCloudPositionArguments | null | undefined, v2: any | null | undefined): boolean  {
+        return ServerApiByUidClientSendCloudPositionArguments.META.metaEquals(v1, v2);
+        
+    }
+    /**
+     * Calculates a hash code for this object.
+     * @returns {number} The hash code.
+     */
+    public hashCode(): number  {
+        return ServerApiByUidClientSendCloudPositionArguments.staticHashCode(this);
+        
+    }
+    /**
+     * Checks if this object is equal to another.
+     * @param {any} other - The object to compare with.
+     * @returns {boolean} True if the objects are equal, false otherwise.
+     */
+    public equals(other: any): boolean  {
+        return ServerApiByUidClientSendCloudPositionArguments.staticEquals(this, other);
+        
+    }
+    public toAString(result: AString): AString  {
+        ServerApiByUidClientSendCloudPositionArguments.META.metaToString(this, result);
+        return result;
+        
+    }
+    
+}
+/**
+ * Represents the ServerApiByUidClientSendParentArguments structure.
+ */
+export class ServerApiByUidClientSendParentArguments implements ToString  {
+    public readonly uid: UUID;
+    public static readonly META_BODY: FastMetaType<ServerApiByUidClientSendParentArguments> = new Impl.ServerApiByUidClientSendParentArgumentsMetaBodyImpl();
+    public static readonly META: FastMetaType<ServerApiByUidClientSendParentArguments> = ServerApiByUidClientSendParentArguments.META_BODY;
+    /**
+     * Creates an instance of ServerApiByUidClientSendParentArguments.
+     * @param uid - UUID
+     */
+    constructor(uid: UUID)  {
+        this.uid = uid;
+        
+    }
+    public getUid(): UUID  {
+        return this.uid;
+        
+    }
+    /**
+     * Calculates a hash code for a static instance of ServerApiByUidClientSendParentArguments.
+     * @param {ServerApiByUidClientSendParentArguments | null | undefined} obj - The object to hash.
+     * @returns {number} The hash code.
+     */
+    public static staticHashCode(obj: ServerApiByUidClientSendParentArguments | null | undefined): number  {
+        return ServerApiByUidClientSendParentArguments.META.metaHashCode(obj);
+        
+    }
+    /**
+     * Compares a static instance of ServerApiByUidClientSendParentArguments with another object.
+     * @param {ServerApiByUidClientSendParentArguments | null | undefined} v1 - The first object.
+     * @param {any | null | undefined} v2 - The second object.
+     * @returns {boolean} True if the objects are equal.
+     */
+    public static staticEquals(v1: ServerApiByUidClientSendParentArguments | null | undefined, v2: any | null | undefined): boolean  {
+        return ServerApiByUidClientSendParentArguments.META.metaEquals(v1, v2);
+        
+    }
+    /**
+     * Calculates a hash code for this object.
+     * @returns {number} The hash code.
+     */
+    public hashCode(): number  {
+        return ServerApiByUidClientSendParentArguments.staticHashCode(this);
+        
+    }
+    /**
+     * Checks if this object is equal to another.
+     * @param {any} other - The object to compare with.
+     * @returns {boolean} True if the objects are equal, false otherwise.
+     */
+    public equals(other: any): boolean  {
+        return ServerApiByUidClientSendParentArguments.staticEquals(this, other);
+        
+    }
+    public toAString(result: AString): AString  {
+        ServerApiByUidClientSendParentArguments.META.metaToString(this, result);
+        return result;
+        
+    }
+    
+}
+/**
+ * Represents the ServerApiByUidClientSendBeneficiaryArguments structure.
+ */
+export class ServerApiByUidClientSendBeneficiaryArguments implements ToString  {
+    public readonly uid: UUID;
+    public static readonly META_BODY: FastMetaType<ServerApiByUidClientSendBeneficiaryArguments> = new Impl.ServerApiByUidClientSendBeneficiaryArgumentsMetaBodyImpl();
+    public static readonly META: FastMetaType<ServerApiByUidClientSendBeneficiaryArguments> = ServerApiByUidClientSendBeneficiaryArguments.META_BODY;
+    /**
+     * Creates an instance of ServerApiByUidClientSendBeneficiaryArguments.
+     * @param uid - UUID
+     */
+    constructor(uid: UUID)  {
+        this.uid = uid;
+        
+    }
+    public getUid(): UUID  {
+        return this.uid;
+        
+    }
+    /**
+     * Calculates a hash code for a static instance of ServerApiByUidClientSendBeneficiaryArguments.
+     * @param {ServerApiByUidClientSendBeneficiaryArguments | null | undefined} obj - The object to hash.
+     * @returns {number} The hash code.
+     */
+    public static staticHashCode(obj: ServerApiByUidClientSendBeneficiaryArguments | null | undefined): number  {
+        return ServerApiByUidClientSendBeneficiaryArguments.META.metaHashCode(obj);
+        
+    }
+    /**
+     * Compares a static instance of ServerApiByUidClientSendBeneficiaryArguments with another object.
+     * @param {ServerApiByUidClientSendBeneficiaryArguments | null | undefined} v1 - The first object.
+     * @param {any | null | undefined} v2 - The second object.
+     * @returns {boolean} True if the objects are equal.
+     */
+    public static staticEquals(v1: ServerApiByUidClientSendBeneficiaryArguments | null | undefined, v2: any | null | undefined): boolean  {
+        return ServerApiByUidClientSendBeneficiaryArguments.META.metaEquals(v1, v2);
+        
+    }
+    /**
+     * Calculates a hash code for this object.
+     * @returns {number} The hash code.
+     */
+    public hashCode(): number  {
+        return ServerApiByUidClientSendBeneficiaryArguments.staticHashCode(this);
+        
+    }
+    /**
+     * Checks if this object is equal to another.
+     * @param {any} other - The object to compare with.
+     * @returns {boolean} True if the objects are equal, false otherwise.
+     */
+    public equals(other: any): boolean  {
+        return ServerApiByUidClientSendBeneficiaryArguments.staticEquals(this, other);
+        
+    }
+    public toAString(result: AString): AString  {
+        ServerApiByUidClientSendBeneficiaryArguments.META.metaToString(this, result);
+        return result;
+        
+    }
+    
+}
+/**
+ * Represents the ServerApiByUidClientSendSetBeneficiaryAckArguments structure.
+ */
+export class ServerApiByUidClientSendSetBeneficiaryAckArguments implements ToString  {
+    public static readonly META_BODY: FastMetaType<ServerApiByUidClientSendSetBeneficiaryAckArguments> = new Impl.ServerApiByUidClientSendSetBeneficiaryAckArgumentsMetaBodyImpl();
+    public static readonly META: FastMetaType<ServerApiByUidClientSendSetBeneficiaryAckArguments> = ServerApiByUidClientSendSetBeneficiaryAckArguments.META_BODY;
+    /**
+     * Creates an instance of ServerApiByUidClientSendSetBeneficiaryAckArguments.
+     */
+    constructor()  {
+        
+    }
+    /**
+     * Calculates a hash code for a static instance of ServerApiByUidClientSendSetBeneficiaryAckArguments.
+     * @param {ServerApiByUidClientSendSetBeneficiaryAckArguments | null | undefined} obj - The object to hash.
+     * @returns {number} The hash code.
+     */
+    public static staticHashCode(obj: ServerApiByUidClientSendSetBeneficiaryAckArguments | null | undefined): number  {
+        return ServerApiByUidClientSendSetBeneficiaryAckArguments.META.metaHashCode(obj);
+        
+    }
+    /**
+     * Compares a static instance of ServerApiByUidClientSendSetBeneficiaryAckArguments with another object.
+     * @param {ServerApiByUidClientSendSetBeneficiaryAckArguments | null | undefined} v1 - The first object.
+     * @param {any | null | undefined} v2 - The second object.
+     * @returns {boolean} True if the objects are equal.
+     */
+    public static staticEquals(v1: ServerApiByUidClientSendSetBeneficiaryAckArguments | null | undefined, v2: any | null | undefined): boolean  {
+        return ServerApiByUidClientSendSetBeneficiaryAckArguments.META.metaEquals(v1, v2);
+        
+    }
+    /**
+     * Calculates a hash code for this object.
+     * @returns {number} The hash code.
+     */
+    public hashCode(): number  {
+        return ServerApiByUidClientSendSetBeneficiaryAckArguments.staticHashCode(this);
+        
+    }
+    /**
+     * Checks if this object is equal to another.
+     * @param {any} other - The object to compare with.
+     * @returns {boolean} True if the objects are equal, false otherwise.
+     */
+    public equals(other: any): boolean  {
+        return ServerApiByUidClientSendSetBeneficiaryAckArguments.staticEquals(this, other);
+        
+    }
+    public toAString(result: AString): AString  {
+        ServerApiByUidClientSendSetBeneficiaryAckArguments.META.metaToString(this, result);
+        return result;
+        
+    }
+    
+}
+/**
+ * Represents the ServerApiByUidClientSendBlockTimeArguments structure.
+ */
+export class ServerApiByUidClientSendBlockTimeArguments implements ToString  {
+    public readonly time: Date;
+    public static readonly META_BODY: FastMetaType<ServerApiByUidClientSendBlockTimeArguments> = new Impl.ServerApiByUidClientSendBlockTimeArgumentsMetaBodyImpl();
+    public static readonly META: FastMetaType<ServerApiByUidClientSendBlockTimeArguments> = ServerApiByUidClientSendBlockTimeArguments.META_BODY;
+    /**
+     * Creates an instance of ServerApiByUidClientSendBlockTimeArguments.
+     * @param time - Date
+     */
+    constructor(time: Date)  {
+        this.time = time;
+        
+    }
+    public getTime(): Date  {
+        return this.time;
+        
+    }
+    /**
+     * Calculates a hash code for a static instance of ServerApiByUidClientSendBlockTimeArguments.
+     * @param {ServerApiByUidClientSendBlockTimeArguments | null | undefined} obj - The object to hash.
+     * @returns {number} The hash code.
+     */
+    public static staticHashCode(obj: ServerApiByUidClientSendBlockTimeArguments | null | undefined): number  {
+        return ServerApiByUidClientSendBlockTimeArguments.META.metaHashCode(obj);
+        
+    }
+    /**
+     * Compares a static instance of ServerApiByUidClientSendBlockTimeArguments with another object.
+     * @param {ServerApiByUidClientSendBlockTimeArguments | null | undefined} v1 - The first object.
+     * @param {any | null | undefined} v2 - The second object.
+     * @returns {boolean} True if the objects are equal.
+     */
+    public static staticEquals(v1: ServerApiByUidClientSendBlockTimeArguments | null | undefined, v2: any | null | undefined): boolean  {
+        return ServerApiByUidClientSendBlockTimeArguments.META.metaEquals(v1, v2);
+        
+    }
+    /**
+     * Calculates a hash code for this object.
+     * @returns {number} The hash code.
+     */
+    public hashCode(): number  {
+        return ServerApiByUidClientSendBlockTimeArguments.staticHashCode(this);
+        
+    }
+    /**
+     * Checks if this object is equal to another.
+     * @param {any} other - The object to compare with.
+     * @returns {boolean} True if the objects are equal, false otherwise.
+     */
+    public equals(other: any): boolean  {
+        return ServerApiByUidClientSendBlockTimeArguments.staticEquals(this, other);
+        
+    }
+    public toAString(result: AString): AString  {
+        ServerApiByUidClientSendBlockTimeArguments.META.metaToString(this, result);
+        return result;
+        
+    }
+    
+}
+/**
+ * Represents the ServerApiByUidClientSendUnblockAckArguments structure.
+ */
+export class ServerApiByUidClientSendUnblockAckArguments implements ToString  {
+    public static readonly META_BODY: FastMetaType<ServerApiByUidClientSendUnblockAckArguments> = new Impl.ServerApiByUidClientSendUnblockAckArgumentsMetaBodyImpl();
+    public static readonly META: FastMetaType<ServerApiByUidClientSendUnblockAckArguments> = ServerApiByUidClientSendUnblockAckArguments.META_BODY;
+    /**
+     * Creates an instance of ServerApiByUidClientSendUnblockAckArguments.
+     */
+    constructor()  {
+        
+    }
+    /**
+     * Calculates a hash code for a static instance of ServerApiByUidClientSendUnblockAckArguments.
+     * @param {ServerApiByUidClientSendUnblockAckArguments | null | undefined} obj - The object to hash.
+     * @returns {number} The hash code.
+     */
+    public static staticHashCode(obj: ServerApiByUidClientSendUnblockAckArguments | null | undefined): number  {
+        return ServerApiByUidClientSendUnblockAckArguments.META.metaHashCode(obj);
+        
+    }
+    /**
+     * Compares a static instance of ServerApiByUidClientSendUnblockAckArguments with another object.
+     * @param {ServerApiByUidClientSendUnblockAckArguments | null | undefined} v1 - The first object.
+     * @param {any | null | undefined} v2 - The second object.
+     * @returns {boolean} True if the objects are equal.
+     */
+    public static staticEquals(v1: ServerApiByUidClientSendUnblockAckArguments | null | undefined, v2: any | null | undefined): boolean  {
+        return ServerApiByUidClientSendUnblockAckArguments.META.metaEquals(v1, v2);
+        
+    }
+    /**
+     * Calculates a hash code for this object.
+     * @returns {number} The hash code.
+     */
+    public hashCode(): number  {
+        return ServerApiByUidClientSendUnblockAckArguments.staticHashCode(this);
+        
+    }
+    /**
+     * Checks if this object is equal to another.
+     * @param {any} other - The object to compare with.
+     * @returns {boolean} True if the objects are equal, false otherwise.
+     */
+    public equals(other: any): boolean  {
+        return ServerApiByUidClientSendUnblockAckArguments.staticEquals(this, other);
+        
+    }
+    public toAString(result: AString): AString  {
+        ServerApiByUidClientSendUnblockAckArguments.META.metaToString(this, result);
+        return result;
+        
+    }
+    
+}
+/**
+ * Represents the ServerApiByUidClientSendCreateTimeArguments structure.
+ */
+export class ServerApiByUidClientSendCreateTimeArguments implements ToString  {
+    public readonly time: Date;
+    public static readonly META_BODY: FastMetaType<ServerApiByUidClientSendCreateTimeArguments> = new Impl.ServerApiByUidClientSendCreateTimeArgumentsMetaBodyImpl();
+    public static readonly META: FastMetaType<ServerApiByUidClientSendCreateTimeArguments> = ServerApiByUidClientSendCreateTimeArguments.META_BODY;
+    /**
+     * Creates an instance of ServerApiByUidClientSendCreateTimeArguments.
+     * @param time - Date
+     */
+    constructor(time: Date)  {
+        this.time = time;
+        
+    }
+    public getTime(): Date  {
+        return this.time;
+        
+    }
+    /**
+     * Calculates a hash code for a static instance of ServerApiByUidClientSendCreateTimeArguments.
+     * @param {ServerApiByUidClientSendCreateTimeArguments | null | undefined} obj - The object to hash.
+     * @returns {number} The hash code.
+     */
+    public static staticHashCode(obj: ServerApiByUidClientSendCreateTimeArguments | null | undefined): number  {
+        return ServerApiByUidClientSendCreateTimeArguments.META.metaHashCode(obj);
+        
+    }
+    /**
+     * Compares a static instance of ServerApiByUidClientSendCreateTimeArguments with another object.
+     * @param {ServerApiByUidClientSendCreateTimeArguments | null | undefined} v1 - The first object.
+     * @param {any | null | undefined} v2 - The second object.
+     * @returns {boolean} True if the objects are equal.
+     */
+    public static staticEquals(v1: ServerApiByUidClientSendCreateTimeArguments | null | undefined, v2: any | null | undefined): boolean  {
+        return ServerApiByUidClientSendCreateTimeArguments.META.metaEquals(v1, v2);
+        
+    }
+    /**
+     * Calculates a hash code for this object.
+     * @returns {number} The hash code.
+     */
+    public hashCode(): number  {
+        return ServerApiByUidClientSendCreateTimeArguments.staticHashCode(this);
+        
+    }
+    /**
+     * Checks if this object is equal to another.
+     * @param {any} other - The object to compare with.
+     * @returns {boolean} True if the objects are equal, false otherwise.
+     */
+    public equals(other: any): boolean  {
+        return ServerApiByUidClientSendCreateTimeArguments.staticEquals(this, other);
+        
+    }
+    public toAString(result: AString): AString  {
+        ServerApiByUidClientSendCreateTimeArguments.META.metaToString(this, result);
+        return result;
+        
+    }
+    
+}
+/**
+ * Represents the ServerApiByUidClientSendOnlineTimeArguments structure.
+ */
+export class ServerApiByUidClientSendOnlineTimeArguments implements ToString  {
+    public readonly time: Date;
+    public static readonly META_BODY: FastMetaType<ServerApiByUidClientSendOnlineTimeArguments> = new Impl.ServerApiByUidClientSendOnlineTimeArgumentsMetaBodyImpl();
+    public static readonly META: FastMetaType<ServerApiByUidClientSendOnlineTimeArguments> = ServerApiByUidClientSendOnlineTimeArguments.META_BODY;
+    /**
+     * Creates an instance of ServerApiByUidClientSendOnlineTimeArguments.
+     * @param time - Date
+     */
+    constructor(time: Date)  {
+        this.time = time;
+        
+    }
+    public getTime(): Date  {
+        return this.time;
+        
+    }
+    /**
+     * Calculates a hash code for a static instance of ServerApiByUidClientSendOnlineTimeArguments.
+     * @param {ServerApiByUidClientSendOnlineTimeArguments | null | undefined} obj - The object to hash.
+     * @returns {number} The hash code.
+     */
+    public static staticHashCode(obj: ServerApiByUidClientSendOnlineTimeArguments | null | undefined): number  {
+        return ServerApiByUidClientSendOnlineTimeArguments.META.metaHashCode(obj);
+        
+    }
+    /**
+     * Compares a static instance of ServerApiByUidClientSendOnlineTimeArguments with another object.
+     * @param {ServerApiByUidClientSendOnlineTimeArguments | null | undefined} v1 - The first object.
+     * @param {any | null | undefined} v2 - The second object.
+     * @returns {boolean} True if the objects are equal.
+     */
+    public static staticEquals(v1: ServerApiByUidClientSendOnlineTimeArguments | null | undefined, v2: any | null | undefined): boolean  {
+        return ServerApiByUidClientSendOnlineTimeArguments.META.metaEquals(v1, v2);
+        
+    }
+    /**
+     * Calculates a hash code for this object.
+     * @returns {number} The hash code.
+     */
+    public hashCode(): number  {
+        return ServerApiByUidClientSendOnlineTimeArguments.staticHashCode(this);
+        
+    }
+    /**
+     * Checks if this object is equal to another.
+     * @param {any} other - The object to compare with.
+     * @returns {boolean} True if the objects are equal, false otherwise.
+     */
+    public equals(other: any): boolean  {
+        return ServerApiByUidClientSendOnlineTimeArguments.staticEquals(this, other);
+        
+    }
+    public toAString(result: AString): AString  {
+        ServerApiByUidClientSendOnlineTimeArguments.META.metaToString(this, result);
+        return result;
+        
+    }
+    
+}
+/**
+ * Represents the ServerApiByUidClientSendAddAccessGroupResultArguments structure.
+ */
+export class ServerApiByUidClientSendAddAccessGroupResultArguments implements ToString  {
+    public readonly groupId: UUID;
+    public readonly ok: boolean;
+    public static readonly META_BODY: FastMetaType<ServerApiByUidClientSendAddAccessGroupResultArguments> = new Impl.ServerApiByUidClientSendAddAccessGroupResultArgumentsMetaBodyImpl();
+    public static readonly META: FastMetaType<ServerApiByUidClientSendAddAccessGroupResultArguments> = ServerApiByUidClientSendAddAccessGroupResultArguments.META_BODY;
+    /**
+     * Creates an instance of ServerApiByUidClientSendAddAccessGroupResultArguments.
+     * @param groupId - UUID
+     * @param ok - boolean
+     */
+    constructor(groupId: UUID, ok: boolean)  {
+        this.groupId = groupId;
+        this.ok = ok;
+        
+    }
+    public getGroupId(): UUID  {
+        return this.groupId;
+        
+    }
+    public isOk(): boolean  {
+        return this.ok;
+        
+    }
+    /**
+     * Calculates a hash code for a static instance of ServerApiByUidClientSendAddAccessGroupResultArguments.
+     * @param {ServerApiByUidClientSendAddAccessGroupResultArguments | null | undefined} obj - The object to hash.
+     * @returns {number} The hash code.
+     */
+    public static staticHashCode(obj: ServerApiByUidClientSendAddAccessGroupResultArguments | null | undefined): number  {
+        return ServerApiByUidClientSendAddAccessGroupResultArguments.META.metaHashCode(obj);
+        
+    }
+    /**
+     * Compares a static instance of ServerApiByUidClientSendAddAccessGroupResultArguments with another object.
+     * @param {ServerApiByUidClientSendAddAccessGroupResultArguments | null | undefined} v1 - The first object.
+     * @param {any | null | undefined} v2 - The second object.
+     * @returns {boolean} True if the objects are equal.
+     */
+    public static staticEquals(v1: ServerApiByUidClientSendAddAccessGroupResultArguments | null | undefined, v2: any | null | undefined): boolean  {
+        return ServerApiByUidClientSendAddAccessGroupResultArguments.META.metaEquals(v1, v2);
+        
+    }
+    /**
+     * Calculates a hash code for this object.
+     * @returns {number} The hash code.
+     */
+    public hashCode(): number  {
+        return ServerApiByUidClientSendAddAccessGroupResultArguments.staticHashCode(this);
+        
+    }
+    /**
+     * Checks if this object is equal to another.
+     * @param {any} other - The object to compare with.
+     * @returns {boolean} True if the objects are equal, false otherwise.
+     */
+    public equals(other: any): boolean  {
+        return ServerApiByUidClientSendAddAccessGroupResultArguments.staticEquals(this, other);
+        
+    }
+    public toAString(result: AString): AString  {
+        ServerApiByUidClientSendAddAccessGroupResultArguments.META.metaToString(this, result);
+        return result;
+        
+    }
+    
+}
+/**
+ * Represents the ServerApiByUidClientSendRemoveAccessGroupResultArguments structure.
+ */
+export class ServerApiByUidClientSendRemoveAccessGroupResultArguments implements ToString  {
+    public readonly groupId: UUID;
+    public readonly ok: boolean;
+    public static readonly META_BODY: FastMetaType<ServerApiByUidClientSendRemoveAccessGroupResultArguments> = new Impl.ServerApiByUidClientSendRemoveAccessGroupResultArgumentsMetaBodyImpl();
+    public static readonly META: FastMetaType<ServerApiByUidClientSendRemoveAccessGroupResultArguments> = ServerApiByUidClientSendRemoveAccessGroupResultArguments.META_BODY;
+    /**
+     * Creates an instance of ServerApiByUidClientSendRemoveAccessGroupResultArguments.
+     * @param groupId - UUID
+     * @param ok - boolean
+     */
+    constructor(groupId: UUID, ok: boolean)  {
+        this.groupId = groupId;
+        this.ok = ok;
+        
+    }
+    public getGroupId(): UUID  {
+        return this.groupId;
+        
+    }
+    public isOk(): boolean  {
+        return this.ok;
+        
+    }
+    /**
+     * Calculates a hash code for a static instance of ServerApiByUidClientSendRemoveAccessGroupResultArguments.
+     * @param {ServerApiByUidClientSendRemoveAccessGroupResultArguments | null | undefined} obj - The object to hash.
+     * @returns {number} The hash code.
+     */
+    public static staticHashCode(obj: ServerApiByUidClientSendRemoveAccessGroupResultArguments | null | undefined): number  {
+        return ServerApiByUidClientSendRemoveAccessGroupResultArguments.META.metaHashCode(obj);
+        
+    }
+    /**
+     * Compares a static instance of ServerApiByUidClientSendRemoveAccessGroupResultArguments with another object.
+     * @param {ServerApiByUidClientSendRemoveAccessGroupResultArguments | null | undefined} v1 - The first object.
+     * @param {any | null | undefined} v2 - The second object.
+     * @returns {boolean} True if the objects are equal.
+     */
+    public static staticEquals(v1: ServerApiByUidClientSendRemoveAccessGroupResultArguments | null | undefined, v2: any | null | undefined): boolean  {
+        return ServerApiByUidClientSendRemoveAccessGroupResultArguments.META.metaEquals(v1, v2);
+        
+    }
+    /**
+     * Calculates a hash code for this object.
+     * @returns {number} The hash code.
+     */
+    public hashCode(): number  {
+        return ServerApiByUidClientSendRemoveAccessGroupResultArguments.staticHashCode(this);
+        
+    }
+    /**
+     * Checks if this object is equal to another.
+     * @param {any} other - The object to compare with.
+     * @returns {boolean} True if the objects are equal, false otherwise.
+     */
+    public equals(other: any): boolean  {
+        return ServerApiByUidClientSendRemoveAccessGroupResultArguments.staticEquals(this, other);
+        
+    }
+    public toAString(result: AString): AString  {
+        ServerApiByUidClientSendRemoveAccessGroupResultArguments.META.metaToString(this, result);
+        return result;
+        
+    }
+    
+}
+/**
+ * Represents the ServerApiByUidClientSendSetMsgQueueLimitAckArguments structure.
+ */
+export class ServerApiByUidClientSendSetMsgQueueLimitAckArguments implements ToString  {
+    public static readonly META_BODY: FastMetaType<ServerApiByUidClientSendSetMsgQueueLimitAckArguments> = new Impl.ServerApiByUidClientSendSetMsgQueueLimitAckArgumentsMetaBodyImpl();
+    public static readonly META: FastMetaType<ServerApiByUidClientSendSetMsgQueueLimitAckArguments> = ServerApiByUidClientSendSetMsgQueueLimitAckArguments.META_BODY;
+    /**
+     * Creates an instance of ServerApiByUidClientSendSetMsgQueueLimitAckArguments.
+     */
+    constructor()  {
+        
+    }
+    /**
+     * Calculates a hash code for a static instance of ServerApiByUidClientSendSetMsgQueueLimitAckArguments.
+     * @param {ServerApiByUidClientSendSetMsgQueueLimitAckArguments | null | undefined} obj - The object to hash.
+     * @returns {number} The hash code.
+     */
+    public static staticHashCode(obj: ServerApiByUidClientSendSetMsgQueueLimitAckArguments | null | undefined): number  {
+        return ServerApiByUidClientSendSetMsgQueueLimitAckArguments.META.metaHashCode(obj);
+        
+    }
+    /**
+     * Compares a static instance of ServerApiByUidClientSendSetMsgQueueLimitAckArguments with another object.
+     * @param {ServerApiByUidClientSendSetMsgQueueLimitAckArguments | null | undefined} v1 - The first object.
+     * @param {any | null | undefined} v2 - The second object.
+     * @returns {boolean} True if the objects are equal.
+     */
+    public static staticEquals(v1: ServerApiByUidClientSendSetMsgQueueLimitAckArguments | null | undefined, v2: any | null | undefined): boolean  {
+        return ServerApiByUidClientSendSetMsgQueueLimitAckArguments.META.metaEquals(v1, v2);
+        
+    }
+    /**
+     * Calculates a hash code for this object.
+     * @returns {number} The hash code.
+     */
+    public hashCode(): number  {
+        return ServerApiByUidClientSendSetMsgQueueLimitAckArguments.staticHashCode(this);
+        
+    }
+    /**
+     * Checks if this object is equal to another.
+     * @param {any} other - The object to compare with.
+     * @returns {boolean} True if the objects are equal, false otherwise.
+     */
+    public equals(other: any): boolean  {
+        return ServerApiByUidClientSendSetMsgQueueLimitAckArguments.staticEquals(this, other);
+        
+    }
+    public toAString(result: AString): AString  {
+        ServerApiByUidClientSendSetMsgQueueLimitAckArguments.META.metaToString(this, result);
+        return result;
+        
+    }
+    
+}
+/**
+ * Represents the ServerApiByUidClientSendSetMsgTimeLimitAckArguments structure.
+ */
+export class ServerApiByUidClientSendSetMsgTimeLimitAckArguments implements ToString  {
+    public static readonly META_BODY: FastMetaType<ServerApiByUidClientSendSetMsgTimeLimitAckArguments> = new Impl.ServerApiByUidClientSendSetMsgTimeLimitAckArgumentsMetaBodyImpl();
+    public static readonly META: FastMetaType<ServerApiByUidClientSendSetMsgTimeLimitAckArguments> = ServerApiByUidClientSendSetMsgTimeLimitAckArguments.META_BODY;
+    /**
+     * Creates an instance of ServerApiByUidClientSendSetMsgTimeLimitAckArguments.
+     */
+    constructor()  {
+        
+    }
+    /**
+     * Calculates a hash code for a static instance of ServerApiByUidClientSendSetMsgTimeLimitAckArguments.
+     * @param {ServerApiByUidClientSendSetMsgTimeLimitAckArguments | null | undefined} obj - The object to hash.
+     * @returns {number} The hash code.
+     */
+    public static staticHashCode(obj: ServerApiByUidClientSendSetMsgTimeLimitAckArguments | null | undefined): number  {
+        return ServerApiByUidClientSendSetMsgTimeLimitAckArguments.META.metaHashCode(obj);
+        
+    }
+    /**
+     * Compares a static instance of ServerApiByUidClientSendSetMsgTimeLimitAckArguments with another object.
+     * @param {ServerApiByUidClientSendSetMsgTimeLimitAckArguments | null | undefined} v1 - The first object.
+     * @param {any | null | undefined} v2 - The second object.
+     * @returns {boolean} True if the objects are equal.
+     */
+    public static staticEquals(v1: ServerApiByUidClientSendSetMsgTimeLimitAckArguments | null | undefined, v2: any | null | undefined): boolean  {
+        return ServerApiByUidClientSendSetMsgTimeLimitAckArguments.META.metaEquals(v1, v2);
+        
+    }
+    /**
+     * Calculates a hash code for this object.
+     * @returns {number} The hash code.
+     */
+    public hashCode(): number  {
+        return ServerApiByUidClientSendSetMsgTimeLimitAckArguments.staticHashCode(this);
+        
+    }
+    /**
+     * Checks if this object is equal to another.
+     * @param {any} other - The object to compare with.
+     * @returns {boolean} True if the objects are equal, false otherwise.
+     */
+    public equals(other: any): boolean  {
+        return ServerApiByUidClientSendSetMsgTimeLimitAckArguments.staticEquals(this, other);
+        
+    }
+    public toAString(result: AString): AString  {
+        ServerApiByUidClientSendSetMsgTimeLimitAckArguments.META.metaToString(this, result);
+        return result;
+        
+    }
+    
+}
+/**
+ * Represents the ServerApiByUidClientSendAddServersToCloudAckArguments structure.
+ */
+export class ServerApiByUidClientSendAddServersToCloudAckArguments implements ToString  {
+    public static readonly META_BODY: FastMetaType<ServerApiByUidClientSendAddServersToCloudAckArguments> = new Impl.ServerApiByUidClientSendAddServersToCloudAckArgumentsMetaBodyImpl();
+    public static readonly META: FastMetaType<ServerApiByUidClientSendAddServersToCloudAckArguments> = ServerApiByUidClientSendAddServersToCloudAckArguments.META_BODY;
+    /**
+     * Creates an instance of ServerApiByUidClientSendAddServersToCloudAckArguments.
+     */
+    constructor()  {
+        
+    }
+    /**
+     * Calculates a hash code for a static instance of ServerApiByUidClientSendAddServersToCloudAckArguments.
+     * @param {ServerApiByUidClientSendAddServersToCloudAckArguments | null | undefined} obj - The object to hash.
+     * @returns {number} The hash code.
+     */
+    public static staticHashCode(obj: ServerApiByUidClientSendAddServersToCloudAckArguments | null | undefined): number  {
+        return ServerApiByUidClientSendAddServersToCloudAckArguments.META.metaHashCode(obj);
+        
+    }
+    /**
+     * Compares a static instance of ServerApiByUidClientSendAddServersToCloudAckArguments with another object.
+     * @param {ServerApiByUidClientSendAddServersToCloudAckArguments | null | undefined} v1 - The first object.
+     * @param {any | null | undefined} v2 - The second object.
+     * @returns {boolean} True if the objects are equal.
+     */
+    public static staticEquals(v1: ServerApiByUidClientSendAddServersToCloudAckArguments | null | undefined, v2: any | null | undefined): boolean  {
+        return ServerApiByUidClientSendAddServersToCloudAckArguments.META.metaEquals(v1, v2);
+        
+    }
+    /**
+     * Calculates a hash code for this object.
+     * @returns {number} The hash code.
+     */
+    public hashCode(): number  {
+        return ServerApiByUidClientSendAddServersToCloudAckArguments.staticHashCode(this);
+        
+    }
+    /**
+     * Checks if this object is equal to another.
+     * @param {any} other - The object to compare with.
+     * @returns {boolean} True if the objects are equal, false otherwise.
+     */
+    public equals(other: any): boolean  {
+        return ServerApiByUidClientSendAddServersToCloudAckArguments.staticEquals(this, other);
+        
+    }
+    public toAString(result: AString): AString  {
+        ServerApiByUidClientSendAddServersToCloudAckArguments.META.metaToString(this, result);
+        return result;
+        
+    }
+    
+}
+/**
+ * Represents the ServerApiByUidClientSendRemoveServersFromCloudAckArguments structure.
+ */
+export class ServerApiByUidClientSendRemoveServersFromCloudAckArguments implements ToString  {
+    public static readonly META_BODY: FastMetaType<ServerApiByUidClientSendRemoveServersFromCloudAckArguments> = new Impl.ServerApiByUidClientSendRemoveServersFromCloudAckArgumentsMetaBodyImpl();
+    public static readonly META: FastMetaType<ServerApiByUidClientSendRemoveServersFromCloudAckArguments> = ServerApiByUidClientSendRemoveServersFromCloudAckArguments.META_BODY;
+    /**
+     * Creates an instance of ServerApiByUidClientSendRemoveServersFromCloudAckArguments.
+     */
+    constructor()  {
+        
+    }
+    /**
+     * Calculates a hash code for a static instance of ServerApiByUidClientSendRemoveServersFromCloudAckArguments.
+     * @param {ServerApiByUidClientSendRemoveServersFromCloudAckArguments | null | undefined} obj - The object to hash.
+     * @returns {number} The hash code.
+     */
+    public static staticHashCode(obj: ServerApiByUidClientSendRemoveServersFromCloudAckArguments | null | undefined): number  {
+        return ServerApiByUidClientSendRemoveServersFromCloudAckArguments.META.metaHashCode(obj);
+        
+    }
+    /**
+     * Compares a static instance of ServerApiByUidClientSendRemoveServersFromCloudAckArguments with another object.
+     * @param {ServerApiByUidClientSendRemoveServersFromCloudAckArguments | null | undefined} v1 - The first object.
+     * @param {any | null | undefined} v2 - The second object.
+     * @returns {boolean} True if the objects are equal.
+     */
+    public static staticEquals(v1: ServerApiByUidClientSendRemoveServersFromCloudAckArguments | null | undefined, v2: any | null | undefined): boolean  {
+        return ServerApiByUidClientSendRemoveServersFromCloudAckArguments.META.metaEquals(v1, v2);
+        
+    }
+    /**
+     * Calculates a hash code for this object.
+     * @returns {number} The hash code.
+     */
+    public hashCode(): number  {
+        return ServerApiByUidClientSendRemoveServersFromCloudAckArguments.staticHashCode(this);
+        
+    }
+    /**
+     * Checks if this object is equal to another.
+     * @param {any} other - The object to compare with.
+     * @returns {boolean} True if the objects are equal, false otherwise.
+     */
+    public equals(other: any): boolean  {
+        return ServerApiByUidClientSendRemoveServersFromCloudAckArguments.staticEquals(this, other);
+        
+    }
+    public toAString(result: AString): AString  {
+        ServerApiByUidClientSendRemoveServersFromCloudAckArguments.META.metaToString(this, result);
+        return result;
+        
+    }
+    
+}
 export interface ServerApiByUidClient  {
+    /**
+     * @param balance - bigint
+     *
+     * @aetherMethodId 48
+     */
+    sendBalance(balance: bigint): void;
+    sendBalanceArguments?(args: ServerApiByUidClientSendBalanceArguments): void;
+    /**
+     * @aetherMethodId 49
+     */
+    sendSetParentAck(): void;
+    sendSetParentAckArguments?(args: ServerApiByUidClientSendSetParentAckArguments): void;
+    /**
+     * @aetherMethodId 50
+     */
+    sendBlockAck(): void;
+    sendBlockAckArguments?(args: ServerApiByUidClientSendBlockAckArguments): void;
+    /**
+     * @param config - CloudConfig
+     *
+     * @aetherMethodId 51
+     */
+    sendCloudPosition(config: CloudConfig): void;
+    sendCloudPositionArguments?(args: ServerApiByUidClientSendCloudPositionArguments): void;
+    /**
+     * @param uid - UUID
+     *
+     * @aetherMethodId 52
+     */
+    sendParent(uid: UUID): void;
+    sendParentArguments?(args: ServerApiByUidClientSendParentArguments): void;
+    /**
+     * @param uid - UUID
+     *
+     * @aetherMethodId 53
+     */
+    sendBeneficiary(uid: UUID): void;
+    sendBeneficiaryArguments?(args: ServerApiByUidClientSendBeneficiaryArguments): void;
+    /**
+     * @aetherMethodId 54
+     */
+    sendSetBeneficiaryAck(): void;
+    sendSetBeneficiaryAckArguments?(args: ServerApiByUidClientSendSetBeneficiaryAckArguments): void;
+    /**
+     * @param time - Date
+     *
+     * @aetherMethodId 55
+     */
+    sendBlockTime(time: Date): void;
+    sendBlockTimeArguments?(args: ServerApiByUidClientSendBlockTimeArguments): void;
+    /**
+     * @aetherMethodId 56
+     */
+    sendUnblockAck(): void;
+    sendUnblockAckArguments?(args: ServerApiByUidClientSendUnblockAckArguments): void;
+    /**
+     * @param time - Date
+     *
+     * @aetherMethodId 57
+     */
+    sendCreateTime(time: Date): void;
+    sendCreateTimeArguments?(args: ServerApiByUidClientSendCreateTimeArguments): void;
+    /**
+     * @param time - Date
+     *
+     * @aetherMethodId 58
+     */
+    sendOnlineTime(time: Date): void;
+    sendOnlineTimeArguments?(args: ServerApiByUidClientSendOnlineTimeArguments): void;
+    /**
+     * @param groupId - UUID
+     * @param ok - boolean
+     *
+     * @aetherMethodId 59
+     */
+    sendAddAccessGroupResult(groupId: UUID, ok: boolean): void;
+    sendAddAccessGroupResultArguments?(args: ServerApiByUidClientSendAddAccessGroupResultArguments): void;
+    /**
+     * @param groupId - UUID
+     * @param ok - boolean
+     *
+     * @aetherMethodId 60
+     */
+    sendRemoveAccessGroupResult(groupId: UUID, ok: boolean): void;
+    sendRemoveAccessGroupResultArguments?(args: ServerApiByUidClientSendRemoveAccessGroupResultArguments): void;
+    /**
+     * @aetherMethodId 61
+     */
+    sendSetMsgQueueLimitAck(): void;
+    sendSetMsgQueueLimitAckArguments?(args: ServerApiByUidClientSendSetMsgQueueLimitAckArguments): void;
+    /**
+     * @aetherMethodId 62
+     */
+    sendSetMsgTimeLimitAck(): void;
+    sendSetMsgTimeLimitAckArguments?(args: ServerApiByUidClientSendSetMsgTimeLimitAckArguments): void;
+    /**
+     * @aetherMethodId 63
+     */
+    sendAddServersToCloudAck(): void;
+    sendAddServersToCloudAckArguments?(args: ServerApiByUidClientSendAddServersToCloudAckArguments): void;
+    /**
+     * @aetherMethodId 64
+     */
+    sendRemoveServersFromCloudAck(): void;
+    sendRemoveServersFromCloudAckArguments?(args: ServerApiByUidClientSendRemoveServersFromCloudAckArguments): void;
     
 }
 export namespace ServerApiByUidClient  {
-    export const EMPTY: ServerApiByUidClient =  {
-        
-    };
     export const META: FastMetaApi<ServerApiByUidClient, ServerApiByUidClientRemote> = new Impl.ServerApiByUidClientMetaImpl();
     
 }
@@ -13350,6 +14696,162 @@ export abstract class ServerApiByUidClientLocal<RT extends RemoteApi> implements
     }
     protected constructor(remoteApi: RT)  {
         this.remoteApi = remoteApi;
+        
+    }
+    /**
+     * @param balance - bigint
+     *
+     * @aetherMethodId 48
+     */
+    public abstract sendBalance(balance: bigint): void;
+    public sendBalanceArguments(args: ServerApiByUidClientSendBalanceArguments): void  {
+        this.sendBalance(args.balance);
+        
+    }
+    /**
+     * @aetherMethodId 49
+     */
+    public abstract sendSetParentAck(): void;
+    public sendSetParentAckArguments(args: ServerApiByUidClientSendSetParentAckArguments): void  {
+        this.sendSetParentAck();
+        
+    }
+    /**
+     * @aetherMethodId 50
+     */
+    public abstract sendBlockAck(): void;
+    public sendBlockAckArguments(args: ServerApiByUidClientSendBlockAckArguments): void  {
+        this.sendBlockAck();
+        
+    }
+    /**
+     * @param config - CloudConfig
+     *
+     * @aetherMethodId 51
+     */
+    public abstract sendCloudPosition(config: CloudConfig): void;
+    public sendCloudPositionArguments(args: ServerApiByUidClientSendCloudPositionArguments): void  {
+        this.sendCloudPosition(args.config);
+        
+    }
+    /**
+     * @param uid - UUID
+     *
+     * @aetherMethodId 52
+     */
+    public abstract sendParent(uid: UUID): void;
+    public sendParentArguments(args: ServerApiByUidClientSendParentArguments): void  {
+        this.sendParent(args.uid);
+        
+    }
+    /**
+     * @param uid - UUID
+     *
+     * @aetherMethodId 53
+     */
+    public abstract sendBeneficiary(uid: UUID): void;
+    public sendBeneficiaryArguments(args: ServerApiByUidClientSendBeneficiaryArguments): void  {
+        this.sendBeneficiary(args.uid);
+        
+    }
+    /**
+     * @aetherMethodId 54
+     */
+    public abstract sendSetBeneficiaryAck(): void;
+    public sendSetBeneficiaryAckArguments(args: ServerApiByUidClientSendSetBeneficiaryAckArguments): void  {
+        this.sendSetBeneficiaryAck();
+        
+    }
+    /**
+     * @param time - Date
+     *
+     * @aetherMethodId 55
+     */
+    public abstract sendBlockTime(time: Date): void;
+    public sendBlockTimeArguments(args: ServerApiByUidClientSendBlockTimeArguments): void  {
+        this.sendBlockTime(args.time);
+        
+    }
+    /**
+     * @aetherMethodId 56
+     */
+    public abstract sendUnblockAck(): void;
+    public sendUnblockAckArguments(args: ServerApiByUidClientSendUnblockAckArguments): void  {
+        this.sendUnblockAck();
+        
+    }
+    /**
+     * @param time - Date
+     *
+     * @aetherMethodId 57
+     */
+    public abstract sendCreateTime(time: Date): void;
+    public sendCreateTimeArguments(args: ServerApiByUidClientSendCreateTimeArguments): void  {
+        this.sendCreateTime(args.time);
+        
+    }
+    /**
+     * @param time - Date
+     *
+     * @aetherMethodId 58
+     */
+    public abstract sendOnlineTime(time: Date): void;
+    public sendOnlineTimeArguments(args: ServerApiByUidClientSendOnlineTimeArguments): void  {
+        this.sendOnlineTime(args.time);
+        
+    }
+    /**
+     * @param groupId - UUID
+     * @param ok - boolean
+     *
+     * @aetherMethodId 59
+     */
+    public abstract sendAddAccessGroupResult(groupId: UUID, ok: boolean): void;
+    public sendAddAccessGroupResultArguments(args: ServerApiByUidClientSendAddAccessGroupResultArguments): void  {
+        this.sendAddAccessGroupResult(args.groupId, args.ok);
+        
+    }
+    /**
+     * @param groupId - UUID
+     * @param ok - boolean
+     *
+     * @aetherMethodId 60
+     */
+    public abstract sendRemoveAccessGroupResult(groupId: UUID, ok: boolean): void;
+    public sendRemoveAccessGroupResultArguments(args: ServerApiByUidClientSendRemoveAccessGroupResultArguments): void  {
+        this.sendRemoveAccessGroupResult(args.groupId, args.ok);
+        
+    }
+    /**
+     * @aetherMethodId 61
+     */
+    public abstract sendSetMsgQueueLimitAck(): void;
+    public sendSetMsgQueueLimitAckArguments(args: ServerApiByUidClientSendSetMsgQueueLimitAckArguments): void  {
+        this.sendSetMsgQueueLimitAck();
+        
+    }
+    /**
+     * @aetherMethodId 62
+     */
+    public abstract sendSetMsgTimeLimitAck(): void;
+    public sendSetMsgTimeLimitAckArguments(args: ServerApiByUidClientSendSetMsgTimeLimitAckArguments): void  {
+        this.sendSetMsgTimeLimitAck();
+        
+    }
+    /**
+     * @aetherMethodId 63
+     */
+    public abstract sendAddServersToCloudAck(): void;
+    public sendAddServersToCloudAckArguments(args: ServerApiByUidClientSendAddServersToCloudAckArguments): void  {
+        this.sendAddServersToCloudAck();
+        
+    }
+    /**
+     * @aetherMethodId 64
+     */
+    public abstract sendRemoveServersFromCloudAck(): void;
+    public sendRemoveServersFromCloudAckArguments(args: ServerApiByUidClientSendRemoveServersFromCloudAckArguments): void  {
+        this.sendRemoveServersFromCloudAck();
         
     }
     
@@ -14357,12 +15859,10 @@ export class ServerApiByUidRemoveServersFromCloudArguments implements ToString  
 }
 export interface ServerApiByUid  {
     /**
-     * @returns ARFuture<bigint>
-     *
      * @aetherMethodId 3
      */
-    getBalance(): ARFuture<bigint>;
-    getBalanceArguments?(args: ServerApiByUidGetBalanceArguments): ARFuture<bigint>;
+    getBalance(): void;
+    getBalanceArguments?(args: ServerApiByUidGetBalanceArguments): void;
     /**
      * @param uid - UUID
      *
@@ -14383,26 +15883,22 @@ export interface ServerApiByUid  {
     getPosition(): ARFuture<CloudConfig>;
     getPositionArguments?(args: ServerApiByUidGetPositionArguments): ARFuture<CloudConfig>;
     /**
-     * @returns ARFuture<UUID>
-     *
      * @aetherMethodId 7
      */
-    getParent(): ARFuture<UUID>;
-    getParentArguments?(args: ServerApiByUidGetParentArguments): ARFuture<UUID>;
+    getParent(): void;
+    getParentArguments?(args: ServerApiByUidGetParentArguments): void;
     /**
-     * @returns ARFuture<UUID>
-     *
      * @aetherMethodId 8
      */
-    getBeneficiary(): ARFuture<UUID>;
-    getBeneficiaryArguments?(args: ServerApiByUidGetBeneficiaryArguments): ARFuture<UUID>;
+    getBeneficiary(): void;
+    getBeneficiaryArguments?(args: ServerApiByUidGetBeneficiaryArguments): void;
     /**
      * @param uid - UUID
      *
      * @aetherMethodId 9
      */
-    setBeneficiary(uid: UUID): AFuture;
-    setBeneficiaryArguments?(args: ServerApiByUidSetBeneficiaryArguments): AFuture;
+    setBeneficiary(uid: UUID): void;
+    setBeneficiaryArguments?(args: ServerApiByUidSetBeneficiaryArguments): void;
     /**
      * @returns ARFuture<Date>
      *
@@ -14493,13 +15989,11 @@ export abstract class ServerApiByUidLocal<RT extends RemoteApi> implements Serve
         
     }
     /**
-     * @returns ARFuture<bigint>
-     *
      * @aetherMethodId 3
      */
-    public abstract getBalance(): ARFuture<bigint>;
-    public getBalanceArguments(args: ServerApiByUidGetBalanceArguments): ARFuture<bigint>  {
-        return this.getBalance();
+    public abstract getBalance(): void;
+    public getBalanceArguments(args: ServerApiByUidGetBalanceArguments): void  {
+        this.getBalance();
         
     }
     /**
@@ -14531,23 +16025,19 @@ export abstract class ServerApiByUidLocal<RT extends RemoteApi> implements Serve
         
     }
     /**
-     * @returns ARFuture<UUID>
-     *
      * @aetherMethodId 7
      */
-    public abstract getParent(): ARFuture<UUID>;
-    public getParentArguments(args: ServerApiByUidGetParentArguments): ARFuture<UUID>  {
-        return this.getParent();
+    public abstract getParent(): void;
+    public getParentArguments(args: ServerApiByUidGetParentArguments): void  {
+        this.getParent();
         
     }
     /**
-     * @returns ARFuture<UUID>
-     *
      * @aetherMethodId 8
      */
-    public abstract getBeneficiary(): ARFuture<UUID>;
-    public getBeneficiaryArguments(args: ServerApiByUidGetBeneficiaryArguments): ARFuture<UUID>  {
-        return this.getBeneficiary();
+    public abstract getBeneficiary(): void;
+    public getBeneficiaryArguments(args: ServerApiByUidGetBeneficiaryArguments): void  {
+        this.getBeneficiary();
         
     }
     /**
@@ -14555,9 +16045,9 @@ export abstract class ServerApiByUidLocal<RT extends RemoteApi> implements Serve
      *
      * @aetherMethodId 9
      */
-    public abstract setBeneficiary(uid: UUID): AFuture;
-    public setBeneficiaryArguments(args: ServerApiByUidSetBeneficiaryArguments): AFuture  {
-        return this.setBeneficiary(args.uid);
+    public abstract setBeneficiary(uid: UUID): void;
+    public setBeneficiaryArguments(args: ServerApiByUidSetBeneficiaryArguments): void  {
+        this.setBeneficiary(args.uid);
         
     }
     /**
@@ -14973,12 +16463,12 @@ export interface GlobalRegServerApi  {
     setMasterKey(key: Key): void;
     setMasterKeyArguments?(args: GlobalRegServerApiSetMasterKeyArguments): void;
     /**
-     * @returns ARFuture<FinishResultGlobalRegServerApi>
+     * @returns ARFuture<FinishResult>
      *
      * @aetherMethodId 4
      */
-    finish(): ARFuture<FinishResultGlobalRegServerApi>;
-    finishArguments?(args: GlobalRegServerApiFinishArguments): ARFuture<FinishResultGlobalRegServerApi>;
+    finish(): ARFuture<FinishResult>;
+    finishArguments?(args: GlobalRegServerApiFinishArguments): ARFuture<FinishResult>;
     
 }
 export namespace GlobalRegServerApi  {
@@ -15009,44 +16499,44 @@ export abstract class GlobalRegServerApiLocal<RT extends RemoteApi> implements G
         
     }
     /**
-     * @returns ARFuture<FinishResultGlobalRegServerApi>
+     * @returns ARFuture<FinishResult>
      *
      * @aetherMethodId 4
      */
-    public abstract finish(): ARFuture<FinishResultGlobalRegServerApi>;
-    public finishArguments(args: GlobalRegServerApiFinishArguments): ARFuture<FinishResultGlobalRegServerApi>  {
+    public abstract finish(): ARFuture<FinishResult>;
+    public finishArguments(args: GlobalRegServerApiFinishArguments): ARFuture<FinishResult>  {
         return this.finish();
         
     }
     
 }
 /**
- * Represents the ServerRegistrationApiRegistrationArguments structure.
+ * Represents the ServerRegistrationApiRegistrationDirectArguments structure.
  */
-export class ServerRegistrationApiRegistrationArguments implements ToString  {
+export class ServerRegistrationApiRegistrationDirectArguments implements ToString  {
     public readonly salt: string;
     public readonly suffix: string;
     public readonly passwords: number[];
     public readonly parent: UUID;
-    public readonly globalApi: GlobalApiStream;
-    public static readonly META_BODY: FastMetaType<ServerRegistrationApiRegistrationArguments> = new Impl.ServerRegistrationApiRegistrationArgumentsMetaBodyImpl();
-    public static readonly META: FastMetaType<ServerRegistrationApiRegistrationArguments> = ServerRegistrationApiRegistrationArguments.META_BODY;
+    public readonly masterKey: Key;
+    public static readonly META_BODY: FastMetaType<ServerRegistrationApiRegistrationDirectArguments> = new Impl.ServerRegistrationApiRegistrationDirectArgumentsMetaBodyImpl();
+    public static readonly META: FastMetaType<ServerRegistrationApiRegistrationDirectArguments> = ServerRegistrationApiRegistrationDirectArguments.META_BODY;
     /**
-     * Creates an instance of ServerRegistrationApiRegistrationArguments.
+     * Creates an instance of ServerRegistrationApiRegistrationDirectArguments.
      * @param salt - string
      * @param suffix - string
      * @param passwords - number[]
      * @param parent - UUID
-     * @param globalApi - GlobalApiStream
+     * @param masterKey - Key
      */
-    constructor(salt: string, suffix: string, passwords: number[], parent: UUID, globalApi: GlobalApiStream)  {
+    constructor(salt: string, suffix: string, passwords: number[], parent: UUID, masterKey: Key)  {
         this.salt = salt;
         this.suffix = suffix;
         this.passwords = passwords;
         this.parent = parent;
-        this.globalApi = globalApi;
-        if (passwords === null || passwords === undefined) throw new Error(`Field 'passwords' cannot be null for type ServerRegistrationApiRegistrationArguments.`);
-        if (globalApi === null || globalApi === undefined) throw new Error(`Field 'globalApi' cannot be null for type ServerRegistrationApiRegistrationArguments.`);
+        this.masterKey = masterKey;
+        if (passwords === null || passwords === undefined) throw new Error(`Field 'passwords' cannot be null for type ServerRegistrationApiRegistrationDirectArguments.`);
+        if (masterKey === null || masterKey === undefined) throw new Error(`Field 'masterKey' cannot be null for type ServerRegistrationApiRegistrationDirectArguments.`);
         
     }
     public getSalt(): string  {
@@ -15069,27 +16559,27 @@ export class ServerRegistrationApiRegistrationArguments implements ToString  {
         return this.parent;
         
     }
-    public getGlobalApi(): GlobalApiStream  {
-        return this.globalApi;
+    public getMasterKey(): Key  {
+        return this.masterKey;
         
     }
     /**
-     * Calculates a hash code for a static instance of ServerRegistrationApiRegistrationArguments.
-     * @param {ServerRegistrationApiRegistrationArguments | null | undefined} obj - The object to hash.
+     * Calculates a hash code for a static instance of ServerRegistrationApiRegistrationDirectArguments.
+     * @param {ServerRegistrationApiRegistrationDirectArguments | null | undefined} obj - The object to hash.
      * @returns {number} The hash code.
      */
-    public static staticHashCode(obj: ServerRegistrationApiRegistrationArguments | null | undefined): number  {
-        return ServerRegistrationApiRegistrationArguments.META.metaHashCode(obj);
+    public static staticHashCode(obj: ServerRegistrationApiRegistrationDirectArguments | null | undefined): number  {
+        return ServerRegistrationApiRegistrationDirectArguments.META.metaHashCode(obj);
         
     }
     /**
-     * Compares a static instance of ServerRegistrationApiRegistrationArguments with another object.
-     * @param {ServerRegistrationApiRegistrationArguments | null | undefined} v1 - The first object.
+     * Compares a static instance of ServerRegistrationApiRegistrationDirectArguments with another object.
+     * @param {ServerRegistrationApiRegistrationDirectArguments | null | undefined} v1 - The first object.
      * @param {any | null | undefined} v2 - The second object.
      * @returns {boolean} True if the objects are equal.
      */
-    public static staticEquals(v1: ServerRegistrationApiRegistrationArguments | null | undefined, v2: any | null | undefined): boolean  {
-        return ServerRegistrationApiRegistrationArguments.META.metaEquals(v1, v2);
+    public static staticEquals(v1: ServerRegistrationApiRegistrationDirectArguments | null | undefined, v2: any | null | undefined): boolean  {
+        return ServerRegistrationApiRegistrationDirectArguments.META.metaEquals(v1, v2);
         
     }
     /**
@@ -15097,7 +16587,7 @@ export class ServerRegistrationApiRegistrationArguments implements ToString  {
      * @returns {number} The hash code.
      */
     public hashCode(): number  {
-        return ServerRegistrationApiRegistrationArguments.staticHashCode(this);
+        return ServerRegistrationApiRegistrationDirectArguments.staticHashCode(this);
         
     }
     /**
@@ -15106,11 +16596,11 @@ export class ServerRegistrationApiRegistrationArguments implements ToString  {
      * @returns {boolean} True if the objects are equal, false otherwise.
      */
     public equals(other: any): boolean  {
-        return ServerRegistrationApiRegistrationArguments.staticEquals(this, other);
+        return ServerRegistrationApiRegistrationDirectArguments.staticEquals(this, other);
         
     }
     public toAString(result: AString): AString  {
-        ServerRegistrationApiRegistrationArguments.META.metaToString(this, result);
+        ServerRegistrationApiRegistrationDirectArguments.META.metaToString(this, result);
         return result;
         
     }
@@ -15312,35 +16802,111 @@ export class ServerRegistrationApiSetReturnKeyArguments implements ToString  {
     }
     
 }
+/**
+ * Represents the ServerRegistrationApiRecoveryArguments structure.
+ */
+export class ServerRegistrationApiRecoveryArguments implements ToString  {
+    public readonly uid: UUID;
+    public readonly oldMasterKey: Key;
+    public readonly newMasterKey: Key;
+    public static readonly META_BODY: FastMetaType<ServerRegistrationApiRecoveryArguments> = new Impl.ServerRegistrationApiRecoveryArgumentsMetaBodyImpl();
+    public static readonly META: FastMetaType<ServerRegistrationApiRecoveryArguments> = ServerRegistrationApiRecoveryArguments.META_BODY;
+    /**
+     * Creates an instance of ServerRegistrationApiRecoveryArguments.
+     * @param uid - UUID
+     * @param oldMasterKey - Key
+     * @param newMasterKey - Key
+     */
+    constructor(uid: UUID, oldMasterKey: Key, newMasterKey: Key)  {
+        this.uid = uid;
+        this.oldMasterKey = oldMasterKey;
+        this.newMasterKey = newMasterKey;
+        if (oldMasterKey === null || oldMasterKey === undefined) throw new Error(`Field 'oldMasterKey' cannot be null for type ServerRegistrationApiRecoveryArguments.`);
+        if (newMasterKey === null || newMasterKey === undefined) throw new Error(`Field 'newMasterKey' cannot be null for type ServerRegistrationApiRecoveryArguments.`);
+        
+    }
+    public getUid(): UUID  {
+        return this.uid;
+        
+    }
+    public getOldMasterKey(): Key  {
+        return this.oldMasterKey;
+        
+    }
+    public getNewMasterKey(): Key  {
+        return this.newMasterKey;
+        
+    }
+    /**
+     * Calculates a hash code for a static instance of ServerRegistrationApiRecoveryArguments.
+     * @param {ServerRegistrationApiRecoveryArguments | null | undefined} obj - The object to hash.
+     * @returns {number} The hash code.
+     */
+    public static staticHashCode(obj: ServerRegistrationApiRecoveryArguments | null | undefined): number  {
+        return ServerRegistrationApiRecoveryArguments.META.metaHashCode(obj);
+        
+    }
+    /**
+     * Compares a static instance of ServerRegistrationApiRecoveryArguments with another object.
+     * @param {ServerRegistrationApiRecoveryArguments | null | undefined} v1 - The first object.
+     * @param {any | null | undefined} v2 - The second object.
+     * @returns {boolean} True if the objects are equal.
+     */
+    public static staticEquals(v1: ServerRegistrationApiRecoveryArguments | null | undefined, v2: any | null | undefined): boolean  {
+        return ServerRegistrationApiRecoveryArguments.META.metaEquals(v1, v2);
+        
+    }
+    /**
+     * Calculates a hash code for this object.
+     * @returns {number} The hash code.
+     */
+    public hashCode(): number  {
+        return ServerRegistrationApiRecoveryArguments.staticHashCode(this);
+        
+    }
+    /**
+     * Checks if this object is equal to another.
+     * @param {any} other - The object to compare with.
+     * @returns {boolean} True if the objects are equal, false otherwise.
+     */
+    public equals(other: any): boolean  {
+        return ServerRegistrationApiRecoveryArguments.staticEquals(this, other);
+        
+    }
+    public toAString(result: AString): AString  {
+        ServerRegistrationApiRecoveryArguments.META.metaToString(this, result);
+        return result;
+        
+    }
+    
+}
 export interface ServerRegistrationApi  {
     /**
      * @param salt - string
      * @param suffix - string
      * @param passwords - number[]
      * @param parent - UUID
-     * @param globalApi - GlobalApiStream
+     * @param masterKey - Key
      *
-     * @aetherMethodId 3
+     * @aetherMethodId 7
      */
-    registration(salt: string, suffix: string, passwords: number[], parent: UUID, globalApi: GlobalApiStream): void;
-    registrationArguments?(args: ServerRegistrationApiRegistrationArguments): void;
+    registrationDirect(salt: string, suffix: string, passwords: number[], parent: UUID, masterKey: Key): void;
+    registrationDirectArguments?(args: ServerRegistrationApiRegistrationDirectArguments): void;
     /**
      * @param parent - UUID
      * @param powMethods - PowMethod
-     * @returns ARFuture<WorkProofDTO>
      *
      * @aetherMethodId 4
      */
-    requestWorkProofData(parent: UUID, powMethods: PowMethod): ARFuture<WorkProofDTO>;
-    requestWorkProofDataArguments?(args: ServerRegistrationApiRequestWorkProofDataArguments): ARFuture<WorkProofDTO>;
+    requestWorkProofData(parent: UUID, powMethods: PowMethod): void;
+    requestWorkProofDataArguments?(args: ServerRegistrationApiRequestWorkProofDataArguments): void;
     /**
      * @param serverIds - Cloud
-     * @returns ARFuture<ServerDescriptor[]>
      *
      * @aetherMethodId 5
      */
-    resolveServers(serverIds: Cloud): ARFuture<ServerDescriptor[]>;
-    resolveServersArguments?(args: ServerRegistrationApiResolveServersArguments): ARFuture<ServerDescriptor[]>;
+    resolveServers(serverIds: Cloud): void;
+    resolveServersArguments?(args: ServerRegistrationApiResolveServersArguments): void;
     /**
      * @param key - Key
      *
@@ -15348,6 +16914,15 @@ export interface ServerRegistrationApi  {
      */
     setReturnKey(key: Key): void;
     setReturnKeyArguments?(args: ServerRegistrationApiSetReturnKeyArguments): void;
+    /**
+     * @param uid - UUID
+     * @param oldMasterKey - Key
+     * @param newMasterKey - Key
+     *
+     * @aetherMethodId 8
+     */
+    recovery(uid: UUID, oldMasterKey: Key, newMasterKey: Key): void;
+    recoveryArguments?(args: ServerRegistrationApiRecoveryArguments): void;
     
 }
 export namespace ServerRegistrationApi  {
@@ -15355,7 +16930,6 @@ export namespace ServerRegistrationApi  {
     
 }
 export interface ServerRegistrationApiRemote extends ServerRegistrationApi, RemoteApi  {
-    openRegistration(salt: string, suffix: string, passwords: number[], parent: UUID, factory: (api: GlobalRegServerApiRemote) => any, converter: BytesConverter, ...keys: any[]): GlobalRegServerApiRemote;
     
 }
 export abstract class ServerRegistrationApiLocal<RT extends RemoteApi> implements ServerRegistrationApi  {
@@ -15373,36 +16947,34 @@ export abstract class ServerRegistrationApiLocal<RT extends RemoteApi> implement
      * @param suffix - string
      * @param passwords - number[]
      * @param parent - UUID
-     * @param globalApi - GlobalApiStream
+     * @param masterKey - Key
      *
-     * @aetherMethodId 3
+     * @aetherMethodId 7
      */
-    public abstract registration(salt: string, suffix: string, passwords: number[], parent: UUID, globalApi: GlobalApiStream): void;
-    public registrationArguments(args: ServerRegistrationApiRegistrationArguments): void  {
-        this.registration(args.salt, args.suffix, args.passwords, args.parent, args.globalApi);
+    public abstract registrationDirect(salt: string, suffix: string, passwords: number[], parent: UUID, masterKey: Key): void;
+    public registrationDirectArguments(args: ServerRegistrationApiRegistrationDirectArguments): void  {
+        this.registrationDirect(args.salt, args.suffix, args.passwords, args.parent, args.masterKey);
         
     }
     /**
      * @param parent - UUID
      * @param powMethods - PowMethod
-     * @returns ARFuture<WorkProofDTO>
      *
      * @aetherMethodId 4
      */
-    public abstract requestWorkProofData(parent: UUID, powMethods: PowMethod): ARFuture<WorkProofDTO>;
-    public requestWorkProofDataArguments(args: ServerRegistrationApiRequestWorkProofDataArguments): ARFuture<WorkProofDTO>  {
-        return this.requestWorkProofData(args.parent, args.powMethods);
+    public abstract requestWorkProofData(parent: UUID, powMethods: PowMethod): void;
+    public requestWorkProofDataArguments(args: ServerRegistrationApiRequestWorkProofDataArguments): void  {
+        this.requestWorkProofData(args.parent, args.powMethods);
         
     }
     /**
      * @param serverIds - Cloud
-     * @returns ARFuture<ServerDescriptor[]>
      *
      * @aetherMethodId 5
      */
-    public abstract resolveServers(serverIds: Cloud): ARFuture<ServerDescriptor[]>;
-    public resolveServersArguments(args: ServerRegistrationApiResolveServersArguments): ARFuture<ServerDescriptor[]>  {
-        return this.resolveServers(args.serverIds);
+    public abstract resolveServers(serverIds: Cloud): void;
+    public resolveServersArguments(args: ServerRegistrationApiResolveServersArguments): void  {
+        this.resolveServers(args.serverIds);
         
     }
     /**
@@ -15413,6 +16985,18 @@ export abstract class ServerRegistrationApiLocal<RT extends RemoteApi> implement
     public abstract setReturnKey(key: Key): void;
     public setReturnKeyArguments(args: ServerRegistrationApiSetReturnKeyArguments): void  {
         this.setReturnKey(args.key);
+        
+    }
+    /**
+     * @param uid - UUID
+     * @param oldMasterKey - Key
+     * @param newMasterKey - Key
+     *
+     * @aetherMethodId 8
+     */
+    public abstract recovery(uid: UUID, oldMasterKey: Key, newMasterKey: Key): void;
+    public recoveryArguments(args: ServerRegistrationApiRecoveryArguments): void  {
+        this.recovery(args.uid, args.oldMasterKey, args.newMasterKey);
         
     }
     
@@ -15609,12 +17193,11 @@ export class RegistrationRootApiGetMyIpArguments implements ToString  {
 export interface RegistrationRootApi  {
     /**
      * @param cryptoLib - CryptoLib
-     * @returns ARFuture<SignedKey>
      *
      * @aetherMethodId 3
      */
-    getAsymmetricPublicKey(cryptoLib: CryptoLib): ARFuture<SignedKey>;
-    getAsymmetricPublicKeyArguments?(args: RegistrationRootApiGetAsymmetricPublicKeyArguments): ARFuture<SignedKey>;
+    getAsymmetricPublicKey(cryptoLib: CryptoLib): void;
+    getAsymmetricPublicKeyArguments?(args: RegistrationRootApiGetAsymmetricPublicKeyArguments): void;
     /**
      * @param cryptoLib - CryptoLib
      * @param stream - ServerRegistrationApiStream
@@ -15624,12 +17207,10 @@ export interface RegistrationRootApi  {
     enter(cryptoLib: CryptoLib, stream: ServerRegistrationApiStream): void;
     enterArguments?(args: RegistrationRootApiEnterArguments): void;
     /**
-     * @returns ARFuture<IpInfo>
-     *
      * @aetherMethodId 6
      */
-    getMyIp(): ARFuture<IpInfo>;
-    getMyIpArguments?(args: RegistrationRootApiGetMyIpArguments): ARFuture<IpInfo>;
+    getMyIp(): void;
+    getMyIpArguments?(args: RegistrationRootApiGetMyIpArguments): void;
     
 }
 export namespace RegistrationRootApi  {
@@ -15652,13 +17233,12 @@ export abstract class RegistrationRootApiLocal<RT extends RemoteApi> implements 
     }
     /**
      * @param cryptoLib - CryptoLib
-     * @returns ARFuture<SignedKey>
      *
      * @aetherMethodId 3
      */
-    public abstract getAsymmetricPublicKey(cryptoLib: CryptoLib): ARFuture<SignedKey>;
-    public getAsymmetricPublicKeyArguments(args: RegistrationRootApiGetAsymmetricPublicKeyArguments): ARFuture<SignedKey>  {
-        return this.getAsymmetricPublicKey(args.cryptoLib);
+    public abstract getAsymmetricPublicKey(cryptoLib: CryptoLib): void;
+    public getAsymmetricPublicKeyArguments(args: RegistrationRootApiGetAsymmetricPublicKeyArguments): void  {
+        this.getAsymmetricPublicKey(args.cryptoLib);
         
     }
     /**
@@ -15673,13 +17253,11 @@ export abstract class RegistrationRootApiLocal<RT extends RemoteApi> implements 
         
     }
     /**
-     * @returns ARFuture<IpInfo>
-     *
      * @aetherMethodId 6
      */
-    public abstract getMyIp(): ARFuture<IpInfo>;
-    public getMyIpArguments(args: RegistrationRootApiGetMyIpArguments): ARFuture<IpInfo>  {
-        return this.getMyIp();
+    public abstract getMyIp(): void;
+    public getMyIpArguments(args: RegistrationRootApiGetMyIpArguments): void  {
+        this.getMyIp();
         
     }
     

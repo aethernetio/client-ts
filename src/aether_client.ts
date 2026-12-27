@@ -11,6 +11,8 @@ import {
     PairSymKeys,
 } from "./aether_crypto";
 import { ConnectionWork } from "./aether_client_connection_work";
+import { ClientByUidApi, ClientByUidReplies } from "./aether_client_by_uid";
+export type { ClientByUidApi } from "./aether_client_by_uid";
 import { ConnectionRegistration } from "./aether_client_connection_reg";
 import { LNode, Log } from "./aether_logging";
 import {
@@ -35,13 +37,10 @@ import {
     Cloud,
     CloudConfig,
     AppliedConfig,
-    FinishResult,
+    RegistrationDirectResult,
     ServerDescriptor,
     AccessGroup,
     AuthorizedApiRemote,
-    ServerApiByUid,
-
-    ServerApiByUidClient,
     ServerDescriptorWithGeo,
 
     AccessCheckPair,
@@ -168,7 +167,7 @@ public readonly messageNodeMap =
         );
 
 
-    public readonly onNewChildApi = new EventBiConsumer<UUID, ServerApiByUid>();
+    public readonly onNewChildApi = new EventBiConsumer<UUID, ClientByUidApi>();
 
 
 public readonly accessOperationsAdd =
@@ -950,8 +949,8 @@ public readonly accessOperationsAdd =
             return;
         }
 
-        api.getMyIp()
-            .to((ipInfo: IpInfo) => {
+        const request = connection instanceof ConnectionRegistration ? connection.getMyIp() : connection.getRootApi()!.getMyIp();
+        request.to((ipInfo: IpInfo) => {
                 result.tryDone(ipInfo);
             })
             .onError(() => {
@@ -1203,38 +1202,34 @@ public readonly accessOperationsAdd =
 
 
 
-    public getClientApi(uid: UUID): ARFuture<ServerApiByUid>;
+    public getClientApi(uid: UUID): ARFuture<ClientByUidApi>;
     public getClientApi(
         uid: UUID,
-        callback: AConsumer<ServerApiByUid>,
+        callback: AConsumer<ClientByUidApi>,
     ): void;
     public getClientApi(
         uid: UUID,
-        callback?: AConsumer<ServerApiByUid>,
-    ): ARFuture<ServerApiByUid> | void {
+        callback?: AConsumer<ClientByUidApi>,
+    ): ARFuture<ClientByUidApi> | void {
         if (callback) {
             this.getAuthApi((api: AuthorizedApiRemote) => {
-                callback(
-                    api.openClient(
-                        uid,
-                        () => ServerApiByUidClient.EMPTY,
-                        (data: Uint8Array) => data,
-                        "byClient",
-                        uid,
-                    ),
+                const remote = api.openClient(
+                    uid, () => new ClientByUidReplies(), data => data, "byClient", uid,
                 );
+                const replies: ClientByUidReplies = remote.getFastMetaContext().getLocalApi();
+                callback(replies.api(remote));
             });
             return;
         }
 
-        const result = ARFuture.make<ServerApiByUid>();
+        const result = ARFuture.make<ClientByUidApi>();
         this.getClientApi(
             uid,
-            (api: ServerApiByUid) => result.tryDone(api),
+            (api: ClientByUidApi) => result.tryDone(api),
         );
         result.timeoutError(
             8,
-            "Timeout waiting for ServerApiByUid.",
+            "Timeout waiting for ClientByUidApi.",
         );
         return result;
     }
@@ -1322,7 +1317,7 @@ public readonly accessOperationsAdd =
     }
 
 
-    public confirmRegistration(regResp: FinishResult): void {
+    public confirmRegistration(regResp: RegistrationDirectResult): void {
         if (this.regStatus.value !== RegStatus.BEGIN) {
             Log.info("Already registration");
             return;

@@ -1,4 +1,5 @@
 import { ConnectionBase, getUriFromServerDescriptor } from './aether_client_connection_base';
+import { ClientByUidReplies } from "./aether_client_by_uid";
 import { AetherCloudClient } from './aether_client';
 
 import {
@@ -11,7 +12,6 @@ import {
     ClientApiSafe,
 
     ClientInteractionClientStream,
-    ServerApiByUidClient,
 
     ClientApiUnsafe,
     Cloud,
@@ -567,6 +567,10 @@ const remaining =
     }
 
 
+    public sendPingAck(): void {
+        this.connection.resolvePingAck();
+    }
+
     public clientInteraction(
         uid: UUID,
         stream: ClientInteractionClientStream,
@@ -574,7 +578,7 @@ const remaining =
         stream
             .asIn()
             .keys(
-                () => ServerApiByUidClient.EMPTY,
+                () => new ClientByUidReplies(),
                 "byClient",
                 uid,
             )
@@ -592,6 +596,15 @@ const remaining =
  * @implements {ClientApiUnsafe}
  */
 export class ConnectionWork extends ConnectionBase<ClientApiUnsafe, LoginApiRemote> implements ClientApiUnsafe {
+    public sendCurrentTimeUtc(): void {}
+    public sendMyIpInfo(): void {}
+    public enterRegistration(): void {}
+    public sendAsymmetricPublicKey(): void {}
+    public sendRegistrationDirect(): void {}
+    public sendWorkProofData(): void {}
+    public sendResolvedServers(): void {}
+    public sendRecoveredClientState(): void {}
+
     public readonly lastBackPing = new AtomicLong(Number.MAX_SAFE_INTEGER);
 
     readonly cryptoEngine: CryptoEngine;
@@ -867,11 +880,8 @@ const uidsToRemove = Array.from(uidsMap.keys());
                             m.consumerUUID,
                             pending.data,
                         ),
-                    ).to(() => {
-                        pending.future.tryDone();
-                    }).onError((error: Error) => {
-                        pending.future.tryError(error);
-                    });
+                    );
+                    pending.future.tryDone();
                 } catch (error) {
                     pending.future.tryError(
                         error instanceof Error
@@ -1088,12 +1098,21 @@ const uidsToRemove = Array.from(uidsMap.keys());
      * Sends ping timing without changing legacy receive behavior and also
      * declares the next explicit receive window.
      */
+    private pingAck: AFuture | undefined;
+
+    public resolvePingAck(): void {
+        this.pingAck?.tryDone();
+        this.pingAck = undefined;
+    }
+
     private sendPingWithReceiveWindow(
         api: AuthorizedApiRemote,
         nextConnectMsDuration: number,
         rxWindowMs: number,
     ): AFuture {
-        const result = api.ping(
+        const result = AFuture.make();
+        this.pingAck = result;
+        api.ping(
             BigInt(nextConnectMsDuration),
             BigInt(rxWindowMs),
         );

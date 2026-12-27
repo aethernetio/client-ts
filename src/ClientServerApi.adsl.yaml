@@ -114,21 +114,73 @@ types:
       firstSequence: int
       count: int
       samples: ProbeSample[]
+  RegistrationDirectResult:
+    fields:
+      alias: uuid
+      uid: uuid
+      cloud: Cloud
+
+  RecoveryResult:
+    fields:
+      alias: uuid
+      cloud: Cloud
+      servers: ServerDescriptor[]
+
 api:
   ClientApiUnsafe:
     methods:
       sendSafeApiDataMulti:
         id: 3
         params:
-          backId: byte
+          backId: 'short'
           data: LoginClientStream
       sendSafeApiData:
         id: 4
         params:
           data: LoginClientStream
 
+      sendCurrentTimeUtc:
+        id: 46
+        params:
+          time: long
+      sendMyIpInfo:
+        id: 47
+        params:
+          info: IpInfo
+      enterRegistration:
+        id: 5
+        params:
+          stream:
+            name: ClientApiRegSafeStream
+            stream:
+              api: ClientApiRegSafe
+              crypto: true
+      sendAsymmetricPublicKey:
+        id: 70
+        params:
+          key: SignedKey
+      sendRegistrationDirect:
+        id: 66
+        params:
+          result: RegistrationDirectResult
+      sendWorkProofData:
+        id: 67
+        params:
+          parent: uuid
+          dto: WorkProofDTO
+      sendResolvedServers:
+        id: 68
+        params:
+          servers: ServerDescriptor[]
+      sendRecoveredClientState:
+        id: 69
+        params:
+          result: RecoveryResult
+
   ClientApiSafe:
     methods:
+      sendPingAck:
+        id: 24
       changeParent:
         id: 3
         params:
@@ -238,7 +290,6 @@ api:
 
       ping:
         id: 4
-        returns: void
         params:
           nextConnectMsDuration: long
           rxWindowMs: long
@@ -265,7 +316,6 @@ api:
 
       sendMessageWithResult:
         id: 39
-        returns: void
         params:
           msg: Message
 
@@ -505,12 +555,66 @@ api:
         returns: IpInfo
 
   ServerApiByUidClient:
+    methods:
+      sendBalance:
+        id: 48
+        params:
+          balance: long
+      sendSetParentAck:
+        id: 49
+      sendBlockAck:
+        id: 50
+      sendCloudPosition:
+        id: 51
+        params:
+          config: CloudConfig
+      sendParent:
+        id: 52
+        params:
+          uid: UUID
+      sendBeneficiary:
+        id: 53
+        params:
+          uid: UUID
+      sendSetBeneficiaryAck:
+        id: 54
+      sendBlockTime:
+        id: 55
+        params:
+          time: Date
+      sendUnblockAck:
+        id: 56
+      sendCreateTime:
+        id: 57
+        params:
+          time: Date
+      sendOnlineTime:
+        id: 58
+        params:
+          time: Date
+      sendAddAccessGroupResult:
+        id: 59
+        params:
+          groupId: UUID
+          ok: bool
+      sendRemoveAccessGroupResult:
+        id: 60
+        params:
+          groupId: UUID
+          ok: bool
+      sendSetMsgQueueLimitAck:
+        id: 61
+      sendSetMsgTimeLimitAck:
+        id: 62
+      sendAddServersToCloudAck:
+        id: 63
+      sendRemoveServersFromCloudAck:
+        id: 64
 
   ServerApiByUid:
     methods:
       getBalance:
         id: 3
-        returns: long
       setParent:
         id: 4
         returns: void
@@ -524,13 +628,10 @@ api:
         returns: CloudConfig
       getParent:
         id: 7
-        returns: UUID
       getBeneficiary:
         id: 8
-        returns: UUID
       setBeneficiary:
         id: 9
-        returns: void
         params:
           uid: UUID
       getBlockTime:
@@ -615,27 +716,22 @@ api:
 
   ServerRegistrationApi:
     methods:
-      registration:
-        id: 3
+      registrationDirect:
+        id: 7
         params:
           salt: string
           suffix: string
           passwords: int[]
           parent: uuid
-          globalApi:
-            name: GlobalApiStream
-            stream:
-              api: GlobalRegServerApi
-              crypto: true
+          masterKey: Key
+
       requestWorkProofData:
         id: 4
-        returns: WorkProofDTO
         params:
           parent: uuid
           powMethods: PowMethod
       resolveServers:
         id: 5
-        returns: ServerDescriptor[]
         params:
           serverIds: Cloud
       setReturnKey:
@@ -643,11 +739,18 @@ api:
         params:
           key: Key
 
+      recovery:
+        id: 8
+        params:
+
+          uid: uuid
+          oldMasterKey: Key
+          newMasterKey: Key
+
   RegistrationRootApi:
     methods:
       getAsymmetricPublicKey:
         id: 3
-        returns: SignedKey
         params:
           cryptoLib: CryptoLib
       enter:
@@ -661,7 +764,6 @@ api:
               crypto: true
       getMyIp:
         id: 6
-        returns: IpInfo
 
   ClientApiRegSafe:
 
