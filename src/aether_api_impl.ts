@@ -3,7 +3,7 @@ import  {
 }
 from './aether_client';
 import  {
-    AetherCodec, ClientActivityType, CryptoLib, PowMethod, ServerType, Status, IPAddress, Key, KeyAsymmetric, KeyAsymmetricPrivate, KeyAsymmetricPublic, KeySign, KeySignPrivate, KeySignPublic, KeySymmetric, PairKeys, Sign, Telemetry, WorkProofConfig, AccessCheckPair, AccessCheckResult, AccessGroup, AppliedConfig, ClientActivity, ClientConnectionInfo, ClientInfo, ClientLogEntry, ClientStateForSave, ClientTiming, Cloud, CloudConfig, CloudWeight, CoderAndPort, FinishResult, HydrogenCurvePrivate, HydrogenCurvePublic, HydrogenSecretBox, HydrogenSignPrivate, HydrogenSignPublic, IceCandidate, IPAddressAndPorts, IPAddressAndPortsList, IPAddressV4, IPAddressV6, IPAddressWeb, IpInfo, KeyValuePair, Message, MessageInfo, MoneyOperation, P256AesGcmCurvePrivate, P256AesGcmCurvePublic, P256AesGcmSignPrivate, P256AesGcmSignPublic, P256AesGcmSymmetric, PairKeysAsym, PairKeysAsymSigned, PairKeysSign, PairKeysSym, ProbeReport, ProbeSample, RecoveryResult, RegistrationDirectResult, ServerDescriptor, ServerDescriptorWithGeo, SignAE_ED25519, SignedKey, SignHYDROGEN, SignP256AesGcm, SodiumChacha20Poly1305, SodiumCurvePrivate, SodiumCurvePublic, SodiumSignPrivate, SodiumSignPublic, TelemetryCPP, Uap, UUIDAndCloud, WebRtcSession, WorkProofBCrypt, WorkProofDTO, ClientApiRegSafeStream, ClientApiStream, ClientInteractionClientStream, GlobalRegClientApiStream, LoginClientStream, LoginStream, ServerRegistrationApiStream, ClientApiUnsafeSendSafeApiDataMultiArguments, ClientApiUnsafeSendSafeApiDataArguments, ClientApiUnsafeSendCurrentTimeUtcArguments, ClientApiUnsafeSendMyIpInfoArguments, ClientApiUnsafeEnterRegistrationArguments, ClientApiUnsafeSendAsymmetricPublicKeyArguments, ClientApiUnsafeSendRegistrationDirectArguments, ClientApiUnsafeSendWorkProofDataArguments, ClientApiUnsafeSendResolvedServersArguments, ClientApiUnsafeSendRecoveredClientStateArguments, ClientApiSafeSendPingAckArguments, ClientApiSafeChangeParentArguments, ClientApiSafeChangeAliasArguments, ClientApiSafeNewChildrenArguments, ClientApiSafeSendMessagesArguments, ClientApiSafeSendServerDescriptorArguments, ClientApiSafeSendServerDescriptorsArguments, ClientApiSafeSendCloudArguments, ClientApiSafeSendCloudsArguments, ClientApiSafeRequestTelemetryArguments, ClientApiSafeSendAccessGroupsArguments, ClientApiSafeSendAccessGroupForClientArguments, ClientApiSafeAddItemsToAccessGroupArguments, ClientApiSafeRemoveItemsFromAccessGroupArguments, ClientApiSafeAddAccessGroupsToClientArguments, ClientApiSafeRemoveAccessGroupsFromClientArguments, ClientApiSafeSendAllAccessedClientsArguments, ClientApiSafeSendAccessCheckResultsArguments, ClientApiSafeSendMessageArguments, ClientApiSafeSendCloudConfigsArguments, ClientApiSafeClientInteractionArguments, ClientApiSafeProbeReportArguments, AuthorizedApiBackIdArguments, AuthorizedApiPingArguments, AuthorizedApiClientArguments, AuthorizedApiSendMessageArguments, AuthorizedApiSendMessagesArguments, AuthorizedApiSendMulticastArguments, AuthorizedApiSendMessageWithResultArguments, AuthorizedApiCreateAccessGroupArguments, AuthorizedApiAddToAccessGroupArguments, AuthorizedApiRemoveFromAccessGroupArguments, AuthorizedApiCheckAccessForSendMessageArguments, AuthorizedApiResolverServersArguments, AuthorizedApiResolveCloudsArguments, AuthorizedApiReportAppliedConfigArguments, AuthorizedApiGetAccessGroupsArguments, AuthorizedApiGetAccessGroupArguments, AuthorizedApiGetAllAccessedClientsArguments, AuthorizedApiCheckAccessForSendMessage2Arguments, AuthorizedApiSendTelemetryArguments, AuthorizedApiRequestAccessGroupsForClientsArguments, AuthorizedApiRequestAccessGroupsItemsArguments, AuthorizedApiSendAccessGroupForClientArguments, AuthorizedApiAddItemsToAccessGroupArguments, AuthorizedApiRemoveItemsFromAccessGroupArguments, AuthorizedApiAddAccessGroupsToClientArguments, AuthorizedApiRemoveAccessGroupsFromClientArguments, AuthorizedApiRequestAllAccessedClientsArguments, AuthorizedApiRequestAccessCheckArguments, AuthorizedApiGetClientActivityArguments, AuthorizedApiSearchClientLogsArguments, AuthorizedApiGetClientConnectionsArguments, AuthorizedApiGetClientMessagesArguments, AuthorizedApiSetNextReadDelayArguments, AuthorizedApiGetUapArguments, AuthorizedApiRequestWebRtcSessionArguments, AuthorizedApiPublishWebRtcSessionArguments, AuthorizedApiSelfDestructArguments, AuthorizedApiGetServersArguments, AuthorizedApiGetClientTimingArguments, AuthorizedApiOpenReceiveWindowArguments, AuthorizedApiSwitchVersionArguments, AuthorizedApiSetReceiveWindowArguments, AuthorizedApiProbePacketArguments, AuthorizedApiRequestProbeReportArguments, LoginApiGetTimeUTCArguments, LoginApiLoginByUIDArguments, LoginApiLoginByAliasArguments, LoginApiGetMyIpArguments, ServerApiByUidClientSendBalanceArguments, ServerApiByUidClientSendSetParentAckArguments, ServerApiByUidClientSendBlockAckArguments, ServerApiByUidClientSendCloudPositionArguments, ServerApiByUidClientSendParentArguments, ServerApiByUidClientSendBeneficiaryArguments, ServerApiByUidClientSendSetBeneficiaryAckArguments, ServerApiByUidClientSendBlockTimeArguments, ServerApiByUidClientSendUnblockAckArguments, ServerApiByUidClientSendCreateTimeArguments, ServerApiByUidClientSendOnlineTimeArguments, ServerApiByUidClientSendAddAccessGroupResultArguments, ServerApiByUidClientSendRemoveAccessGroupResultArguments, ServerApiByUidClientSendSetMsgQueueLimitAckArguments, ServerApiByUidClientSendSetMsgTimeLimitAckArguments, ServerApiByUidClientSendAddServersToCloudAckArguments, ServerApiByUidClientSendRemoveServersFromCloudAckArguments, ServerApiByUidGetBalanceArguments, ServerApiByUidSetParentArguments, ServerApiByUidBlockArguments, ServerApiByUidGetPositionArguments, ServerApiByUidGetParentArguments, ServerApiByUidGetBeneficiaryArguments, ServerApiByUidSetBeneficiaryArguments, ServerApiByUidGetBlockTimeArguments, ServerApiByUidUnblockArguments, ServerApiByUidCreateTimeArguments, ServerApiByUidOnlineTimeArguments, ServerApiByUidAddAccessGroupArguments, ServerApiByUidRemoveAccessGroupArguments, ServerApiByUidSetMsgQueueLimitArguments, ServerApiByUidSetMsgTimeLimitArguments, ServerApiByUidAddServersToCloudArguments, ServerApiByUidRemoveServersFromCloudArguments, ClientApiRegUnsafeEnterArguments, ClientApiRegUnsafeEnterGlobalArguments, GlobalRegServerApiSetMasterKeyArguments, GlobalRegServerApiFinishArguments, ServerRegistrationApiRegistrationDirectArguments, ServerRegistrationApiRequestWorkProofDataArguments, ServerRegistrationApiResolveServersArguments, ServerRegistrationApiSetReturnKeyArguments, ServerRegistrationApiRecoveryArguments, RegistrationRootApiGetAsymmetricPublicKeyArguments, RegistrationRootApiEnterArguments, RegistrationRootApiGetMyIpArguments, ClientApiUnsafe, ClientApiSafe, AuthorizedApi, LoginApi, ServerApiByUidClient, ServerApiByUid, ClientApiRegUnsafe, GlobalRegServerApi, ServerRegistrationApi, RegistrationRootApi, ClientApiRegSafe, GlobalRegClientApi, ClientApiUnsafeRemote, ClientApiSafeRemote, AuthorizedApiRemote, LoginApiRemote, ServerApiByUidClientRemote, ServerApiByUidRemote, ClientApiRegUnsafeRemote, GlobalRegServerApiRemote, ServerRegistrationApiRemote, RegistrationRootApiRemote, ClientApiRegSafeRemote, GlobalRegClientApiRemote
+    AetherCodec, ClientActivityType, CryptoLib, PowMethod, ServerType, Status, IPAddress, Key, KeyAsymmetric, KeyAsymmetricPrivate, KeyAsymmetricPublic, KeySign, KeySignPrivate, KeySignPublic, KeySymmetric, PairKeys, Sign, Telemetry, WorkProofConfig, AccessCheckPair, AccessCheckResult, AccessGroup, AppliedConfig, ClientActivity, ClientConnectionInfo, ClientInfo, ClientLogEntry, ClientStateForSave, ClientTiming, Cloud, CloudConfig, CloudWeight, CoderAndPort, FinishResult, HydrogenCurvePrivate, HydrogenCurvePublic, HydrogenSecretBox, HydrogenSignPrivate, HydrogenSignPublic, IPAddressAndPorts, IPAddressAndPortsList, IPAddressV4, IPAddressV6, IPAddressWeb, IpInfo, KeyValuePair, Message, MessageInfo, MoneyOperation, P256AesGcmCurvePrivate, P256AesGcmCurvePublic, P256AesGcmSignPrivate, P256AesGcmSignPublic, P256AesGcmSymmetric, PairKeysAsym, PairKeysAsymSigned, PairKeysSign, PairKeysSym, ProbeReport, ProbeSample, RecoveryResult, RegistrationDirectResult, ServerDescriptor, ServerDescriptorWithGeo, SignAE_ED25519, SignedKey, SignHYDROGEN, SignP256AesGcm, SodiumChacha20Poly1305, SodiumCurvePrivate, SodiumCurvePublic, SodiumSignPrivate, SodiumSignPublic, TelemetryCPP, Uap, UUIDAndCloud, WorkProofBCrypt, WorkProofDTO, ClientApiRegSafeStream, ClientApiStream, ClientInteractionClientStream, GlobalRegClientApiStream, LoginClientStream, LoginStream, ServerRegistrationApiStream, ClientApiUnsafeSendSafeApiDataMultiArguments, ClientApiUnsafeSendSafeApiDataArguments, ClientApiUnsafeSendCurrentTimeUtcArguments, ClientApiUnsafeSendMyIpInfoArguments, ClientApiUnsafeEnterRegistrationArguments, ClientApiUnsafeSendAsymmetricPublicKeyArguments, ClientApiUnsafeSendRegistrationDirectArguments, ClientApiUnsafeSendWorkProofDataArguments, ClientApiUnsafeSendResolvedServersArguments, ClientApiUnsafeSendRecoveredClientStateArguments, ClientApiSafeSendPingAckArguments, ClientApiSafeChangeParentArguments, ClientApiSafeChangeAliasArguments, ClientApiSafeNewChildrenArguments, ClientApiSafeSendMessagesArguments, ClientApiSafeSendServerDescriptorArguments, ClientApiSafeSendServerDescriptorsArguments, ClientApiSafeSendCloudArguments, ClientApiSafeSendCloudsArguments, ClientApiSafeRequestTelemetryArguments, ClientApiSafeSendAccessGroupsArguments, ClientApiSafeSendAccessGroupForClientArguments, ClientApiSafeAddItemsToAccessGroupArguments, ClientApiSafeRemoveItemsFromAccessGroupArguments, ClientApiSafeAddAccessGroupsToClientArguments, ClientApiSafeRemoveAccessGroupsFromClientArguments, ClientApiSafeSendAllAccessedClientsArguments, ClientApiSafeSendAccessCheckResultsArguments, ClientApiSafeSendMessageArguments, ClientApiSafeSendCloudConfigsArguments, ClientApiSafeClientInteractionArguments, ClientApiSafeProbeReportArguments, AuthorizedApiBackIdArguments, AuthorizedApiPingArguments, AuthorizedApiClientArguments, AuthorizedApiSendMessageArguments, AuthorizedApiSendMessagesArguments, AuthorizedApiSendMulticastArguments, AuthorizedApiSendMessageWithResultArguments, AuthorizedApiCreateAccessGroupArguments, AuthorizedApiAddToAccessGroupArguments, AuthorizedApiRemoveFromAccessGroupArguments, AuthorizedApiCheckAccessForSendMessageArguments, AuthorizedApiResolverServersArguments, AuthorizedApiResolveCloudsArguments, AuthorizedApiReportAppliedConfigArguments, AuthorizedApiGetAccessGroupsArguments, AuthorizedApiGetAccessGroupArguments, AuthorizedApiGetAllAccessedClientsArguments, AuthorizedApiCheckAccessForSendMessage2Arguments, AuthorizedApiSendTelemetryArguments, AuthorizedApiRequestAccessGroupsForClientsArguments, AuthorizedApiRequestAccessGroupsItemsArguments, AuthorizedApiSendAccessGroupForClientArguments, AuthorizedApiAddItemsToAccessGroupArguments, AuthorizedApiRemoveItemsFromAccessGroupArguments, AuthorizedApiAddAccessGroupsToClientArguments, AuthorizedApiRemoveAccessGroupsFromClientArguments, AuthorizedApiRequestAllAccessedClientsArguments, AuthorizedApiRequestAccessCheckArguments, AuthorizedApiGetClientActivityArguments, AuthorizedApiSearchClientLogsArguments, AuthorizedApiGetClientConnectionsArguments, AuthorizedApiGetClientMessagesArguments, AuthorizedApiSetNextReadDelayArguments, AuthorizedApiGetUapArguments, AuthorizedApiSelfDestructArguments, AuthorizedApiGetServersArguments, AuthorizedApiGetClientTimingArguments, AuthorizedApiOpenReceiveWindowArguments, AuthorizedApiSwitchVersionArguments, AuthorizedApiSetReceiveWindowArguments, AuthorizedApiProbePacketArguments, AuthorizedApiRequestProbeReportArguments, LoginApiGetTimeUTCArguments, LoginApiLoginByUIDArguments, LoginApiLoginByAliasArguments, LoginApiGetMyIpArguments, ServerApiByUidClientSendBalanceArguments, ServerApiByUidClientSendSetParentAckArguments, ServerApiByUidClientSendBlockAckArguments, ServerApiByUidClientSendCloudPositionArguments, ServerApiByUidClientSendParentArguments, ServerApiByUidClientSendBeneficiaryArguments, ServerApiByUidClientSendSetBeneficiaryAckArguments, ServerApiByUidClientSendBlockTimeArguments, ServerApiByUidClientSendUnblockAckArguments, ServerApiByUidClientSendCreateTimeArguments, ServerApiByUidClientSendOnlineTimeArguments, ServerApiByUidClientSendAddAccessGroupResultArguments, ServerApiByUidClientSendRemoveAccessGroupResultArguments, ServerApiByUidClientSendSetMsgQueueLimitAckArguments, ServerApiByUidClientSendSetMsgTimeLimitAckArguments, ServerApiByUidClientSendAddServersToCloudAckArguments, ServerApiByUidClientSendRemoveServersFromCloudAckArguments, ServerApiByUidGetBalanceArguments, ServerApiByUidSetParentArguments, ServerApiByUidBlockArguments, ServerApiByUidGetPositionArguments, ServerApiByUidGetParentArguments, ServerApiByUidGetBeneficiaryArguments, ServerApiByUidSetBeneficiaryArguments, ServerApiByUidGetBlockTimeArguments, ServerApiByUidUnblockArguments, ServerApiByUidCreateTimeArguments, ServerApiByUidOnlineTimeArguments, ServerApiByUidAddAccessGroupArguments, ServerApiByUidRemoveAccessGroupArguments, ServerApiByUidSetMsgQueueLimitArguments, ServerApiByUidSetMsgTimeLimitArguments, ServerApiByUidAddServersToCloudArguments, ServerApiByUidRemoveServersFromCloudArguments, ClientApiRegUnsafeEnterArguments, ClientApiRegUnsafeEnterGlobalArguments, GlobalRegServerApiSetMasterKeyArguments, GlobalRegServerApiFinishArguments, ServerRegistrationApiRegistrationDirectArguments, ServerRegistrationApiRequestWorkProofDataArguments, ServerRegistrationApiResolveServersArguments, ServerRegistrationApiSetReturnKeyArguments, ServerRegistrationApiRecoveryArguments, RegistrationRootApiGetAsymmetricPublicKeyArguments, RegistrationRootApiEnterArguments, RegistrationRootApiGetMyIpArguments, ClientApiUnsafe, ClientApiSafe, AuthorizedApi, LoginApi, ServerApiByUidClient, ServerApiByUid, ClientApiRegUnsafe, GlobalRegServerApi, ServerRegistrationApi, RegistrationRootApi, ClientApiRegSafe, GlobalRegClientApi, ClientApiUnsafeRemote, ClientApiSafeRemote, AuthorizedApiRemote, LoginApiRemote, ServerApiByUidClientRemote, ServerApiByUidRemote, ClientApiRegUnsafeRemote, GlobalRegServerApiRemote, ServerRegistrationApiRemote, RegistrationRootApiRemote, ClientApiRegSafeRemote, GlobalRegClientApiRemote
 }
 from './aether_api';
 // This is always relative
@@ -3665,72 +3665,6 @@ export class HydrogenSignPublicMetaImpl implements FastMetaType<HydrogenSignPubl
         
     }
     public loadFromFile(file: string): HydrogenSignPublic  {
-        throw new Error("UnsupportedOperationException: loadFromFile requires Node.js/Filesystem access.");
-        
-    }
-    
-}
-export class IceCandidateMetaBodyImpl implements FastMetaType<IceCandidate>  {
-    serialize(sCtx_286: MetaContext, obj_287: IceCandidate, _out_288: DataOut): void  {
-        SerializerPackNumber.INSTANCE.put(_out_288, obj_287.data.length);
-        _out_288.write(obj_287.data);
-        
-    }
-    deserialize(sCtx_286: MetaContext, in__289: DataIn): IceCandidate  {
-        try  {
-            let data_291: Uint8Array;
-            const len_293 = Number(DeserializerPackNumber.INSTANCE.put(in__289));
-            const bytes_294 = in__289.readBytes(len_293);
-            data_291 = bytes_294;
-            return new IceCandidate(data_291);
-            
-        }
-        catch (e)  {
-            throw new SecurityConnectionDropException("Body error: " + (e instanceof Error ? e.message : String(e)));
-            
-        }
-        
-    }
-    metaHashCode(obj: IceCandidate | null | undefined): number  {
-        if (obj === null || obj === undefined) return 0;
-        let hash = 17;
-        hash = 37 * hash + FastMeta.META_ARRAY_BYTE.metaHashCode(obj.data);
-        return hash | 0;
-        
-    }
-    metaEquals(v1: IceCandidate | null | undefined, v2: any | null | undefined): boolean  {
-        if (v1 === v2) return true;
-        if (v1 === null || v1 === undefined) return (v2 === null || v2 === undefined);
-        if (v2 === null || v2 === undefined || !(v2 instanceof IceCandidate)) return false;
-        if (!FastMeta.META_ARRAY_BYTE.metaEquals(v1.data, v2.data)) return false;
-        return true;
-        
-    }
-    metaToString(obj: IceCandidate | null | undefined, res: AString): void  {
-        if (obj === null || obj === undefined)  {
-            res.add('null');
-            return;
-            
-        }
-        res.add('IceCandidate(');
-        res.add('data:').add(obj.data);
-        res.add(')');
-        
-    }
-    public serializeToBytes(obj: IceCandidate): Uint8Array  {
-        const d = new DataInOut();
-        // FastFutureContextStub is imported in aether_api_impl.ts
-        this.serialize(FastFutureContextStub, obj, d);
-        return d.toArray();
-        
-    }
-    public deserializeFromBytes(data: Uint8Array): IceCandidate  {
-        const d = new DataInOutStatic(data);
-        // FastFutureContextStub is imported in aether_api_impl.ts
-        return this.deserialize(FastFutureContextStub, d);
-        
-    }
-    public loadFromFile(file: string): IceCandidate  {
         throw new Error("UnsupportedOperationException: loadFromFile requires Node.js/Filesystem access.");
         
     }
@@ -7526,90 +7460,6 @@ export class UUIDAndCloudMetaBodyImpl implements FastMetaType<UUIDAndCloud>  {
     }
     
 }
-export class WebRtcSessionMetaBodyImpl implements FastMetaType<WebRtcSession>  {
-    serialize(sCtx_748: MetaContext, obj_749: WebRtcSession, _out_750: DataOut): void  {
-        SerializerPackNumber.INSTANCE.put(_out_750, obj_749.sdp.length);
-        _out_750.write(obj_749.sdp);
-        SerializerPackNumber.INSTANCE.put(_out_750, obj_749.candidates.length);
-        for (const el_753 of obj_749.candidates)  {
-            IceCandidate.META.serialize(sCtx_748, el_753, _out_750);
-            
-        }
-        
-    }
-    deserialize(sCtx_748: MetaContext, in__751: DataIn): WebRtcSession  {
-        try  {
-            let sdp_754: Uint8Array;
-            let candidates_755: IceCandidate[];
-            const len_757 = Number(DeserializerPackNumber.INSTANCE.put(in__751));
-            const bytes_758 = in__751.readBytes(len_757);
-            sdp_754 = bytes_758;
-            const len_760 = Number(DeserializerPackNumber.INSTANCE.put(in__751));
-            candidates_755 = new Array<IceCandidate>(len_760);
-            for (let idx_759 = 0;
-            idx_759 < len_760;
-            idx_759++)  {
-                candidates_755[idx_759] = IceCandidate.META.deserialize(sCtx_748, in__751);
-                
-            }
-            return new WebRtcSession(sdp_754, candidates_755);
-            
-        }
-        catch (e)  {
-            throw new SecurityConnectionDropException("Body error: " + (e instanceof Error ? e.message : String(e)));
-            
-        }
-        
-    }
-    metaHashCode(obj: WebRtcSession | null | undefined): number  {
-        if (obj === null || obj === undefined) return 0;
-        let hash = 17;
-        hash = 37 * hash + FastMeta.META_ARRAY_BYTE.metaHashCode(obj.sdp);
-        hash = 37 * hash + FastMeta.getMetaArray(IceCandidate.META).metaHashCode(obj.candidates);
-        return hash | 0;
-        
-    }
-    metaEquals(v1: WebRtcSession | null | undefined, v2: any | null | undefined): boolean  {
-        if (v1 === v2) return true;
-        if (v1 === null || v1 === undefined) return (v2 === null || v2 === undefined);
-        if (v2 === null || v2 === undefined || !(v2 instanceof WebRtcSession)) return false;
-        if (!FastMeta.META_ARRAY_BYTE.metaEquals(v1.sdp, v2.sdp)) return false;
-        if (!FastMeta.getMetaArray(IceCandidate.META).metaEquals(v1.candidates, v2.candidates)) return false;
-        return true;
-        
-    }
-    metaToString(obj: WebRtcSession | null | undefined, res: AString): void  {
-        if (obj === null || obj === undefined)  {
-            res.add('null');
-            return;
-            
-        }
-        res.add('WebRtcSession(');
-        res.add('sdp:').add(obj.sdp);
-        res.add(', ');
-        res.add('candidates:').add(obj.candidates);
-        res.add(')');
-        
-    }
-    public serializeToBytes(obj: WebRtcSession): Uint8Array  {
-        const d = new DataInOut();
-        // FastFutureContextStub is imported in aether_api_impl.ts
-        this.serialize(FastFutureContextStub, obj, d);
-        return d.toArray();
-        
-    }
-    public deserializeFromBytes(data: Uint8Array): WebRtcSession  {
-        const d = new DataInOutStatic(data);
-        // FastFutureContextStub is imported in aether_api_impl.ts
-        return this.deserialize(FastFutureContextStub, d);
-        
-    }
-    public loadFromFile(file: string): WebRtcSession  {
-        throw new Error("UnsupportedOperationException: loadFromFile requires Node.js/Filesystem access.");
-        
-    }
-    
-}
 export class WorkProofBCryptMetaBodyImpl implements FastMetaType<WorkProofBCrypt>  {
     serialize(sCtx_761: MetaContext, obj_762: WorkProofBCrypt, _out_763: DataOut): void  {
         _out_763.writeByte(obj_762.costBCrypt);
@@ -11293,14 +11143,6 @@ export class ClientApiSafeMetaImpl implements FastMetaApi<ClientApiSafe, ClientA
                     break;
                     
                 }
-                case 39: {
-                    const uid = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    const session = WebRtcSession.META.deserialize(ctx, dataIn);
-                    ctx.invokeLocalMethodBefore("sendWebRtcSession", ["uid", "session"], [uid, session]);
-                    localApi.sendWebRtcSession(uid, session);
-                    ctx.invokeLocalMethodAfter("sendWebRtcSession", null, ["uid", "session"], [uid, session]);
-                    break;
-                }
                 case 23:  {
                     let report_1248: ProbeReport;
                     report_1248 = ProbeReport.META.deserialize(ctx, dataIn);
@@ -11615,14 +11457,6 @@ export class ClientApiSafeMetaImpl implements FastMetaApi<ClientApiSafe, ClientA
                 sCtx_1252.sendToRemote(dataOut_1367.toArray());
                 
             }
-            , sendWebRtcSession: (uid: UUID, session: WebRtcSession): void => {
-                const out = new DataInOut();
-                out.writeByte(39);
-                sCtx_1252.invokeRemoteMethodAfter("sendWebRtcSession", null, ["uid", "session"], [uid, session]);
-                FastMeta.META_UUID.serialize(sCtx_1252, uid, out);
-                WebRtcSession.META.serialize(sCtx_1252, session, out);
-                sCtx_1252.sendToRemote(out.toArray());
-            }
             , probeReport: (report: ProbeReport): void =>  {
                 const dataOut_1372 = new DataInOut();
                 dataOut_1372.writeByte(23);
@@ -11672,7 +11506,6 @@ export class ClientApiSafeMetaImpl implements FastMetaApi<ClientApiSafe, ClientA
             case 20: // sendMessage
             case 21: // sendCloudConfigs
             case 22: // clientInteraction
-            case 39: // sendWebRtcSession
             case 23: // probeReport
             return true;
             default: return false;
@@ -14145,132 +13978,6 @@ export class AuthorizedApiGetUapArgumentsMetaBodyImpl implements FastMetaType<Au
     }
     
 }
-export class AuthorizedApiRequestWebRtcSessionArgumentsMetaBodyImpl implements FastMetaType<AuthorizedApiRequestWebRtcSessionArguments>  {
-    serialize(sCtx_1622: MetaContext, obj_1623: AuthorizedApiRequestWebRtcSessionArguments, _out_1624: DataOut): void  {
-        FastMeta.META_UUID.serialize(sCtx_1622, obj_1623.uid, _out_1624);
-        
-    }
-    deserialize(sCtx_1622: MetaContext, in__1625: DataIn): AuthorizedApiRequestWebRtcSessionArguments  {
-        try  {
-            let uid_1626: UUID;
-            uid_1626 = FastMeta.META_UUID.deserialize(sCtx_1622, in__1625);
-            return new AuthorizedApiRequestWebRtcSessionArguments(uid_1626);
-            
-        }
-        catch (e)  {
-            throw new SecurityConnectionDropException("Body error: " + (e instanceof Error ? e.message : String(e)));
-            
-        }
-        
-    }
-    metaHashCode(obj: AuthorizedApiRequestWebRtcSessionArguments | null | undefined): number  {
-        if (obj === null || obj === undefined) return 0;
-        let hash = 17;
-        hash = 37 * hash + FastMeta.META_UUID.metaHashCode(obj.uid);
-        return hash | 0;
-        
-    }
-    metaEquals(v1: AuthorizedApiRequestWebRtcSessionArguments | null | undefined, v2: any | null | undefined): boolean  {
-        if (v1 === v2) return true;
-        if (v1 === null || v1 === undefined) return (v2 === null || v2 === undefined);
-        if (v2 === null || v2 === undefined || !(v2 instanceof AuthorizedApiRequestWebRtcSessionArguments)) return false;
-        if (!FastMeta.META_UUID.metaEquals(v1.uid, v2.uid)) return false;
-        return true;
-        
-    }
-    metaToString(obj: AuthorizedApiRequestWebRtcSessionArguments | null | undefined, res: AString): void  {
-        if (obj === null || obj === undefined)  {
-            res.add('null');
-            return;
-            
-        }
-        res.add('AuthorizedApiRequestWebRtcSessionArguments(');
-        res.add('uid:').add(obj.uid);
-        res.add(')');
-        
-    }
-    public serializeToBytes(obj: AuthorizedApiRequestWebRtcSessionArguments): Uint8Array  {
-        const d = new DataInOut();
-        // FastFutureContextStub is imported in aether_api_impl.ts
-        this.serialize(FastFutureContextStub, obj, d);
-        return d.toArray();
-        
-    }
-    public deserializeFromBytes(data: Uint8Array): AuthorizedApiRequestWebRtcSessionArguments  {
-        const d = new DataInOutStatic(data);
-        // FastFutureContextStub is imported in aether_api_impl.ts
-        return this.deserialize(FastFutureContextStub, d);
-        
-    }
-    public loadFromFile(file: string): AuthorizedApiRequestWebRtcSessionArguments  {
-        throw new Error("UnsupportedOperationException: loadFromFile requires Node.js/Filesystem access.");
-        
-    }
-    
-}
-export class AuthorizedApiPublishWebRtcSessionArgumentsMetaBodyImpl implements FastMetaType<AuthorizedApiPublishWebRtcSessionArguments>  {
-    serialize(sCtx_1627: MetaContext, obj_1628: AuthorizedApiPublishWebRtcSessionArguments, _out_1629: DataOut): void  {
-        WebRtcSession.META.serialize(sCtx_1627, obj_1628.session, _out_1629);
-        
-    }
-    deserialize(sCtx_1627: MetaContext, in__1630: DataIn): AuthorizedApiPublishWebRtcSessionArguments  {
-        try  {
-            let session_1631: WebRtcSession;
-            session_1631 = WebRtcSession.META.deserialize(sCtx_1627, in__1630);
-            return new AuthorizedApiPublishWebRtcSessionArguments(session_1631);
-            
-        }
-        catch (e)  {
-            throw new SecurityConnectionDropException("Body error: " + (e instanceof Error ? e.message : String(e)));
-            
-        }
-        
-    }
-    metaHashCode(obj: AuthorizedApiPublishWebRtcSessionArguments | null | undefined): number  {
-        if (obj === null || obj === undefined) return 0;
-        let hash = 17;
-        hash = 37 * hash + WebRtcSession.META.metaHashCode(obj.session);
-        return hash | 0;
-        
-    }
-    metaEquals(v1: AuthorizedApiPublishWebRtcSessionArguments | null | undefined, v2: any | null | undefined): boolean  {
-        if (v1 === v2) return true;
-        if (v1 === null || v1 === undefined) return (v2 === null || v2 === undefined);
-        if (v2 === null || v2 === undefined || !(v2 instanceof AuthorizedApiPublishWebRtcSessionArguments)) return false;
-        if (!WebRtcSession.META.metaEquals(v1.session, v2.session)) return false;
-        return true;
-        
-    }
-    metaToString(obj: AuthorizedApiPublishWebRtcSessionArguments | null | undefined, res: AString): void  {
-        if (obj === null || obj === undefined)  {
-            res.add('null');
-            return;
-            
-        }
-        res.add('AuthorizedApiPublishWebRtcSessionArguments(');
-        res.add('session:').add(obj.session);
-        res.add(')');
-        
-    }
-    public serializeToBytes(obj: AuthorizedApiPublishWebRtcSessionArguments): Uint8Array  {
-        const d = new DataInOut();
-        // FastFutureContextStub is imported in aether_api_impl.ts
-        this.serialize(FastFutureContextStub, obj, d);
-        return d.toArray();
-        
-    }
-    public deserializeFromBytes(data: Uint8Array): AuthorizedApiPublishWebRtcSessionArguments  {
-        const d = new DataInOutStatic(data);
-        // FastFutureContextStub is imported in aether_api_impl.ts
-        return this.deserialize(FastFutureContextStub, d);
-        
-    }
-    public loadFromFile(file: string): AuthorizedApiPublishWebRtcSessionArguments  {
-        throw new Error("UnsupportedOperationException: loadFromFile requires Node.js/Filesystem access.");
-        
-    }
-    
-}
 export class AuthorizedApiSelfDestructArgumentsMetaBodyImpl implements FastMetaType<AuthorizedApiSelfDestructArguments>  {
     serialize(sCtx_1632: MetaContext, obj_1634: AuthorizedApiSelfDestructArguments, _out_1635: DataOut): void  {
         
@@ -15524,30 +15231,6 @@ export class AuthorizedApiMetaImpl implements FastMetaApi<AuthorizedApi, Authori
                     break;
                     
                 }
-                case 40:  {
-                    let uid_1940: UUID;
-                    uid_1940 = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    const argsObject_1941 = new AuthorizedApiRequestWebRtcSessionArguments(uid_1940);
-                    const argsNames_1942: string[] = ["uid"];
-                    const argsValues_1943: any[] = [uid_1940];
-                    ctx.invokeLocalMethodBefore("requestWebRtcSession", argsNames_1942, argsValues_1943);
-                    localApi.requestWebRtcSession(uid_1940);
-                    ctx.invokeLocalMethodAfter("requestWebRtcSession", null, argsNames_1942, argsValues_1943);
-                    break;
-                    
-                }
-                case 41:  {
-                    let session_1947: WebRtcSession;
-                    session_1947 = WebRtcSession.META.deserialize(ctx, dataIn);
-                    const argsObject_1948 = new AuthorizedApiPublishWebRtcSessionArguments(session_1947);
-                    const argsNames_1949: string[] = ["session"];
-                    const argsValues_1950: any[] = [session_1947];
-                    ctx.invokeLocalMethodBefore("publishWebRtcSession", argsNames_1949, argsValues_1950);
-                    (typeof (localApi as any).publishWebRtcSessionArguments === "function" ? (localApi as any).publishWebRtcSessionArguments(argsObject_1948) : localApi.publishWebRtcSession(session_1947));
-                    ctx.invokeLocalMethodAfter("publishWebRtcSession", null, argsNames_1949, argsValues_1950);
-                    break;
-                    
-                }
                 case 42:  {
                     const reqId_1951 = dataIn.readInt();
                     const argsObject_1952 = new AuthorizedApiSelfDestructArguments();
@@ -16342,26 +16025,6 @@ export class AuthorizedApiMetaImpl implements FastMetaApi<AuthorizedApi, Authori
                 return result_2188;
                 
             }
-            , requestWebRtcSession: (uid: UUID): void =>  {
-                const dataOut_2192 = new DataInOut();
-                dataOut_2192.writeByte(40);
-                const argsNames_2194: string[] = ["uid"];
-                const argsValues_2195: any[] = [uid];
-                sCtx_2002.invokeRemoteMethodAfter("requestWebRtcSession", null, argsNames_2194, argsValues_2195);
-                FastMeta.META_UUID.serialize(sCtx_2002, uid, dataOut_2192);
-                sCtx_2002.sendToRemote(dataOut_2192.toArray());
-                
-            }
-            , publishWebRtcSession: (session: WebRtcSession): void =>  {
-                const dataOut_2197 = new DataInOut();
-                dataOut_2197.writeByte(41);
-                const argsNames_2199: string[] = ["session"];
-                const argsValues_2200: any[] = [session];
-                sCtx_2002.invokeRemoteMethodAfter("publishWebRtcSession", null, argsNames_2199, argsValues_2200);
-                WebRtcSession.META.serialize(sCtx_2002, session, dataOut_2197);
-                sCtx_2002.sendToRemote(dataOut_2197.toArray());
-                
-            }
             , selfDestruct: (): AFuture =>  {
                 const dataOut_2202 = new DataInOut();
                 dataOut_2202.writeByte(42);
@@ -16558,8 +16221,6 @@ export class AuthorizedApiMetaImpl implements FastMetaApi<AuthorizedApi, Authori
             case 32: // getClientMessages
             case 33: // setNextReadDelay
             case 34: // getUap
-            case 40: // requestWebRtcSession
-            case 41: // publishWebRtcSession
             case 42: // selfDestruct
             case 43: // getServers
             case 35: // getClientTiming

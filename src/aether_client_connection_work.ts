@@ -25,7 +25,6 @@ import {
     ServerDescriptor,
     UUIDAndCloud,
     AccessCheckPair,
-    WebRtcSession,
 } from './aether_api';
 
 
@@ -346,19 +345,6 @@ const remaining =
 
         for (const result of results) {
             if (result !== null) {
-                const local = this.client.getUid();
-                const source = result.getSourceUid();
-                const target = result.getTargetUid();
-                if (local && (local.equals(source) || local.equals(target))) {
-                    const peer = local.equals(source) ? target : source;
-                    const node = this.client.messageNodeMap?.get(peer);
-                    if (!result.isHasAccess()) {
-                        node?.updateWebRtcPermission(false);
-                    } else if (results.some(other => other?.isHasAccess()
-                        && other.getSourceUid().equals(target) && other.getTargetUid().equals(source))) {
-                        node?.updateWebRtcPermission(true);
-                    }
-                }
                 this.client.accessCheckCache.put(
                     new AccessCheckPair(
                         result.getSourceUid(),
@@ -377,10 +363,6 @@ const remaining =
      * @returns {AFuture} Completion future
      */
     public changeParent(_uid: UUID): void {
-    }
-
-    public sendWebRtcSession(uid: UUID, session: WebRtcSession): void {
-        this.client.receiveWebRtcSession(uid, session);
     }
 
     /**

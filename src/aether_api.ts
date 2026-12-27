@@ -2358,73 +2358,6 @@ export class HydrogenSignPublic extends KeySignPublic implements ToString, FastM
     
 }
 /**
- * Represents the IceCandidate structure.
- */
-export class IceCandidate implements ToString  {
-    public readonly data: Uint8Array;
-    public static readonly META_BODY: FastMetaType<IceCandidate> = new Impl.IceCandidateMetaBodyImpl();
-    public static readonly META: FastMetaType<IceCandidate> = IceCandidate.META_BODY;
-    /**
-     * Creates an instance of IceCandidate.
-     * @param data - Uint8Array
-     */
-    constructor(data: Uint8Array)  {
-        this.data = data;
-        if (data === null || data === undefined) throw new Error(`Field 'data' cannot be null for type IceCandidate.`);
-        
-    }
-    public getData(): Uint8Array  {
-        return this.data;
-        
-    }
-    public dataContains(el: number): boolean  {
-        return (this.data as Uint8Array).includes(el as any);
-        
-    }
-    /**
-     * Calculates a hash code for a static instance of IceCandidate.
-     * @param {IceCandidate | null | undefined} obj - The object to hash.
-     * @returns {number} The hash code.
-     */
-    public static staticHashCode(obj: IceCandidate | null | undefined): number  {
-        return IceCandidate.META.metaHashCode(obj);
-        
-    }
-    /**
-     * Compares a static instance of IceCandidate with another object.
-     * @param {IceCandidate | null | undefined} v1 - The first object.
-     * @param {any | null | undefined} v2 - The second object.
-     * @returns {boolean} True if the objects are equal.
-     */
-    public static staticEquals(v1: IceCandidate | null | undefined, v2: any | null | undefined): boolean  {
-        return IceCandidate.META.metaEquals(v1, v2);
-        
-    }
-    /**
-     * Calculates a hash code for this object.
-     * @returns {number} The hash code.
-     */
-    public hashCode(): number  {
-        return IceCandidate.staticHashCode(this);
-        
-    }
-    /**
-     * Checks if this object is equal to another.
-     * @param {any} other - The object to compare with.
-     * @returns {boolean} True if the objects are equal, false otherwise.
-     */
-    public equals(other: any): boolean  {
-        return IceCandidate.staticEquals(this, other);
-        
-    }
-    public toAString(result: AString): AString  {
-        IceCandidate.META.metaToString(this, result);
-        return result;
-        
-    }
-    
-}
-/**
  * Represents the IPAddressAndPorts structure.
  */
 export class IPAddressAndPorts implements ToString  {
@@ -5315,85 +5248,6 @@ export class UUIDAndCloud implements ToString  {
     }
     public toAString(result: AString): AString  {
         UUIDAndCloud.META.metaToString(this, result);
-        return result;
-        
-    }
-    
-}
-/**
- * Represents the WebRtcSession structure.
- */
-export class WebRtcSession implements ToString  {
-    public readonly sdp: Uint8Array;
-    public readonly candidates: IceCandidate[];
-    public static readonly META_BODY: FastMetaType<WebRtcSession> = new Impl.WebRtcSessionMetaBodyImpl();
-    public static readonly META: FastMetaType<WebRtcSession> = WebRtcSession.META_BODY;
-    /**
-     * Creates an instance of WebRtcSession.
-     * @param sdp - Uint8Array
-     * @param candidates - IceCandidate[]
-     */
-    constructor(sdp: Uint8Array, candidates: IceCandidate[])  {
-        this.sdp = sdp;
-        this.candidates = candidates;
-        if (sdp === null || sdp === undefined) throw new Error(`Field 'sdp' cannot be null for type WebRtcSession.`);
-        if (candidates === null || candidates === undefined) throw new Error(`Field 'candidates' cannot be null for type WebRtcSession.`);
-        
-    }
-    public getSdp(): Uint8Array  {
-        return this.sdp;
-        
-    }
-    public sdpContains(el: number): boolean  {
-        return (this.sdp as Uint8Array).includes(el as any);
-        
-    }
-    public getCandidates(): IceCandidate[]  {
-        return this.candidates;
-        
-    }
-    public candidatesContains(el: IceCandidate): boolean  {
-        return (this.candidates as IceCandidate[]).includes(el as any);
-        
-    }
-    /**
-     * Calculates a hash code for a static instance of WebRtcSession.
-     * @param {WebRtcSession | null | undefined} obj - The object to hash.
-     * @returns {number} The hash code.
-     */
-    public static staticHashCode(obj: WebRtcSession | null | undefined): number  {
-        return WebRtcSession.META.metaHashCode(obj);
-        
-    }
-    /**
-     * Compares a static instance of WebRtcSession with another object.
-     * @param {WebRtcSession | null | undefined} v1 - The first object.
-     * @param {any | null | undefined} v2 - The second object.
-     * @returns {boolean} True if the objects are equal.
-     */
-    public static staticEquals(v1: WebRtcSession | null | undefined, v2: any | null | undefined): boolean  {
-        return WebRtcSession.META.metaEquals(v1, v2);
-        
-    }
-    /**
-     * Calculates a hash code for this object.
-     * @returns {number} The hash code.
-     */
-    public hashCode(): number  {
-        return WebRtcSession.staticHashCode(this);
-        
-    }
-    /**
-     * Checks if this object is equal to another.
-     * @param {any} other - The object to compare with.
-     * @returns {boolean} True if the objects are equal, false otherwise.
-     */
-    public equals(other: any): boolean  {
-        return WebRtcSession.staticEquals(this, other);
-        
-    }
-    public toAString(result: AString): AString  {
-        WebRtcSession.META.metaToString(this, result);
         return result;
         
     }
@@ -9134,7 +8988,6 @@ export interface ClientApiSafe  {
      *
      * @aetherMethodId 23
      */
-    sendWebRtcSession(uid: UUID, session: WebRtcSession): void;
     probeReport(report: ProbeReport): void;
     probeReportArguments?(args: ClientApiSafeProbeReportArguments): void;
     
@@ -9375,7 +9228,6 @@ export abstract class ClientApiSafeLocal<RT extends RemoteApi> implements Client
      *
      * @aetherMethodId 23
      */
-    public abstract sendWebRtcSession(uid: UUID, session: WebRtcSession): void;
     public abstract probeReport(report: ProbeReport): void;
     public probeReportArguments(args: ClientApiSafeProbeReportArguments): void  {
         this.probeReport(args.report);
@@ -11723,131 +11575,6 @@ export class AuthorizedApiGetUapArguments implements ToString  {
     
 }
 /**
- * Represents the AuthorizedApiRequestWebRtcSessionArguments structure.
- */
-export class AuthorizedApiRequestWebRtcSessionArguments implements ToString  {
-    public readonly uid: UUID;
-    public static readonly META_BODY: FastMetaType<AuthorizedApiRequestWebRtcSessionArguments> = new Impl.AuthorizedApiRequestWebRtcSessionArgumentsMetaBodyImpl();
-    public static readonly META: FastMetaType<AuthorizedApiRequestWebRtcSessionArguments> = AuthorizedApiRequestWebRtcSessionArguments.META_BODY;
-    /**
-     * Creates an instance of AuthorizedApiRequestWebRtcSessionArguments.
-     * @param uid - UUID
-     */
-    constructor(uid: UUID)  {
-        this.uid = uid;
-        
-    }
-    public getUid(): UUID  {
-        return this.uid;
-        
-    }
-    /**
-     * Calculates a hash code for a static instance of AuthorizedApiRequestWebRtcSessionArguments.
-     * @param {AuthorizedApiRequestWebRtcSessionArguments | null | undefined} obj - The object to hash.
-     * @returns {number} The hash code.
-     */
-    public static staticHashCode(obj: AuthorizedApiRequestWebRtcSessionArguments | null | undefined): number  {
-        return AuthorizedApiRequestWebRtcSessionArguments.META.metaHashCode(obj);
-        
-    }
-    /**
-     * Compares a static instance of AuthorizedApiRequestWebRtcSessionArguments with another object.
-     * @param {AuthorizedApiRequestWebRtcSessionArguments | null | undefined} v1 - The first object.
-     * @param {any | null | undefined} v2 - The second object.
-     * @returns {boolean} True if the objects are equal.
-     */
-    public static staticEquals(v1: AuthorizedApiRequestWebRtcSessionArguments | null | undefined, v2: any | null | undefined): boolean  {
-        return AuthorizedApiRequestWebRtcSessionArguments.META.metaEquals(v1, v2);
-        
-    }
-    /**
-     * Calculates a hash code for this object.
-     * @returns {number} The hash code.
-     */
-    public hashCode(): number  {
-        return AuthorizedApiRequestWebRtcSessionArguments.staticHashCode(this);
-        
-    }
-    /**
-     * Checks if this object is equal to another.
-     * @param {any} other - The object to compare with.
-     * @returns {boolean} True if the objects are equal, false otherwise.
-     */
-    public equals(other: any): boolean  {
-        return AuthorizedApiRequestWebRtcSessionArguments.staticEquals(this, other);
-        
-    }
-    public toAString(result: AString): AString  {
-        AuthorizedApiRequestWebRtcSessionArguments.META.metaToString(this, result);
-        return result;
-        
-    }
-    
-}
-/**
- * Represents the AuthorizedApiPublishWebRtcSessionArguments structure.
- */
-export class AuthorizedApiPublishWebRtcSessionArguments implements ToString  {
-    public readonly session: WebRtcSession;
-    public static readonly META_BODY: FastMetaType<AuthorizedApiPublishWebRtcSessionArguments> = new Impl.AuthorizedApiPublishWebRtcSessionArgumentsMetaBodyImpl();
-    public static readonly META: FastMetaType<AuthorizedApiPublishWebRtcSessionArguments> = AuthorizedApiPublishWebRtcSessionArguments.META_BODY;
-    /**
-     * Creates an instance of AuthorizedApiPublishWebRtcSessionArguments.
-     * @param session - WebRtcSession
-     */
-    constructor(session: WebRtcSession)  {
-        this.session = session;
-        if (session === null || session === undefined) throw new Error(`Field 'session' cannot be null for type AuthorizedApiPublishWebRtcSessionArguments.`);
-        
-    }
-    public getSession(): WebRtcSession  {
-        return this.session;
-        
-    }
-    /**
-     * Calculates a hash code for a static instance of AuthorizedApiPublishWebRtcSessionArguments.
-     * @param {AuthorizedApiPublishWebRtcSessionArguments | null | undefined} obj - The object to hash.
-     * @returns {number} The hash code.
-     */
-    public static staticHashCode(obj: AuthorizedApiPublishWebRtcSessionArguments | null | undefined): number  {
-        return AuthorizedApiPublishWebRtcSessionArguments.META.metaHashCode(obj);
-        
-    }
-    /**
-     * Compares a static instance of AuthorizedApiPublishWebRtcSessionArguments with another object.
-     * @param {AuthorizedApiPublishWebRtcSessionArguments | null | undefined} v1 - The first object.
-     * @param {any | null | undefined} v2 - The second object.
-     * @returns {boolean} True if the objects are equal.
-     */
-    public static staticEquals(v1: AuthorizedApiPublishWebRtcSessionArguments | null | undefined, v2: any | null | undefined): boolean  {
-        return AuthorizedApiPublishWebRtcSessionArguments.META.metaEquals(v1, v2);
-        
-    }
-    /**
-     * Calculates a hash code for this object.
-     * @returns {number} The hash code.
-     */
-    public hashCode(): number  {
-        return AuthorizedApiPublishWebRtcSessionArguments.staticHashCode(this);
-        
-    }
-    /**
-     * Checks if this object is equal to another.
-     * @param {any} other - The object to compare with.
-     * @returns {boolean} True if the objects are equal, false otherwise.
-     */
-    public equals(other: any): boolean  {
-        return AuthorizedApiPublishWebRtcSessionArguments.staticEquals(this, other);
-        
-    }
-    public toAString(result: AString): AString  {
-        AuthorizedApiPublishWebRtcSessionArguments.META.metaToString(this, result);
-        return result;
-        
-    }
-    
-}
-/**
  * Represents the AuthorizedApiSelfDestructArguments structure.
  */
 export class AuthorizedApiSelfDestructArguments implements ToString  {
@@ -12642,20 +12369,6 @@ export interface AuthorizedApi  {
     getUap(uid: UUID): ARFuture<Uap>;
     getUapArguments?(args: AuthorizedApiGetUapArguments): ARFuture<Uap>;
     /**
-     * @param uid - UUID
-     *
-     * @aetherMethodId 40
-     */
-    requestWebRtcSession(uid: UUID): void;
-    requestWebRtcSessionArguments?(args: AuthorizedApiRequestWebRtcSessionArguments): void;
-    /**
-     * @param session - WebRtcSession
-     *
-     * @aetherMethodId 41
-     */
-    publishWebRtcSession(session: WebRtcSession): void;
-    publishWebRtcSessionArguments?(args: AuthorizedApiPublishWebRtcSessionArguments): void;
-    /**
      * @aetherMethodId 42
      */
     selfDestruct(): AFuture;
@@ -13106,26 +12819,6 @@ export abstract class AuthorizedApiLocal<RT extends RemoteApi> implements Author
     public abstract getUap(uid: UUID): ARFuture<Uap>;
     public getUapArguments(args: AuthorizedApiGetUapArguments): ARFuture<Uap>  {
         return this.getUap(args.uid);
-        
-    }
-    /**
-     * @param uid - UUID
-     *
-     * @aetherMethodId 40
-     */
-    public abstract requestWebRtcSession(uid: UUID): void;
-    public requestWebRtcSessionArguments(args: AuthorizedApiRequestWebRtcSessionArguments): void  {
-        return this.requestWebRtcSession(args.uid);
-        
-    }
-    /**
-     * @param session - WebRtcSession
-     *
-     * @aetherMethodId 41
-     */
-    public abstract publishWebRtcSession(session: WebRtcSession): void;
-    public publishWebRtcSessionArguments(args: AuthorizedApiPublishWebRtcSessionArguments): void  {
-        this.publishWebRtcSession(args.session);
         
     }
     /**

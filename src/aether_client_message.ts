@@ -7,7 +7,6 @@ import {
     FastMetaApi,
     MetaContext,
 } from './aether_fastmeta';
-import { MessageNodeWebRtcPeer } from './aether_fastmeta_webrtc';
 
 import {
     AFuture,
@@ -69,9 +68,6 @@ export class MessageNode {
     public readonly client: AetherCloudClient;
     public strategy: MessageEventListener;
 
-    private webRtcPeer: MessageNodeWebRtcPeer | null = null;
-    private webRtcStarted = false;
-
     public constructor(
         client: AetherCloudClient,
         consumerId: UUID,
@@ -82,8 +78,6 @@ export class MessageNode {
         this.strategy = strategy;
 
         this.resolveConsumerCloud();
-        this.client.startFuture.to(() => this.startWebRtc());
-        this.startWebRtc();
     }
 
     public send(data: Uint8Array, future: AFuture): AFuture;
@@ -91,12 +85,6 @@ export class MessageNode {
     public send(data: Uint8Array, future?: AFuture): AFuture {
         const sendFuture = future ?? AFuture.make();
         if (!data || data.length === 0) {
-            sendFuture.tryDone();
-            return sendFuture;
-        }
-
-        this.startWebRtc();
-        if (this.webRtcPeer?.send(data)) {
             sendFuture.tryDone();
             return sendFuture;
         }
@@ -284,64 +272,5 @@ export class MessageNode {
                     `Failed to get cloud for ${this.consumerUUID.toAString()}: ${error.message}`
                 ));
             });
-    }
-
-    public updateWebRtcPermission(allowed: boolean): void {
-        if (allowed) {
-            this.webRtcPeer?.renewLease();
-        } else if (this.webRtcPeer) {
-            this.webRtcPeer.destroy(true);
-            this.webRtcPeer = null;
-            this.webRtcStarted = false;
-            this.client.releaseWebRtcMessageNode(this);
-        }
-    }
-
-    private startWebRtc(): void {
-        if (this.webRtcPeer?.isDestroyed()) this.updateWebRtcPermission(false);
-        if (
-            this.webRtcStarted
-            || this.client.destroyer.isDestroyed()
-            || !MessageNodeWebRtcPeer.isSupported()
-        ) return;
-
-        const localUid = this.client.getUid();
-        if (!localUid || localUid.equals(this.consumerUUID)) return;
-        if (!this.client.tryAcquireWebRtcMessageNode(this)) return;
-
-        this.webRtcStarted = true;
-        const peer = new MessageNodeWebRtcPeer(
-            localUid,
-            this.consumerUUID,
-            {
-                signaling: {
-                    publish: (session) => this.client.publishWebRtcSession(session),
-                    request: (uid) => this.client.requestWebRtcSession(uid),
-                },
-                onData: (data) => this.sendMessageFromServerToClient(data),
-                onOpen: () => this.flushBufferedToWebRtc(),
-            },
-        );
-        this.webRtcPeer = peer;
-        this.client.destroyer.add((force: boolean) => {
-            if (this.webRtcPeer === peer) this.client.releaseWebRtcMessageNode(this);
-            return peer.destroy(force);
-        });
-        peer.start();
-    }
-
-    private flushBufferedToWebRtc(): void {
-        const peer = this.webRtcPeer;
-        if (!peer?.isOpen()) return;
-
-        while (true) {
-            const message = this.bufferOut.pollFirst();
-            if (!message) break;
-            if (!peer.send(message.data)) {
-                this.bufferOut.addFirst(message);
-                break;
-            }
-            message.future.tryDone();
-        }
     }
 }

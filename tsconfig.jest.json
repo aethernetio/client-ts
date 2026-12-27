@@ -10,7 +10,6 @@
     "src/**/*",
     "generator/**/*",
     "test/aether_point_to_point.test.ts",
-    "test/collapsible_methods.test.ts",
-    "test/message_node_webrtc.test.ts"
+    "test/collapsible_methods.test.ts"
   ]
 }

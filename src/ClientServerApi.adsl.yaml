@@ -91,13 +91,6 @@ types:
       lastReadTimestamp: long
 
 
-  IceCandidate:
-    fields:
-      data: byte[]
-  WebRtcSession:
-    fields:
-      sdp: byte[]
-      candidates: IceCandidate[]
 
   ClientTiming:
     fields:
@@ -280,11 +273,6 @@ api:
         id: 23
         params:
           report: ProbeReport
-      sendWebRtcSession:
-        id: 39
-        params:
-          uid: UUID
-          session: WebRtcSession
   AuthorizedApi:
     methods:
 
@@ -479,15 +467,7 @@ api:
 
 
 
-      requestWebRtcSession:
-        id: 40
-        params:
-          uid: UUID
 
-      publishWebRtcSession:
-        id: 41
-        params:
-          session: WebRtcSession
 
 
       selfDestruct:
