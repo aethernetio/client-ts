@@ -1369,6 +1369,16 @@ export class BMap<K, V> {
         }
     }
 
+    /** Restore unresolved lookups consumed by a transport that disconnected before replying. */
+    public requeuePendingRequests(shouldRetry: (key: K) => boolean): void {
+        for (const [key, entry] of this.map.entries()) {
+            if (entry.sentAt > 0 && !entry.isResolved() && !entry.isError() && shouldRetry(key)) {
+                entry.sentAt = 0;
+                this.toRequestQueue.add(key);
+            }
+        }
+    }
+
     public pollAllRequests(): K[] {
         const res: K[] = [];
         while (!this.toRequestQueue.isEmpty()) {

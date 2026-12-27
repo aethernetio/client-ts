@@ -697,6 +697,9 @@ export class ConnectionWork extends ConnectionBase<ClientApiUnsafe, LoginApiRemo
             );
         } else {
             this.pingAttemptGate.reset();
+            this.client.appliedConfigsRequests.requeuePendingRequests(config =>
+                config.getConfigVersion() === -1n && !this.client.clouds.getNow(config.getSubjectUid()),
+            );
         }
 
 
@@ -751,6 +754,7 @@ export class ConnectionWork extends ConnectionBase<ClientApiUnsafe, LoginApiRemo
 
 
     public flushBackgroundRequests(): void {
+        if (!this.isWritable()) return;
         const a = this.authorizedApi;
 
 
