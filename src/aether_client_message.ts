@@ -286,7 +286,19 @@ export class MessageNode {
             });
     }
 
+    public updateWebRtcPermission(allowed: boolean): void {
+        if (allowed) {
+            this.webRtcPeer?.renewLease();
+        } else if (this.webRtcPeer) {
+            this.webRtcPeer.destroy(true);
+            this.webRtcPeer = null;
+            this.webRtcStarted = false;
+            this.client.releaseWebRtcMessageNode(this);
+        }
+    }
+
     private startWebRtc(): void {
+        if (this.webRtcPeer?.isDestroyed()) this.updateWebRtcPermission(false);
         if (
             this.webRtcStarted
             || this.client.destroyer.isDestroyed()
@@ -312,7 +324,7 @@ export class MessageNode {
         );
         this.webRtcPeer = peer;
         this.client.destroyer.add((force: boolean) => {
-            this.client.releaseWebRtcMessageNode(this);
+            if (this.webRtcPeer === peer) this.client.releaseWebRtcMessageNode(this);
             return peer.destroy(force);
         });
         peer.start();

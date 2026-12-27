@@ -141,6 +141,7 @@ public readonly messageNodeMap =
         new CustomHashMap<UUID, MessageNode>();
 
     private webRtcMessageNode: MessageNode | null = null;
+    private readonly pendingWebRtc = new CustomHashMap<UUID, ARFuture<WebRtcSession>>();
     public readonly onNewChild = new EventConsumer<UUID>();
 
 
@@ -1378,12 +1379,16 @@ public readonly accessOperationsAdd =
     }
 
     public requestWebRtcSession(uid: UUID): ARFuture<WebRtcSession> {
+        const pending = this.pendingWebRtc.get(uid);
+        if (pending) return pending;
         const result = ARFuture.make<WebRtcSession>();
+        this.pendingWebRtc.set(uid, result);
         result.timeoutMs(
             5000,
-            () => result.tryError(new Error(
-                `Timed out requesting WebRTC session for ${uid.toAString()}`,
-            )),
+            () => {
+                this.pendingWebRtc.delete(uid);
+                result.tryError(new Error('WebRTC session request timed out'));
+            },
             this.destroyer,
         );
 
@@ -1392,11 +1397,8 @@ public readonly accessOperationsAdd =
             try {
                 const connection = this.connections.get(descriptor.id)
                     ?? this.getConnection(descriptor);
-                const request = connection.authorizedApi.requestWebRtcSession(uid);
+                connection.authorizedApi.requestWebRtcSession(uid);
                 connection.authorizedApi.flush();
-                request.to((session: WebRtcSession) => {
-                    if (session) result.tryDone(session);
-                });
             } catch (error) {
                 Log.warn('Failed to request WebRTC session', {
                     error,
@@ -1406,6 +1408,12 @@ public readonly accessOperationsAdd =
             }
         });
         return result;
+    }
+
+    public receiveWebRtcSession(uid: UUID, session: WebRtcSession): void {
+        const pending = this.pendingWebRtc.get(uid);
+        this.pendingWebRtc.delete(uid);
+        pending?.tryDone(session);
     }
 
     public publishWebRtcSession(session: WebRtcSession): AFuture {

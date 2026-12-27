@@ -9134,6 +9134,7 @@ export interface ClientApiSafe  {
      *
      * @aetherMethodId 23
      */
+    sendWebRtcSession(uid: UUID, session: WebRtcSession): void;
     probeReport(report: ProbeReport): void;
     probeReportArguments?(args: ClientApiSafeProbeReportArguments): void;
     
@@ -9374,6 +9375,7 @@ export abstract class ClientApiSafeLocal<RT extends RemoteApi> implements Client
      *
      * @aetherMethodId 23
      */
+    public abstract sendWebRtcSession(uid: UUID, session: WebRtcSession): void;
     public abstract probeReport(report: ProbeReport): void;
     public probeReportArguments(args: ClientApiSafeProbeReportArguments): void  {
         this.probeReport(args.report);
@@ -12641,12 +12643,11 @@ export interface AuthorizedApi  {
     getUapArguments?(args: AuthorizedApiGetUapArguments): ARFuture<Uap>;
     /**
      * @param uid - UUID
-     * @returns ARFuture<WebRtcSession>
      *
      * @aetherMethodId 40
      */
-    requestWebRtcSession(uid: UUID): ARFuture<WebRtcSession>;
-    requestWebRtcSessionArguments?(args: AuthorizedApiRequestWebRtcSessionArguments): ARFuture<WebRtcSession>;
+    requestWebRtcSession(uid: UUID): void;
+    requestWebRtcSessionArguments?(args: AuthorizedApiRequestWebRtcSessionArguments): void;
     /**
      * @param session - WebRtcSession
      *
@@ -13109,12 +13110,11 @@ export abstract class AuthorizedApiLocal<RT extends RemoteApi> implements Author
     }
     /**
      * @param uid - UUID
-     * @returns ARFuture<WebRtcSession>
      *
      * @aetherMethodId 40
      */
-    public abstract requestWebRtcSession(uid: UUID): ARFuture<WebRtcSession>;
-    public requestWebRtcSessionArguments(args: AuthorizedApiRequestWebRtcSessionArguments): ARFuture<WebRtcSession>  {
+    public abstract requestWebRtcSession(uid: UUID): void;
+    public requestWebRtcSessionArguments(args: AuthorizedApiRequestWebRtcSessionArguments): void  {
         return this.requestWebRtcSession(args.uid);
         
     }

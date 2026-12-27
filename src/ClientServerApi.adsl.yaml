@@ -280,6 +280,11 @@ api:
         id: 23
         params:
           report: ProbeReport
+      sendWebRtcSession:
+        id: 39
+        params:
+          uid: UUID
+          session: WebRtcSession
   AuthorizedApi:
     methods:
 
@@ -476,7 +481,6 @@ api:
 
       requestWebRtcSession:
         id: 40
-        returns: WebRtcSession
         params:
           uid: UUID
 

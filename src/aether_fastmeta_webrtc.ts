@@ -30,6 +30,8 @@ export class MessageNodeWebRtcPeer implements Destroyable {
     private generation = 0;
     private destroyed = false;
     private started = false;
+    private lease?: ReturnType<typeof setTimeout>;
+    private expiresAt = Infinity;
 
     public constructor(
         private readonly localUid: UUID,
@@ -50,7 +52,18 @@ export class MessageNodeWebRtcPeer implements Destroyable {
     }
 
     public isOpen(): boolean {
-        return this.dataChannel?.readyState === 'open';
+        return performance.now() < this.expiresAt && this.dataChannel?.readyState === 'open';
+    }
+
+    public renewLease(): void {
+        if (this.destroyed) return;
+        clearTimeout(this.lease);
+        this.expiresAt = performance.now() + 3000;
+        this.lease = setTimeout(() => this.destroy(true), 3000);
+    }
+
+    public isDestroyed(): boolean {
+        return this.destroyed;
     }
 
     public send(data: Uint8Array): boolean {
@@ -70,6 +83,7 @@ export class MessageNodeWebRtcPeer implements Destroyable {
     }
 
     public destroy(_force: boolean): AFuture {
+        clearTimeout(this.lease);
         this.destroyed = true;
         this.generation++;
         this.clearRetry();
@@ -148,7 +162,7 @@ export class MessageNodeWebRtcPeer implements Destroyable {
             this.options.onOpen();
         };
         channel.onmessage = (event: MessageEvent) => {
-            if (!this.isCurrent(generation)) return;
+            if (!this.isCurrent(generation) || !this.isOpen()) return;
             void this.handleIncomingData(event.data);
         };
         channel.onclose = () => {

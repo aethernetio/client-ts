@@ -11293,6 +11293,14 @@ export class ClientApiSafeMetaImpl implements FastMetaApi<ClientApiSafe, ClientA
                     break;
                     
                 }
+                case 39: {
+                    const uid = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    const session = WebRtcSession.META.deserialize(ctx, dataIn);
+                    ctx.invokeLocalMethodBefore("sendWebRtcSession", ["uid", "session"], [uid, session]);
+                    localApi.sendWebRtcSession(uid, session);
+                    ctx.invokeLocalMethodAfter("sendWebRtcSession", null, ["uid", "session"], [uid, session]);
+                    break;
+                }
                 case 23:  {
                     let report_1248: ProbeReport;
                     report_1248 = ProbeReport.META.deserialize(ctx, dataIn);
@@ -11607,6 +11615,14 @@ export class ClientApiSafeMetaImpl implements FastMetaApi<ClientApiSafe, ClientA
                 sCtx_1252.sendToRemote(dataOut_1367.toArray());
                 
             }
+            , sendWebRtcSession: (uid: UUID, session: WebRtcSession): void => {
+                const out = new DataInOut();
+                out.writeByte(39);
+                sCtx_1252.invokeRemoteMethodAfter("sendWebRtcSession", null, ["uid", "session"], [uid, session]);
+                FastMeta.META_UUID.serialize(sCtx_1252, uid, out);
+                WebRtcSession.META.serialize(sCtx_1252, session, out);
+                sCtx_1252.sendToRemote(out.toArray());
+            }
             , probeReport: (report: ProbeReport): void =>  {
                 const dataOut_1372 = new DataInOut();
                 dataOut_1372.writeByte(23);
@@ -11656,6 +11672,7 @@ export class ClientApiSafeMetaImpl implements FastMetaApi<ClientApiSafe, ClientA
             case 20: // sendMessage
             case 21: // sendCloudConfigs
             case 22: // clientInteraction
+            case 39: // sendWebRtcSession
             case 23: // probeReport
             return true;
             default: return false;
@@ -15508,23 +15525,14 @@ export class AuthorizedApiMetaImpl implements FastMetaApi<AuthorizedApi, Authori
                     
                 }
                 case 40:  {
-                    const reqId_1939 = dataIn.readInt();
                     let uid_1940: UUID;
                     uid_1940 = FastMeta.META_UUID.deserialize(ctx, dataIn);
                     const argsObject_1941 = new AuthorizedApiRequestWebRtcSessionArguments(uid_1940);
                     const argsNames_1942: string[] = ["uid"];
                     const argsValues_1943: any[] = [uid_1940];
                     ctx.invokeLocalMethodBefore("requestWebRtcSession", argsNames_1942, argsValues_1943);
-                    ctx.regLocalFuture();
-                    const resultFuture = (typeof (localApi as any).requestWebRtcSessionArguments === "function" ? (localApi as any).requestWebRtcSessionArguments(argsObject_1941) : localApi.requestWebRtcSession(uid_1940));
-                    ctx.invokeLocalMethodAfter("requestWebRtcSession", resultFuture, argsNames_1942, argsValues_1943);
-                    resultFuture.to((v_1945: WebRtcSession) =>  {
-                        const data_1944 = new DataInOut();
-                        WebRtcSession.META.serialize(ctx, v_1945, data_1944);
-                        ctx.sendResultToRemote(reqId_1939, data_1944.toArray());
-                        
-                    }
-                    );
+                    localApi.requestWebRtcSession(uid_1940);
+                    ctx.invokeLocalMethodAfter("requestWebRtcSession", null, argsNames_1942, argsValues_1943);
                     break;
                     
                 }
@@ -16334,29 +16342,14 @@ export class AuthorizedApiMetaImpl implements FastMetaApi<AuthorizedApi, Authori
                 return result_2188;
                 
             }
-            , requestWebRtcSession: (uid: UUID): ARFuture<WebRtcSession> =>  {
+            , requestWebRtcSession: (uid: UUID): void =>  {
                 const dataOut_2192 = new DataInOut();
                 dataOut_2192.writeByte(40);
                 const argsNames_2194: string[] = ["uid"];
                 const argsValues_2195: any[] = [uid];
-                const result_2193 = ARFuture.of<WebRtcSession>();
-                sCtx_2002.invokeRemoteMethodAfter("requestWebRtcSession", result_2193, argsNames_2194, argsValues_2195);
-                const reqId_2191 = sCtx_2002.regFuture( {
-                    onDone: (in_: DataIn) =>  {
-                        (result_2193 as ARFuture<WebRtcSession>).tryDone(WebRtcSession.META.deserialize(sCtx_2002, in_));
-                        
-                    }
-                    , onError: (_in_: DataIn) =>  {
-                        result_2193.error(new AetherException("Remote call failed without a typed exception"));
-                        
-                    }
-                    
-                }
-                );
-                dataOut_2192.writeInt(reqId_2191);
+                sCtx_2002.invokeRemoteMethodAfter("requestWebRtcSession", null, argsNames_2194, argsValues_2195);
                 FastMeta.META_UUID.serialize(sCtx_2002, uid, dataOut_2192);
                 sCtx_2002.sendToRemote(dataOut_2192.toArray());
-                return result_2193;
                 
             }
             , publishWebRtcSession: (session: WebRtcSession): void =>  {
