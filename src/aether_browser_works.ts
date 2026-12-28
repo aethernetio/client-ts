@@ -23,6 +23,7 @@ export function validateBrowserWorkMap(endpoints: BrowserWorkMap): Map<number, s
 /** The caller supplies the trusted deployment map, independently of REG's advertised descriptors. */
 export async function verifyBrowserWorks(
     client: AetherCloudClient, subject: string, parent: string, endpoints: BrowserWorkMap,
+    parentTimeoutMs = 8000,
 ): Promise<void> {
     const expected = validateBrowserWorkMap(endpoints);
     const uid = UUID.of(subject);
@@ -52,9 +53,10 @@ export async function verifyBrowserWorks(
         const remote = connection.authorizedApi.openClient(uid, () => new ClientByUidReplies(),
             data => data, "byClient", uid);
         const context = remote.getFastMetaContext();
-        const reply = context.getLocalApi().api(remote).getParent();
+        const replies: ClientByUidReplies = context.getLocalApi();
+        const reply = replies.api(remote).getParent(parentTimeoutMs);
         context.flush();
-        if (!(await reply.toPromise(8000)).equals(owner)) throw new Error("Unexpected WORK parent");
+        if (!(await reply.toPromise()).equals(owner)) throw new Error("Unexpected WORK parent");
     }));
     if (client.destroyer.isDestroyed() || !client.getUid()?.equals(uid) ||
         !client.getParent().equals(owner) || client.getConnections().length !== 3 ||

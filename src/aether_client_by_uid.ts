@@ -4,7 +4,7 @@ import { UUID } from "./aether_types";
 
 export type ClientByUidApi = Omit<ServerApiByUid, "getBalance" | "getParent" | "getBeneficiary" | "setBeneficiary"> & {
     getBalance(): ARFuture<bigint>;
-    getParent(): ARFuture<UUID>;
+    getParent(timeoutMs?: number): ARFuture<UUID>;
     getBeneficiary(): ARFuture<UUID>;
     setBeneficiary(uid: UUID): AFuture;
 };
@@ -13,14 +13,18 @@ export type ClientByUidApi = Omit<ServerApiByUid, "getBalance" | "getParent" | "
 class Reply<T> {
     private pending: ARFuture<T> | undefined;
 
-    request(send: () => void): ARFuture<T> {
+    request(send: () => void, timeoutMs = 8000): ARFuture<T> {
         const result = ARFuture.make<T>();
+        if (!Number.isSafeInteger(timeoutMs) || timeoutMs <= 0 || timeoutMs > 0x7fffffff) {
+            result.tryError(new RangeError("Invalid client API timeout"));
+            return result;
+        }
         if (this.pending) {
             result.tryError(new Error("A request for this reply is already outstanding"));
             return result;
         }
         this.pending = result;
-        result.timeoutError(8, "Timed out waiting for client API reply");
+        result.timeoutError(timeoutMs / 1000, "Timed out waiting for client API reply");
         try {
             send();
         } catch (error) {
@@ -46,7 +50,7 @@ export class ClientByUidReplies {
     api(remote: ServerApiByUidRemote): ClientByUidApi {
         return Object.assign(Object.create(remote), {
             getBalance: () => this.balance.request(() => remote.getBalance()),
-            getParent: () => this.parent.request(() => remote.getParent()),
+            getParent: (timeoutMs?: number) => this.parent.request(() => remote.getParent(), timeoutMs),
             getBeneficiary: () => this.beneficiary.request(() => remote.getBeneficiary()),
             setBeneficiary: (uid: UUID) => this.setBeneficiaryAck.request(() => remote.setBeneficiary(uid)),
         });
