@@ -20,6 +20,7 @@ export class ConnectionRegistration
     private readonly publicKey = ARFuture.make<SignedKey>();
     private readonly workProof = ARFuture.make<WorkProofDTO>();
     private readonly registered = ARFuture.make<RegistrationDirectResult>();
+    private readonly recovered = ARFuture.make<RecoveryResult>();
     private readonly myIp = ARFuture.make<IpInfo>();
     private readonly descriptors = ARFuture.make<ServerDescriptor[]>();
     readonly connectFuture = AFuture.make();
@@ -52,6 +53,7 @@ export class ConnectionRegistration
     }
 
     public registration(): AFuture {
+        if (this.client.getUid()) return AFuture.ofThrow(new Error("Existing UID requires recovery"));
         if (this.started) return this.connectFuture;
         this.started = true;
         const fail = (error: Error) => this.connectFuture.tryError(error);
@@ -61,11 +63,15 @@ export class ConnectionRegistration
                     proof.getSalt(), proof.getSuffix(), proof.getMaxHashVal(), proof.getPoolSize(), 5300,
                 );
                 this.registered.to((result: RegistrationDirectResult) => {
-                    this.resolveServers(api, result.getCloud()).toRunnable(() => {
-                        this.client.confirmRegistration(result);
-                        this.connectFuture.tryDone();
-                    }).onError(fail);
+                    this.client.checkpointRegistration(result).then(() => {
+                        if (this.client.destroyer.isDestroyed()) return;
+                        this.resolveServers(api, result.getCloud()).toRunnable(() => {
+                            this.client.confirmRegistration(result);
+                            this.connectFuture.tryDone();
+                        }).onError(fail);
+                    }).catch(fail);
                 }).onError(fail);
+                if (this.client.getUid() || this.client.destroyer.isDestroyed()) return;
                 api.registrationDirect(
                     proof.getSalt(), proof.getSuffix(), passwords, this.client.getParent(),
                     CryptoUtils.aKeyToDtoKey(this.client.getMasterKey()),
@@ -74,6 +80,37 @@ export class ConnectionRegistration
             api.requestWorkProofData(this.client.getParent(), PowMethod.AE_BCRYPT_CRC32);
         }).onError(fail);
         return this.connectFuture;
+    }
+
+    public recoverIdentity(uid: UUID): AFuture {
+        const result = AFuture.make();
+        const master = this.client.state.getMasterKey();
+        if (!master || !this.client.getUid()?.equals(uid)) {
+            return result.error(new Error("Recovery requires the original UID and key"));
+        }
+        const key = CryptoUtils.aKeyToDtoKey(master);
+        this.openSafeApi().to((api: ServerRegistrationApiRemote) => {
+            this.recovered.to((response: RecoveryResult) => {
+                const cloud = response.getCloud();
+                const servers = response.getServers();
+                if (!response.getAlias() || !cloud?.data.length ||
+                    !cloud.data.every(sid => servers.some(server => server.getId() === sid))) {
+                    result.tryError(new Error("Incomplete recovery response"));
+                    return;
+                }
+                if (this.client.destroyer.isDestroyed() || !this.client.getUid()?.equals(uid)) {
+                    result.tryError(new Error("Recovery no longer active"));
+                    return;
+                }
+                for (const server of servers) this.client.putServerDescriptor(server);
+                this.client.state.setAlias(response.getAlias());
+                this.client.setCloud(uid, cloud);
+                result.tryDone();
+            }).onError(error => result.tryError(error));
+            // The REG recovery API recognizes the existing key and returns its current profile.
+            api.recovery(uid, key, key);
+        }).onError(error => result.tryError(error));
+        return result;
     }
 
     public resolveCloudPublic(cloud: Cloud): AFuture {
@@ -111,7 +148,7 @@ export class ConnectionRegistration
         return this.myIp;
     }
     public sendMyIpInfo(info: IpInfo): void { this.myIp.tryDone(info); }
-    public sendRecoveredClientState(_result: RecoveryResult): void {}
+    public sendRecoveredClientState(result: RecoveryResult): void { this.recovered.tryDone(result); }
     public sendSafeApiData(_data: LoginClientStream): void {}
     public sendSafeApiDataMulti(_backId: number, _data: LoginClientStream): void {}
 }

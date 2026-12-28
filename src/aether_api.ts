@@ -2358,6 +2358,82 @@ export class HydrogenSignPublic extends KeySignPublic implements ToString, FastM
     
 }
 /**
+ * Represents the InboxRule structure.
+ */
+export class InboxRule implements ToString  {
+    public readonly scope: string;
+    public readonly source: UUID;
+    public readonly allowed: boolean;
+    public static readonly META_BODY: FastMetaType<InboxRule> = new Impl.InboxRuleMetaBodyImpl();
+    public static readonly META: FastMetaType<InboxRule> = InboxRule.META_BODY;
+    /**
+     * Creates an instance of InboxRule.
+     * @param scope - string
+     * @param source - UUID
+     * @param allowed - boolean
+     */
+    constructor(scope: string, source: UUID, allowed: boolean)  {
+        this.scope = scope;
+        this.source = source;
+        this.allowed = allowed;
+        
+    }
+    public getScope(): string  {
+        return this.scope;
+        
+    }
+    public getSource(): UUID  {
+        return this.source;
+        
+    }
+    public isAllowed(): boolean  {
+        return this.allowed;
+        
+    }
+    /**
+     * Calculates a hash code for a static instance of InboxRule.
+     * @param {InboxRule | null | undefined} obj - The object to hash.
+     * @returns {number} The hash code.
+     */
+    public static staticHashCode(obj: InboxRule | null | undefined): number  {
+        return InboxRule.META.metaHashCode(obj);
+        
+    }
+    /**
+     * Compares a static instance of InboxRule with another object.
+     * @param {InboxRule | null | undefined} v1 - The first object.
+     * @param {any | null | undefined} v2 - The second object.
+     * @returns {boolean} True if the objects are equal.
+     */
+    public static staticEquals(v1: InboxRule | null | undefined, v2: any | null | undefined): boolean  {
+        return InboxRule.META.metaEquals(v1, v2);
+        
+    }
+    /**
+     * Calculates a hash code for this object.
+     * @returns {number} The hash code.
+     */
+    public hashCode(): number  {
+        return InboxRule.staticHashCode(this);
+        
+    }
+    /**
+     * Checks if this object is equal to another.
+     * @param {any} other - The object to compare with.
+     * @returns {boolean} True if the objects are equal, false otherwise.
+     */
+    public equals(other: any): boolean  {
+        return InboxRule.staticEquals(this, other);
+        
+    }
+    public toAString(result: AString): AString  {
+        InboxRule.META.metaToString(this, result);
+        return result;
+        
+    }
+    
+}
+/**
  * Represents the IPAddressAndPorts structure.
  */
 export class IPAddressAndPorts implements ToString  {
@@ -7364,6 +7440,108 @@ export abstract class ClientApiUnsafeLocal<RT extends RemoteApi> implements Clie
     
 }
 /**
+ * Represents the ClientApiSafeSendInboxArguments structure.
+ */
+export class ClientApiSafeSendInboxArguments implements ToString  {
+    public readonly requestId: UUID;
+    public readonly receiver: UUID;
+    public readonly error: string;
+    public readonly parent: UUID;
+    public readonly depth: number;
+    public readonly rules: InboxRule[];
+    public static readonly META_BODY: FastMetaType<ClientApiSafeSendInboxArguments> = new Impl.ClientApiSafeSendInboxArgumentsMetaBodyImpl();
+    public static readonly META: FastMetaType<ClientApiSafeSendInboxArguments> = ClientApiSafeSendInboxArguments.META_BODY;
+    /**
+     * Creates an instance of ClientApiSafeSendInboxArguments.
+     * @param requestId - UUID
+     * @param receiver - UUID
+     * @param error - string
+     * @param parent - UUID
+     * @param depth - number
+     * @param rules - InboxRule[]
+     */
+    constructor(requestId: UUID, receiver: UUID, error: string, parent: UUID, depth: number, rules: InboxRule[])  {
+        this.requestId = requestId;
+        this.receiver = receiver;
+        this.error = error;
+        this.parent = parent;
+        this.depth = depth;
+        this.rules = rules;
+        if (rules === null || rules === undefined) throw new Error(`Field 'rules' cannot be null for type ClientApiSafeSendInboxArguments.`);
+        
+    }
+    public getRequestId(): UUID  {
+        return this.requestId;
+        
+    }
+    public getReceiver(): UUID  {
+        return this.receiver;
+        
+    }
+    public getError(): string  {
+        return this.error;
+        
+    }
+    public getParent(): UUID  {
+        return this.parent;
+        
+    }
+    public getDepth(): number  {
+        return this.depth;
+        
+    }
+    public getRules(): InboxRule[]  {
+        return this.rules;
+        
+    }
+    public rulesContains(el: InboxRule): boolean  {
+        return (this.rules as InboxRule[]).includes(el as any);
+        
+    }
+    /**
+     * Calculates a hash code for a static instance of ClientApiSafeSendInboxArguments.
+     * @param {ClientApiSafeSendInboxArguments | null | undefined} obj - The object to hash.
+     * @returns {number} The hash code.
+     */
+    public static staticHashCode(obj: ClientApiSafeSendInboxArguments | null | undefined): number  {
+        return ClientApiSafeSendInboxArguments.META.metaHashCode(obj);
+        
+    }
+    /**
+     * Compares a static instance of ClientApiSafeSendInboxArguments with another object.
+     * @param {ClientApiSafeSendInboxArguments | null | undefined} v1 - The first object.
+     * @param {any | null | undefined} v2 - The second object.
+     * @returns {boolean} True if the objects are equal.
+     */
+    public static staticEquals(v1: ClientApiSafeSendInboxArguments | null | undefined, v2: any | null | undefined): boolean  {
+        return ClientApiSafeSendInboxArguments.META.metaEquals(v1, v2);
+        
+    }
+    /**
+     * Calculates a hash code for this object.
+     * @returns {number} The hash code.
+     */
+    public hashCode(): number  {
+        return ClientApiSafeSendInboxArguments.staticHashCode(this);
+        
+    }
+    /**
+     * Checks if this object is equal to another.
+     * @param {any} other - The object to compare with.
+     * @returns {boolean} True if the objects are equal, false otherwise.
+     */
+    public equals(other: any): boolean  {
+        return ClientApiSafeSendInboxArguments.staticEquals(this, other);
+        
+    }
+    public toAString(result: AString): AString  {
+        ClientApiSafeSendInboxArguments.META.metaToString(this, result);
+        return result;
+        
+    }
+    
+}
+/**
  * Represents the ClientApiSafeSendPingAckArguments structure.
  */
 export class ClientApiSafeSendPingAckArguments implements ToString  {
@@ -8834,6 +9012,18 @@ export class ClientApiSafeProbeReportArguments implements ToString  {
 }
 export interface ClientApiSafe  {
     /**
+     * @param requestId - UUID
+     * @param receiver - UUID
+     * @param error - string
+     * @param parent - UUID
+     * @param depth - number
+     * @param rules - InboxRule[]
+     *
+     * @aetherMethodId 85
+     */
+    sendInbox(requestId: UUID, receiver: UUID, error: string, parent: UUID, depth: number, rules: InboxRule[]): void;
+    sendInboxArguments?(args: ClientApiSafeSendInboxArguments): void;
+    /**
      * @aetherMethodId 24
      */
     sendPingAck(): void;
@@ -9008,6 +9198,21 @@ export abstract class ClientApiSafeLocal<RT extends RemoteApi> implements Client
     }
     protected constructor(remoteApi: RT)  {
         this.remoteApi = remoteApi;
+        
+    }
+    /**
+     * @param requestId - UUID
+     * @param receiver - UUID
+     * @param error - string
+     * @param parent - UUID
+     * @param depth - number
+     * @param rules - InboxRule[]
+     *
+     * @aetherMethodId 85
+     */
+    public abstract sendInbox(requestId: UUID, receiver: UUID, error: string, parent: UUID, depth: number, rules: InboxRule[]): void;
+    public sendInboxArguments(args: ClientApiSafeSendInboxArguments): void  {
+        this.sendInbox(args.requestId, args.receiver, args.error, args.parent, args.depth, args.rules);
         
     }
     /**
@@ -12096,6 +12301,103 @@ export class AuthorizedApiRequestProbeReportArguments implements ToString  {
     }
     
 }
+/**
+ * Represents the AuthorizedApiInboxArguments structure.
+ */
+export class AuthorizedApiInboxArguments implements ToString  {
+    public readonly requestId: UUID;
+    public readonly receiver: UUID;
+    public readonly action: string;
+    public readonly scope: string;
+    public readonly source: UUID;
+    public readonly depth: number;
+    public static readonly META_BODY: FastMetaType<AuthorizedApiInboxArguments> = new Impl.AuthorizedApiInboxArgumentsMetaBodyImpl();
+    public static readonly META: FastMetaType<AuthorizedApiInboxArguments> = AuthorizedApiInboxArguments.META_BODY;
+    /**
+     * Creates an instance of AuthorizedApiInboxArguments.
+     * @param requestId - UUID
+     * @param receiver - UUID
+     * @param action - string
+     * @param scope - string
+     * @param source - UUID
+     * @param depth - number
+     */
+    constructor(requestId: UUID, receiver: UUID, action: string, scope: string, source: UUID, depth: number)  {
+        this.requestId = requestId;
+        this.receiver = receiver;
+        this.action = action;
+        this.scope = scope;
+        this.source = source;
+        this.depth = depth;
+        
+    }
+    public getRequestId(): UUID  {
+        return this.requestId;
+        
+    }
+    public getReceiver(): UUID  {
+        return this.receiver;
+        
+    }
+    public getAction(): string  {
+        return this.action;
+        
+    }
+    public getScope(): string  {
+        return this.scope;
+        
+    }
+    public getSource(): UUID  {
+        return this.source;
+        
+    }
+    public getDepth(): number  {
+        return this.depth;
+        
+    }
+    /**
+     * Calculates a hash code for a static instance of AuthorizedApiInboxArguments.
+     * @param {AuthorizedApiInboxArguments | null | undefined} obj - The object to hash.
+     * @returns {number} The hash code.
+     */
+    public static staticHashCode(obj: AuthorizedApiInboxArguments | null | undefined): number  {
+        return AuthorizedApiInboxArguments.META.metaHashCode(obj);
+        
+    }
+    /**
+     * Compares a static instance of AuthorizedApiInboxArguments with another object.
+     * @param {AuthorizedApiInboxArguments | null | undefined} v1 - The first object.
+     * @param {any | null | undefined} v2 - The second object.
+     * @returns {boolean} True if the objects are equal.
+     */
+    public static staticEquals(v1: AuthorizedApiInboxArguments | null | undefined, v2: any | null | undefined): boolean  {
+        return AuthorizedApiInboxArguments.META.metaEquals(v1, v2);
+        
+    }
+    /**
+     * Calculates a hash code for this object.
+     * @returns {number} The hash code.
+     */
+    public hashCode(): number  {
+        return AuthorizedApiInboxArguments.staticHashCode(this);
+        
+    }
+    /**
+     * Checks if this object is equal to another.
+     * @param {any} other - The object to compare with.
+     * @returns {boolean} True if the objects are equal, false otherwise.
+     */
+    public equals(other: any): boolean  {
+        return AuthorizedApiInboxArguments.staticEquals(this, other);
+        
+    }
+    public toAString(result: AString): AString  {
+        AuthorizedApiInboxArguments.META.metaToString(this, result);
+        return result;
+        
+    }
+    
+}
 export interface AuthorizedApi  {
     /**
      * @param id - number
@@ -12428,6 +12730,18 @@ export interface AuthorizedApi  {
      */
     requestProbeReport(testId: number, firstSequence: number, count: number): void;
     requestProbeReportArguments?(args: AuthorizedApiRequestProbeReportArguments): void;
+    /**
+     * @param requestId - UUID
+     * @param receiver - UUID
+     * @param action - string
+     * @param scope - string
+     * @param source - UUID
+     * @param depth - number
+     *
+     * @aetherMethodId 73
+     */
+    inbox(requestId: UUID, receiver: UUID, action: string, scope: string, source: UUID, depth: number): void;
+    inboxArguments?(args: AuthorizedApiInboxArguments): void;
     
 }
 export namespace AuthorizedApi  {
@@ -12903,6 +13217,21 @@ export abstract class AuthorizedApiLocal<RT extends RemoteApi> implements Author
     public abstract requestProbeReport(testId: number, firstSequence: number, count: number): void;
     public requestProbeReportArguments(args: AuthorizedApiRequestProbeReportArguments): void  {
         this.requestProbeReport(args.testId, args.firstSequence, args.count);
+        
+    }
+    /**
+     * @param requestId - UUID
+     * @param receiver - UUID
+     * @param action - string
+     * @param scope - string
+     * @param source - UUID
+     * @param depth - number
+     *
+     * @aetherMethodId 73
+     */
+    public abstract inbox(requestId: UUID, receiver: UUID, action: string, scope: string, source: UUID, depth: number): void;
+    public inboxArguments(args: AuthorizedApiInboxArguments): void  {
+        this.inbox(args.requestId, args.receiver, args.action, args.scope, args.source, args.depth);
         
     }
     

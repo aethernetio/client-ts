@@ -21,6 +21,7 @@ import {
     LoginClientStream,
 
     Message,
+    InboxRule,
     ProbeReport,
     ServerDescriptor,
     UUIDAndCloud,
@@ -566,6 +567,11 @@ const remaining =
         }
     }
 
+
+    public sendInbox(requestId: UUID, receiver: UUID, error: string, parent: UUID,
+                     depth: number, rules: InboxRule[]): void {
+        this.client.onInbox(requestId, { receiver, parent, depth, rules }, error);
+    }
 
     public sendPingAck(): void {
         this.connection.resolvePingAck();

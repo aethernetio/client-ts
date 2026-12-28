@@ -11,6 +11,9 @@ export class ClientStateInLocalStorage extends ClientStateInMemory {
     private storageKey: string;
 
     constructor(parentUid: UUID, registrationUris: URI[], rootSigners?: Set<SignChecker>, cryptoLib?: CryptoLib, storageKey: string = 'aether_client_state') {
+        if (cryptoLib !== undefined && cryptoLib !== CryptoLib.SODIUM) {
+            throw new Error("Only SODIUM client profiles are supported");
+        }
         const stored = typeof localStorage !== 'undefined' ? localStorage.getItem(storageKey) : null;
         if (stored) {
             const bytes = new Uint8Array(JSON.parse(stored));

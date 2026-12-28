@@ -4,6 +4,11 @@ include:
   - common
 
 types:
+  InboxRule:
+    fields:
+      scope: string
+      source: UUID
+      allowed: bool
   Telemetry:
     abstract: true
   TelemetryCPP:
@@ -172,6 +177,16 @@ api:
 
   ClientApiSafe:
     methods:
+      sendInbox:
+        id: 85
+        params:
+          requestId: UUID
+          receiver: UUID
+          error: string
+          parent: UUID
+          depth: int
+          rules: InboxRule[]
+
       sendPingAck:
         id: 24
       changeParent:
@@ -517,6 +532,16 @@ api:
           testId: int
           firstSequence: int
           count: int
+      inbox:
+        id: 73
+        params:
+          requestId: UUID
+          receiver: UUID
+          action: string
+          scope: string
+          source: UUID
+          depth: int
+
   LoginApi:
     methods:
       getTimeUTC:

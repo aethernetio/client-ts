@@ -11,18 +11,12 @@ import {
 import {
     Key as DtoKey,
     SodiumChacha20Poly1305,
-    HydrogenSecretBox,
     SodiumCurvePublic,
-    HydrogenCurvePublic,
     SodiumCurvePrivate,
-    HydrogenCurvePrivate,
     SodiumSignPublic,
-    HydrogenSignPublic,
     SodiumSignPrivate,
-    HydrogenSignPrivate,
     Sign as DtoSign,
     SignAE_ED25519,
-    SignHYDROGEN,
     SignedKey as DtoSignedKey,
 } from './aether_api';
 import { Log } from './aether_logging';
@@ -50,32 +44,17 @@ export namespace CryptoUtils {
         if (key instanceof SodiumChacha20Poly1305) {
             providerName = "SODIUM";
             keyType = KeyType.SYMMETRIC;
-        } else if (key instanceof HydrogenSecretBox) {
-            providerName = "HYDROGEN";
-            keyType = KeyType.SYMMETRIC;
         } else if (key instanceof SodiumCurvePublic) {
             providerName = "SODIUM";
-            keyType = KeyType.ASYMMETRIC_PUBLIC;
-        } else if (key instanceof HydrogenCurvePublic) {
-            providerName = "HYDROGEN";
             keyType = KeyType.ASYMMETRIC_PUBLIC;
         } else if (key instanceof SodiumCurvePrivate) {
             providerName = "SODIUM";
             keyType = KeyType.ASYMMETRIC_PRIVATE;
-        } else if (key instanceof HydrogenCurvePrivate) {
-            providerName = "HYDROGEN";
-            keyType = KeyType.ASYMMETRIC_PRIVATE;
         } else if (key instanceof SodiumSignPublic) {
             providerName = "SODIUM";
             keyType = KeyType.SIGN_PUBLIC;
-        } else if (key instanceof HydrogenSignPublic) {
-            providerName = "HYDROGEN";
-            keyType = KeyType.SIGN_PUBLIC;
         } else if (key instanceof SodiumSignPrivate) {
             providerName = "SODIUM";
-            keyType = KeyType.SIGN_PRIVATE;
-        } else if (key instanceof HydrogenSignPrivate) {
-            providerName = "HYDROGEN";
             keyType = KeyType.SIGN_PRIVATE;
         }
 
@@ -111,22 +90,6 @@ export namespace CryptoUtils {
                         throw new Error(`Unsupported AKey KeyType for provider ${providerName}: ${KeyType[keyType]}`);
                 }
 
-            case "hydrogen":
-                switch (keyType) {
-                    case KeyType.SYMMETRIC:
-                        return RU.cast(new HydrogenSecretBox(data));
-                    case KeyType.ASYMMETRIC_PRIVATE:
-                        return RU.cast(new HydrogenCurvePrivate(data));
-                    case KeyType.ASYMMETRIC_PUBLIC:
-                        return RU.cast(new HydrogenCurvePublic(data));
-                    case KeyType.SIGN_PRIVATE:
-                        return RU.cast(new HydrogenSignPrivate(data));
-                    case KeyType.SIGN_PUBLIC:
-                        return RU.cast(new HydrogenSignPublic(data));
-                    default:
-                        throw new Error(`Unsupported AKey KeyType for provider ${providerName}: ${KeyType[keyType]}`);
-                }
-
             default:
                 throw new Error(
                     `Unsupported AKey for DTO conversion: Provider ${providerName}, Type ${KeyType[keyType]}`
@@ -137,8 +100,6 @@ export namespace CryptoUtils {
     export function dtoSignToInternal(sign: DtoSign): InternalSign {
         if (sign instanceof SignAE_ED25519) {
             return CryptoProviderFactory.getProvider("SODIUM").createSign(sign.getData());
-        } else if (sign instanceof SignHYDROGEN) {
-            return CryptoProviderFactory.getProvider("HYDROGEN").createSign(sign.getData());
         } else {
             throw new Error("UnsupportedOperationException: Unknown DTO Sign type");
         }
@@ -148,8 +109,6 @@ export namespace CryptoUtils {
         switch (sign.getProviderName().toLowerCase()) {
             case "sodium":
                 return new SignAE_ED25519(sign.getSignData());
-            case "hydrogen":
-                return new SignHYDROGEN(sign.getSignData());
             default:
                 throw new Error("UnsupportedOperationException: Unknown internal Sign provider");
         }

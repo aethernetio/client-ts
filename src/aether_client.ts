@@ -1,6 +1,7 @@
 /* eslint-disable @typescript-eslint/no-unused-vars */
 /* eslint-disable @typescript-eslint/no-explicit-any */
-export { MessageNode, MessageEventListener } from "./aether_client_message";
+export { MessageNode } from "./aether_client_message";
+export type { MessageEventListener } from "./aether_client_message";
 import { ClientState, ClientStateInMemory } from "./aether_client_state";
 import { ClientStateInLocalStorage } from "./aether_client_state_localstorage";
 import {
@@ -47,6 +48,7 @@ import {
     CryptoLib,
 
     IpInfo,
+    InboxRule,
 
 } from "./aether_api";
 
@@ -110,7 +112,51 @@ export class AccessGroupImpl implements AccessGroupI {
     }
 }
 
+export interface InboxSettings {
+    receiver: UUID;
+    parent: UUID;
+    depth: number;
+    rules: InboxRule[];
+}
+
 export class AetherCloudClient implements Destroyable {
+    private readonly inboxPending = new Map<string, (result: InboxSettings, error: string) => void>();
+
+    public async inbox(receiver: UUID, action: "list" | "allow" | "revoke" | "clear" | "delegate",
+                       scope: "" | "uid" | "tree" | "all" = "",
+                       source = UUID.fromString("00000000-0000-0000-0000-000000000000"),
+                       depth = -1): Promise<InboxSettings> {
+        const api = await this.getAuthApiFuture().toPromise(8000);
+        const id = UUID.randomUUID();
+        const key = id.toAString().toString();
+        return new Promise((resolve, reject) => {
+            const timeout = setTimeout(() => {
+                this.inboxPending.delete(key);
+                reject(new Error("Inbox timeout"));
+            }, 15000);
+            this.inboxPending.set(key, (result, error) => {
+                clearTimeout(timeout);
+                if (error || !receiver.equals(result.receiver)) reject(new Error(error || "Unexpected receiver"));
+                else resolve(result);
+            });
+            try {
+                api.inbox(id, receiver, action, scope, source, depth);
+                this.flush();
+            } catch (error) {
+                clearTimeout(timeout);
+                this.inboxPending.delete(key);
+                reject(error);
+            }
+        });
+    }
+
+    public onInbox(id: UUID, result: InboxSettings, error: string): void {
+        const key = id.toAString().toString();
+        const callback = this.inboxPending.get(key);
+        this.inboxPending.delete(key);
+        callback?.(result, error);
+    }
+
     private static readonly RECOVERY_RETRY_DELAY_MS = 10000;
     public readonly startFuture = AFuture.make();
 
@@ -121,7 +167,7 @@ export class AetherCloudClient implements Destroyable {
 
     public readonly isRecoveryInProgress = { value: false };
     private isConnecting = false;
-    public readonly recoveryFuture = AFuture.make();
+    public recoveryFuture = AFuture.make();
     public readonly logClientContext: LNode;
 
     private readonly connections = new Map<number, ConnectionWork>();
@@ -213,6 +259,7 @@ public readonly accessOperationsAdd =
         state?: ClientState,
         name?: string | null,
         loginApiVersion: number = 0,
+        private readonly persistAccepted?: (uid: UUID, profile: Uint8Array) => Promise<void>,
     ) {
 
         if (!state) {
@@ -228,6 +275,11 @@ public readonly accessOperationsAdd =
             }
         }
 
+
+        if (state.getCryptoLib() !== CryptoLib.SODIUM ||
+            Array.from(state.getRootSigners()).some(signer => signer.getPublicKey().getProviderName() !== "SODIUM")) {
+            throw new Error("Only SODIUM client profiles and root signers are supported");
+        }
 
         if (loginApiVersion < 0) {
             throw new Error(
@@ -424,7 +476,7 @@ public readonly accessOperationsAdd =
                 Log.info(
                     "Recovery required: Cloud missing from cache.",
                 );
-                this.triggerRecovery()
+                this.triggerRecovery().toRunnable(() => this.makeFirstConnection())
                     .pipeTo(this.startFuture);
                 return;
             }
@@ -452,7 +504,7 @@ public readonly accessOperationsAdd =
                 Log.info(
                     "Recovery required: ServerDescriptors missing.",
                 );
-                this.triggerRecovery()
+                this.triggerRecovery().toRunnable(() => this.makeFirstConnection())
                     .pipeTo(this.startFuture);
                 return;
             }
@@ -555,42 +607,22 @@ public readonly accessOperationsAdd =
         this.isRecoveryInProgress.value = true;
         Log.info("Starting recovery process...");
 
-        const regs: ConnectionRegistration[] = this.makeConnectionReg();
         const uid: UUID | null = this.getUid();
-        const cloudData = uid ? this.state.getCloud(uid) : null;
-        const cloud: Cloud | null = cloudData ? cloudData.toCloud() : null;
-        let recoveryFutureLocal: AFuture;
-        const uidLocal = uid;
-        if (cloud != null) {
-            // Есть облако в кэше - пытаемся разрешить сервера
-            recoveryFutureLocal = AFuture.any(
-                ...regs.map((c) => c.resolveCloudPublic(cloud)),
-            );
-        } else {
-            // Нет облака - выполняем полную регистрацию заново
-            Log.info(
-                "Cloud missing from cache, performing full re-registration.",
-            );
-            if (!uidLocal) {
-                recoveryFutureLocal = AFuture.ofThrow(
-                    new Error("No UID, cannot register"),
-                );
-            } else {
-                // Сбрасываем статус регистрации, чтобы confirmRegistration могла выполниться
-                this.regStatus.value = RegStatus.BEGIN;
-                const regDone = AFuture.any(
-                    ...regs.map((c) => c.registration()),
-                );
-                recoveryFutureLocal = regDone.pipeTo(
-                    this.clouds.getFuture(uidLocal).toFuture(),
-                );
-            }
+        if (!uid || !this.state.getMasterKey()) {
+            this.isRecoveryInProgress.value = false;
+            return AFuture.ofThrow(new Error("Recovery requires a known UID and original key"));
         }
+        const regs: ConnectionRegistration[] = this.makeConnectionReg();
+        const cloudData = this.state.getCloud(uid);
+        const cloud: Cloud | null = cloudData ? cloudData.toCloud() : null;
+        const recoveryFutureLocal = AFuture.any(...regs.map(c =>
+            cloud?.data.length && this.getAlias() ? c.resolveCloudPublic(cloud) : c.recoverIdentity(uid)));
+        this.recoveryFuture = recoveryFutureLocal;
+        recoveryFutureLocal.timeoutError(25, "Identity recovery timed out");
         recoveryFutureLocal
             .toRunnable(() => {
                 Log.info("Recovery successful.");
                 this.isRecoveryInProgress.value = false;
-                this.recoveryFuture.tryDone();
             })
             .onError((e: Error) => {
                 Log.error("Recovery attempt failed.", e);
@@ -1315,8 +1347,23 @@ public readonly accessOperationsAdd =
     }
 
 
+    public async checkpointRegistration(result: RegistrationDirectResult): Promise<void> {
+        if (!this.persistAccepted) return;
+        if (this.destroyer.isDestroyed() || this.getUid() || !this.state.getMasterKey() ||
+            !result.getUid() || !result.getAlias() || !result.getCloud()?.data.length) {
+            throw new Error("Invalid registration checkpoint");
+        }
+        const uid = result.getUid();
+        this.state.setUid(uid);
+        this.state.setAlias(result.getAlias());
+        this.state.setCloud(uid, new ClientCloud(uid, result.getCloud()));
+        await this.persistAccepted(uid, this.state.save());
+    }
+
     public confirmRegistration(regResp: RegistrationDirectResult): void {
-        if (this.regStatus.value !== RegStatus.BEGIN) {
+        const existing = this.getUid();
+        if (this.regStatus.value !== RegStatus.BEGIN ||
+            (existing && (!this.persistAccepted || !existing.equals(regResp.getUid())))) {
             Log.info("Already registration");
             return;
         }
@@ -1501,3 +1548,5 @@ export * as aetherApi from "./aether_api";
 export * from "./aether_crypto";
 export * from "./aether_crypto_sodium";
 export * from "./aether_client_state_localstorage";
+
+export * from "./aether_service_registration";

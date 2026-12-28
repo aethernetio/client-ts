@@ -2,11 +2,8 @@
 // PURPOSE: Contains the implementation of ClientStateInMemory.
 
 import { ClientCloud } from "./aether_client_cloud_priority";
-import { ClientInfo, ClientStateForSave, Cloud, CloudWeight, CryptoLib, Key, ServerDescriptor } from "./aether_api";
-import {
-    AString,
-} from "./aether_astring";
-import { AKey, KeyType, SignChecker } from "./aether_crypto";
+import { ClientInfo, ClientStateForSave, Cloud, CloudWeight, CryptoLib, Key, ServerDescriptor, SodiumChacha20Poly1305, SodiumSignPublic } from "./aether_api";
+import { AKey, SignChecker } from "./aether_crypto";
 import { CryptoUtils } from "./aether_crypto_utils";
 import { DataInOut, DataInOutStatic } from "./aether_datainout";
 import { AMFuture } from "./aether_future";
@@ -81,8 +78,7 @@ export class ClientStateInMemory implements ClientState {
      * @private
      * @type {CryptoLib}
      */
-    private cryptoLib: CryptoLib =
-        CryptoLib.HYDROGEN;
+    private readonly cryptoLib = CryptoLib.SODIUM;
 
     /**
      * @private
@@ -118,6 +114,9 @@ export class ClientStateInMemory implements ClientState {
         arg3?: Set<SignChecker>,
         arg4?: CryptoLib
     ) {
+        if (arg4 !== undefined && arg4 !== CryptoLib.SODIUM) {
+            throw new Error("Only SODIUM client profiles are supported");
+        }
         const BaseUUID = StandardUUIDs.ROOT_UID.constructor;
         if (arg1 instanceof Uint8Array) {
             this.parentUid = StandardUUIDs.ANONYMOUS_UID;
@@ -127,36 +126,10 @@ export class ClientStateInMemory implements ClientState {
             this.parentUid = arg1;
             this.registrationUris = arg2.slice();
             this.uid = null;
-
-
-            this.cryptoLib =
-                arg4 ?? CryptoLib.SODIUM;
-
-
-
-            if (arg3) {
-                for (const signer of arg3) {
-                    this.addSigner(signer);
-                }
-            }
-            this.addDefaultRootSigners();
         } else if (arg1 === null && arg2 instanceof Array) {
             this.parentUid = StandardUUIDs.ANONYMOUS_UID;
             this.registrationUris = arg2.slice();
             this.uid = null;
-
-
-            this.cryptoLib =
-                arg4 ?? CryptoLib.SODIUM;
-
-
-
-            if (arg3) {
-                for (const signer of arg3) {
-                    this.addSigner(signer);
-                }
-            }
-            this.addDefaultRootSigners();
         } else {
             if (
                 arg1 &&
@@ -169,21 +142,13 @@ export class ClientStateInMemory implements ClientState {
                 this.parentUid = arg1 as UUID;
                 this.registrationUris = arg2.slice();
                 this.uid = null;
-
-
-                this.cryptoLib =
-                    arg4 ?? CryptoLib.SODIUM;
-
-
-                if (arg3) {
-                    for (const signer of arg3) {
-                        this.addSigner(signer);
-                    }
-                }
-                this.addDefaultRootSigners();
             } else {
                 throw new Error("Invalid ClientStateInMemory constructor arguments");
             }
+        }
+        if (!(arg1 instanceof Uint8Array)) {
+            if (arg3 === undefined) this.addDefaultRootSigners();
+            else for (const signer of arg3) this.addSigner(signer);
         }
         if (!this.parentUid) {
             this.parentUid = StandardUUIDs.ANONYMOUS_UID;
@@ -203,7 +168,6 @@ export class ClientStateInMemory implements ClientState {
     private addDefaultRootSigners(): void {
         const defaultSignerStrings = [
             "SODIUM:4F202A94AB729FE9B381613AE77A8A7D89EDAB9299C3320D1A0B994BA710CCEB",
-            "HYDROGEN:883B4D7E0FB04A38CA12B3A451B00942048858263EE6E6D61150F2EF15F40343",
         ];
 
         for (const keyString of defaultSignerStrings) {
@@ -224,6 +188,9 @@ export class ClientStateInMemory implements ClientState {
      * @param {SignChecker} signer The signer to add.
      */
     private addSigner(signer: SignChecker): void {
+        if (signer.getPublicKey().getProviderName() !== "SODIUM") {
+            throw new Error("Only SODIUM root signers are supported");
+        }
         const keyString = signer.getPublicKey().keyToString().toUpperCase();
         this.rootSigners.set(keyString,
             signer);
@@ -252,6 +219,7 @@ export class ClientStateInMemory implements ClientState {
 
     /** @inheritDoc */
     setMasterKey(key: AKey): void {
+        if (key.getProviderName() !== "SODIUM") throw new Error("Expected a SODIUM master key");
         this.masterKey = CryptoUtils.aKeyToDtoKey(key);
     }
 
@@ -446,15 +414,16 @@ getClientInfo(uid: UUID): ClientState.ClientInfoMutable {
     load(data: Uint8Array): void {
 
         try {
-            const dto = ClientStateForSave.META.deserialize(
-                null,
-                new DataInOutStatic(data)
-            );
+            const input = new DataInOutStatic(data);
+            const dto = ClientStateForSave.META.deserialize(null, input);
+            if (input.getSizeForRead() !== 0) throw new Error("Trailing bytes in client state");
+            if (dto.cryptoLib !== CryptoLib.SODIUM || !(dto.masterKey instanceof SodiumChacha20Poly1305)) {
+                throw new Error("Only SODIUM client profiles are supported");
+            }
             this.uid = dto.uid;
             this.alias = dto.alias;
             this.parentUid = dto.parentUid;
             this.masterKey = dto.masterKey;
-            this.cryptoLib = dto.cryptoLib;
             this.countServersForRegistration = dto.countServersForRegistration;
             this.timeoutForConnectToRegistrationServer =
                 Number(dto.timeoutForConnectToRegistrationServer);
@@ -476,47 +445,10 @@ getClientInfo(uid: UUID): ClientState.ClientInfoMutable {
 
 
             this.rootSigners.clear();
-            dto.rootSigners.forEach((k: Key) => {
-                let keyStringForError = "unknown DTO Key";
-                try {
-                    if (typeof k.toAString === "function" &&
-                        k.toAString.length === 1) {
-                        const sb = AString.of();
-                        k.toAString(sb);
-                        keyStringForError = sb.toString();
-                    } else if (typeof k.toAString === "function") {
-                        let sb = AString.of();
-                        (k.toAString as (s: AString) => void)(sb);
-
-                        keyStringForError = sb.toString();
-                    }
-                    else {
-                        keyStringForError = `DTOKey(TypeID:${k.getAetherTypeId()})`;
-                    }
-
-                    const akey: AKey = CryptoUtils.dtoKeyToAKey(k);
-
-                    if (akey && akey.getKeyType() === KeyType.SIGN_PUBLIC) {
-                        const checker = akey.asSignPublicKey().toSignChecker();
-                        if (checker) {
-                            this.addSigner(checker);
-                        } else {
-                            Log.warn("Could not create SignChecker from loaded AKey", {
-                                key: akey.keyToString(),
-                            });
-                        }
-                    } else {
-                        Log.warn("Loaded root signer is not SIGN_PUBLIC", {
-                            key: akey?.keyToString() ?? keyStringForError,
-                        });
-                    }
-                } catch (e) {
-                    Log.error("Failed to load/convert root signer DTO Key", e as Error, {
-                        key: keyStringForError,
-                    });
-                }
-            });
-            this.addDefaultRootSigners();
+            for (const key of dto.rootSigners) {
+                if (!(key instanceof SodiumSignPublic)) throw new Error("SODIUM signer required");
+                this.addSigner(CryptoUtils.dtoKeyToAKey(key).asSignPublicKey().toSignChecker());
+            }
             if (!this.parentUid) {
                 this.parentUid = StandardUUIDs.ANONYMOUS_UID;
             }

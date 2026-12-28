@@ -3,7 +3,7 @@ import  {
 }
 from './aether_client';
 import  {
-    AetherCodec, ClientActivityType, CryptoLib, PowMethod, ServerType, Status, IPAddress, Key, KeyAsymmetric, KeyAsymmetricPrivate, KeyAsymmetricPublic, KeySign, KeySignPrivate, KeySignPublic, KeySymmetric, PairKeys, Sign, Telemetry, WorkProofConfig, AccessCheckPair, AccessCheckResult, AccessGroup, AppliedConfig, ClientActivity, ClientConnectionInfo, ClientInfo, ClientLogEntry, ClientStateForSave, ClientTiming, Cloud, CloudConfig, CloudWeight, CoderAndPort, FinishResult, HydrogenCurvePrivate, HydrogenCurvePublic, HydrogenSecretBox, HydrogenSignPrivate, HydrogenSignPublic, IPAddressAndPorts, IPAddressAndPortsList, IPAddressV4, IPAddressV6, IPAddressWeb, IpInfo, KeyValuePair, Message, MessageInfo, MoneyOperation, P256AesGcmCurvePrivate, P256AesGcmCurvePublic, P256AesGcmSignPrivate, P256AesGcmSignPublic, P256AesGcmSymmetric, PairKeysAsym, PairKeysAsymSigned, PairKeysSign, PairKeysSym, ProbeReport, ProbeSample, RecoveryResult, RegistrationDirectResult, ServerDescriptor, ServerDescriptorWithGeo, SignAE_ED25519, SignedKey, SignHYDROGEN, SignP256AesGcm, SodiumChacha20Poly1305, SodiumCurvePrivate, SodiumCurvePublic, SodiumSignPrivate, SodiumSignPublic, TelemetryCPP, Uap, UUIDAndCloud, WorkProofBCrypt, WorkProofDTO, ClientApiRegSafeStream, ClientApiStream, ClientInteractionClientStream, GlobalRegClientApiStream, LoginClientStream, LoginStream, ServerRegistrationApiStream, ClientApiUnsafeSendSafeApiDataMultiArguments, ClientApiUnsafeSendSafeApiDataArguments, ClientApiUnsafeSendCurrentTimeUtcArguments, ClientApiUnsafeSendMyIpInfoArguments, ClientApiUnsafeEnterRegistrationArguments, ClientApiUnsafeSendAsymmetricPublicKeyArguments, ClientApiUnsafeSendRegistrationDirectArguments, ClientApiUnsafeSendWorkProofDataArguments, ClientApiUnsafeSendResolvedServersArguments, ClientApiUnsafeSendRecoveredClientStateArguments, ClientApiSafeSendPingAckArguments, ClientApiSafeChangeParentArguments, ClientApiSafeChangeAliasArguments, ClientApiSafeNewChildrenArguments, ClientApiSafeSendMessagesArguments, ClientApiSafeSendServerDescriptorArguments, ClientApiSafeSendServerDescriptorsArguments, ClientApiSafeSendCloudArguments, ClientApiSafeSendCloudsArguments, ClientApiSafeRequestTelemetryArguments, ClientApiSafeSendAccessGroupsArguments, ClientApiSafeSendAccessGroupForClientArguments, ClientApiSafeAddItemsToAccessGroupArguments, ClientApiSafeRemoveItemsFromAccessGroupArguments, ClientApiSafeAddAccessGroupsToClientArguments, ClientApiSafeRemoveAccessGroupsFromClientArguments, ClientApiSafeSendAllAccessedClientsArguments, ClientApiSafeSendAccessCheckResultsArguments, ClientApiSafeSendMessageArguments, ClientApiSafeSendCloudConfigsArguments, ClientApiSafeClientInteractionArguments, ClientApiSafeProbeReportArguments, AuthorizedApiBackIdArguments, AuthorizedApiPingArguments, AuthorizedApiClientArguments, AuthorizedApiSendMessageArguments, AuthorizedApiSendMessagesArguments, AuthorizedApiSendMulticastArguments, AuthorizedApiSendMessageWithResultArguments, AuthorizedApiCreateAccessGroupArguments, AuthorizedApiAddToAccessGroupArguments, AuthorizedApiRemoveFromAccessGroupArguments, AuthorizedApiCheckAccessForSendMessageArguments, AuthorizedApiResolverServersArguments, AuthorizedApiResolveCloudsArguments, AuthorizedApiReportAppliedConfigArguments, AuthorizedApiGetAccessGroupsArguments, AuthorizedApiGetAccessGroupArguments, AuthorizedApiGetAllAccessedClientsArguments, AuthorizedApiCheckAccessForSendMessage2Arguments, AuthorizedApiSendTelemetryArguments, AuthorizedApiRequestAccessGroupsForClientsArguments, AuthorizedApiRequestAccessGroupsItemsArguments, AuthorizedApiSendAccessGroupForClientArguments, AuthorizedApiAddItemsToAccessGroupArguments, AuthorizedApiRemoveItemsFromAccessGroupArguments, AuthorizedApiAddAccessGroupsToClientArguments, AuthorizedApiRemoveAccessGroupsFromClientArguments, AuthorizedApiRequestAllAccessedClientsArguments, AuthorizedApiRequestAccessCheckArguments, AuthorizedApiGetClientActivityArguments, AuthorizedApiSearchClientLogsArguments, AuthorizedApiGetClientConnectionsArguments, AuthorizedApiGetClientMessagesArguments, AuthorizedApiSetNextReadDelayArguments, AuthorizedApiGetUapArguments, AuthorizedApiSelfDestructArguments, AuthorizedApiGetServersArguments, AuthorizedApiGetClientTimingArguments, AuthorizedApiOpenReceiveWindowArguments, AuthorizedApiSwitchVersionArguments, AuthorizedApiSetReceiveWindowArguments, AuthorizedApiProbePacketArguments, AuthorizedApiRequestProbeReportArguments, LoginApiGetTimeUTCArguments, LoginApiLoginByUIDArguments, LoginApiLoginByAliasArguments, LoginApiGetMyIpArguments, ServerApiByUidClientSendBalanceArguments, ServerApiByUidClientSendSetParentAckArguments, ServerApiByUidClientSendBlockAckArguments, ServerApiByUidClientSendCloudPositionArguments, ServerApiByUidClientSendParentArguments, ServerApiByUidClientSendBeneficiaryArguments, ServerApiByUidClientSendSetBeneficiaryAckArguments, ServerApiByUidClientSendBlockTimeArguments, ServerApiByUidClientSendUnblockAckArguments, ServerApiByUidClientSendCreateTimeArguments, ServerApiByUidClientSendOnlineTimeArguments, ServerApiByUidClientSendAddAccessGroupResultArguments, ServerApiByUidClientSendRemoveAccessGroupResultArguments, ServerApiByUidClientSendSetMsgQueueLimitAckArguments, ServerApiByUidClientSendSetMsgTimeLimitAckArguments, ServerApiByUidClientSendAddServersToCloudAckArguments, ServerApiByUidClientSendRemoveServersFromCloudAckArguments, ServerApiByUidGetBalanceArguments, ServerApiByUidSetParentArguments, ServerApiByUidBlockArguments, ServerApiByUidGetPositionArguments, ServerApiByUidGetParentArguments, ServerApiByUidGetBeneficiaryArguments, ServerApiByUidSetBeneficiaryArguments, ServerApiByUidGetBlockTimeArguments, ServerApiByUidUnblockArguments, ServerApiByUidCreateTimeArguments, ServerApiByUidOnlineTimeArguments, ServerApiByUidAddAccessGroupArguments, ServerApiByUidRemoveAccessGroupArguments, ServerApiByUidSetMsgQueueLimitArguments, ServerApiByUidSetMsgTimeLimitArguments, ServerApiByUidAddServersToCloudArguments, ServerApiByUidRemoveServersFromCloudArguments, ClientApiRegUnsafeEnterArguments, ClientApiRegUnsafeEnterGlobalArguments, GlobalRegServerApiSetMasterKeyArguments, GlobalRegServerApiFinishArguments, ServerRegistrationApiRegistrationDirectArguments, ServerRegistrationApiRequestWorkProofDataArguments, ServerRegistrationApiResolveServersArguments, ServerRegistrationApiSetReturnKeyArguments, ServerRegistrationApiRecoveryArguments, RegistrationRootApiGetAsymmetricPublicKeyArguments, RegistrationRootApiEnterArguments, RegistrationRootApiGetMyIpArguments, ClientApiUnsafe, ClientApiSafe, AuthorizedApi, LoginApi, ServerApiByUidClient, ServerApiByUid, ClientApiRegUnsafe, GlobalRegServerApi, ServerRegistrationApi, RegistrationRootApi, ClientApiRegSafe, GlobalRegClientApi, ClientApiUnsafeRemote, ClientApiSafeRemote, AuthorizedApiRemote, LoginApiRemote, ServerApiByUidClientRemote, ServerApiByUidRemote, ClientApiRegUnsafeRemote, GlobalRegServerApiRemote, ServerRegistrationApiRemote, RegistrationRootApiRemote, ClientApiRegSafeRemote, GlobalRegClientApiRemote
+    AetherCodec, ClientActivityType, CryptoLib, PowMethod, ServerType, Status, IPAddress, Key, KeyAsymmetric, KeyAsymmetricPrivate, KeyAsymmetricPublic, KeySign, KeySignPrivate, KeySignPublic, KeySymmetric, PairKeys, Sign, Telemetry, WorkProofConfig, AccessCheckPair, AccessCheckResult, AccessGroup, AppliedConfig, ClientActivity, ClientConnectionInfo, ClientInfo, ClientLogEntry, ClientStateForSave, ClientTiming, Cloud, CloudConfig, CloudWeight, CoderAndPort, FinishResult, HydrogenCurvePrivate, HydrogenCurvePublic, HydrogenSecretBox, HydrogenSignPrivate, HydrogenSignPublic, InboxRule, IPAddressAndPorts, IPAddressAndPortsList, IPAddressV4, IPAddressV6, IPAddressWeb, IpInfo, KeyValuePair, Message, MessageInfo, MoneyOperation, P256AesGcmCurvePrivate, P256AesGcmCurvePublic, P256AesGcmSignPrivate, P256AesGcmSignPublic, P256AesGcmSymmetric, PairKeysAsym, PairKeysAsymSigned, PairKeysSign, PairKeysSym, ProbeReport, ProbeSample, RecoveryResult, RegistrationDirectResult, ServerDescriptor, ServerDescriptorWithGeo, SignAE_ED25519, SignedKey, SignHYDROGEN, SignP256AesGcm, SodiumChacha20Poly1305, SodiumCurvePrivate, SodiumCurvePublic, SodiumSignPrivate, SodiumSignPublic, TelemetryCPP, Uap, UUIDAndCloud, WorkProofBCrypt, WorkProofDTO, ClientApiRegSafeStream, ClientApiStream, ClientInteractionClientStream, GlobalRegClientApiStream, LoginClientStream, LoginStream, ServerRegistrationApiStream, ClientApiUnsafeSendSafeApiDataMultiArguments, ClientApiUnsafeSendSafeApiDataArguments, ClientApiUnsafeSendCurrentTimeUtcArguments, ClientApiUnsafeSendMyIpInfoArguments, ClientApiUnsafeEnterRegistrationArguments, ClientApiUnsafeSendAsymmetricPublicKeyArguments, ClientApiUnsafeSendRegistrationDirectArguments, ClientApiUnsafeSendWorkProofDataArguments, ClientApiUnsafeSendResolvedServersArguments, ClientApiUnsafeSendRecoveredClientStateArguments, ClientApiSafeSendInboxArguments, ClientApiSafeSendPingAckArguments, ClientApiSafeChangeParentArguments, ClientApiSafeChangeAliasArguments, ClientApiSafeNewChildrenArguments, ClientApiSafeSendMessagesArguments, ClientApiSafeSendServerDescriptorArguments, ClientApiSafeSendServerDescriptorsArguments, ClientApiSafeSendCloudArguments, ClientApiSafeSendCloudsArguments, ClientApiSafeRequestTelemetryArguments, ClientApiSafeSendAccessGroupsArguments, ClientApiSafeSendAccessGroupForClientArguments, ClientApiSafeAddItemsToAccessGroupArguments, ClientApiSafeRemoveItemsFromAccessGroupArguments, ClientApiSafeAddAccessGroupsToClientArguments, ClientApiSafeRemoveAccessGroupsFromClientArguments, ClientApiSafeSendAllAccessedClientsArguments, ClientApiSafeSendAccessCheckResultsArguments, ClientApiSafeSendMessageArguments, ClientApiSafeSendCloudConfigsArguments, ClientApiSafeClientInteractionArguments, ClientApiSafeProbeReportArguments, AuthorizedApiBackIdArguments, AuthorizedApiPingArguments, AuthorizedApiClientArguments, AuthorizedApiSendMessageArguments, AuthorizedApiSendMessagesArguments, AuthorizedApiSendMulticastArguments, AuthorizedApiSendMessageWithResultArguments, AuthorizedApiCreateAccessGroupArguments, AuthorizedApiAddToAccessGroupArguments, AuthorizedApiRemoveFromAccessGroupArguments, AuthorizedApiCheckAccessForSendMessageArguments, AuthorizedApiResolverServersArguments, AuthorizedApiResolveCloudsArguments, AuthorizedApiReportAppliedConfigArguments, AuthorizedApiGetAccessGroupsArguments, AuthorizedApiGetAccessGroupArguments, AuthorizedApiGetAllAccessedClientsArguments, AuthorizedApiCheckAccessForSendMessage2Arguments, AuthorizedApiSendTelemetryArguments, AuthorizedApiRequestAccessGroupsForClientsArguments, AuthorizedApiRequestAccessGroupsItemsArguments, AuthorizedApiSendAccessGroupForClientArguments, AuthorizedApiAddItemsToAccessGroupArguments, AuthorizedApiRemoveItemsFromAccessGroupArguments, AuthorizedApiAddAccessGroupsToClientArguments, AuthorizedApiRemoveAccessGroupsFromClientArguments, AuthorizedApiRequestAllAccessedClientsArguments, AuthorizedApiRequestAccessCheckArguments, AuthorizedApiGetClientActivityArguments, AuthorizedApiSearchClientLogsArguments, AuthorizedApiGetClientConnectionsArguments, AuthorizedApiGetClientMessagesArguments, AuthorizedApiSetNextReadDelayArguments, AuthorizedApiGetUapArguments, AuthorizedApiSelfDestructArguments, AuthorizedApiGetServersArguments, AuthorizedApiGetClientTimingArguments, AuthorizedApiOpenReceiveWindowArguments, AuthorizedApiSwitchVersionArguments, AuthorizedApiSetReceiveWindowArguments, AuthorizedApiProbePacketArguments, AuthorizedApiRequestProbeReportArguments, AuthorizedApiInboxArguments, LoginApiGetTimeUTCArguments, LoginApiLoginByUIDArguments, LoginApiLoginByAliasArguments, LoginApiGetMyIpArguments, ServerApiByUidClientSendBalanceArguments, ServerApiByUidClientSendSetParentAckArguments, ServerApiByUidClientSendBlockAckArguments, ServerApiByUidClientSendCloudPositionArguments, ServerApiByUidClientSendParentArguments, ServerApiByUidClientSendBeneficiaryArguments, ServerApiByUidClientSendSetBeneficiaryAckArguments, ServerApiByUidClientSendBlockTimeArguments, ServerApiByUidClientSendUnblockAckArguments, ServerApiByUidClientSendCreateTimeArguments, ServerApiByUidClientSendOnlineTimeArguments, ServerApiByUidClientSendAddAccessGroupResultArguments, ServerApiByUidClientSendRemoveAccessGroupResultArguments, ServerApiByUidClientSendSetMsgQueueLimitAckArguments, ServerApiByUidClientSendSetMsgTimeLimitAckArguments, ServerApiByUidClientSendAddServersToCloudAckArguments, ServerApiByUidClientSendRemoveServersFromCloudAckArguments, ServerApiByUidGetBalanceArguments, ServerApiByUidSetParentArguments, ServerApiByUidBlockArguments, ServerApiByUidGetPositionArguments, ServerApiByUidGetParentArguments, ServerApiByUidGetBeneficiaryArguments, ServerApiByUidSetBeneficiaryArguments, ServerApiByUidGetBlockTimeArguments, ServerApiByUidUnblockArguments, ServerApiByUidCreateTimeArguments, ServerApiByUidOnlineTimeArguments, ServerApiByUidAddAccessGroupArguments, ServerApiByUidRemoveAccessGroupArguments, ServerApiByUidSetMsgQueueLimitArguments, ServerApiByUidSetMsgTimeLimitArguments, ServerApiByUidAddServersToCloudArguments, ServerApiByUidRemoveServersFromCloudArguments, ClientApiRegUnsafeEnterArguments, ClientApiRegUnsafeEnterGlobalArguments, GlobalRegServerApiSetMasterKeyArguments, GlobalRegServerApiFinishArguments, ServerRegistrationApiRegistrationDirectArguments, ServerRegistrationApiRequestWorkProofDataArguments, ServerRegistrationApiResolveServersArguments, ServerRegistrationApiSetReturnKeyArguments, ServerRegistrationApiRecoveryArguments, RegistrationRootApiGetAsymmetricPublicKeyArguments, RegistrationRootApiEnterArguments, RegistrationRootApiGetMyIpArguments, ClientApiUnsafe, ClientApiSafe, AuthorizedApi, LoginApi, ServerApiByUidClient, ServerApiByUid, ClientApiRegUnsafe, GlobalRegServerApi, ServerRegistrationApi, RegistrationRootApi, ClientApiRegSafe, GlobalRegClientApi, ClientApiUnsafeRemote, ClientApiSafeRemote, AuthorizedApiRemote, LoginApiRemote, ServerApiByUidClientRemote, ServerApiByUidRemote, ClientApiRegUnsafeRemote, GlobalRegServerApiRemote, ServerRegistrationApiRemote, RegistrationRootApiRemote, ClientApiRegSafeRemote, GlobalRegClientApiRemote
 }
 from './aether_api';
 // This is always relative
@@ -3670,30 +3670,113 @@ export class HydrogenSignPublicMetaImpl implements FastMetaType<HydrogenSignPubl
     }
     
 }
-export class IPAddressAndPortsMetaBodyImpl implements FastMetaType<IPAddressAndPorts>  {
-    serialize(sCtx_295: MetaContext, obj_296: IPAddressAndPorts, _out_297: DataOut): void  {
-        IPAddress.META.serialize(sCtx_295, obj_296.address, _out_297);
-        SerializerPackNumber.INSTANCE.put(_out_297, obj_296.coderAndPorts.length);
-        for (const el_299 of obj_296.coderAndPorts)  {
-            CoderAndPort.META.serialize(sCtx_295, el_299, _out_297);
+export class InboxRuleMetaBodyImpl implements FastMetaType<InboxRule>  {
+    serialize(sCtx_286: MetaContext, obj_287: InboxRule, _out_288: DataOut): void  {
+        const stringBytes_290 = new TextEncoder().encode(obj_287.scope);
+        SerializerPackNumber.INSTANCE.put(_out_288, stringBytes_290.length);
+        _out_288.write(stringBytes_290);
+        FastMeta.META_UUID.serialize(sCtx_286, obj_287.source, _out_288);
+        _out_288.writeBoolean(obj_287.allowed);
+        
+    }
+    deserialize(sCtx_286: MetaContext, in__289: DataIn): InboxRule  {
+        try  {
+            let scope_292: string;
+            let source_293: UUID;
+            let allowed_294: boolean;
+            let stringBytes_295: Uint8Array;
+            const len_297 = Number(DeserializerPackNumber.INSTANCE.put(in__289));
+            const bytes_298 = in__289.readBytes(len_297);
+            stringBytes_295 = bytes_298;
+            scope_292 = new TextDecoder('utf-8').decode(stringBytes_295);
+            source_293 = FastMeta.META_UUID.deserialize(sCtx_286, in__289);
+            allowed_294 = in__289.readBoolean();
+            return new InboxRule(scope_292, source_293, allowed_294);
+            
+        }
+        catch (e)  {
+            throw new SecurityConnectionDropException("Body error: " + (e instanceof Error ? e.message : String(e)));
             
         }
         
     }
-    deserialize(sCtx_295: MetaContext, in__298: DataIn): IPAddressAndPorts  {
+    metaHashCode(obj: InboxRule | null | undefined): number  {
+        if (obj === null || obj === undefined) return 0;
+        let hash = 17;
+        hash = 37 * hash + FastMeta.META_STRING.metaHashCode(obj.scope);
+        hash = 37 * hash + FastMeta.META_UUID.metaHashCode(obj.source);
+        hash = 37 * hash + FastMeta.META_BOOLEAN.metaHashCode(obj.allowed);
+        return hash | 0;
+        
+    }
+    metaEquals(v1: InboxRule | null | undefined, v2: any | null | undefined): boolean  {
+        if (v1 === v2) return true;
+        if (v1 === null || v1 === undefined) return (v2 === null || v2 === undefined);
+        if (v2 === null || v2 === undefined || !(v2 instanceof InboxRule)) return false;
+        if (!FastMeta.META_STRING.metaEquals(v1.scope, v2.scope)) return false;
+        if (!FastMeta.META_UUID.metaEquals(v1.source, v2.source)) return false;
+        if (!FastMeta.META_BOOLEAN.metaEquals(v1.allowed, v2.allowed)) return false;
+        return true;
+        
+    }
+    metaToString(obj: InboxRule | null | undefined, res: AString): void  {
+        if (obj === null || obj === undefined)  {
+            res.add('null');
+            return;
+            
+        }
+        res.add('InboxRule(');
+        res.add('scope:').add(obj.scope);
+        res.add(', ');
+        res.add('source:').add(obj.source);
+        res.add(', ');
+        res.add('allowed:').add(obj.allowed);
+        res.add(')');
+        
+    }
+    public serializeToBytes(obj: InboxRule): Uint8Array  {
+        const d = new DataInOut();
+        // FastFutureContextStub is imported in aether_api_impl.ts
+        this.serialize(FastFutureContextStub, obj, d);
+        return d.toArray();
+        
+    }
+    public deserializeFromBytes(data: Uint8Array): InboxRule  {
+        const d = new DataInOutStatic(data);
+        // FastFutureContextStub is imported in aether_api_impl.ts
+        return this.deserialize(FastFutureContextStub, d);
+        
+    }
+    public loadFromFile(file: string): InboxRule  {
+        throw new Error("UnsupportedOperationException: loadFromFile requires Node.js/Filesystem access.");
+        
+    }
+    
+}
+export class IPAddressAndPortsMetaBodyImpl implements FastMetaType<IPAddressAndPorts>  {
+    serialize(sCtx_299: MetaContext, obj_300: IPAddressAndPorts, _out_301: DataOut): void  {
+        IPAddress.META.serialize(sCtx_299, obj_300.address, _out_301);
+        SerializerPackNumber.INSTANCE.put(_out_301, obj_300.coderAndPorts.length);
+        for (const el_303 of obj_300.coderAndPorts)  {
+            CoderAndPort.META.serialize(sCtx_299, el_303, _out_301);
+            
+        }
+        
+    }
+    deserialize(sCtx_299: MetaContext, in__302: DataIn): IPAddressAndPorts  {
         try  {
-            let address_300: IPAddress;
-            let coderAndPorts_301: CoderAndPort[];
-            address_300 = IPAddress.META.deserialize(sCtx_295, in__298);
-            const len_303 = Number(DeserializerPackNumber.INSTANCE.put(in__298));
-            coderAndPorts_301 = new Array<CoderAndPort>(len_303);
-            for (let idx_302 = 0;
-            idx_302 < len_303;
-            idx_302++)  {
-                coderAndPorts_301[idx_302] = CoderAndPort.META.deserialize(sCtx_295, in__298);
+            let address_304: IPAddress;
+            let coderAndPorts_305: CoderAndPort[];
+            address_304 = IPAddress.META.deserialize(sCtx_299, in__302);
+            const len_307 = Number(DeserializerPackNumber.INSTANCE.put(in__302));
+            coderAndPorts_305 = new Array<CoderAndPort>(len_307);
+            for (let idx_306 = 0;
+            idx_306 < len_307;
+            idx_306++)  {
+                coderAndPorts_305[idx_306] = CoderAndPort.META.deserialize(sCtx_299, in__302);
                 
             }
-            return new IPAddressAndPorts(address_300, coderAndPorts_301);
+            return new IPAddressAndPorts(address_304, coderAndPorts_305);
             
         }
         catch (e)  {
@@ -3752,26 +3835,26 @@ export class IPAddressAndPortsMetaBodyImpl implements FastMetaType<IPAddressAndP
     
 }
 export class IPAddressAndPortsListMetaBodyImpl implements FastMetaType<IPAddressAndPortsList>  {
-    serialize(sCtx_304: MetaContext, obj_305: IPAddressAndPortsList, _out_306: DataOut): void  {
-        SerializerPackNumber.INSTANCE.put(_out_306, obj_305.addresses.length);
-        for (const el_308 of obj_305.addresses)  {
-            IPAddressAndPorts.META.serialize(sCtx_304, el_308, _out_306);
+    serialize(sCtx_308: MetaContext, obj_309: IPAddressAndPortsList, _out_310: DataOut): void  {
+        SerializerPackNumber.INSTANCE.put(_out_310, obj_309.addresses.length);
+        for (const el_312 of obj_309.addresses)  {
+            IPAddressAndPorts.META.serialize(sCtx_308, el_312, _out_310);
             
         }
         
     }
-    deserialize(sCtx_304: MetaContext, in__307: DataIn): IPAddressAndPortsList  {
+    deserialize(sCtx_308: MetaContext, in__311: DataIn): IPAddressAndPortsList  {
         try  {
-            let addresses_309: IPAddressAndPorts[];
-            const len_311 = Number(DeserializerPackNumber.INSTANCE.put(in__307));
-            addresses_309 = new Array<IPAddressAndPorts>(len_311);
-            for (let idx_310 = 0;
-            idx_310 < len_311;
-            idx_310++)  {
-                addresses_309[idx_310] = IPAddressAndPorts.META.deserialize(sCtx_304, in__307);
+            let addresses_313: IPAddressAndPorts[];
+            const len_315 = Number(DeserializerPackNumber.INSTANCE.put(in__311));
+            addresses_313 = new Array<IPAddressAndPorts>(len_315);
+            for (let idx_314 = 0;
+            idx_314 < len_315;
+            idx_314++)  {
+                addresses_313[idx_314] = IPAddressAndPorts.META.deserialize(sCtx_308, in__311);
                 
             }
-            return new IPAddressAndPortsList(addresses_309);
+            return new IPAddressAndPortsList(addresses_313);
             
         }
         catch (e)  {
@@ -3826,18 +3909,18 @@ export class IPAddressAndPortsListMetaBodyImpl implements FastMetaType<IPAddress
     
 }
 export class IPAddressV4MetaBodyImpl implements FastMetaType<IPAddressV4>  {
-    serialize(sCtx_312: MetaContext, obj_313: IPAddressV4, _out_314: DataOut): void  {
-        if (obj_313.data.length !== 4) throw new Error(`IllegalStateException: Array length for obj_313.data must be 4 but was ${obj_313.data.length}`);
-        _out_314.write(obj_313.data);
+    serialize(sCtx_316: MetaContext, obj_317: IPAddressV4, _out_318: DataOut): void  {
+        if (obj_317.data.length !== 4) throw new Error(`IllegalStateException: Array length for obj_317.data must be 4 but was ${obj_317.data.length}`);
+        _out_318.write(obj_317.data);
         
     }
-    deserialize(sCtx_312: MetaContext, in__315: DataIn): IPAddressV4  {
+    deserialize(sCtx_316: MetaContext, in__319: DataIn): IPAddressV4  {
         try  {
-            let data_317: Uint8Array;
-            const len_319 = 4;
-            const bytes_320 = in__315.readBytes(len_319);
-            data_317 = bytes_320;
-            return new IPAddressV4(data_317);
+            let data_321: Uint8Array;
+            const len_323 = 4;
+            const bytes_324 = in__319.readBytes(len_323);
+            data_321 = bytes_324;
+            return new IPAddressV4(data_321);
             
         }
         catch (e)  {
@@ -3892,13 +3975,13 @@ export class IPAddressV4MetaBodyImpl implements FastMetaType<IPAddressV4>  {
     
 }
 export class IPAddressV4MetaImpl implements FastMetaType<IPAddressV4>  {
-    serialize(sCtx_321: MetaContext, obj_323: IPAddressV4, _out_324: DataOut): void  {
-        (IPAddressV4 as any).META_BODY.serialize(sCtx_321, obj_323, _out_324);
+    serialize(sCtx_325: MetaContext, obj_327: IPAddressV4, _out_328: DataOut): void  {
+        (IPAddressV4 as any).META_BODY.serialize(sCtx_325, obj_327, _out_328);
         
     }
-    deserialize(sCtx_322: MetaContext, in__325: DataIn): IPAddressV4  {
+    deserialize(sCtx_326: MetaContext, in__329: DataIn): IPAddressV4  {
         try  {
-            return (IPAddressV4 as any).META_BODY.deserialize(sCtx_322, in__325);
+            return (IPAddressV4 as any).META_BODY.deserialize(sCtx_326, in__329);
             
         }
         catch (e)  {
@@ -3940,18 +4023,18 @@ export class IPAddressV4MetaImpl implements FastMetaType<IPAddressV4>  {
     
 }
 export class IPAddressV6MetaBodyImpl implements FastMetaType<IPAddressV6>  {
-    serialize(sCtx_326: MetaContext, obj_327: IPAddressV6, _out_328: DataOut): void  {
-        if (obj_327.data.length !== 16) throw new Error(`IllegalStateException: Array length for obj_327.data must be 16 but was ${obj_327.data.length}`);
-        _out_328.write(obj_327.data);
+    serialize(sCtx_330: MetaContext, obj_331: IPAddressV6, _out_332: DataOut): void  {
+        if (obj_331.data.length !== 16) throw new Error(`IllegalStateException: Array length for obj_331.data must be 16 but was ${obj_331.data.length}`);
+        _out_332.write(obj_331.data);
         
     }
-    deserialize(sCtx_326: MetaContext, in__329: DataIn): IPAddressV6  {
+    deserialize(sCtx_330: MetaContext, in__333: DataIn): IPAddressV6  {
         try  {
-            let data_331: Uint8Array;
-            const len_333 = 16;
-            const bytes_334 = in__329.readBytes(len_333);
-            data_331 = bytes_334;
-            return new IPAddressV6(data_331);
+            let data_335: Uint8Array;
+            const len_337 = 16;
+            const bytes_338 = in__333.readBytes(len_337);
+            data_335 = bytes_338;
+            return new IPAddressV6(data_335);
             
         }
         catch (e)  {
@@ -4006,13 +4089,13 @@ export class IPAddressV6MetaBodyImpl implements FastMetaType<IPAddressV6>  {
     
 }
 export class IPAddressV6MetaImpl implements FastMetaType<IPAddressV6>  {
-    serialize(sCtx_335: MetaContext, obj_337: IPAddressV6, _out_338: DataOut): void  {
-        (IPAddressV6 as any).META_BODY.serialize(sCtx_335, obj_337, _out_338);
+    serialize(sCtx_339: MetaContext, obj_341: IPAddressV6, _out_342: DataOut): void  {
+        (IPAddressV6 as any).META_BODY.serialize(sCtx_339, obj_341, _out_342);
         
     }
-    deserialize(sCtx_336: MetaContext, in__339: DataIn): IPAddressV6  {
+    deserialize(sCtx_340: MetaContext, in__343: DataIn): IPAddressV6  {
         try  {
-            return (IPAddressV6 as any).META_BODY.deserialize(sCtx_336, in__339);
+            return (IPAddressV6 as any).META_BODY.deserialize(sCtx_340, in__343);
             
         }
         catch (e)  {
@@ -4054,18 +4137,18 @@ export class IPAddressV6MetaImpl implements FastMetaType<IPAddressV6>  {
     
 }
 export class IPAddressWebMetaBodyImpl implements FastMetaType<IPAddressWeb>  {
-    serialize(sCtx_340: MetaContext, obj_341: IPAddressWeb, _out_342: DataOut): void  {
-        SerializerPackNumber.INSTANCE.put(_out_342, obj_341.data.length);
-        _out_342.write(obj_341.data);
+    serialize(sCtx_344: MetaContext, obj_345: IPAddressWeb, _out_346: DataOut): void  {
+        SerializerPackNumber.INSTANCE.put(_out_346, obj_345.data.length);
+        _out_346.write(obj_345.data);
         
     }
-    deserialize(sCtx_340: MetaContext, in__343: DataIn): IPAddressWeb  {
+    deserialize(sCtx_344: MetaContext, in__347: DataIn): IPAddressWeb  {
         try  {
-            let data_345: Uint8Array;
-            const len_347 = Number(DeserializerPackNumber.INSTANCE.put(in__343));
-            const bytes_348 = in__343.readBytes(len_347);
-            data_345 = bytes_348;
-            return new IPAddressWeb(data_345);
+            let data_349: Uint8Array;
+            const len_351 = Number(DeserializerPackNumber.INSTANCE.put(in__347));
+            const bytes_352 = in__347.readBytes(len_351);
+            data_349 = bytes_352;
+            return new IPAddressWeb(data_349);
             
         }
         catch (e)  {
@@ -4120,13 +4203,13 @@ export class IPAddressWebMetaBodyImpl implements FastMetaType<IPAddressWeb>  {
     
 }
 export class IPAddressWebMetaImpl implements FastMetaType<IPAddressWeb>  {
-    serialize(sCtx_349: MetaContext, obj_351: IPAddressWeb, _out_352: DataOut): void  {
-        (IPAddressWeb as any).META_BODY.serialize(sCtx_349, obj_351, _out_352);
+    serialize(sCtx_353: MetaContext, obj_355: IPAddressWeb, _out_356: DataOut): void  {
+        (IPAddressWeb as any).META_BODY.serialize(sCtx_353, obj_355, _out_356);
         
     }
-    deserialize(sCtx_350: MetaContext, in__353: DataIn): IPAddressWeb  {
+    deserialize(sCtx_354: MetaContext, in__357: DataIn): IPAddressWeb  {
         try  {
-            return (IPAddressWeb as any).META_BODY.deserialize(sCtx_350, in__353);
+            return (IPAddressWeb as any).META_BODY.deserialize(sCtx_354, in__357);
             
         }
         catch (e)  {
@@ -4168,24 +4251,24 @@ export class IPAddressWebMetaImpl implements FastMetaType<IPAddressWeb>  {
     
 }
 export class IpInfoMetaBodyImpl implements FastMetaType<IpInfo>  {
-    serialize(sCtx_354: MetaContext, obj_355: IpInfo, _out_356: DataOut): void  {
-        IPAddress.META.serialize(sCtx_354, obj_355.ip, _out_356);
-        _out_356.writeShort(obj_355.port);
-        _out_356.writeDouble(obj_355.latitude);
-        _out_356.writeDouble(obj_355.longitude);
+    serialize(sCtx_358: MetaContext, obj_359: IpInfo, _out_360: DataOut): void  {
+        IPAddress.META.serialize(sCtx_358, obj_359.ip, _out_360);
+        _out_360.writeShort(obj_359.port);
+        _out_360.writeDouble(obj_359.latitude);
+        _out_360.writeDouble(obj_359.longitude);
         
     }
-    deserialize(sCtx_354: MetaContext, in__357: DataIn): IpInfo  {
+    deserialize(sCtx_358: MetaContext, in__361: DataIn): IpInfo  {
         try  {
-            let ip_358: IPAddress;
-            let port_359: number;
-            let latitude_360: number;
-            let longitude_361: number;
-            ip_358 = IPAddress.META.deserialize(sCtx_354, in__357);
-            port_359 = in__357.readShort();
-            latitude_360 = in__357.readDouble();
-            longitude_361 = in__357.readDouble();
-            return new IpInfo(ip_358, port_359, latitude_360, longitude_361);
+            let ip_362: IPAddress;
+            let port_363: number;
+            let latitude_364: number;
+            let longitude_365: number;
+            ip_362 = IPAddress.META.deserialize(sCtx_358, in__361);
+            port_363 = in__361.readShort();
+            latitude_364 = in__361.readDouble();
+            longitude_365 = in__361.readDouble();
+            return new IpInfo(ip_362, port_363, latitude_364, longitude_365);
             
         }
         catch (e)  {
@@ -4252,30 +4335,30 @@ export class IpInfoMetaBodyImpl implements FastMetaType<IpInfo>  {
     
 }
 export class KeyValuePairMetaBodyImpl implements FastMetaType<KeyValuePair>  {
-    serialize(sCtx_362: MetaContext, obj_363: KeyValuePair, _out_364: DataOut): void  {
-        const stringBytes_366 = new TextEncoder().encode(obj_363.key);
-        SerializerPackNumber.INSTANCE.put(_out_364, stringBytes_366.length);
-        _out_364.write(stringBytes_366);
-        const stringBytes_368 = new TextEncoder().encode(obj_363.value);
-        SerializerPackNumber.INSTANCE.put(_out_364, stringBytes_368.length);
-        _out_364.write(stringBytes_368);
+    serialize(sCtx_366: MetaContext, obj_367: KeyValuePair, _out_368: DataOut): void  {
+        const stringBytes_370 = new TextEncoder().encode(obj_367.key);
+        SerializerPackNumber.INSTANCE.put(_out_368, stringBytes_370.length);
+        _out_368.write(stringBytes_370);
+        const stringBytes_372 = new TextEncoder().encode(obj_367.value);
+        SerializerPackNumber.INSTANCE.put(_out_368, stringBytes_372.length);
+        _out_368.write(stringBytes_372);
         
     }
-    deserialize(sCtx_362: MetaContext, in__365: DataIn): KeyValuePair  {
+    deserialize(sCtx_366: MetaContext, in__369: DataIn): KeyValuePair  {
         try  {
-            let _key_370: string;
-            let value_371: string;
-            let stringBytes_372: Uint8Array;
-            const len_374 = Number(DeserializerPackNumber.INSTANCE.put(in__365));
-            const bytes_375 = in__365.readBytes(len_374);
-            stringBytes_372 = bytes_375;
-            _key_370 = new TextDecoder('utf-8').decode(stringBytes_372);
+            let _key_374: string;
+            let value_375: string;
             let stringBytes_376: Uint8Array;
-            const len_378 = Number(DeserializerPackNumber.INSTANCE.put(in__365));
-            const bytes_379 = in__365.readBytes(len_378);
+            const len_378 = Number(DeserializerPackNumber.INSTANCE.put(in__369));
+            const bytes_379 = in__369.readBytes(len_378);
             stringBytes_376 = bytes_379;
-            value_371 = new TextDecoder('utf-8').decode(stringBytes_376);
-            return new KeyValuePair(_key_370, value_371);
+            _key_374 = new TextDecoder('utf-8').decode(stringBytes_376);
+            let stringBytes_380: Uint8Array;
+            const len_382 = Number(DeserializerPackNumber.INSTANCE.put(in__369));
+            const bytes_383 = in__369.readBytes(len_382);
+            stringBytes_380 = bytes_383;
+            value_375 = new TextDecoder('utf-8').decode(stringBytes_380);
+            return new KeyValuePair(_key_374, value_375);
             
         }
         catch (e)  {
@@ -4334,21 +4417,21 @@ export class KeyValuePairMetaBodyImpl implements FastMetaType<KeyValuePair>  {
     
 }
 export class MessageMetaBodyImpl implements FastMetaType<Message>  {
-    serialize(sCtx_380: MetaContext, obj_381: Message, _out_382: DataOut): void  {
-        FastMeta.META_UUID.serialize(sCtx_380, obj_381.uid, _out_382);
-        SerializerPackNumber.INSTANCE.put(_out_382, obj_381.data.length);
-        _out_382.write(obj_381.data);
+    serialize(sCtx_384: MetaContext, obj_385: Message, _out_386: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_384, obj_385.uid, _out_386);
+        SerializerPackNumber.INSTANCE.put(_out_386, obj_385.data.length);
+        _out_386.write(obj_385.data);
         
     }
-    deserialize(sCtx_380: MetaContext, in__383: DataIn): Message  {
+    deserialize(sCtx_384: MetaContext, in__387: DataIn): Message  {
         try  {
-            let uid_385: UUID;
-            let data_386: Uint8Array;
-            uid_385 = FastMeta.META_UUID.deserialize(sCtx_380, in__383);
-            const len_388 = Number(DeserializerPackNumber.INSTANCE.put(in__383));
-            const bytes_389 = in__383.readBytes(len_388);
-            data_386 = bytes_389;
-            return new Message(uid_385, data_386);
+            let uid_389: UUID;
+            let data_390: Uint8Array;
+            uid_389 = FastMeta.META_UUID.deserialize(sCtx_384, in__387);
+            const len_392 = Number(DeserializerPackNumber.INSTANCE.put(in__387));
+            const bytes_393 = in__387.readBytes(len_392);
+            data_390 = bytes_393;
+            return new Message(uid_389, data_390);
             
         }
         catch (e)  {
@@ -4407,27 +4490,27 @@ export class MessageMetaBodyImpl implements FastMetaType<Message>  {
     
 }
 export class MessageInfoMetaBodyImpl implements FastMetaType<MessageInfo>  {
-    serialize(sCtx_390: MetaContext, obj_391: MessageInfo, _out_392: DataOut): void  {
-        _out_392.writeLong(obj_391.timestamp);
-        FastMeta.META_UUID.serialize(sCtx_390, obj_391.fromUid, _out_392);
-        FastMeta.META_UUID.serialize(sCtx_390, obj_391.toUid, _out_392);
-        _out_392.writeInt(obj_391.size);
-        FastMeta.META_UUID.serialize(sCtx_390, obj_391.messageId, _out_392);
+    serialize(sCtx_394: MetaContext, obj_395: MessageInfo, _out_396: DataOut): void  {
+        _out_396.writeLong(obj_395.timestamp);
+        FastMeta.META_UUID.serialize(sCtx_394, obj_395.fromUid, _out_396);
+        FastMeta.META_UUID.serialize(sCtx_394, obj_395.toUid, _out_396);
+        _out_396.writeInt(obj_395.size);
+        FastMeta.META_UUID.serialize(sCtx_394, obj_395.messageId, _out_396);
         
     }
-    deserialize(sCtx_390: MetaContext, in__393: DataIn): MessageInfo  {
+    deserialize(sCtx_394: MetaContext, in__397: DataIn): MessageInfo  {
         try  {
-            let timestamp_394: bigint;
-            let fromUid_395: UUID;
-            let toUid_396: UUID;
-            let size_397: number;
-            let messageId_398: UUID;
-            timestamp_394 = in__393.readLong();
-            fromUid_395 = FastMeta.META_UUID.deserialize(sCtx_390, in__393);
-            toUid_396 = FastMeta.META_UUID.deserialize(sCtx_390, in__393);
-            size_397 = in__393.readInt();
-            messageId_398 = FastMeta.META_UUID.deserialize(sCtx_390, in__393);
-            return new MessageInfo(timestamp_394, fromUid_395, toUid_396, size_397, messageId_398);
+            let timestamp_398: bigint;
+            let fromUid_399: UUID;
+            let toUid_400: UUID;
+            let size_401: number;
+            let messageId_402: UUID;
+            timestamp_398 = in__397.readLong();
+            fromUid_399 = FastMeta.META_UUID.deserialize(sCtx_394, in__397);
+            toUid_400 = FastMeta.META_UUID.deserialize(sCtx_394, in__397);
+            size_401 = in__397.readInt();
+            messageId_402 = FastMeta.META_UUID.deserialize(sCtx_394, in__397);
+            return new MessageInfo(timestamp_398, fromUid_399, toUid_400, size_401, messageId_402);
             
         }
         catch (e)  {
@@ -4498,33 +4581,33 @@ export class MessageInfoMetaBodyImpl implements FastMetaType<MessageInfo>  {
     
 }
 export class MoneyOperationMetaBodyImpl implements FastMetaType<MoneyOperation>  {
-    serialize(sCtx_399: MetaContext, obj_400: MoneyOperation, _out_401: DataOut): void  {
-        _out_401.writeLong(obj_400.id);
-        FastMeta.META_UUID.serialize(sCtx_399, obj_400.from, _out_401);
-        FastMeta.META_UUID.serialize(sCtx_399, obj_400.to, _out_401);
-        _out_401.writeLong(obj_400.amount);
-        _out_401.writeLong(obj_400.time);
-        _out_401.writeBoolean(obj_400.credit);
-        Status.META.serialize(sCtx_399, obj_400.status, _out_401);
+    serialize(sCtx_403: MetaContext, obj_404: MoneyOperation, _out_405: DataOut): void  {
+        _out_405.writeLong(obj_404.id);
+        FastMeta.META_UUID.serialize(sCtx_403, obj_404.from, _out_405);
+        FastMeta.META_UUID.serialize(sCtx_403, obj_404.to, _out_405);
+        _out_405.writeLong(obj_404.amount);
+        _out_405.writeLong(obj_404.time);
+        _out_405.writeBoolean(obj_404.credit);
+        Status.META.serialize(sCtx_403, obj_404.status, _out_405);
         
     }
-    deserialize(sCtx_399: MetaContext, in__402: DataIn): MoneyOperation  {
+    deserialize(sCtx_403: MetaContext, in__406: DataIn): MoneyOperation  {
         try  {
-            let id_403: bigint;
-            let from_404: UUID;
-            let to_405: UUID;
-            let amount_406: bigint;
-            let time_407: bigint;
-            let credit_408: boolean;
-            let status_409: Status;
-            id_403 = in__402.readLong();
-            from_404 = FastMeta.META_UUID.deserialize(sCtx_399, in__402);
-            to_405 = FastMeta.META_UUID.deserialize(sCtx_399, in__402);
-            amount_406 = in__402.readLong();
-            time_407 = in__402.readLong();
-            credit_408 = in__402.readBoolean();
-            status_409 = Status.META.deserialize(sCtx_399, in__402);
-            return new MoneyOperation(id_403, from_404, to_405, amount_406, time_407, credit_408, status_409);
+            let id_407: bigint;
+            let from_408: UUID;
+            let to_409: UUID;
+            let amount_410: bigint;
+            let time_411: bigint;
+            let credit_412: boolean;
+            let status_413: Status;
+            id_407 = in__406.readLong();
+            from_408 = FastMeta.META_UUID.deserialize(sCtx_403, in__406);
+            to_409 = FastMeta.META_UUID.deserialize(sCtx_403, in__406);
+            amount_410 = in__406.readLong();
+            time_411 = in__406.readLong();
+            credit_412 = in__406.readBoolean();
+            status_413 = Status.META.deserialize(sCtx_403, in__406);
+            return new MoneyOperation(id_407, from_408, to_409, amount_410, time_411, credit_412, status_413);
             
         }
         catch (e)  {
@@ -4603,18 +4686,18 @@ export class MoneyOperationMetaBodyImpl implements FastMetaType<MoneyOperation> 
     
 }
 export class P256AesGcmCurvePrivateMetaBodyImpl implements FastMetaType<P256AesGcmCurvePrivate>  {
-    serialize(sCtx_410: MetaContext, obj_411: P256AesGcmCurvePrivate, _out_412: DataOut): void  {
-        if (obj_411.data.length !== 32) throw new Error(`IllegalStateException: Array length for obj_411.data must be 32 but was ${obj_411.data.length}`);
-        _out_412.write(obj_411.data);
+    serialize(sCtx_414: MetaContext, obj_415: P256AesGcmCurvePrivate, _out_416: DataOut): void  {
+        if (obj_415.data.length !== 32) throw new Error(`IllegalStateException: Array length for obj_415.data must be 32 but was ${obj_415.data.length}`);
+        _out_416.write(obj_415.data);
         
     }
-    deserialize(sCtx_410: MetaContext, in__413: DataIn): P256AesGcmCurvePrivate  {
+    deserialize(sCtx_414: MetaContext, in__417: DataIn): P256AesGcmCurvePrivate  {
         try  {
-            let data_415: Uint8Array;
-            const len_417 = 32;
-            const bytes_418 = in__413.readBytes(len_417);
-            data_415 = bytes_418;
-            return new P256AesGcmCurvePrivate(data_415);
+            let data_419: Uint8Array;
+            const len_421 = 32;
+            const bytes_422 = in__417.readBytes(len_421);
+            data_419 = bytes_422;
+            return new P256AesGcmCurvePrivate(data_419);
             
         }
         catch (e)  {
@@ -4669,13 +4752,13 @@ export class P256AesGcmCurvePrivateMetaBodyImpl implements FastMetaType<P256AesG
     
 }
 export class P256AesGcmCurvePrivateMetaImpl implements FastMetaType<P256AesGcmCurvePrivate>  {
-    serialize(sCtx_419: MetaContext, obj_421: P256AesGcmCurvePrivate, _out_422: DataOut): void  {
-        (P256AesGcmCurvePrivate as any).META_BODY.serialize(sCtx_419, obj_421, _out_422);
+    serialize(sCtx_423: MetaContext, obj_425: P256AesGcmCurvePrivate, _out_426: DataOut): void  {
+        (P256AesGcmCurvePrivate as any).META_BODY.serialize(sCtx_423, obj_425, _out_426);
         
     }
-    deserialize(sCtx_420: MetaContext, in__423: DataIn): P256AesGcmCurvePrivate  {
+    deserialize(sCtx_424: MetaContext, in__427: DataIn): P256AesGcmCurvePrivate  {
         try  {
-            return (P256AesGcmCurvePrivate as any).META_BODY.deserialize(sCtx_420, in__423);
+            return (P256AesGcmCurvePrivate as any).META_BODY.deserialize(sCtx_424, in__427);
             
         }
         catch (e)  {
@@ -4717,18 +4800,18 @@ export class P256AesGcmCurvePrivateMetaImpl implements FastMetaType<P256AesGcmCu
     
 }
 export class P256AesGcmCurvePublicMetaBodyImpl implements FastMetaType<P256AesGcmCurvePublic>  {
-    serialize(sCtx_424: MetaContext, obj_425: P256AesGcmCurvePublic, _out_426: DataOut): void  {
-        if (obj_425.data.length !== 64) throw new Error(`IllegalStateException: Array length for obj_425.data must be 64 but was ${obj_425.data.length}`);
-        _out_426.write(obj_425.data);
+    serialize(sCtx_428: MetaContext, obj_429: P256AesGcmCurvePublic, _out_430: DataOut): void  {
+        if (obj_429.data.length !== 64) throw new Error(`IllegalStateException: Array length for obj_429.data must be 64 but was ${obj_429.data.length}`);
+        _out_430.write(obj_429.data);
         
     }
-    deserialize(sCtx_424: MetaContext, in__427: DataIn): P256AesGcmCurvePublic  {
+    deserialize(sCtx_428: MetaContext, in__431: DataIn): P256AesGcmCurvePublic  {
         try  {
-            let data_429: Uint8Array;
-            const len_431 = 64;
-            const bytes_432 = in__427.readBytes(len_431);
-            data_429 = bytes_432;
-            return new P256AesGcmCurvePublic(data_429);
+            let data_433: Uint8Array;
+            const len_435 = 64;
+            const bytes_436 = in__431.readBytes(len_435);
+            data_433 = bytes_436;
+            return new P256AesGcmCurvePublic(data_433);
             
         }
         catch (e)  {
@@ -4783,13 +4866,13 @@ export class P256AesGcmCurvePublicMetaBodyImpl implements FastMetaType<P256AesGc
     
 }
 export class P256AesGcmCurvePublicMetaImpl implements FastMetaType<P256AesGcmCurvePublic>  {
-    serialize(sCtx_433: MetaContext, obj_435: P256AesGcmCurvePublic, _out_436: DataOut): void  {
-        (P256AesGcmCurvePublic as any).META_BODY.serialize(sCtx_433, obj_435, _out_436);
+    serialize(sCtx_437: MetaContext, obj_439: P256AesGcmCurvePublic, _out_440: DataOut): void  {
+        (P256AesGcmCurvePublic as any).META_BODY.serialize(sCtx_437, obj_439, _out_440);
         
     }
-    deserialize(sCtx_434: MetaContext, in__437: DataIn): P256AesGcmCurvePublic  {
+    deserialize(sCtx_438: MetaContext, in__441: DataIn): P256AesGcmCurvePublic  {
         try  {
-            return (P256AesGcmCurvePublic as any).META_BODY.deserialize(sCtx_434, in__437);
+            return (P256AesGcmCurvePublic as any).META_BODY.deserialize(sCtx_438, in__441);
             
         }
         catch (e)  {
@@ -4831,18 +4914,18 @@ export class P256AesGcmCurvePublicMetaImpl implements FastMetaType<P256AesGcmCur
     
 }
 export class P256AesGcmSignPrivateMetaBodyImpl implements FastMetaType<P256AesGcmSignPrivate>  {
-    serialize(sCtx_438: MetaContext, obj_439: P256AesGcmSignPrivate, _out_440: DataOut): void  {
-        if (obj_439.data.length !== 32) throw new Error(`IllegalStateException: Array length for obj_439.data must be 32 but was ${obj_439.data.length}`);
-        _out_440.write(obj_439.data);
+    serialize(sCtx_442: MetaContext, obj_443: P256AesGcmSignPrivate, _out_444: DataOut): void  {
+        if (obj_443.data.length !== 32) throw new Error(`IllegalStateException: Array length for obj_443.data must be 32 but was ${obj_443.data.length}`);
+        _out_444.write(obj_443.data);
         
     }
-    deserialize(sCtx_438: MetaContext, in__441: DataIn): P256AesGcmSignPrivate  {
+    deserialize(sCtx_442: MetaContext, in__445: DataIn): P256AesGcmSignPrivate  {
         try  {
-            let data_443: Uint8Array;
-            const len_445 = 32;
-            const bytes_446 = in__441.readBytes(len_445);
-            data_443 = bytes_446;
-            return new P256AesGcmSignPrivate(data_443);
+            let data_447: Uint8Array;
+            const len_449 = 32;
+            const bytes_450 = in__445.readBytes(len_449);
+            data_447 = bytes_450;
+            return new P256AesGcmSignPrivate(data_447);
             
         }
         catch (e)  {
@@ -4897,13 +4980,13 @@ export class P256AesGcmSignPrivateMetaBodyImpl implements FastMetaType<P256AesGc
     
 }
 export class P256AesGcmSignPrivateMetaImpl implements FastMetaType<P256AesGcmSignPrivate>  {
-    serialize(sCtx_447: MetaContext, obj_449: P256AesGcmSignPrivate, _out_450: DataOut): void  {
-        (P256AesGcmSignPrivate as any).META_BODY.serialize(sCtx_447, obj_449, _out_450);
+    serialize(sCtx_451: MetaContext, obj_453: P256AesGcmSignPrivate, _out_454: DataOut): void  {
+        (P256AesGcmSignPrivate as any).META_BODY.serialize(sCtx_451, obj_453, _out_454);
         
     }
-    deserialize(sCtx_448: MetaContext, in__451: DataIn): P256AesGcmSignPrivate  {
+    deserialize(sCtx_452: MetaContext, in__455: DataIn): P256AesGcmSignPrivate  {
         try  {
-            return (P256AesGcmSignPrivate as any).META_BODY.deserialize(sCtx_448, in__451);
+            return (P256AesGcmSignPrivate as any).META_BODY.deserialize(sCtx_452, in__455);
             
         }
         catch (e)  {
@@ -4945,18 +5028,18 @@ export class P256AesGcmSignPrivateMetaImpl implements FastMetaType<P256AesGcmSig
     
 }
 export class P256AesGcmSignPublicMetaBodyImpl implements FastMetaType<P256AesGcmSignPublic>  {
-    serialize(sCtx_452: MetaContext, obj_453: P256AesGcmSignPublic, _out_454: DataOut): void  {
-        if (obj_453.data.length !== 64) throw new Error(`IllegalStateException: Array length for obj_453.data must be 64 but was ${obj_453.data.length}`);
-        _out_454.write(obj_453.data);
+    serialize(sCtx_456: MetaContext, obj_457: P256AesGcmSignPublic, _out_458: DataOut): void  {
+        if (obj_457.data.length !== 64) throw new Error(`IllegalStateException: Array length for obj_457.data must be 64 but was ${obj_457.data.length}`);
+        _out_458.write(obj_457.data);
         
     }
-    deserialize(sCtx_452: MetaContext, in__455: DataIn): P256AesGcmSignPublic  {
+    deserialize(sCtx_456: MetaContext, in__459: DataIn): P256AesGcmSignPublic  {
         try  {
-            let data_457: Uint8Array;
-            const len_459 = 64;
-            const bytes_460 = in__455.readBytes(len_459);
-            data_457 = bytes_460;
-            return new P256AesGcmSignPublic(data_457);
+            let data_461: Uint8Array;
+            const len_463 = 64;
+            const bytes_464 = in__459.readBytes(len_463);
+            data_461 = bytes_464;
+            return new P256AesGcmSignPublic(data_461);
             
         }
         catch (e)  {
@@ -5011,13 +5094,13 @@ export class P256AesGcmSignPublicMetaBodyImpl implements FastMetaType<P256AesGcm
     
 }
 export class P256AesGcmSignPublicMetaImpl implements FastMetaType<P256AesGcmSignPublic>  {
-    serialize(sCtx_461: MetaContext, obj_463: P256AesGcmSignPublic, _out_464: DataOut): void  {
-        (P256AesGcmSignPublic as any).META_BODY.serialize(sCtx_461, obj_463, _out_464);
+    serialize(sCtx_465: MetaContext, obj_467: P256AesGcmSignPublic, _out_468: DataOut): void  {
+        (P256AesGcmSignPublic as any).META_BODY.serialize(sCtx_465, obj_467, _out_468);
         
     }
-    deserialize(sCtx_462: MetaContext, in__465: DataIn): P256AesGcmSignPublic  {
+    deserialize(sCtx_466: MetaContext, in__469: DataIn): P256AesGcmSignPublic  {
         try  {
-            return (P256AesGcmSignPublic as any).META_BODY.deserialize(sCtx_462, in__465);
+            return (P256AesGcmSignPublic as any).META_BODY.deserialize(sCtx_466, in__469);
             
         }
         catch (e)  {
@@ -5059,18 +5142,18 @@ export class P256AesGcmSignPublicMetaImpl implements FastMetaType<P256AesGcmSign
     
 }
 export class P256AesGcmSymmetricMetaBodyImpl implements FastMetaType<P256AesGcmSymmetric>  {
-    serialize(sCtx_466: MetaContext, obj_467: P256AesGcmSymmetric, _out_468: DataOut): void  {
-        if (obj_467.data.length !== 32) throw new Error(`IllegalStateException: Array length for obj_467.data must be 32 but was ${obj_467.data.length}`);
-        _out_468.write(obj_467.data);
+    serialize(sCtx_470: MetaContext, obj_471: P256AesGcmSymmetric, _out_472: DataOut): void  {
+        if (obj_471.data.length !== 32) throw new Error(`IllegalStateException: Array length for obj_471.data must be 32 but was ${obj_471.data.length}`);
+        _out_472.write(obj_471.data);
         
     }
-    deserialize(sCtx_466: MetaContext, in__469: DataIn): P256AesGcmSymmetric  {
+    deserialize(sCtx_470: MetaContext, in__473: DataIn): P256AesGcmSymmetric  {
         try  {
-            let data_471: Uint8Array;
-            const len_473 = 32;
-            const bytes_474 = in__469.readBytes(len_473);
-            data_471 = bytes_474;
-            return new P256AesGcmSymmetric(data_471);
+            let data_475: Uint8Array;
+            const len_477 = 32;
+            const bytes_478 = in__473.readBytes(len_477);
+            data_475 = bytes_478;
+            return new P256AesGcmSymmetric(data_475);
             
         }
         catch (e)  {
@@ -5125,13 +5208,13 @@ export class P256AesGcmSymmetricMetaBodyImpl implements FastMetaType<P256AesGcmS
     
 }
 export class P256AesGcmSymmetricMetaImpl implements FastMetaType<P256AesGcmSymmetric>  {
-    serialize(sCtx_475: MetaContext, obj_477: P256AesGcmSymmetric, _out_478: DataOut): void  {
-        (P256AesGcmSymmetric as any).META_BODY.serialize(sCtx_475, obj_477, _out_478);
+    serialize(sCtx_479: MetaContext, obj_481: P256AesGcmSymmetric, _out_482: DataOut): void  {
+        (P256AesGcmSymmetric as any).META_BODY.serialize(sCtx_479, obj_481, _out_482);
         
     }
-    deserialize(sCtx_476: MetaContext, in__479: DataIn): P256AesGcmSymmetric  {
+    deserialize(sCtx_480: MetaContext, in__483: DataIn): P256AesGcmSymmetric  {
         try  {
-            return (P256AesGcmSymmetric as any).META_BODY.deserialize(sCtx_476, in__479);
+            return (P256AesGcmSymmetric as any).META_BODY.deserialize(sCtx_480, in__483);
             
         }
         catch (e)  {
@@ -5173,18 +5256,18 @@ export class P256AesGcmSymmetricMetaImpl implements FastMetaType<P256AesGcmSymme
     
 }
 export class PairKeysAsymMetaBodyImpl implements FastMetaType<PairKeysAsym>  {
-    serialize(sCtx_480: MetaContext, obj_481: PairKeysAsym, _out_482: DataOut): void  {
-        Key.META.serialize(sCtx_480, obj_481.privateKey, _out_482);
-        Key.META.serialize(sCtx_480, obj_481.publicKey, _out_482);
+    serialize(sCtx_484: MetaContext, obj_485: PairKeysAsym, _out_486: DataOut): void  {
+        Key.META.serialize(sCtx_484, obj_485.privateKey, _out_486);
+        Key.META.serialize(sCtx_484, obj_485.publicKey, _out_486);
         
     }
-    deserialize(sCtx_480: MetaContext, in__483: DataIn): PairKeysAsym  {
+    deserialize(sCtx_484: MetaContext, in__487: DataIn): PairKeysAsym  {
         try  {
-            let privateKey_484: Key;
-            let publicKey_485: Key;
-            privateKey_484 = Key.META.deserialize(sCtx_480, in__483);
-            publicKey_485 = Key.META.deserialize(sCtx_480, in__483);
-            return new PairKeysAsym(privateKey_484, publicKey_485);
+            let privateKey_488: Key;
+            let publicKey_489: Key;
+            privateKey_488 = Key.META.deserialize(sCtx_484, in__487);
+            publicKey_489 = Key.META.deserialize(sCtx_484, in__487);
+            return new PairKeysAsym(privateKey_488, publicKey_489);
             
         }
         catch (e)  {
@@ -5243,13 +5326,13 @@ export class PairKeysAsymMetaBodyImpl implements FastMetaType<PairKeysAsym>  {
     
 }
 export class PairKeysAsymMetaImpl implements FastMetaType<PairKeysAsym>  {
-    serialize(sCtx_486: MetaContext, obj_488: PairKeysAsym, _out_489: DataOut): void  {
-        (PairKeysAsym as any).META_BODY.serialize(sCtx_486, obj_488, _out_489);
+    serialize(sCtx_490: MetaContext, obj_492: PairKeysAsym, _out_493: DataOut): void  {
+        (PairKeysAsym as any).META_BODY.serialize(sCtx_490, obj_492, _out_493);
         
     }
-    deserialize(sCtx_487: MetaContext, in__490: DataIn): PairKeysAsym  {
+    deserialize(sCtx_491: MetaContext, in__494: DataIn): PairKeysAsym  {
         try  {
-            return (PairKeysAsym as any).META_BODY.deserialize(sCtx_487, in__490);
+            return (PairKeysAsym as any).META_BODY.deserialize(sCtx_491, in__494);
             
         }
         catch (e)  {
@@ -5291,18 +5374,18 @@ export class PairKeysAsymMetaImpl implements FastMetaType<PairKeysAsym>  {
     
 }
 export class PairKeysAsymSignedMetaBodyImpl implements FastMetaType<PairKeysAsymSigned>  {
-    serialize(sCtx_491: MetaContext, obj_492: PairKeysAsymSigned, _out_493: DataOut): void  {
-        Key.META.serialize(sCtx_491, obj_492.privateKey, _out_493);
-        SignedKey.META.serialize(sCtx_491, obj_492.publicKey, _out_493);
+    serialize(sCtx_495: MetaContext, obj_496: PairKeysAsymSigned, _out_497: DataOut): void  {
+        Key.META.serialize(sCtx_495, obj_496.privateKey, _out_497);
+        SignedKey.META.serialize(sCtx_495, obj_496.publicKey, _out_497);
         
     }
-    deserialize(sCtx_491: MetaContext, in__494: DataIn): PairKeysAsymSigned  {
+    deserialize(sCtx_495: MetaContext, in__498: DataIn): PairKeysAsymSigned  {
         try  {
-            let privateKey_495: Key;
-            let publicKey_496: SignedKey;
-            privateKey_495 = Key.META.deserialize(sCtx_491, in__494);
-            publicKey_496 = SignedKey.META.deserialize(sCtx_491, in__494);
-            return new PairKeysAsymSigned(privateKey_495, publicKey_496);
+            let privateKey_499: Key;
+            let publicKey_500: SignedKey;
+            privateKey_499 = Key.META.deserialize(sCtx_495, in__498);
+            publicKey_500 = SignedKey.META.deserialize(sCtx_495, in__498);
+            return new PairKeysAsymSigned(privateKey_499, publicKey_500);
             
         }
         catch (e)  {
@@ -5361,13 +5444,13 @@ export class PairKeysAsymSignedMetaBodyImpl implements FastMetaType<PairKeysAsym
     
 }
 export class PairKeysAsymSignedMetaImpl implements FastMetaType<PairKeysAsymSigned>  {
-    serialize(sCtx_497: MetaContext, obj_499: PairKeysAsymSigned, _out_500: DataOut): void  {
-        (PairKeysAsymSigned as any).META_BODY.serialize(sCtx_497, obj_499, _out_500);
+    serialize(sCtx_501: MetaContext, obj_503: PairKeysAsymSigned, _out_504: DataOut): void  {
+        (PairKeysAsymSigned as any).META_BODY.serialize(sCtx_501, obj_503, _out_504);
         
     }
-    deserialize(sCtx_498: MetaContext, in__501: DataIn): PairKeysAsymSigned  {
+    deserialize(sCtx_502: MetaContext, in__505: DataIn): PairKeysAsymSigned  {
         try  {
-            return (PairKeysAsymSigned as any).META_BODY.deserialize(sCtx_498, in__501);
+            return (PairKeysAsymSigned as any).META_BODY.deserialize(sCtx_502, in__505);
             
         }
         catch (e)  {
@@ -5409,18 +5492,18 @@ export class PairKeysAsymSignedMetaImpl implements FastMetaType<PairKeysAsymSign
     
 }
 export class PairKeysSignMetaBodyImpl implements FastMetaType<PairKeysSign>  {
-    serialize(sCtx_502: MetaContext, obj_503: PairKeysSign, _out_504: DataOut): void  {
-        Key.META.serialize(sCtx_502, obj_503.privateKey, _out_504);
-        Key.META.serialize(sCtx_502, obj_503.publicKey, _out_504);
+    serialize(sCtx_506: MetaContext, obj_507: PairKeysSign, _out_508: DataOut): void  {
+        Key.META.serialize(sCtx_506, obj_507.privateKey, _out_508);
+        Key.META.serialize(sCtx_506, obj_507.publicKey, _out_508);
         
     }
-    deserialize(sCtx_502: MetaContext, in__505: DataIn): PairKeysSign  {
+    deserialize(sCtx_506: MetaContext, in__509: DataIn): PairKeysSign  {
         try  {
-            let privateKey_506: Key;
-            let publicKey_507: Key;
-            privateKey_506 = Key.META.deserialize(sCtx_502, in__505);
-            publicKey_507 = Key.META.deserialize(sCtx_502, in__505);
-            return new PairKeysSign(privateKey_506, publicKey_507);
+            let privateKey_510: Key;
+            let publicKey_511: Key;
+            privateKey_510 = Key.META.deserialize(sCtx_506, in__509);
+            publicKey_511 = Key.META.deserialize(sCtx_506, in__509);
+            return new PairKeysSign(privateKey_510, publicKey_511);
             
         }
         catch (e)  {
@@ -5479,13 +5562,13 @@ export class PairKeysSignMetaBodyImpl implements FastMetaType<PairKeysSign>  {
     
 }
 export class PairKeysSignMetaImpl implements FastMetaType<PairKeysSign>  {
-    serialize(sCtx_508: MetaContext, obj_510: PairKeysSign, _out_511: DataOut): void  {
-        (PairKeysSign as any).META_BODY.serialize(sCtx_508, obj_510, _out_511);
+    serialize(sCtx_512: MetaContext, obj_514: PairKeysSign, _out_515: DataOut): void  {
+        (PairKeysSign as any).META_BODY.serialize(sCtx_512, obj_514, _out_515);
         
     }
-    deserialize(sCtx_509: MetaContext, in__512: DataIn): PairKeysSign  {
+    deserialize(sCtx_513: MetaContext, in__516: DataIn): PairKeysSign  {
         try  {
-            return (PairKeysSign as any).META_BODY.deserialize(sCtx_509, in__512);
+            return (PairKeysSign as any).META_BODY.deserialize(sCtx_513, in__516);
             
         }
         catch (e)  {
@@ -5527,18 +5610,18 @@ export class PairKeysSignMetaImpl implements FastMetaType<PairKeysSign>  {
     
 }
 export class PairKeysSymMetaBodyImpl implements FastMetaType<PairKeysSym>  {
-    serialize(sCtx_513: MetaContext, obj_514: PairKeysSym, _out_515: DataOut): void  {
-        KeySymmetric.META.serialize(sCtx_513, obj_514.clientToServer, _out_515);
-        KeySymmetric.META.serialize(sCtx_513, obj_514.serverToClient, _out_515);
+    serialize(sCtx_517: MetaContext, obj_518: PairKeysSym, _out_519: DataOut): void  {
+        KeySymmetric.META.serialize(sCtx_517, obj_518.clientToServer, _out_519);
+        KeySymmetric.META.serialize(sCtx_517, obj_518.serverToClient, _out_519);
         
     }
-    deserialize(sCtx_513: MetaContext, in__516: DataIn): PairKeysSym  {
+    deserialize(sCtx_517: MetaContext, in__520: DataIn): PairKeysSym  {
         try  {
-            let clientToServer_517: KeySymmetric;
-            let serverToClient_518: KeySymmetric;
-            clientToServer_517 = KeySymmetric.META.deserialize(sCtx_513, in__516);
-            serverToClient_518 = KeySymmetric.META.deserialize(sCtx_513, in__516);
-            return new PairKeysSym(clientToServer_517, serverToClient_518);
+            let clientToServer_521: KeySymmetric;
+            let serverToClient_522: KeySymmetric;
+            clientToServer_521 = KeySymmetric.META.deserialize(sCtx_517, in__520);
+            serverToClient_522 = KeySymmetric.META.deserialize(sCtx_517, in__520);
+            return new PairKeysSym(clientToServer_521, serverToClient_522);
             
         }
         catch (e)  {
@@ -5597,13 +5680,13 @@ export class PairKeysSymMetaBodyImpl implements FastMetaType<PairKeysSym>  {
     
 }
 export class PairKeysSymMetaImpl implements FastMetaType<PairKeysSym>  {
-    serialize(sCtx_519: MetaContext, obj_521: PairKeysSym, _out_522: DataOut): void  {
-        (PairKeysSym as any).META_BODY.serialize(sCtx_519, obj_521, _out_522);
+    serialize(sCtx_523: MetaContext, obj_525: PairKeysSym, _out_526: DataOut): void  {
+        (PairKeysSym as any).META_BODY.serialize(sCtx_523, obj_525, _out_526);
         
     }
-    deserialize(sCtx_520: MetaContext, in__523: DataIn): PairKeysSym  {
+    deserialize(sCtx_524: MetaContext, in__527: DataIn): PairKeysSym  {
         try  {
-            return (PairKeysSym as any).META_BODY.deserialize(sCtx_520, in__523);
+            return (PairKeysSym as any).META_BODY.deserialize(sCtx_524, in__527);
             
         }
         catch (e)  {
@@ -5645,35 +5728,35 @@ export class PairKeysSymMetaImpl implements FastMetaType<PairKeysSym>  {
     
 }
 export class ProbeReportMetaBodyImpl implements FastMetaType<ProbeReport>  {
-    serialize(sCtx_524: MetaContext, obj_525: ProbeReport, _out_526: DataOut): void  {
-        _out_526.writeInt(obj_525.testId);
-        _out_526.writeInt(obj_525.firstSequence);
-        _out_526.writeInt(obj_525.count);
-        SerializerPackNumber.INSTANCE.put(_out_526, obj_525.samples.length);
-        for (const el_528 of obj_525.samples)  {
-            ProbeSample.META.serialize(sCtx_524, el_528, _out_526);
+    serialize(sCtx_528: MetaContext, obj_529: ProbeReport, _out_530: DataOut): void  {
+        _out_530.writeInt(obj_529.testId);
+        _out_530.writeInt(obj_529.firstSequence);
+        _out_530.writeInt(obj_529.count);
+        SerializerPackNumber.INSTANCE.put(_out_530, obj_529.samples.length);
+        for (const el_532 of obj_529.samples)  {
+            ProbeSample.META.serialize(sCtx_528, el_532, _out_530);
             
         }
         
     }
-    deserialize(sCtx_524: MetaContext, in__527: DataIn): ProbeReport  {
+    deserialize(sCtx_528: MetaContext, in__531: DataIn): ProbeReport  {
         try  {
-            let testId_529: number;
-            let firstSequence_530: number;
-            let count_531: number;
-            let samples_532: ProbeSample[];
-            testId_529 = in__527.readInt();
-            firstSequence_530 = in__527.readInt();
-            count_531 = in__527.readInt();
-            const len_534 = Number(DeserializerPackNumber.INSTANCE.put(in__527));
-            samples_532 = new Array<ProbeSample>(len_534);
-            for (let idx_533 = 0;
-            idx_533 < len_534;
-            idx_533++)  {
-                samples_532[idx_533] = ProbeSample.META.deserialize(sCtx_524, in__527);
+            let testId_533: number;
+            let firstSequence_534: number;
+            let count_535: number;
+            let samples_536: ProbeSample[];
+            testId_533 = in__531.readInt();
+            firstSequence_534 = in__531.readInt();
+            count_535 = in__531.readInt();
+            const len_538 = Number(DeserializerPackNumber.INSTANCE.put(in__531));
+            samples_536 = new Array<ProbeSample>(len_538);
+            for (let idx_537 = 0;
+            idx_537 < len_538;
+            idx_537++)  {
+                samples_536[idx_537] = ProbeSample.META.deserialize(sCtx_528, in__531);
                 
             }
-            return new ProbeReport(testId_529, firstSequence_530, count_531, samples_532);
+            return new ProbeReport(testId_533, firstSequence_534, count_535, samples_536);
             
         }
         catch (e)  {
@@ -5740,18 +5823,18 @@ export class ProbeReportMetaBodyImpl implements FastMetaType<ProbeReport>  {
     
 }
 export class ProbeSampleMetaBodyImpl implements FastMetaType<ProbeSample>  {
-    serialize(sCtx_535: MetaContext, obj_536: ProbeSample, _out_537: DataOut): void  {
-        _out_537.writeInt(obj_536.sequence);
-        _out_537.writeLong(obj_536.receivedAtMs);
+    serialize(sCtx_539: MetaContext, obj_540: ProbeSample, _out_541: DataOut): void  {
+        _out_541.writeInt(obj_540.sequence);
+        _out_541.writeLong(obj_540.receivedAtMs);
         
     }
-    deserialize(sCtx_535: MetaContext, in__538: DataIn): ProbeSample  {
+    deserialize(sCtx_539: MetaContext, in__542: DataIn): ProbeSample  {
         try  {
-            let sequence_539: number;
-            let receivedAtMs_540: bigint;
-            sequence_539 = in__538.readInt();
-            receivedAtMs_540 = in__538.readLong();
-            return new ProbeSample(sequence_539, receivedAtMs_540);
+            let sequence_543: number;
+            let receivedAtMs_544: bigint;
+            sequence_543 = in__542.readInt();
+            receivedAtMs_544 = in__542.readLong();
+            return new ProbeSample(sequence_543, receivedAtMs_544);
             
         }
         catch (e)  {
@@ -5810,32 +5893,32 @@ export class ProbeSampleMetaBodyImpl implements FastMetaType<ProbeSample>  {
     
 }
 export class RecoveryResultMetaBodyImpl implements FastMetaType<RecoveryResult>  {
-    serialize(sCtx_541: MetaContext, obj_542: RecoveryResult, _out_543: DataOut): void  {
-        FastMeta.META_UUID.serialize(sCtx_541, obj_542.alias, _out_543);
-        Cloud.META.serialize(sCtx_541, obj_542.cloud, _out_543);
-        SerializerPackNumber.INSTANCE.put(_out_543, obj_542.servers.length);
-        for (const el_545 of obj_542.servers)  {
-            ServerDescriptor.META.serialize(sCtx_541, el_545, _out_543);
+    serialize(sCtx_545: MetaContext, obj_546: RecoveryResult, _out_547: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_545, obj_546.alias, _out_547);
+        Cloud.META.serialize(sCtx_545, obj_546.cloud, _out_547);
+        SerializerPackNumber.INSTANCE.put(_out_547, obj_546.servers.length);
+        for (const el_549 of obj_546.servers)  {
+            ServerDescriptor.META.serialize(sCtx_545, el_549, _out_547);
             
         }
         
     }
-    deserialize(sCtx_541: MetaContext, in__544: DataIn): RecoveryResult  {
+    deserialize(sCtx_545: MetaContext, in__548: DataIn): RecoveryResult  {
         try  {
-            let alias_546: UUID;
-            let cloud_547: Cloud;
-            let servers_548: ServerDescriptor[];
-            alias_546 = FastMeta.META_UUID.deserialize(sCtx_541, in__544);
-            cloud_547 = Cloud.META.deserialize(sCtx_541, in__544);
-            const len_550 = Number(DeserializerPackNumber.INSTANCE.put(in__544));
-            servers_548 = new Array<ServerDescriptor>(len_550);
-            for (let idx_549 = 0;
-            idx_549 < len_550;
-            idx_549++)  {
-                servers_548[idx_549] = ServerDescriptor.META.deserialize(sCtx_541, in__544);
+            let alias_550: UUID;
+            let cloud_551: Cloud;
+            let servers_552: ServerDescriptor[];
+            alias_550 = FastMeta.META_UUID.deserialize(sCtx_545, in__548);
+            cloud_551 = Cloud.META.deserialize(sCtx_545, in__548);
+            const len_554 = Number(DeserializerPackNumber.INSTANCE.put(in__548));
+            servers_552 = new Array<ServerDescriptor>(len_554);
+            for (let idx_553 = 0;
+            idx_553 < len_554;
+            idx_553++)  {
+                servers_552[idx_553] = ServerDescriptor.META.deserialize(sCtx_545, in__548);
                 
             }
-            return new RecoveryResult(alias_546, cloud_547, servers_548);
+            return new RecoveryResult(alias_550, cloud_551, servers_552);
             
         }
         catch (e)  {
@@ -5898,21 +5981,21 @@ export class RecoveryResultMetaBodyImpl implements FastMetaType<RecoveryResult> 
     
 }
 export class RegistrationDirectResultMetaBodyImpl implements FastMetaType<RegistrationDirectResult>  {
-    serialize(sCtx_551: MetaContext, obj_552: RegistrationDirectResult, _out_553: DataOut): void  {
-        FastMeta.META_UUID.serialize(sCtx_551, obj_552.alias, _out_553);
-        FastMeta.META_UUID.serialize(sCtx_551, obj_552.uid, _out_553);
-        Cloud.META.serialize(sCtx_551, obj_552.cloud, _out_553);
+    serialize(sCtx_555: MetaContext, obj_556: RegistrationDirectResult, _out_557: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_555, obj_556.alias, _out_557);
+        FastMeta.META_UUID.serialize(sCtx_555, obj_556.uid, _out_557);
+        Cloud.META.serialize(sCtx_555, obj_556.cloud, _out_557);
         
     }
-    deserialize(sCtx_551: MetaContext, in__554: DataIn): RegistrationDirectResult  {
+    deserialize(sCtx_555: MetaContext, in__558: DataIn): RegistrationDirectResult  {
         try  {
-            let alias_555: UUID;
-            let uid_556: UUID;
-            let cloud_557: Cloud;
-            alias_555 = FastMeta.META_UUID.deserialize(sCtx_551, in__554);
-            uid_556 = FastMeta.META_UUID.deserialize(sCtx_551, in__554);
-            cloud_557 = Cloud.META.deserialize(sCtx_551, in__554);
-            return new RegistrationDirectResult(alias_555, uid_556, cloud_557);
+            let alias_559: UUID;
+            let uid_560: UUID;
+            let cloud_561: Cloud;
+            alias_559 = FastMeta.META_UUID.deserialize(sCtx_555, in__558);
+            uid_560 = FastMeta.META_UUID.deserialize(sCtx_555, in__558);
+            cloud_561 = Cloud.META.deserialize(sCtx_555, in__558);
+            return new RegistrationDirectResult(alias_559, uid_560, cloud_561);
             
         }
         catch (e)  {
@@ -5975,32 +6058,32 @@ export class RegistrationDirectResultMetaBodyImpl implements FastMetaType<Regist
     
 }
 export class ServerDescriptorMetaBodyImpl implements FastMetaType<ServerDescriptor>  {
-    serialize(sCtx_558: MetaContext, obj_559: ServerDescriptor, _out_560: DataOut): void  {
-        _out_560.writeShort(obj_559.id);
-        IPAddressAndPortsList.META.serialize(sCtx_558, obj_559.ipAddress, _out_560);
-        SerializerPackNumber.INSTANCE.put(_out_560, obj_559.signingKeys.length);
-        for (const el_562 of obj_559.signingKeys)  {
-            SignedKey.META.serialize(sCtx_558, el_562, _out_560);
+    serialize(sCtx_562: MetaContext, obj_563: ServerDescriptor, _out_564: DataOut): void  {
+        _out_564.writeShort(obj_563.id);
+        IPAddressAndPortsList.META.serialize(sCtx_562, obj_563.ipAddress, _out_564);
+        SerializerPackNumber.INSTANCE.put(_out_564, obj_563.signingKeys.length);
+        for (const el_566 of obj_563.signingKeys)  {
+            SignedKey.META.serialize(sCtx_562, el_566, _out_564);
             
         }
         
     }
-    deserialize(sCtx_558: MetaContext, in__561: DataIn): ServerDescriptor  {
+    deserialize(sCtx_562: MetaContext, in__565: DataIn): ServerDescriptor  {
         try  {
-            let id_563: number;
-            let ipAddress_564: IPAddressAndPortsList;
-            let signingKeys_565: SignedKey[];
-            id_563 = in__561.readShort();
-            ipAddress_564 = IPAddressAndPortsList.META.deserialize(sCtx_558, in__561);
-            const len_567 = Number(DeserializerPackNumber.INSTANCE.put(in__561));
-            signingKeys_565 = new Array<SignedKey>(len_567);
-            for (let idx_566 = 0;
-            idx_566 < len_567;
-            idx_566++)  {
-                signingKeys_565[idx_566] = SignedKey.META.deserialize(sCtx_558, in__561);
+            let id_567: number;
+            let ipAddress_568: IPAddressAndPortsList;
+            let signingKeys_569: SignedKey[];
+            id_567 = in__565.readShort();
+            ipAddress_568 = IPAddressAndPortsList.META.deserialize(sCtx_562, in__565);
+            const len_571 = Number(DeserializerPackNumber.INSTANCE.put(in__565));
+            signingKeys_569 = new Array<SignedKey>(len_571);
+            for (let idx_570 = 0;
+            idx_570 < len_571;
+            idx_570++)  {
+                signingKeys_569[idx_570] = SignedKey.META.deserialize(sCtx_562, in__565);
                 
             }
-            return new ServerDescriptor(id_563, ipAddress_564, signingKeys_565);
+            return new ServerDescriptor(id_567, ipAddress_568, signingKeys_569);
             
         }
         catch (e)  {
@@ -6063,44 +6146,44 @@ export class ServerDescriptorMetaBodyImpl implements FastMetaType<ServerDescript
     
 }
 export class ServerDescriptorWithGeoMetaBodyImpl implements FastMetaType<ServerDescriptorWithGeo>  {
-    serialize(sCtx_568: MetaContext, obj_569: ServerDescriptorWithGeo, _out_570: DataOut): void  {
-        _out_570.writeShort(obj_569.id);
-        _out_570.writeInt(obj_569.time);
-        IPAddressAndPortsList.META.serialize(sCtx_568, obj_569.ipAddress, _out_570);
-        _out_570.writeDouble(obj_569.latitude);
-        _out_570.writeDouble(obj_569.longitude);
-        ServerType.META.serialize(sCtx_568, obj_569.type, _out_570);
-        SerializerPackNumber.INSTANCE.put(_out_570, obj_569.signingKeys.length);
-        for (const el_572 of obj_569.signingKeys)  {
-            SignedKey.META.serialize(sCtx_568, el_572, _out_570);
+    serialize(sCtx_572: MetaContext, obj_573: ServerDescriptorWithGeo, _out_574: DataOut): void  {
+        _out_574.writeShort(obj_573.id);
+        _out_574.writeInt(obj_573.time);
+        IPAddressAndPortsList.META.serialize(sCtx_572, obj_573.ipAddress, _out_574);
+        _out_574.writeDouble(obj_573.latitude);
+        _out_574.writeDouble(obj_573.longitude);
+        ServerType.META.serialize(sCtx_572, obj_573.type, _out_574);
+        SerializerPackNumber.INSTANCE.put(_out_574, obj_573.signingKeys.length);
+        for (const el_576 of obj_573.signingKeys)  {
+            SignedKey.META.serialize(sCtx_572, el_576, _out_574);
             
         }
         
     }
-    deserialize(sCtx_568: MetaContext, in__571: DataIn): ServerDescriptorWithGeo  {
+    deserialize(sCtx_572: MetaContext, in__575: DataIn): ServerDescriptorWithGeo  {
         try  {
-            let id_573: number;
-            let time_574: number;
-            let ipAddress_575: IPAddressAndPortsList;
-            let latitude_576: number;
-            let longitude_577: number;
-            let type_578: ServerType;
-            let signingKeys_579: SignedKey[];
-            id_573 = in__571.readShort();
-            time_574 = in__571.readInt();
-            ipAddress_575 = IPAddressAndPortsList.META.deserialize(sCtx_568, in__571);
-            latitude_576 = in__571.readDouble();
-            longitude_577 = in__571.readDouble();
-            type_578 = ServerType.META.deserialize(sCtx_568, in__571);
-            const len_581 = Number(DeserializerPackNumber.INSTANCE.put(in__571));
-            signingKeys_579 = new Array<SignedKey>(len_581);
-            for (let idx_580 = 0;
-            idx_580 < len_581;
-            idx_580++)  {
-                signingKeys_579[idx_580] = SignedKey.META.deserialize(sCtx_568, in__571);
+            let id_577: number;
+            let time_578: number;
+            let ipAddress_579: IPAddressAndPortsList;
+            let latitude_580: number;
+            let longitude_581: number;
+            let type_582: ServerType;
+            let signingKeys_583: SignedKey[];
+            id_577 = in__575.readShort();
+            time_578 = in__575.readInt();
+            ipAddress_579 = IPAddressAndPortsList.META.deserialize(sCtx_572, in__575);
+            latitude_580 = in__575.readDouble();
+            longitude_581 = in__575.readDouble();
+            type_582 = ServerType.META.deserialize(sCtx_572, in__575);
+            const len_585 = Number(DeserializerPackNumber.INSTANCE.put(in__575));
+            signingKeys_583 = new Array<SignedKey>(len_585);
+            for (let idx_584 = 0;
+            idx_584 < len_585;
+            idx_584++)  {
+                signingKeys_583[idx_584] = SignedKey.META.deserialize(sCtx_572, in__575);
                 
             }
-            return new ServerDescriptorWithGeo(id_573, time_574, ipAddress_575, latitude_576, longitude_577, type_578, signingKeys_579);
+            return new ServerDescriptorWithGeo(id_577, time_578, ipAddress_579, latitude_580, longitude_581, type_582, signingKeys_583);
             
         }
         catch (e)  {
@@ -6179,18 +6262,18 @@ export class ServerDescriptorWithGeoMetaBodyImpl implements FastMetaType<ServerD
     
 }
 export class SignAE_ED25519MetaBodyImpl implements FastMetaType<SignAE_ED25519>  {
-    serialize(sCtx_582: MetaContext, obj_583: SignAE_ED25519, _out_584: DataOut): void  {
-        if (obj_583.data.length !== 64) throw new Error(`IllegalStateException: Array length for obj_583.data must be 64 but was ${obj_583.data.length}`);
-        _out_584.write(obj_583.data);
+    serialize(sCtx_586: MetaContext, obj_587: SignAE_ED25519, _out_588: DataOut): void  {
+        if (obj_587.data.length !== 64) throw new Error(`IllegalStateException: Array length for obj_587.data must be 64 but was ${obj_587.data.length}`);
+        _out_588.write(obj_587.data);
         
     }
-    deserialize(sCtx_582: MetaContext, in__585: DataIn): SignAE_ED25519  {
+    deserialize(sCtx_586: MetaContext, in__589: DataIn): SignAE_ED25519  {
         try  {
-            let data_587: Uint8Array;
-            const len_589 = 64;
-            const bytes_590 = in__585.readBytes(len_589);
-            data_587 = bytes_590;
-            return new SignAE_ED25519(data_587);
+            let data_591: Uint8Array;
+            const len_593 = 64;
+            const bytes_594 = in__589.readBytes(len_593);
+            data_591 = bytes_594;
+            return new SignAE_ED25519(data_591);
             
         }
         catch (e)  {
@@ -6245,13 +6328,13 @@ export class SignAE_ED25519MetaBodyImpl implements FastMetaType<SignAE_ED25519> 
     
 }
 export class SignAE_ED25519MetaImpl implements FastMetaType<SignAE_ED25519>  {
-    serialize(sCtx_591: MetaContext, obj_593: SignAE_ED25519, _out_594: DataOut): void  {
-        (SignAE_ED25519 as any).META_BODY.serialize(sCtx_591, obj_593, _out_594);
+    serialize(sCtx_595: MetaContext, obj_597: SignAE_ED25519, _out_598: DataOut): void  {
+        (SignAE_ED25519 as any).META_BODY.serialize(sCtx_595, obj_597, _out_598);
         
     }
-    deserialize(sCtx_592: MetaContext, in__595: DataIn): SignAE_ED25519  {
+    deserialize(sCtx_596: MetaContext, in__599: DataIn): SignAE_ED25519  {
         try  {
-            return (SignAE_ED25519 as any).META_BODY.deserialize(sCtx_592, in__595);
+            return (SignAE_ED25519 as any).META_BODY.deserialize(sCtx_596, in__599);
             
         }
         catch (e)  {
@@ -6293,18 +6376,18 @@ export class SignAE_ED25519MetaImpl implements FastMetaType<SignAE_ED25519>  {
     
 }
 export class SignedKeyMetaBodyImpl implements FastMetaType<SignedKey>  {
-    serialize(sCtx_596: MetaContext, obj_597: SignedKey, _out_598: DataOut): void  {
-        Key.META.serialize(sCtx_596, obj_597.key, _out_598);
-        Sign.META.serialize(sCtx_596, obj_597.sign, _out_598);
+    serialize(sCtx_600: MetaContext, obj_601: SignedKey, _out_602: DataOut): void  {
+        Key.META.serialize(sCtx_600, obj_601.key, _out_602);
+        Sign.META.serialize(sCtx_600, obj_601.sign, _out_602);
         
     }
-    deserialize(sCtx_596: MetaContext, in__599: DataIn): SignedKey  {
+    deserialize(sCtx_600: MetaContext, in__603: DataIn): SignedKey  {
         try  {
-            let _key_600: Key;
-            let sign_601: Sign;
-            _key_600 = Key.META.deserialize(sCtx_596, in__599);
-            sign_601 = Sign.META.deserialize(sCtx_596, in__599);
-            return new SignedKey(_key_600, sign_601);
+            let _key_604: Key;
+            let sign_605: Sign;
+            _key_604 = Key.META.deserialize(sCtx_600, in__603);
+            sign_605 = Sign.META.deserialize(sCtx_600, in__603);
+            return new SignedKey(_key_604, sign_605);
             
         }
         catch (e)  {
@@ -6363,18 +6446,18 @@ export class SignedKeyMetaBodyImpl implements FastMetaType<SignedKey>  {
     
 }
 export class SignHYDROGENMetaBodyImpl implements FastMetaType<SignHYDROGEN>  {
-    serialize(sCtx_602: MetaContext, obj_603: SignHYDROGEN, _out_604: DataOut): void  {
-        if (obj_603.data.length !== 64) throw new Error(`IllegalStateException: Array length for obj_603.data must be 64 but was ${obj_603.data.length}`);
-        _out_604.write(obj_603.data);
+    serialize(sCtx_606: MetaContext, obj_607: SignHYDROGEN, _out_608: DataOut): void  {
+        if (obj_607.data.length !== 64) throw new Error(`IllegalStateException: Array length for obj_607.data must be 64 but was ${obj_607.data.length}`);
+        _out_608.write(obj_607.data);
         
     }
-    deserialize(sCtx_602: MetaContext, in__605: DataIn): SignHYDROGEN  {
+    deserialize(sCtx_606: MetaContext, in__609: DataIn): SignHYDROGEN  {
         try  {
-            let data_607: Uint8Array;
-            const len_609 = 64;
-            const bytes_610 = in__605.readBytes(len_609);
-            data_607 = bytes_610;
-            return new SignHYDROGEN(data_607);
+            let data_611: Uint8Array;
+            const len_613 = 64;
+            const bytes_614 = in__609.readBytes(len_613);
+            data_611 = bytes_614;
+            return new SignHYDROGEN(data_611);
             
         }
         catch (e)  {
@@ -6429,13 +6512,13 @@ export class SignHYDROGENMetaBodyImpl implements FastMetaType<SignHYDROGEN>  {
     
 }
 export class SignHYDROGENMetaImpl implements FastMetaType<SignHYDROGEN>  {
-    serialize(sCtx_611: MetaContext, obj_613: SignHYDROGEN, _out_614: DataOut): void  {
-        (SignHYDROGEN as any).META_BODY.serialize(sCtx_611, obj_613, _out_614);
+    serialize(sCtx_615: MetaContext, obj_617: SignHYDROGEN, _out_618: DataOut): void  {
+        (SignHYDROGEN as any).META_BODY.serialize(sCtx_615, obj_617, _out_618);
         
     }
-    deserialize(sCtx_612: MetaContext, in__615: DataIn): SignHYDROGEN  {
+    deserialize(sCtx_616: MetaContext, in__619: DataIn): SignHYDROGEN  {
         try  {
-            return (SignHYDROGEN as any).META_BODY.deserialize(sCtx_612, in__615);
+            return (SignHYDROGEN as any).META_BODY.deserialize(sCtx_616, in__619);
             
         }
         catch (e)  {
@@ -6477,18 +6560,18 @@ export class SignHYDROGENMetaImpl implements FastMetaType<SignHYDROGEN>  {
     
 }
 export class SignP256AesGcmMetaBodyImpl implements FastMetaType<SignP256AesGcm>  {
-    serialize(sCtx_616: MetaContext, obj_617: SignP256AesGcm, _out_618: DataOut): void  {
-        if (obj_617.data.length !== 64) throw new Error(`IllegalStateException: Array length for obj_617.data must be 64 but was ${obj_617.data.length}`);
-        _out_618.write(obj_617.data);
+    serialize(sCtx_620: MetaContext, obj_621: SignP256AesGcm, _out_622: DataOut): void  {
+        if (obj_621.data.length !== 64) throw new Error(`IllegalStateException: Array length for obj_621.data must be 64 but was ${obj_621.data.length}`);
+        _out_622.write(obj_621.data);
         
     }
-    deserialize(sCtx_616: MetaContext, in__619: DataIn): SignP256AesGcm  {
+    deserialize(sCtx_620: MetaContext, in__623: DataIn): SignP256AesGcm  {
         try  {
-            let data_621: Uint8Array;
-            const len_623 = 64;
-            const bytes_624 = in__619.readBytes(len_623);
-            data_621 = bytes_624;
-            return new SignP256AesGcm(data_621);
+            let data_625: Uint8Array;
+            const len_627 = 64;
+            const bytes_628 = in__623.readBytes(len_627);
+            data_625 = bytes_628;
+            return new SignP256AesGcm(data_625);
             
         }
         catch (e)  {
@@ -6543,13 +6626,13 @@ export class SignP256AesGcmMetaBodyImpl implements FastMetaType<SignP256AesGcm> 
     
 }
 export class SignP256AesGcmMetaImpl implements FastMetaType<SignP256AesGcm>  {
-    serialize(sCtx_625: MetaContext, obj_627: SignP256AesGcm, _out_628: DataOut): void  {
-        (SignP256AesGcm as any).META_BODY.serialize(sCtx_625, obj_627, _out_628);
+    serialize(sCtx_629: MetaContext, obj_631: SignP256AesGcm, _out_632: DataOut): void  {
+        (SignP256AesGcm as any).META_BODY.serialize(sCtx_629, obj_631, _out_632);
         
     }
-    deserialize(sCtx_626: MetaContext, in__629: DataIn): SignP256AesGcm  {
+    deserialize(sCtx_630: MetaContext, in__633: DataIn): SignP256AesGcm  {
         try  {
-            return (SignP256AesGcm as any).META_BODY.deserialize(sCtx_626, in__629);
+            return (SignP256AesGcm as any).META_BODY.deserialize(sCtx_630, in__633);
             
         }
         catch (e)  {
@@ -6591,18 +6674,18 @@ export class SignP256AesGcmMetaImpl implements FastMetaType<SignP256AesGcm>  {
     
 }
 export class SodiumChacha20Poly1305MetaBodyImpl implements FastMetaType<SodiumChacha20Poly1305>  {
-    serialize(sCtx_630: MetaContext, obj_631: SodiumChacha20Poly1305, _out_632: DataOut): void  {
-        if (obj_631.data.length !== 32) throw new Error(`IllegalStateException: Array length for obj_631.data must be 32 but was ${obj_631.data.length}`);
-        _out_632.write(obj_631.data);
+    serialize(sCtx_634: MetaContext, obj_635: SodiumChacha20Poly1305, _out_636: DataOut): void  {
+        if (obj_635.data.length !== 32) throw new Error(`IllegalStateException: Array length for obj_635.data must be 32 but was ${obj_635.data.length}`);
+        _out_636.write(obj_635.data);
         
     }
-    deserialize(sCtx_630: MetaContext, in__633: DataIn): SodiumChacha20Poly1305  {
+    deserialize(sCtx_634: MetaContext, in__637: DataIn): SodiumChacha20Poly1305  {
         try  {
-            let data_635: Uint8Array;
-            const len_637 = 32;
-            const bytes_638 = in__633.readBytes(len_637);
-            data_635 = bytes_638;
-            return new SodiumChacha20Poly1305(data_635);
+            let data_639: Uint8Array;
+            const len_641 = 32;
+            const bytes_642 = in__637.readBytes(len_641);
+            data_639 = bytes_642;
+            return new SodiumChacha20Poly1305(data_639);
             
         }
         catch (e)  {
@@ -6657,13 +6740,13 @@ export class SodiumChacha20Poly1305MetaBodyImpl implements FastMetaType<SodiumCh
     
 }
 export class SodiumChacha20Poly1305MetaImpl implements FastMetaType<SodiumChacha20Poly1305>  {
-    serialize(sCtx_639: MetaContext, obj_641: SodiumChacha20Poly1305, _out_642: DataOut): void  {
-        (SodiumChacha20Poly1305 as any).META_BODY.serialize(sCtx_639, obj_641, _out_642);
+    serialize(sCtx_643: MetaContext, obj_645: SodiumChacha20Poly1305, _out_646: DataOut): void  {
+        (SodiumChacha20Poly1305 as any).META_BODY.serialize(sCtx_643, obj_645, _out_646);
         
     }
-    deserialize(sCtx_640: MetaContext, in__643: DataIn): SodiumChacha20Poly1305  {
+    deserialize(sCtx_644: MetaContext, in__647: DataIn): SodiumChacha20Poly1305  {
         try  {
-            return (SodiumChacha20Poly1305 as any).META_BODY.deserialize(sCtx_640, in__643);
+            return (SodiumChacha20Poly1305 as any).META_BODY.deserialize(sCtx_644, in__647);
             
         }
         catch (e)  {
@@ -6705,18 +6788,18 @@ export class SodiumChacha20Poly1305MetaImpl implements FastMetaType<SodiumChacha
     
 }
 export class SodiumCurvePrivateMetaBodyImpl implements FastMetaType<SodiumCurvePrivate>  {
-    serialize(sCtx_644: MetaContext, obj_645: SodiumCurvePrivate, _out_646: DataOut): void  {
-        if (obj_645.data.length !== 32) throw new Error(`IllegalStateException: Array length for obj_645.data must be 32 but was ${obj_645.data.length}`);
-        _out_646.write(obj_645.data);
+    serialize(sCtx_648: MetaContext, obj_649: SodiumCurvePrivate, _out_650: DataOut): void  {
+        if (obj_649.data.length !== 32) throw new Error(`IllegalStateException: Array length for obj_649.data must be 32 but was ${obj_649.data.length}`);
+        _out_650.write(obj_649.data);
         
     }
-    deserialize(sCtx_644: MetaContext, in__647: DataIn): SodiumCurvePrivate  {
+    deserialize(sCtx_648: MetaContext, in__651: DataIn): SodiumCurvePrivate  {
         try  {
-            let data_649: Uint8Array;
-            const len_651 = 32;
-            const bytes_652 = in__647.readBytes(len_651);
-            data_649 = bytes_652;
-            return new SodiumCurvePrivate(data_649);
+            let data_653: Uint8Array;
+            const len_655 = 32;
+            const bytes_656 = in__651.readBytes(len_655);
+            data_653 = bytes_656;
+            return new SodiumCurvePrivate(data_653);
             
         }
         catch (e)  {
@@ -6771,13 +6854,13 @@ export class SodiumCurvePrivateMetaBodyImpl implements FastMetaType<SodiumCurveP
     
 }
 export class SodiumCurvePrivateMetaImpl implements FastMetaType<SodiumCurvePrivate>  {
-    serialize(sCtx_653: MetaContext, obj_655: SodiumCurvePrivate, _out_656: DataOut): void  {
-        (SodiumCurvePrivate as any).META_BODY.serialize(sCtx_653, obj_655, _out_656);
+    serialize(sCtx_657: MetaContext, obj_659: SodiumCurvePrivate, _out_660: DataOut): void  {
+        (SodiumCurvePrivate as any).META_BODY.serialize(sCtx_657, obj_659, _out_660);
         
     }
-    deserialize(sCtx_654: MetaContext, in__657: DataIn): SodiumCurvePrivate  {
+    deserialize(sCtx_658: MetaContext, in__661: DataIn): SodiumCurvePrivate  {
         try  {
-            return (SodiumCurvePrivate as any).META_BODY.deserialize(sCtx_654, in__657);
+            return (SodiumCurvePrivate as any).META_BODY.deserialize(sCtx_658, in__661);
             
         }
         catch (e)  {
@@ -6819,18 +6902,18 @@ export class SodiumCurvePrivateMetaImpl implements FastMetaType<SodiumCurvePriva
     
 }
 export class SodiumCurvePublicMetaBodyImpl implements FastMetaType<SodiumCurvePublic>  {
-    serialize(sCtx_658: MetaContext, obj_659: SodiumCurvePublic, _out_660: DataOut): void  {
-        if (obj_659.data.length !== 32) throw new Error(`IllegalStateException: Array length for obj_659.data must be 32 but was ${obj_659.data.length}`);
-        _out_660.write(obj_659.data);
+    serialize(sCtx_662: MetaContext, obj_663: SodiumCurvePublic, _out_664: DataOut): void  {
+        if (obj_663.data.length !== 32) throw new Error(`IllegalStateException: Array length for obj_663.data must be 32 but was ${obj_663.data.length}`);
+        _out_664.write(obj_663.data);
         
     }
-    deserialize(sCtx_658: MetaContext, in__661: DataIn): SodiumCurvePublic  {
+    deserialize(sCtx_662: MetaContext, in__665: DataIn): SodiumCurvePublic  {
         try  {
-            let data_663: Uint8Array;
-            const len_665 = 32;
-            const bytes_666 = in__661.readBytes(len_665);
-            data_663 = bytes_666;
-            return new SodiumCurvePublic(data_663);
+            let data_667: Uint8Array;
+            const len_669 = 32;
+            const bytes_670 = in__665.readBytes(len_669);
+            data_667 = bytes_670;
+            return new SodiumCurvePublic(data_667);
             
         }
         catch (e)  {
@@ -6885,13 +6968,13 @@ export class SodiumCurvePublicMetaBodyImpl implements FastMetaType<SodiumCurvePu
     
 }
 export class SodiumCurvePublicMetaImpl implements FastMetaType<SodiumCurvePublic>  {
-    serialize(sCtx_667: MetaContext, obj_669: SodiumCurvePublic, _out_670: DataOut): void  {
-        (SodiumCurvePublic as any).META_BODY.serialize(sCtx_667, obj_669, _out_670);
+    serialize(sCtx_671: MetaContext, obj_673: SodiumCurvePublic, _out_674: DataOut): void  {
+        (SodiumCurvePublic as any).META_BODY.serialize(sCtx_671, obj_673, _out_674);
         
     }
-    deserialize(sCtx_668: MetaContext, in__671: DataIn): SodiumCurvePublic  {
+    deserialize(sCtx_672: MetaContext, in__675: DataIn): SodiumCurvePublic  {
         try  {
-            return (SodiumCurvePublic as any).META_BODY.deserialize(sCtx_668, in__671);
+            return (SodiumCurvePublic as any).META_BODY.deserialize(sCtx_672, in__675);
             
         }
         catch (e)  {
@@ -6933,18 +7016,18 @@ export class SodiumCurvePublicMetaImpl implements FastMetaType<SodiumCurvePublic
     
 }
 export class SodiumSignPrivateMetaBodyImpl implements FastMetaType<SodiumSignPrivate>  {
-    serialize(sCtx_672: MetaContext, obj_673: SodiumSignPrivate, _out_674: DataOut): void  {
-        if (obj_673.data.length !== 64) throw new Error(`IllegalStateException: Array length for obj_673.data must be 64 but was ${obj_673.data.length}`);
-        _out_674.write(obj_673.data);
+    serialize(sCtx_676: MetaContext, obj_677: SodiumSignPrivate, _out_678: DataOut): void  {
+        if (obj_677.data.length !== 64) throw new Error(`IllegalStateException: Array length for obj_677.data must be 64 but was ${obj_677.data.length}`);
+        _out_678.write(obj_677.data);
         
     }
-    deserialize(sCtx_672: MetaContext, in__675: DataIn): SodiumSignPrivate  {
+    deserialize(sCtx_676: MetaContext, in__679: DataIn): SodiumSignPrivate  {
         try  {
-            let data_677: Uint8Array;
-            const len_679 = 64;
-            const bytes_680 = in__675.readBytes(len_679);
-            data_677 = bytes_680;
-            return new SodiumSignPrivate(data_677);
+            let data_681: Uint8Array;
+            const len_683 = 64;
+            const bytes_684 = in__679.readBytes(len_683);
+            data_681 = bytes_684;
+            return new SodiumSignPrivate(data_681);
             
         }
         catch (e)  {
@@ -6999,13 +7082,13 @@ export class SodiumSignPrivateMetaBodyImpl implements FastMetaType<SodiumSignPri
     
 }
 export class SodiumSignPrivateMetaImpl implements FastMetaType<SodiumSignPrivate>  {
-    serialize(sCtx_681: MetaContext, obj_683: SodiumSignPrivate, _out_684: DataOut): void  {
-        (SodiumSignPrivate as any).META_BODY.serialize(sCtx_681, obj_683, _out_684);
+    serialize(sCtx_685: MetaContext, obj_687: SodiumSignPrivate, _out_688: DataOut): void  {
+        (SodiumSignPrivate as any).META_BODY.serialize(sCtx_685, obj_687, _out_688);
         
     }
-    deserialize(sCtx_682: MetaContext, in__685: DataIn): SodiumSignPrivate  {
+    deserialize(sCtx_686: MetaContext, in__689: DataIn): SodiumSignPrivate  {
         try  {
-            return (SodiumSignPrivate as any).META_BODY.deserialize(sCtx_682, in__685);
+            return (SodiumSignPrivate as any).META_BODY.deserialize(sCtx_686, in__689);
             
         }
         catch (e)  {
@@ -7047,18 +7130,18 @@ export class SodiumSignPrivateMetaImpl implements FastMetaType<SodiumSignPrivate
     
 }
 export class SodiumSignPublicMetaBodyImpl implements FastMetaType<SodiumSignPublic>  {
-    serialize(sCtx_686: MetaContext, obj_687: SodiumSignPublic, _out_688: DataOut): void  {
-        if (obj_687.data.length !== 32) throw new Error(`IllegalStateException: Array length for obj_687.data must be 32 but was ${obj_687.data.length}`);
-        _out_688.write(obj_687.data);
+    serialize(sCtx_690: MetaContext, obj_691: SodiumSignPublic, _out_692: DataOut): void  {
+        if (obj_691.data.length !== 32) throw new Error(`IllegalStateException: Array length for obj_691.data must be 32 but was ${obj_691.data.length}`);
+        _out_692.write(obj_691.data);
         
     }
-    deserialize(sCtx_686: MetaContext, in__689: DataIn): SodiumSignPublic  {
+    deserialize(sCtx_690: MetaContext, in__693: DataIn): SodiumSignPublic  {
         try  {
-            let data_691: Uint8Array;
-            const len_693 = 32;
-            const bytes_694 = in__689.readBytes(len_693);
-            data_691 = bytes_694;
-            return new SodiumSignPublic(data_691);
+            let data_695: Uint8Array;
+            const len_697 = 32;
+            const bytes_698 = in__693.readBytes(len_697);
+            data_695 = bytes_698;
+            return new SodiumSignPublic(data_695);
             
         }
         catch (e)  {
@@ -7113,13 +7196,13 @@ export class SodiumSignPublicMetaBodyImpl implements FastMetaType<SodiumSignPubl
     
 }
 export class SodiumSignPublicMetaImpl implements FastMetaType<SodiumSignPublic>  {
-    serialize(sCtx_695: MetaContext, obj_697: SodiumSignPublic, _out_698: DataOut): void  {
-        (SodiumSignPublic as any).META_BODY.serialize(sCtx_695, obj_697, _out_698);
+    serialize(sCtx_699: MetaContext, obj_701: SodiumSignPublic, _out_702: DataOut): void  {
+        (SodiumSignPublic as any).META_BODY.serialize(sCtx_699, obj_701, _out_702);
         
     }
-    deserialize(sCtx_696: MetaContext, in__699: DataIn): SodiumSignPublic  {
+    deserialize(sCtx_700: MetaContext, in__703: DataIn): SodiumSignPublic  {
         try  {
-            return (SodiumSignPublic as any).META_BODY.deserialize(sCtx_696, in__699);
+            return (SodiumSignPublic as any).META_BODY.deserialize(sCtx_700, in__703);
             
         }
         catch (e)  {
@@ -7161,48 +7244,48 @@ export class SodiumSignPublicMetaImpl implements FastMetaType<SodiumSignPublic> 
     
 }
 export class TelemetryCPPMetaBodyImpl implements FastMetaType<TelemetryCPP>  {
-    serialize(sCtx_700: MetaContext, obj_701: TelemetryCPP, _out_702: DataOut): void  {
-        _out_702.writeInt(obj_701.utm_id);
-        SerializerPackNumber.INSTANCE.put(_out_702, obj_701.blob.length);
-        _out_702.write(obj_701.blob);
-        const stringBytes_705 = new TextEncoder().encode(obj_701.lib_version);
-        SerializerPackNumber.INSTANCE.put(_out_702, stringBytes_705.length);
-        _out_702.write(stringBytes_705);
-        const stringBytes_707 = new TextEncoder().encode(obj_701.os);
-        SerializerPackNumber.INSTANCE.put(_out_702, stringBytes_707.length);
-        _out_702.write(stringBytes_707);
-        const stringBytes_709 = new TextEncoder().encode(obj_701.compiler);
-        SerializerPackNumber.INSTANCE.put(_out_702, stringBytes_709.length);
-        _out_702.write(stringBytes_709);
+    serialize(sCtx_704: MetaContext, obj_705: TelemetryCPP, _out_706: DataOut): void  {
+        _out_706.writeInt(obj_705.utm_id);
+        SerializerPackNumber.INSTANCE.put(_out_706, obj_705.blob.length);
+        _out_706.write(obj_705.blob);
+        const stringBytes_709 = new TextEncoder().encode(obj_705.lib_version);
+        SerializerPackNumber.INSTANCE.put(_out_706, stringBytes_709.length);
+        _out_706.write(stringBytes_709);
+        const stringBytes_711 = new TextEncoder().encode(obj_705.os);
+        SerializerPackNumber.INSTANCE.put(_out_706, stringBytes_711.length);
+        _out_706.write(stringBytes_711);
+        const stringBytes_713 = new TextEncoder().encode(obj_705.compiler);
+        SerializerPackNumber.INSTANCE.put(_out_706, stringBytes_713.length);
+        _out_706.write(stringBytes_713);
         
     }
-    deserialize(sCtx_700: MetaContext, in__703: DataIn): TelemetryCPP  {
+    deserialize(sCtx_704: MetaContext, in__707: DataIn): TelemetryCPP  {
         try  {
-            let utm_id_711: number;
-            let blob_712: Uint8Array;
-            let lib_version_713: string;
-            let os_714: string;
-            let compiler_715: string;
-            utm_id_711 = in__703.readInt();
-            const len_717 = Number(DeserializerPackNumber.INSTANCE.put(in__703));
-            const bytes_718 = in__703.readBytes(len_717);
-            blob_712 = bytes_718;
-            let stringBytes_719: Uint8Array;
-            const len_721 = Number(DeserializerPackNumber.INSTANCE.put(in__703));
-            const bytes_722 = in__703.readBytes(len_721);
-            stringBytes_719 = bytes_722;
-            lib_version_713 = new TextDecoder('utf-8').decode(stringBytes_719);
+            let utm_id_715: number;
+            let blob_716: Uint8Array;
+            let lib_version_717: string;
+            let os_718: string;
+            let compiler_719: string;
+            utm_id_715 = in__707.readInt();
+            const len_721 = Number(DeserializerPackNumber.INSTANCE.put(in__707));
+            const bytes_722 = in__707.readBytes(len_721);
+            blob_716 = bytes_722;
             let stringBytes_723: Uint8Array;
-            const len_725 = Number(DeserializerPackNumber.INSTANCE.put(in__703));
-            const bytes_726 = in__703.readBytes(len_725);
+            const len_725 = Number(DeserializerPackNumber.INSTANCE.put(in__707));
+            const bytes_726 = in__707.readBytes(len_725);
             stringBytes_723 = bytes_726;
-            os_714 = new TextDecoder('utf-8').decode(stringBytes_723);
+            lib_version_717 = new TextDecoder('utf-8').decode(stringBytes_723);
             let stringBytes_727: Uint8Array;
-            const len_729 = Number(DeserializerPackNumber.INSTANCE.put(in__703));
-            const bytes_730 = in__703.readBytes(len_729);
+            const len_729 = Number(DeserializerPackNumber.INSTANCE.put(in__707));
+            const bytes_730 = in__707.readBytes(len_729);
             stringBytes_727 = bytes_730;
-            compiler_715 = new TextDecoder('utf-8').decode(stringBytes_727);
-            return new TelemetryCPP(utm_id_711, blob_712, lib_version_713, os_714, compiler_715);
+            os_718 = new TextDecoder('utf-8').decode(stringBytes_727);
+            let stringBytes_731: Uint8Array;
+            const len_733 = Number(DeserializerPackNumber.INSTANCE.put(in__707));
+            const bytes_734 = in__707.readBytes(len_733);
+            stringBytes_731 = bytes_734;
+            compiler_719 = new TextDecoder('utf-8').decode(stringBytes_731);
+            return new TelemetryCPP(utm_id_715, blob_716, lib_version_717, os_718, compiler_719);
             
         }
         catch (e)  {
@@ -7273,13 +7356,13 @@ export class TelemetryCPPMetaBodyImpl implements FastMetaType<TelemetryCPP>  {
     
 }
 export class TelemetryCPPMetaImpl implements FastMetaType<TelemetryCPP>  {
-    serialize(sCtx_731: MetaContext, obj_733: TelemetryCPP, _out_734: DataOut): void  {
-        (TelemetryCPP as any).META_BODY.serialize(sCtx_731, obj_733, _out_734);
+    serialize(sCtx_735: MetaContext, obj_737: TelemetryCPP, _out_738: DataOut): void  {
+        (TelemetryCPP as any).META_BODY.serialize(sCtx_735, obj_737, _out_738);
         
     }
-    deserialize(sCtx_732: MetaContext, in__735: DataIn): TelemetryCPP  {
+    deserialize(sCtx_736: MetaContext, in__739: DataIn): TelemetryCPP  {
         try  {
-            return (TelemetryCPP as any).META_BODY.deserialize(sCtx_732, in__735);
+            return (TelemetryCPP as any).META_BODY.deserialize(sCtx_736, in__739);
             
         }
         catch (e)  {
@@ -7321,18 +7404,18 @@ export class TelemetryCPPMetaImpl implements FastMetaType<TelemetryCPP>  {
     
 }
 export class UapMetaBodyImpl implements FastMetaType<Uap>  {
-    serialize(sCtx_736: MetaContext, obj_737: Uap, _out_738: DataOut): void  {
-        _out_738.writeLong(obj_737.deltaMs);
-        _out_738.writeLong(obj_737.lastReadTimestamp);
+    serialize(sCtx_740: MetaContext, obj_741: Uap, _out_742: DataOut): void  {
+        _out_742.writeLong(obj_741.deltaMs);
+        _out_742.writeLong(obj_741.lastReadTimestamp);
         
     }
-    deserialize(sCtx_736: MetaContext, in__739: DataIn): Uap  {
+    deserialize(sCtx_740: MetaContext, in__743: DataIn): Uap  {
         try  {
-            let deltaMs_740: bigint;
-            let lastReadTimestamp_741: bigint;
-            deltaMs_740 = in__739.readLong();
-            lastReadTimestamp_741 = in__739.readLong();
-            return new Uap(deltaMs_740, lastReadTimestamp_741);
+            let deltaMs_744: bigint;
+            let lastReadTimestamp_745: bigint;
+            deltaMs_744 = in__743.readLong();
+            lastReadTimestamp_745 = in__743.readLong();
+            return new Uap(deltaMs_744, lastReadTimestamp_745);
             
         }
         catch (e)  {
@@ -7391,18 +7474,18 @@ export class UapMetaBodyImpl implements FastMetaType<Uap>  {
     
 }
 export class UUIDAndCloudMetaBodyImpl implements FastMetaType<UUIDAndCloud>  {
-    serialize(sCtx_742: MetaContext, obj_743: UUIDAndCloud, _out_744: DataOut): void  {
-        FastMeta.META_UUID.serialize(sCtx_742, obj_743.uid, _out_744);
-        Cloud.META.serialize(sCtx_742, obj_743.cloud, _out_744);
+    serialize(sCtx_746: MetaContext, obj_747: UUIDAndCloud, _out_748: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_746, obj_747.uid, _out_748);
+        Cloud.META.serialize(sCtx_746, obj_747.cloud, _out_748);
         
     }
-    deserialize(sCtx_742: MetaContext, in__745: DataIn): UUIDAndCloud  {
+    deserialize(sCtx_746: MetaContext, in__749: DataIn): UUIDAndCloud  {
         try  {
-            let uid_746: UUID;
-            let cloud_747: Cloud;
-            uid_746 = FastMeta.META_UUID.deserialize(sCtx_742, in__745);
-            cloud_747 = Cloud.META.deserialize(sCtx_742, in__745);
-            return new UUIDAndCloud(uid_746, cloud_747);
+            let uid_750: UUID;
+            let cloud_751: Cloud;
+            uid_750 = FastMeta.META_UUID.deserialize(sCtx_746, in__749);
+            cloud_751 = Cloud.META.deserialize(sCtx_746, in__749);
+            return new UUIDAndCloud(uid_750, cloud_751);
             
         }
         catch (e)  {
@@ -7461,21 +7544,21 @@ export class UUIDAndCloudMetaBodyImpl implements FastMetaType<UUIDAndCloud>  {
     
 }
 export class WorkProofBCryptMetaBodyImpl implements FastMetaType<WorkProofBCrypt>  {
-    serialize(sCtx_761: MetaContext, obj_762: WorkProofBCrypt, _out_763: DataOut): void  {
-        _out_763.writeByte(obj_762.costBCrypt);
-        _out_763.writeByte(obj_762.poolSize);
-        _out_763.writeInt(obj_762.maxHashVal);
+    serialize(sCtx_752: MetaContext, obj_753: WorkProofBCrypt, _out_754: DataOut): void  {
+        _out_754.writeByte(obj_753.costBCrypt);
+        _out_754.writeByte(obj_753.poolSize);
+        _out_754.writeInt(obj_753.maxHashVal);
         
     }
-    deserialize(sCtx_761: MetaContext, in__764: DataIn): WorkProofBCrypt  {
+    deserialize(sCtx_752: MetaContext, in__755: DataIn): WorkProofBCrypt  {
         try  {
-            let costBCrypt_765: number;
-            let poolSize_766: number;
-            let maxHashVal_767: number;
-            costBCrypt_765 = in__764.readByte();
-            poolSize_766 = in__764.readByte();
-            maxHashVal_767 = in__764.readInt();
-            return new WorkProofBCrypt(costBCrypt_765, poolSize_766, maxHashVal_767);
+            let costBCrypt_756: number;
+            let poolSize_757: number;
+            let maxHashVal_758: number;
+            costBCrypt_756 = in__755.readByte();
+            poolSize_757 = in__755.readByte();
+            maxHashVal_758 = in__755.readInt();
+            return new WorkProofBCrypt(costBCrypt_756, poolSize_757, maxHashVal_758);
             
         }
         catch (e)  {
@@ -7538,13 +7621,13 @@ export class WorkProofBCryptMetaBodyImpl implements FastMetaType<WorkProofBCrypt
     
 }
 export class WorkProofBCryptMetaImpl implements FastMetaType<WorkProofBCrypt>  {
-    serialize(sCtx_768: MetaContext, obj_770: WorkProofBCrypt, _out_771: DataOut): void  {
-        (WorkProofBCrypt as any).META_BODY.serialize(sCtx_768, obj_770, _out_771);
+    serialize(sCtx_759: MetaContext, obj_761: WorkProofBCrypt, _out_762: DataOut): void  {
+        (WorkProofBCrypt as any).META_BODY.serialize(sCtx_759, obj_761, _out_762);
         
     }
-    deserialize(sCtx_769: MetaContext, in__772: DataIn): WorkProofBCrypt  {
+    deserialize(sCtx_760: MetaContext, in__763: DataIn): WorkProofBCrypt  {
         try  {
-            return (WorkProofBCrypt as any).META_BODY.deserialize(sCtx_769, in__772);
+            return (WorkProofBCrypt as any).META_BODY.deserialize(sCtx_760, in__763);
             
         }
         catch (e)  {
@@ -7586,39 +7669,39 @@ export class WorkProofBCryptMetaImpl implements FastMetaType<WorkProofBCrypt>  {
     
 }
 export class WorkProofDTOMetaBodyImpl implements FastMetaType<WorkProofDTO>  {
-    serialize(sCtx_773: MetaContext, obj_774: WorkProofDTO, _out_775: DataOut): void  {
-        const stringBytes_777 = new TextEncoder().encode(obj_774.salt);
-        SerializerPackNumber.INSTANCE.put(_out_775, stringBytes_777.length);
-        _out_775.write(stringBytes_777);
-        const stringBytes_779 = new TextEncoder().encode(obj_774.suffix);
-        SerializerPackNumber.INSTANCE.put(_out_775, stringBytes_779.length);
-        _out_775.write(stringBytes_779);
-        _out_775.writeByte(obj_774.poolSize);
-        _out_775.writeInt(obj_774.maxHashVal);
-        SignedKey.META.serialize(sCtx_773, obj_774.globalKey, _out_775);
+    serialize(sCtx_764: MetaContext, obj_765: WorkProofDTO, _out_766: DataOut): void  {
+        const stringBytes_768 = new TextEncoder().encode(obj_765.salt);
+        SerializerPackNumber.INSTANCE.put(_out_766, stringBytes_768.length);
+        _out_766.write(stringBytes_768);
+        const stringBytes_770 = new TextEncoder().encode(obj_765.suffix);
+        SerializerPackNumber.INSTANCE.put(_out_766, stringBytes_770.length);
+        _out_766.write(stringBytes_770);
+        _out_766.writeByte(obj_765.poolSize);
+        _out_766.writeInt(obj_765.maxHashVal);
+        SignedKey.META.serialize(sCtx_764, obj_765.globalKey, _out_766);
         
     }
-    deserialize(sCtx_773: MetaContext, in__776: DataIn): WorkProofDTO  {
+    deserialize(sCtx_764: MetaContext, in__767: DataIn): WorkProofDTO  {
         try  {
-            let salt_781: string;
-            let suffix_782: string;
-            let poolSize_783: number;
-            let maxHashVal_784: number;
-            let globalKey_785: SignedKey;
-            let stringBytes_786: Uint8Array;
-            const len_788 = Number(DeserializerPackNumber.INSTANCE.put(in__776));
-            const bytes_789 = in__776.readBytes(len_788);
-            stringBytes_786 = bytes_789;
-            salt_781 = new TextDecoder('utf-8').decode(stringBytes_786);
-            let stringBytes_790: Uint8Array;
-            const len_792 = Number(DeserializerPackNumber.INSTANCE.put(in__776));
-            const bytes_793 = in__776.readBytes(len_792);
-            stringBytes_790 = bytes_793;
-            suffix_782 = new TextDecoder('utf-8').decode(stringBytes_790);
-            poolSize_783 = in__776.readByte();
-            maxHashVal_784 = in__776.readInt();
-            globalKey_785 = SignedKey.META.deserialize(sCtx_773, in__776);
-            return new WorkProofDTO(salt_781, suffix_782, poolSize_783, maxHashVal_784, globalKey_785);
+            let salt_772: string;
+            let suffix_773: string;
+            let poolSize_774: number;
+            let maxHashVal_775: number;
+            let globalKey_776: SignedKey;
+            let stringBytes_777: Uint8Array;
+            const len_779 = Number(DeserializerPackNumber.INSTANCE.put(in__767));
+            const bytes_780 = in__767.readBytes(len_779);
+            stringBytes_777 = bytes_780;
+            salt_772 = new TextDecoder('utf-8').decode(stringBytes_777);
+            let stringBytes_781: Uint8Array;
+            const len_783 = Number(DeserializerPackNumber.INSTANCE.put(in__767));
+            const bytes_784 = in__767.readBytes(len_783);
+            stringBytes_781 = bytes_784;
+            suffix_773 = new TextDecoder('utf-8').decode(stringBytes_781);
+            poolSize_774 = in__767.readByte();
+            maxHashVal_775 = in__767.readInt();
+            globalKey_776 = SignedKey.META.deserialize(sCtx_764, in__767);
+            return new WorkProofDTO(salt_772, suffix_773, poolSize_774, maxHashVal_775, globalKey_776);
             
         }
         catch (e)  {
@@ -8198,18 +8281,18 @@ export class ServerRegistrationApiStreamMetaImpl implements FastMetaType<ServerR
     
 }
 export class ClientApiUnsafeSendSafeApiDataMultiArgumentsMetaBodyImpl implements FastMetaType<ClientApiUnsafeSendSafeApiDataMultiArguments>  {
-    serialize(sCtx_794: MetaContext, obj_795: ClientApiUnsafeSendSafeApiDataMultiArguments, _out_796: DataOut): void  {
-        _out_796.writeShort(obj_795.backId);
-        LoginClientStream.META.serialize(sCtx_794, obj_795.data, _out_796);
+    serialize(sCtx_785: MetaContext, obj_786: ClientApiUnsafeSendSafeApiDataMultiArguments, _out_787: DataOut): void  {
+        _out_787.writeShort(obj_786.backId);
+        LoginClientStream.META.serialize(sCtx_785, obj_786.data, _out_787);
         
     }
-    deserialize(sCtx_794: MetaContext, in__797: DataIn): ClientApiUnsafeSendSafeApiDataMultiArguments  {
+    deserialize(sCtx_785: MetaContext, in__788: DataIn): ClientApiUnsafeSendSafeApiDataMultiArguments  {
         try  {
-            let backId_798: number;
-            let data_799: LoginClientStream;
-            backId_798 = in__797.readShort();
-            data_799 = LoginClientStream.META.deserialize(sCtx_794, in__797);
-            return new ClientApiUnsafeSendSafeApiDataMultiArguments(backId_798, data_799);
+            let backId_789: number;
+            let data_790: LoginClientStream;
+            backId_789 = in__788.readShort();
+            data_790 = LoginClientStream.META.deserialize(sCtx_785, in__788);
+            return new ClientApiUnsafeSendSafeApiDataMultiArguments(backId_789, data_790);
             
         }
         catch (e)  {
@@ -8268,15 +8351,15 @@ export class ClientApiUnsafeSendSafeApiDataMultiArgumentsMetaBodyImpl implements
     
 }
 export class ClientApiUnsafeSendSafeApiDataArgumentsMetaBodyImpl implements FastMetaType<ClientApiUnsafeSendSafeApiDataArguments>  {
-    serialize(sCtx_800: MetaContext, obj_801: ClientApiUnsafeSendSafeApiDataArguments, _out_802: DataOut): void  {
-        LoginClientStream.META.serialize(sCtx_800, obj_801.data, _out_802);
+    serialize(sCtx_791: MetaContext, obj_792: ClientApiUnsafeSendSafeApiDataArguments, _out_793: DataOut): void  {
+        LoginClientStream.META.serialize(sCtx_791, obj_792.data, _out_793);
         
     }
-    deserialize(sCtx_800: MetaContext, in__803: DataIn): ClientApiUnsafeSendSafeApiDataArguments  {
+    deserialize(sCtx_791: MetaContext, in__794: DataIn): ClientApiUnsafeSendSafeApiDataArguments  {
         try  {
-            let data_804: LoginClientStream;
-            data_804 = LoginClientStream.META.deserialize(sCtx_800, in__803);
-            return new ClientApiUnsafeSendSafeApiDataArguments(data_804);
+            let data_795: LoginClientStream;
+            data_795 = LoginClientStream.META.deserialize(sCtx_791, in__794);
+            return new ClientApiUnsafeSendSafeApiDataArguments(data_795);
             
         }
         catch (e)  {
@@ -8331,15 +8414,15 @@ export class ClientApiUnsafeSendSafeApiDataArgumentsMetaBodyImpl implements Fast
     
 }
 export class ClientApiUnsafeSendCurrentTimeUtcArgumentsMetaBodyImpl implements FastMetaType<ClientApiUnsafeSendCurrentTimeUtcArguments>  {
-    serialize(sCtx_805: MetaContext, obj_806: ClientApiUnsafeSendCurrentTimeUtcArguments, _out_807: DataOut): void  {
-        _out_807.writeLong(obj_806.time);
+    serialize(sCtx_796: MetaContext, obj_797: ClientApiUnsafeSendCurrentTimeUtcArguments, _out_798: DataOut): void  {
+        _out_798.writeLong(obj_797.time);
         
     }
-    deserialize(sCtx_805: MetaContext, in__808: DataIn): ClientApiUnsafeSendCurrentTimeUtcArguments  {
+    deserialize(sCtx_796: MetaContext, in__799: DataIn): ClientApiUnsafeSendCurrentTimeUtcArguments  {
         try  {
-            let time_809: bigint;
-            time_809 = in__808.readLong();
-            return new ClientApiUnsafeSendCurrentTimeUtcArguments(time_809);
+            let time_800: bigint;
+            time_800 = in__799.readLong();
+            return new ClientApiUnsafeSendCurrentTimeUtcArguments(time_800);
             
         }
         catch (e)  {
@@ -8394,15 +8477,15 @@ export class ClientApiUnsafeSendCurrentTimeUtcArgumentsMetaBodyImpl implements F
     
 }
 export class ClientApiUnsafeSendMyIpInfoArgumentsMetaBodyImpl implements FastMetaType<ClientApiUnsafeSendMyIpInfoArguments>  {
-    serialize(sCtx_810: MetaContext, obj_811: ClientApiUnsafeSendMyIpInfoArguments, _out_812: DataOut): void  {
-        IpInfo.META.serialize(sCtx_810, obj_811.info, _out_812);
+    serialize(sCtx_801: MetaContext, obj_802: ClientApiUnsafeSendMyIpInfoArguments, _out_803: DataOut): void  {
+        IpInfo.META.serialize(sCtx_801, obj_802.info, _out_803);
         
     }
-    deserialize(sCtx_810: MetaContext, in__813: DataIn): ClientApiUnsafeSendMyIpInfoArguments  {
+    deserialize(sCtx_801: MetaContext, in__804: DataIn): ClientApiUnsafeSendMyIpInfoArguments  {
         try  {
-            let info_814: IpInfo;
-            info_814 = IpInfo.META.deserialize(sCtx_810, in__813);
-            return new ClientApiUnsafeSendMyIpInfoArguments(info_814);
+            let info_805: IpInfo;
+            info_805 = IpInfo.META.deserialize(sCtx_801, in__804);
+            return new ClientApiUnsafeSendMyIpInfoArguments(info_805);
             
         }
         catch (e)  {
@@ -8457,15 +8540,15 @@ export class ClientApiUnsafeSendMyIpInfoArgumentsMetaBodyImpl implements FastMet
     
 }
 export class ClientApiUnsafeEnterRegistrationArgumentsMetaBodyImpl implements FastMetaType<ClientApiUnsafeEnterRegistrationArguments>  {
-    serialize(sCtx_815: MetaContext, obj_816: ClientApiUnsafeEnterRegistrationArguments, _out_817: DataOut): void  {
-        ClientApiRegSafeStream.META.serialize(sCtx_815, obj_816.stream, _out_817);
+    serialize(sCtx_806: MetaContext, obj_807: ClientApiUnsafeEnterRegistrationArguments, _out_808: DataOut): void  {
+        ClientApiRegSafeStream.META.serialize(sCtx_806, obj_807.stream, _out_808);
         
     }
-    deserialize(sCtx_815: MetaContext, in__818: DataIn): ClientApiUnsafeEnterRegistrationArguments  {
+    deserialize(sCtx_806: MetaContext, in__809: DataIn): ClientApiUnsafeEnterRegistrationArguments  {
         try  {
-            let stream_819: ClientApiRegSafeStream;
-            stream_819 = ClientApiRegSafeStream.META.deserialize(sCtx_815, in__818);
-            return new ClientApiUnsafeEnterRegistrationArguments(stream_819);
+            let stream_810: ClientApiRegSafeStream;
+            stream_810 = ClientApiRegSafeStream.META.deserialize(sCtx_806, in__809);
+            return new ClientApiUnsafeEnterRegistrationArguments(stream_810);
             
         }
         catch (e)  {
@@ -8520,15 +8603,15 @@ export class ClientApiUnsafeEnterRegistrationArgumentsMetaBodyImpl implements Fa
     
 }
 export class ClientApiUnsafeSendAsymmetricPublicKeyArgumentsMetaBodyImpl implements FastMetaType<ClientApiUnsafeSendAsymmetricPublicKeyArguments>  {
-    serialize(sCtx_820: MetaContext, obj_821: ClientApiUnsafeSendAsymmetricPublicKeyArguments, _out_822: DataOut): void  {
-        SignedKey.META.serialize(sCtx_820, obj_821.key, _out_822);
+    serialize(sCtx_811: MetaContext, obj_812: ClientApiUnsafeSendAsymmetricPublicKeyArguments, _out_813: DataOut): void  {
+        SignedKey.META.serialize(sCtx_811, obj_812.key, _out_813);
         
     }
-    deserialize(sCtx_820: MetaContext, in__823: DataIn): ClientApiUnsafeSendAsymmetricPublicKeyArguments  {
+    deserialize(sCtx_811: MetaContext, in__814: DataIn): ClientApiUnsafeSendAsymmetricPublicKeyArguments  {
         try  {
-            let _key_824: SignedKey;
-            _key_824 = SignedKey.META.deserialize(sCtx_820, in__823);
-            return new ClientApiUnsafeSendAsymmetricPublicKeyArguments(_key_824);
+            let _key_815: SignedKey;
+            _key_815 = SignedKey.META.deserialize(sCtx_811, in__814);
+            return new ClientApiUnsafeSendAsymmetricPublicKeyArguments(_key_815);
             
         }
         catch (e)  {
@@ -8583,15 +8666,15 @@ export class ClientApiUnsafeSendAsymmetricPublicKeyArgumentsMetaBodyImpl impleme
     
 }
 export class ClientApiUnsafeSendRegistrationDirectArgumentsMetaBodyImpl implements FastMetaType<ClientApiUnsafeSendRegistrationDirectArguments>  {
-    serialize(sCtx_825: MetaContext, obj_826: ClientApiUnsafeSendRegistrationDirectArguments, _out_827: DataOut): void  {
-        RegistrationDirectResult.META.serialize(sCtx_825, obj_826.result, _out_827);
+    serialize(sCtx_816: MetaContext, obj_817: ClientApiUnsafeSendRegistrationDirectArguments, _out_818: DataOut): void  {
+        RegistrationDirectResult.META.serialize(sCtx_816, obj_817.result, _out_818);
         
     }
-    deserialize(sCtx_825: MetaContext, in__828: DataIn): ClientApiUnsafeSendRegistrationDirectArguments  {
+    deserialize(sCtx_816: MetaContext, in__819: DataIn): ClientApiUnsafeSendRegistrationDirectArguments  {
         try  {
-            let result_829: RegistrationDirectResult;
-            result_829 = RegistrationDirectResult.META.deserialize(sCtx_825, in__828);
-            return new ClientApiUnsafeSendRegistrationDirectArguments(result_829);
+            let result_820: RegistrationDirectResult;
+            result_820 = RegistrationDirectResult.META.deserialize(sCtx_816, in__819);
+            return new ClientApiUnsafeSendRegistrationDirectArguments(result_820);
             
         }
         catch (e)  {
@@ -8646,18 +8729,18 @@ export class ClientApiUnsafeSendRegistrationDirectArgumentsMetaBodyImpl implemen
     
 }
 export class ClientApiUnsafeSendWorkProofDataArgumentsMetaBodyImpl implements FastMetaType<ClientApiUnsafeSendWorkProofDataArguments>  {
-    serialize(sCtx_830: MetaContext, obj_831: ClientApiUnsafeSendWorkProofDataArguments, _out_832: DataOut): void  {
-        FastMeta.META_UUID.serialize(sCtx_830, obj_831.parent, _out_832);
-        WorkProofDTO.META.serialize(sCtx_830, obj_831.dto, _out_832);
+    serialize(sCtx_821: MetaContext, obj_822: ClientApiUnsafeSendWorkProofDataArguments, _out_823: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_821, obj_822.parent, _out_823);
+        WorkProofDTO.META.serialize(sCtx_821, obj_822.dto, _out_823);
         
     }
-    deserialize(sCtx_830: MetaContext, in__833: DataIn): ClientApiUnsafeSendWorkProofDataArguments  {
+    deserialize(sCtx_821: MetaContext, in__824: DataIn): ClientApiUnsafeSendWorkProofDataArguments  {
         try  {
-            let parent_834: UUID;
-            let dto_835: WorkProofDTO;
-            parent_834 = FastMeta.META_UUID.deserialize(sCtx_830, in__833);
-            dto_835 = WorkProofDTO.META.deserialize(sCtx_830, in__833);
-            return new ClientApiUnsafeSendWorkProofDataArguments(parent_834, dto_835);
+            let parent_825: UUID;
+            let dto_826: WorkProofDTO;
+            parent_825 = FastMeta.META_UUID.deserialize(sCtx_821, in__824);
+            dto_826 = WorkProofDTO.META.deserialize(sCtx_821, in__824);
+            return new ClientApiUnsafeSendWorkProofDataArguments(parent_825, dto_826);
             
         }
         catch (e)  {
@@ -8716,26 +8799,26 @@ export class ClientApiUnsafeSendWorkProofDataArgumentsMetaBodyImpl implements Fa
     
 }
 export class ClientApiUnsafeSendResolvedServersArgumentsMetaBodyImpl implements FastMetaType<ClientApiUnsafeSendResolvedServersArguments>  {
-    serialize(sCtx_836: MetaContext, obj_837: ClientApiUnsafeSendResolvedServersArguments, _out_838: DataOut): void  {
-        SerializerPackNumber.INSTANCE.put(_out_838, obj_837.servers.length);
-        for (const el_840 of obj_837.servers)  {
-            ServerDescriptor.META.serialize(sCtx_836, el_840, _out_838);
+    serialize(sCtx_827: MetaContext, obj_828: ClientApiUnsafeSendResolvedServersArguments, _out_829: DataOut): void  {
+        SerializerPackNumber.INSTANCE.put(_out_829, obj_828.servers.length);
+        for (const el_831 of obj_828.servers)  {
+            ServerDescriptor.META.serialize(sCtx_827, el_831, _out_829);
             
         }
         
     }
-    deserialize(sCtx_836: MetaContext, in__839: DataIn): ClientApiUnsafeSendResolvedServersArguments  {
+    deserialize(sCtx_827: MetaContext, in__830: DataIn): ClientApiUnsafeSendResolvedServersArguments  {
         try  {
-            let servers_841: ServerDescriptor[];
-            const len_843 = Number(DeserializerPackNumber.INSTANCE.put(in__839));
-            servers_841 = new Array<ServerDescriptor>(len_843);
-            for (let idx_842 = 0;
-            idx_842 < len_843;
-            idx_842++)  {
-                servers_841[idx_842] = ServerDescriptor.META.deserialize(sCtx_836, in__839);
+            let servers_832: ServerDescriptor[];
+            const len_834 = Number(DeserializerPackNumber.INSTANCE.put(in__830));
+            servers_832 = new Array<ServerDescriptor>(len_834);
+            for (let idx_833 = 0;
+            idx_833 < len_834;
+            idx_833++)  {
+                servers_832[idx_833] = ServerDescriptor.META.deserialize(sCtx_827, in__830);
                 
             }
-            return new ClientApiUnsafeSendResolvedServersArguments(servers_841);
+            return new ClientApiUnsafeSendResolvedServersArguments(servers_832);
             
         }
         catch (e)  {
@@ -8790,15 +8873,15 @@ export class ClientApiUnsafeSendResolvedServersArgumentsMetaBodyImpl implements 
     
 }
 export class ClientApiUnsafeSendRecoveredClientStateArgumentsMetaBodyImpl implements FastMetaType<ClientApiUnsafeSendRecoveredClientStateArguments>  {
-    serialize(sCtx_844: MetaContext, obj_845: ClientApiUnsafeSendRecoveredClientStateArguments, _out_846: DataOut): void  {
-        RecoveryResult.META.serialize(sCtx_844, obj_845.result, _out_846);
+    serialize(sCtx_835: MetaContext, obj_836: ClientApiUnsafeSendRecoveredClientStateArguments, _out_837: DataOut): void  {
+        RecoveryResult.META.serialize(sCtx_835, obj_836.result, _out_837);
         
     }
-    deserialize(sCtx_844: MetaContext, in__847: DataIn): ClientApiUnsafeSendRecoveredClientStateArguments  {
+    deserialize(sCtx_835: MetaContext, in__838: DataIn): ClientApiUnsafeSendRecoveredClientStateArguments  {
         try  {
-            let result_848: RecoveryResult;
-            result_848 = RecoveryResult.META.deserialize(sCtx_844, in__847);
-            return new ClientApiUnsafeSendRecoveredClientStateArguments(result_848);
+            let result_839: RecoveryResult;
+            result_839 = RecoveryResult.META.deserialize(sCtx_835, in__838);
+            return new ClientApiUnsafeSendRecoveredClientStateArguments(result_839);
             
         }
         catch (e)  {
@@ -8876,133 +8959,133 @@ export class ClientApiUnsafeMetaImpl implements FastMetaApi<ClientApiUnsafe, Cli
                     
                 }
                 case 3:  {
-                    let backId_850: number;
-                    let data_851: LoginClientStream;
-                    backId_850 = dataIn.readShort();
-                    data_851 = LoginClientStream.META.deserialize(ctx, dataIn);
-                    const argsObject_852 = new ClientApiUnsafeSendSafeApiDataMultiArguments(backId_850, data_851);
-                    const argsNames_853: string[] = ["backId", "data"];
-                    const argsValues_854: any[] = [backId_850, data_851];
-                    ctx.invokeLocalMethodBefore("sendSafeApiDataMulti", argsNames_853, argsValues_854);
-                    (typeof (localApi as any).sendSafeApiDataMultiArguments === "function" ? (localApi as any).sendSafeApiDataMultiArguments(argsObject_852) : localApi.sendSafeApiDataMulti(backId_850, data_851));
-                    ctx.invokeLocalMethodAfter("sendSafeApiDataMulti", null, argsNames_853, argsValues_854);
+                    let backId_841: number;
+                    let data_842: LoginClientStream;
+                    backId_841 = dataIn.readShort();
+                    data_842 = LoginClientStream.META.deserialize(ctx, dataIn);
+                    const argsObject_843 = new ClientApiUnsafeSendSafeApiDataMultiArguments(backId_841, data_842);
+                    const argsNames_844: string[] = ["backId", "data"];
+                    const argsValues_845: any[] = [backId_841, data_842];
+                    ctx.invokeLocalMethodBefore("sendSafeApiDataMulti", argsNames_844, argsValues_845);
+                    (typeof (localApi as any).sendSafeApiDataMultiArguments === "function" ? (localApi as any).sendSafeApiDataMultiArguments(argsObject_843) : localApi.sendSafeApiDataMulti(backId_841, data_842));
+                    ctx.invokeLocalMethodAfter("sendSafeApiDataMulti", null, argsNames_844, argsValues_845);
                     break;
                     
                 }
                 case 4:  {
-                    let data_856: LoginClientStream;
-                    data_856 = LoginClientStream.META.deserialize(ctx, dataIn);
-                    const argsObject_857 = new ClientApiUnsafeSendSafeApiDataArguments(data_856);
-                    const argsNames_858: string[] = ["data"];
-                    const argsValues_859: any[] = [data_856];
-                    ctx.invokeLocalMethodBefore("sendSafeApiData", argsNames_858, argsValues_859);
-                    (typeof (localApi as any).sendSafeApiDataArguments === "function" ? (localApi as any).sendSafeApiDataArguments(argsObject_857) : localApi.sendSafeApiData(data_856));
-                    ctx.invokeLocalMethodAfter("sendSafeApiData", null, argsNames_858, argsValues_859);
+                    let data_847: LoginClientStream;
+                    data_847 = LoginClientStream.META.deserialize(ctx, dataIn);
+                    const argsObject_848 = new ClientApiUnsafeSendSafeApiDataArguments(data_847);
+                    const argsNames_849: string[] = ["data"];
+                    const argsValues_850: any[] = [data_847];
+                    ctx.invokeLocalMethodBefore("sendSafeApiData", argsNames_849, argsValues_850);
+                    (typeof (localApi as any).sendSafeApiDataArguments === "function" ? (localApi as any).sendSafeApiDataArguments(argsObject_848) : localApi.sendSafeApiData(data_847));
+                    ctx.invokeLocalMethodAfter("sendSafeApiData", null, argsNames_849, argsValues_850);
                     break;
                     
                 }
                 case 46:  {
-                    let time_861: bigint;
-                    time_861 = dataIn.readLong();
-                    const argsObject_862 = new ClientApiUnsafeSendCurrentTimeUtcArguments(time_861);
-                    const argsNames_863: string[] = ["time"];
-                    const argsValues_864: any[] = [time_861];
-                    ctx.invokeLocalMethodBefore("sendCurrentTimeUtc", argsNames_863, argsValues_864);
-                    (typeof (localApi as any).sendCurrentTimeUtcArguments === "function" ? (localApi as any).sendCurrentTimeUtcArguments(argsObject_862) : localApi.sendCurrentTimeUtc(time_861));
-                    ctx.invokeLocalMethodAfter("sendCurrentTimeUtc", null, argsNames_863, argsValues_864);
+                    let time_852: bigint;
+                    time_852 = dataIn.readLong();
+                    const argsObject_853 = new ClientApiUnsafeSendCurrentTimeUtcArguments(time_852);
+                    const argsNames_854: string[] = ["time"];
+                    const argsValues_855: any[] = [time_852];
+                    ctx.invokeLocalMethodBefore("sendCurrentTimeUtc", argsNames_854, argsValues_855);
+                    (typeof (localApi as any).sendCurrentTimeUtcArguments === "function" ? (localApi as any).sendCurrentTimeUtcArguments(argsObject_853) : localApi.sendCurrentTimeUtc(time_852));
+                    ctx.invokeLocalMethodAfter("sendCurrentTimeUtc", null, argsNames_854, argsValues_855);
                     break;
                     
                 }
                 case 47:  {
-                    let info_866: IpInfo;
-                    info_866 = IpInfo.META.deserialize(ctx, dataIn);
-                    const argsObject_867 = new ClientApiUnsafeSendMyIpInfoArguments(info_866);
-                    const argsNames_868: string[] = ["info"];
-                    const argsValues_869: any[] = [info_866];
-                    ctx.invokeLocalMethodBefore("sendMyIpInfo", argsNames_868, argsValues_869);
-                    (typeof (localApi as any).sendMyIpInfoArguments === "function" ? (localApi as any).sendMyIpInfoArguments(argsObject_867) : localApi.sendMyIpInfo(info_866));
-                    ctx.invokeLocalMethodAfter("sendMyIpInfo", null, argsNames_868, argsValues_869);
+                    let info_857: IpInfo;
+                    info_857 = IpInfo.META.deserialize(ctx, dataIn);
+                    const argsObject_858 = new ClientApiUnsafeSendMyIpInfoArguments(info_857);
+                    const argsNames_859: string[] = ["info"];
+                    const argsValues_860: any[] = [info_857];
+                    ctx.invokeLocalMethodBefore("sendMyIpInfo", argsNames_859, argsValues_860);
+                    (typeof (localApi as any).sendMyIpInfoArguments === "function" ? (localApi as any).sendMyIpInfoArguments(argsObject_858) : localApi.sendMyIpInfo(info_857));
+                    ctx.invokeLocalMethodAfter("sendMyIpInfo", null, argsNames_859, argsValues_860);
                     break;
                     
                 }
                 case 5:  {
-                    let stream_871: ClientApiRegSafeStream;
-                    stream_871 = ClientApiRegSafeStream.META.deserialize(ctx, dataIn);
-                    const argsObject_872 = new ClientApiUnsafeEnterRegistrationArguments(stream_871);
-                    const argsNames_873: string[] = ["stream"];
-                    const argsValues_874: any[] = [stream_871];
-                    ctx.invokeLocalMethodBefore("enterRegistration", argsNames_873, argsValues_874);
-                    (typeof (localApi as any).enterRegistrationArguments === "function" ? (localApi as any).enterRegistrationArguments(argsObject_872) : localApi.enterRegistration(stream_871));
-                    ctx.invokeLocalMethodAfter("enterRegistration", null, argsNames_873, argsValues_874);
+                    let stream_862: ClientApiRegSafeStream;
+                    stream_862 = ClientApiRegSafeStream.META.deserialize(ctx, dataIn);
+                    const argsObject_863 = new ClientApiUnsafeEnterRegistrationArguments(stream_862);
+                    const argsNames_864: string[] = ["stream"];
+                    const argsValues_865: any[] = [stream_862];
+                    ctx.invokeLocalMethodBefore("enterRegistration", argsNames_864, argsValues_865);
+                    (typeof (localApi as any).enterRegistrationArguments === "function" ? (localApi as any).enterRegistrationArguments(argsObject_863) : localApi.enterRegistration(stream_862));
+                    ctx.invokeLocalMethodAfter("enterRegistration", null, argsNames_864, argsValues_865);
                     break;
                     
                 }
                 case 70:  {
-                    let _key_876: SignedKey;
-                    _key_876 = SignedKey.META.deserialize(ctx, dataIn);
-                    const argsObject_877 = new ClientApiUnsafeSendAsymmetricPublicKeyArguments(_key_876);
-                    const argsNames_878: string[] = ["key"];
-                    const argsValues_879: any[] = [_key_876];
-                    ctx.invokeLocalMethodBefore("sendAsymmetricPublicKey", argsNames_878, argsValues_879);
-                    (typeof (localApi as any).sendAsymmetricPublicKeyArguments === "function" ? (localApi as any).sendAsymmetricPublicKeyArguments(argsObject_877) : localApi.sendAsymmetricPublicKey(_key_876));
-                    ctx.invokeLocalMethodAfter("sendAsymmetricPublicKey", null, argsNames_878, argsValues_879);
+                    let _key_867: SignedKey;
+                    _key_867 = SignedKey.META.deserialize(ctx, dataIn);
+                    const argsObject_868 = new ClientApiUnsafeSendAsymmetricPublicKeyArguments(_key_867);
+                    const argsNames_869: string[] = ["key"];
+                    const argsValues_870: any[] = [_key_867];
+                    ctx.invokeLocalMethodBefore("sendAsymmetricPublicKey", argsNames_869, argsValues_870);
+                    (typeof (localApi as any).sendAsymmetricPublicKeyArguments === "function" ? (localApi as any).sendAsymmetricPublicKeyArguments(argsObject_868) : localApi.sendAsymmetricPublicKey(_key_867));
+                    ctx.invokeLocalMethodAfter("sendAsymmetricPublicKey", null, argsNames_869, argsValues_870);
                     break;
                     
                 }
                 case 66:  {
-                    let result_881: RegistrationDirectResult;
-                    result_881 = RegistrationDirectResult.META.deserialize(ctx, dataIn);
-                    const argsObject_882 = new ClientApiUnsafeSendRegistrationDirectArguments(result_881);
-                    const argsNames_883: string[] = ["result"];
-                    const argsValues_884: any[] = [result_881];
-                    ctx.invokeLocalMethodBefore("sendRegistrationDirect", argsNames_883, argsValues_884);
-                    (typeof (localApi as any).sendRegistrationDirectArguments === "function" ? (localApi as any).sendRegistrationDirectArguments(argsObject_882) : localApi.sendRegistrationDirect(result_881));
-                    ctx.invokeLocalMethodAfter("sendRegistrationDirect", null, argsNames_883, argsValues_884);
+                    let result_872: RegistrationDirectResult;
+                    result_872 = RegistrationDirectResult.META.deserialize(ctx, dataIn);
+                    const argsObject_873 = new ClientApiUnsafeSendRegistrationDirectArguments(result_872);
+                    const argsNames_874: string[] = ["result"];
+                    const argsValues_875: any[] = [result_872];
+                    ctx.invokeLocalMethodBefore("sendRegistrationDirect", argsNames_874, argsValues_875);
+                    (typeof (localApi as any).sendRegistrationDirectArguments === "function" ? (localApi as any).sendRegistrationDirectArguments(argsObject_873) : localApi.sendRegistrationDirect(result_872));
+                    ctx.invokeLocalMethodAfter("sendRegistrationDirect", null, argsNames_874, argsValues_875);
                     break;
                     
                 }
                 case 67:  {
-                    let parent_886: UUID;
-                    let dto_887: WorkProofDTO;
-                    parent_886 = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    dto_887 = WorkProofDTO.META.deserialize(ctx, dataIn);
-                    const argsObject_888 = new ClientApiUnsafeSendWorkProofDataArguments(parent_886, dto_887);
-                    const argsNames_889: string[] = ["parent", "dto"];
-                    const argsValues_890: any[] = [parent_886, dto_887];
-                    ctx.invokeLocalMethodBefore("sendWorkProofData", argsNames_889, argsValues_890);
-                    (typeof (localApi as any).sendWorkProofDataArguments === "function" ? (localApi as any).sendWorkProofDataArguments(argsObject_888) : localApi.sendWorkProofData(parent_886, dto_887));
-                    ctx.invokeLocalMethodAfter("sendWorkProofData", null, argsNames_889, argsValues_890);
+                    let parent_877: UUID;
+                    let dto_878: WorkProofDTO;
+                    parent_877 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    dto_878 = WorkProofDTO.META.deserialize(ctx, dataIn);
+                    const argsObject_879 = new ClientApiUnsafeSendWorkProofDataArguments(parent_877, dto_878);
+                    const argsNames_880: string[] = ["parent", "dto"];
+                    const argsValues_881: any[] = [parent_877, dto_878];
+                    ctx.invokeLocalMethodBefore("sendWorkProofData", argsNames_880, argsValues_881);
+                    (typeof (localApi as any).sendWorkProofDataArguments === "function" ? (localApi as any).sendWorkProofDataArguments(argsObject_879) : localApi.sendWorkProofData(parent_877, dto_878));
+                    ctx.invokeLocalMethodAfter("sendWorkProofData", null, argsNames_880, argsValues_881);
                     break;
                     
                 }
                 case 68:  {
-                    let servers_892: ServerDescriptor[];
-                    const len_894 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
-                    servers_892 = new Array<ServerDescriptor>(len_894);
-                    for (let idx_893 = 0;
-                    idx_893 < len_894;
-                    idx_893++)  {
-                        servers_892[idx_893] = ServerDescriptor.META.deserialize(ctx, dataIn);
+                    let servers_883: ServerDescriptor[];
+                    const len_885 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
+                    servers_883 = new Array<ServerDescriptor>(len_885);
+                    for (let idx_884 = 0;
+                    idx_884 < len_885;
+                    idx_884++)  {
+                        servers_883[idx_884] = ServerDescriptor.META.deserialize(ctx, dataIn);
                         
                     }
-                    const argsObject_895 = new ClientApiUnsafeSendResolvedServersArguments(servers_892);
-                    const argsNames_896: string[] = ["servers"];
-                    const argsValues_897: any[] = [servers_892];
-                    ctx.invokeLocalMethodBefore("sendResolvedServers", argsNames_896, argsValues_897);
-                    (typeof (localApi as any).sendResolvedServersArguments === "function" ? (localApi as any).sendResolvedServersArguments(argsObject_895) : localApi.sendResolvedServers(servers_892));
-                    ctx.invokeLocalMethodAfter("sendResolvedServers", null, argsNames_896, argsValues_897);
+                    const argsObject_886 = new ClientApiUnsafeSendResolvedServersArguments(servers_883);
+                    const argsNames_887: string[] = ["servers"];
+                    const argsValues_888: any[] = [servers_883];
+                    ctx.invokeLocalMethodBefore("sendResolvedServers", argsNames_887, argsValues_888);
+                    (typeof (localApi as any).sendResolvedServersArguments === "function" ? (localApi as any).sendResolvedServersArguments(argsObject_886) : localApi.sendResolvedServers(servers_883));
+                    ctx.invokeLocalMethodAfter("sendResolvedServers", null, argsNames_887, argsValues_888);
                     break;
                     
                 }
                 case 69:  {
-                    let result_899: RecoveryResult;
-                    result_899 = RecoveryResult.META.deserialize(ctx, dataIn);
-                    const argsObject_900 = new ClientApiUnsafeSendRecoveredClientStateArguments(result_899);
-                    const argsNames_901: string[] = ["result"];
-                    const argsValues_902: any[] = [result_899];
-                    ctx.invokeLocalMethodBefore("sendRecoveredClientState", argsNames_901, argsValues_902);
-                    (typeof (localApi as any).sendRecoveredClientStateArguments === "function" ? (localApi as any).sendRecoveredClientStateArguments(argsObject_900) : localApi.sendRecoveredClientState(result_899));
-                    ctx.invokeLocalMethodAfter("sendRecoveredClientState", null, argsNames_901, argsValues_902);
+                    let result_890: RecoveryResult;
+                    result_890 = RecoveryResult.META.deserialize(ctx, dataIn);
+                    const argsObject_891 = new ClientApiUnsafeSendRecoveredClientStateArguments(result_890);
+                    const argsNames_892: string[] = ["result"];
+                    const argsValues_893: any[] = [result_890];
+                    ctx.invokeLocalMethodBefore("sendRecoveredClientState", argsNames_892, argsValues_893);
+                    (typeof (localApi as any).sendRecoveredClientStateArguments === "function" ? (localApi as any).sendRecoveredClientStateArguments(argsObject_891) : localApi.sendRecoveredClientState(result_890));
+                    ctx.invokeLocalMethodAfter("sendRecoveredClientState", null, argsNames_892, argsValues_893);
                     break;
                     
                 }
@@ -9030,125 +9113,125 @@ export class ClientApiUnsafeMetaImpl implements FastMetaApi<ClientApiUnsafe, Cli
         this.makeLocal_fromDataIn(ctx, new DataInOutStatic(data), localApi);
         
     }
-    makeRemote(sCtx_903: MetaContext): ClientApiUnsafeRemote  {
+    makeRemote(sCtx_894: MetaContext): ClientApiUnsafeRemote  {
         const remoteApiImpl =  {
             destroy: (_force: boolean): AFuture =>  {
-                sCtx_903.close();
+                sCtx_894.close();
                 return AFuture.completed();
                 
             }
             , flush: (): void =>  {
-                sCtx_903.flush();
+                sCtx_894.flush();
                 
             }
-            , getFastMetaContext: () => sCtx_903, as: <T, R extends RemoteApi>(meta: FastMetaApi<T, R>): R => sCtx_903.makeRemote(meta), sendSafeApiDataMulti: (backId: number, data: LoginClientStream): void =>  {
-                const dataOut_905 = new DataInOut();
-                dataOut_905.writeByte(3);
-                const argsNames_907: string[] = ["backId", "data"];
-                const argsValues_908: any[] = [backId, data];
-                sCtx_903.invokeRemoteMethodAfter("sendSafeApiDataMulti", null, argsNames_907, argsValues_908);
-                dataOut_905.writeShort(backId);
-                LoginClientStream.META.serialize(sCtx_903, data, dataOut_905);
-                sCtx_903.sendToRemote(dataOut_905.toArray());
+            , getFastMetaContext: () => sCtx_894, as: <T, R extends RemoteApi>(meta: FastMetaApi<T, R>): R => sCtx_894.makeRemote(meta), sendSafeApiDataMulti: (backId: number, data: LoginClientStream): void =>  {
+                const dataOut_896 = new DataInOut();
+                dataOut_896.writeByte(3);
+                const argsNames_898: string[] = ["backId", "data"];
+                const argsValues_899: any[] = [backId, data];
+                sCtx_894.invokeRemoteMethodAfter("sendSafeApiDataMulti", null, argsNames_898, argsValues_899);
+                dataOut_896.writeShort(backId);
+                LoginClientStream.META.serialize(sCtx_894, data, dataOut_896);
+                sCtx_894.sendToRemote(dataOut_896.toArray());
                 
             }
             , sendSafeApiData: (data: LoginClientStream): void =>  {
-                const dataOut_910 = new DataInOut();
-                dataOut_910.writeByte(4);
-                const argsNames_912: string[] = ["data"];
-                const argsValues_913: any[] = [data];
-                sCtx_903.invokeRemoteMethodAfter("sendSafeApiData", null, argsNames_912, argsValues_913);
-                LoginClientStream.META.serialize(sCtx_903, data, dataOut_910);
-                sCtx_903.sendToRemote(dataOut_910.toArray());
+                const dataOut_901 = new DataInOut();
+                dataOut_901.writeByte(4);
+                const argsNames_903: string[] = ["data"];
+                const argsValues_904: any[] = [data];
+                sCtx_894.invokeRemoteMethodAfter("sendSafeApiData", null, argsNames_903, argsValues_904);
+                LoginClientStream.META.serialize(sCtx_894, data, dataOut_901);
+                sCtx_894.sendToRemote(dataOut_901.toArray());
                 
             }
             , sendCurrentTimeUtc: (time: bigint): void =>  {
-                const dataOut_915 = new DataInOut();
-                dataOut_915.writeByte(46);
-                const argsNames_917: string[] = ["time"];
-                const argsValues_918: any[] = [time];
-                sCtx_903.invokeRemoteMethodAfter("sendCurrentTimeUtc", null, argsNames_917, argsValues_918);
-                dataOut_915.writeLong(time);
-                sCtx_903.sendToRemote(dataOut_915.toArray());
+                const dataOut_906 = new DataInOut();
+                dataOut_906.writeByte(46);
+                const argsNames_908: string[] = ["time"];
+                const argsValues_909: any[] = [time];
+                sCtx_894.invokeRemoteMethodAfter("sendCurrentTimeUtc", null, argsNames_908, argsValues_909);
+                dataOut_906.writeLong(time);
+                sCtx_894.sendToRemote(dataOut_906.toArray());
                 
             }
             , sendMyIpInfo: (info: IpInfo): void =>  {
-                const dataOut_920 = new DataInOut();
-                dataOut_920.writeByte(47);
-                const argsNames_922: string[] = ["info"];
-                const argsValues_923: any[] = [info];
-                sCtx_903.invokeRemoteMethodAfter("sendMyIpInfo", null, argsNames_922, argsValues_923);
-                IpInfo.META.serialize(sCtx_903, info, dataOut_920);
-                sCtx_903.sendToRemote(dataOut_920.toArray());
+                const dataOut_911 = new DataInOut();
+                dataOut_911.writeByte(47);
+                const argsNames_913: string[] = ["info"];
+                const argsValues_914: any[] = [info];
+                sCtx_894.invokeRemoteMethodAfter("sendMyIpInfo", null, argsNames_913, argsValues_914);
+                IpInfo.META.serialize(sCtx_894, info, dataOut_911);
+                sCtx_894.sendToRemote(dataOut_911.toArray());
                 
             }
             , enterRegistration: (stream: ClientApiRegSafeStream): void =>  {
-                const dataOut_925 = new DataInOut();
-                dataOut_925.writeByte(5);
-                const argsNames_927: string[] = ["stream"];
-                const argsValues_928: any[] = [stream];
-                sCtx_903.invokeRemoteMethodAfter("enterRegistration", null, argsNames_927, argsValues_928);
-                ClientApiRegSafeStream.META.serialize(sCtx_903, stream, dataOut_925);
-                sCtx_903.sendToRemote(dataOut_925.toArray());
+                const dataOut_916 = new DataInOut();
+                dataOut_916.writeByte(5);
+                const argsNames_918: string[] = ["stream"];
+                const argsValues_919: any[] = [stream];
+                sCtx_894.invokeRemoteMethodAfter("enterRegistration", null, argsNames_918, argsValues_919);
+                ClientApiRegSafeStream.META.serialize(sCtx_894, stream, dataOut_916);
+                sCtx_894.sendToRemote(dataOut_916.toArray());
                 
             }
             , sendAsymmetricPublicKey: (key: SignedKey): void =>  {
-                const dataOut_930 = new DataInOut();
-                dataOut_930.writeByte(70);
-                const argsNames_932: string[] = ["key"];
-                const argsValues_933: any[] = [key];
-                sCtx_903.invokeRemoteMethodAfter("sendAsymmetricPublicKey", null, argsNames_932, argsValues_933);
-                SignedKey.META.serialize(sCtx_903, key, dataOut_930);
-                sCtx_903.sendToRemote(dataOut_930.toArray());
+                const dataOut_921 = new DataInOut();
+                dataOut_921.writeByte(70);
+                const argsNames_923: string[] = ["key"];
+                const argsValues_924: any[] = [key];
+                sCtx_894.invokeRemoteMethodAfter("sendAsymmetricPublicKey", null, argsNames_923, argsValues_924);
+                SignedKey.META.serialize(sCtx_894, key, dataOut_921);
+                sCtx_894.sendToRemote(dataOut_921.toArray());
                 
             }
             , sendRegistrationDirect: (result: RegistrationDirectResult): void =>  {
-                const dataOut_935 = new DataInOut();
-                dataOut_935.writeByte(66);
-                const argsNames_937: string[] = ["result"];
-                const argsValues_938: any[] = [result];
-                sCtx_903.invokeRemoteMethodAfter("sendRegistrationDirect", null, argsNames_937, argsValues_938);
-                RegistrationDirectResult.META.serialize(sCtx_903, result, dataOut_935);
-                sCtx_903.sendToRemote(dataOut_935.toArray());
+                const dataOut_926 = new DataInOut();
+                dataOut_926.writeByte(66);
+                const argsNames_928: string[] = ["result"];
+                const argsValues_929: any[] = [result];
+                sCtx_894.invokeRemoteMethodAfter("sendRegistrationDirect", null, argsNames_928, argsValues_929);
+                RegistrationDirectResult.META.serialize(sCtx_894, result, dataOut_926);
+                sCtx_894.sendToRemote(dataOut_926.toArray());
                 
             }
             , sendWorkProofData: (parent: UUID, dto: WorkProofDTO): void =>  {
-                const dataOut_940 = new DataInOut();
-                dataOut_940.writeByte(67);
-                const argsNames_942: string[] = ["parent", "dto"];
-                const argsValues_943: any[] = [parent, dto];
-                sCtx_903.invokeRemoteMethodAfter("sendWorkProofData", null, argsNames_942, argsValues_943);
-                FastMeta.META_UUID.serialize(sCtx_903, parent, dataOut_940);
-                WorkProofDTO.META.serialize(sCtx_903, dto, dataOut_940);
-                sCtx_903.sendToRemote(dataOut_940.toArray());
+                const dataOut_931 = new DataInOut();
+                dataOut_931.writeByte(67);
+                const argsNames_933: string[] = ["parent", "dto"];
+                const argsValues_934: any[] = [parent, dto];
+                sCtx_894.invokeRemoteMethodAfter("sendWorkProofData", null, argsNames_933, argsValues_934);
+                FastMeta.META_UUID.serialize(sCtx_894, parent, dataOut_931);
+                WorkProofDTO.META.serialize(sCtx_894, dto, dataOut_931);
+                sCtx_894.sendToRemote(dataOut_931.toArray());
                 
             }
             , sendResolvedServers: (servers: ServerDescriptor[]): void =>  {
-                const dataOut_945 = new DataInOut();
-                dataOut_945.writeByte(68);
-                const argsNames_947: string[] = ["servers"];
-                const argsValues_948: any[] = [servers];
-                sCtx_903.invokeRemoteMethodAfter("sendResolvedServers", null, argsNames_947, argsValues_948);
-                SerializerPackNumber.INSTANCE.put(dataOut_945, servers.length);
-                for (const el_949 of servers)  {
-                    ServerDescriptor.META.serialize(sCtx_903, el_949, dataOut_945);
+                const dataOut_936 = new DataInOut();
+                dataOut_936.writeByte(68);
+                const argsNames_938: string[] = ["servers"];
+                const argsValues_939: any[] = [servers];
+                sCtx_894.invokeRemoteMethodAfter("sendResolvedServers", null, argsNames_938, argsValues_939);
+                SerializerPackNumber.INSTANCE.put(dataOut_936, servers.length);
+                for (const el_940 of servers)  {
+                    ServerDescriptor.META.serialize(sCtx_894, el_940, dataOut_936);
                     
                 }
-                sCtx_903.sendToRemote(dataOut_945.toArray());
+                sCtx_894.sendToRemote(dataOut_936.toArray());
                 
             }
             , sendRecoveredClientState: (result: RecoveryResult): void =>  {
-                const dataOut_951 = new DataInOut();
-                dataOut_951.writeByte(69);
-                const argsNames_953: string[] = ["result"];
-                const argsValues_954: any[] = [result];
-                sCtx_903.invokeRemoteMethodAfter("sendRecoveredClientState", null, argsNames_953, argsValues_954);
-                RecoveryResult.META.serialize(sCtx_903, result, dataOut_951);
-                sCtx_903.sendToRemote(dataOut_951.toArray());
+                const dataOut_942 = new DataInOut();
+                dataOut_942.writeByte(69);
+                const argsNames_944: string[] = ["result"];
+                const argsValues_945: any[] = [result];
+                sCtx_894.invokeRemoteMethodAfter("sendRecoveredClientState", null, argsNames_944, argsValues_945);
+                RecoveryResult.META.serialize(sCtx_894, result, dataOut_942);
+                sCtx_894.sendToRemote(dataOut_942.toArray());
                 
             }
             , openSendSafeApiDataMulti(backId: number, factory: (api: ClientApiSafeRemote) => any, converter: BytesConverter, ...keys: any[]): ClientApiSafeRemote  {
-                return sCtx_903.findContext(ctx =>  {
+                return sCtx_894.findContext(ctx =>  {
                     ctx.onFlushData(data => this.sendSafeApiDataMulti(backId, LoginClientStream.Out.send(converter(data))));
                     return factory(ctx.makeRemote((ClientApiSafe as any).META));
                     
@@ -9157,7 +9240,7 @@ export class ClientApiUnsafeMetaImpl implements FastMetaApi<ClientApiUnsafe, Cli
                 
             }
             , openSendSafeApiData(factory: (api: ClientApiSafeRemote) => any, converter: BytesConverter, ...keys: any[]): ClientApiSafeRemote  {
-                return sCtx_903.findContext(ctx =>  {
+                return sCtx_894.findContext(ctx =>  {
                     ctx.onFlushData(data => this.sendSafeApiData(LoginClientStream.Out.send(converter(data))));
                     return factory(ctx.makeRemote((ClientApiSafe as any).META));
                     
@@ -9166,7 +9249,7 @@ export class ClientApiUnsafeMetaImpl implements FastMetaApi<ClientApiUnsafe, Cli
                 
             }
             , openEnterRegistration(factory: (api: ClientApiRegSafeRemote) => any, converter: BytesConverter, ...keys: any[]): ClientApiRegSafeRemote  {
-                return sCtx_903.findContext(ctx =>  {
+                return sCtx_894.findContext(ctx =>  {
                     ctx.onFlushData(data => this.enterRegistration(ClientApiRegSafeStream.Out.send(converter(data))));
                     return factory(ctx.makeRemote((ClientApiRegSafe as any).META));
                     
@@ -9201,11 +9284,126 @@ export class ClientApiUnsafeMetaImpl implements FastMetaApi<ClientApiUnsafe, Cli
     }
     
 }
-export class ClientApiSafeSendPingAckArgumentsMetaBodyImpl implements FastMetaType<ClientApiSafeSendPingAckArguments>  {
-    serialize(sCtx_955: MetaContext, obj_957: ClientApiSafeSendPingAckArguments, _out_958: DataOut): void  {
+export class ClientApiSafeSendInboxArgumentsMetaBodyImpl implements FastMetaType<ClientApiSafeSendInboxArguments>  {
+    serialize(sCtx_946: MetaContext, obj_947: ClientApiSafeSendInboxArguments, _out_948: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_946, obj_947.requestId, _out_948);
+        FastMeta.META_UUID.serialize(sCtx_946, obj_947.receiver, _out_948);
+        const stringBytes_950 = new TextEncoder().encode(obj_947.error);
+        SerializerPackNumber.INSTANCE.put(_out_948, stringBytes_950.length);
+        _out_948.write(stringBytes_950);
+        FastMeta.META_UUID.serialize(sCtx_946, obj_947.parent, _out_948);
+        _out_948.writeInt(obj_947.depth);
+        SerializerPackNumber.INSTANCE.put(_out_948, obj_947.rules.length);
+        for (const el_952 of obj_947.rules)  {
+            InboxRule.META.serialize(sCtx_946, el_952, _out_948);
+            
+        }
         
     }
-    deserialize(sCtx_956: MetaContext, in__959: DataIn): ClientApiSafeSendPingAckArguments  {
+    deserialize(sCtx_946: MetaContext, in__949: DataIn): ClientApiSafeSendInboxArguments  {
+        try  {
+            let requestId_953: UUID;
+            let receiver_954: UUID;
+            let error_955: string;
+            let parent_956: UUID;
+            let depth_957: number;
+            let rules_958: InboxRule[];
+            requestId_953 = FastMeta.META_UUID.deserialize(sCtx_946, in__949);
+            receiver_954 = FastMeta.META_UUID.deserialize(sCtx_946, in__949);
+            let stringBytes_959: Uint8Array;
+            const len_961 = Number(DeserializerPackNumber.INSTANCE.put(in__949));
+            const bytes_962 = in__949.readBytes(len_961);
+            stringBytes_959 = bytes_962;
+            error_955 = new TextDecoder('utf-8').decode(stringBytes_959);
+            parent_956 = FastMeta.META_UUID.deserialize(sCtx_946, in__949);
+            depth_957 = in__949.readInt();
+            const len_964 = Number(DeserializerPackNumber.INSTANCE.put(in__949));
+            rules_958 = new Array<InboxRule>(len_964);
+            for (let idx_963 = 0;
+            idx_963 < len_964;
+            idx_963++)  {
+                rules_958[idx_963] = InboxRule.META.deserialize(sCtx_946, in__949);
+                
+            }
+            return new ClientApiSafeSendInboxArguments(requestId_953, receiver_954, error_955, parent_956, depth_957, rules_958);
+            
+        }
+        catch (e)  {
+            throw new SecurityConnectionDropException("Body error: " + (e instanceof Error ? e.message : String(e)));
+            
+        }
+        
+    }
+    metaHashCode(obj: ClientApiSafeSendInboxArguments | null | undefined): number  {
+        if (obj === null || obj === undefined) return 0;
+        let hash = 17;
+        hash = 37 * hash + FastMeta.META_UUID.metaHashCode(obj.requestId);
+        hash = 37 * hash + FastMeta.META_UUID.metaHashCode(obj.receiver);
+        hash = 37 * hash + FastMeta.META_STRING.metaHashCode(obj.error);
+        hash = 37 * hash + FastMeta.META_UUID.metaHashCode(obj.parent);
+        hash = 37 * hash + FastMeta.META_INT.metaHashCode(obj.depth);
+        hash = 37 * hash + FastMeta.getMetaArray(InboxRule.META).metaHashCode(obj.rules);
+        return hash | 0;
+        
+    }
+    metaEquals(v1: ClientApiSafeSendInboxArguments | null | undefined, v2: any | null | undefined): boolean  {
+        if (v1 === v2) return true;
+        if (v1 === null || v1 === undefined) return (v2 === null || v2 === undefined);
+        if (v2 === null || v2 === undefined || !(v2 instanceof ClientApiSafeSendInboxArguments)) return false;
+        if (!FastMeta.META_UUID.metaEquals(v1.requestId, v2.requestId)) return false;
+        if (!FastMeta.META_UUID.metaEquals(v1.receiver, v2.receiver)) return false;
+        if (!FastMeta.META_STRING.metaEquals(v1.error, v2.error)) return false;
+        if (!FastMeta.META_UUID.metaEquals(v1.parent, v2.parent)) return false;
+        if (!FastMeta.META_INT.metaEquals(v1.depth, v2.depth)) return false;
+        if (!FastMeta.getMetaArray(InboxRule.META).metaEquals(v1.rules, v2.rules)) return false;
+        return true;
+        
+    }
+    metaToString(obj: ClientApiSafeSendInboxArguments | null | undefined, res: AString): void  {
+        if (obj === null || obj === undefined)  {
+            res.add('null');
+            return;
+            
+        }
+        res.add('ClientApiSafeSendInboxArguments(');
+        res.add('requestId:').add(obj.requestId);
+        res.add(', ');
+        res.add('receiver:').add(obj.receiver);
+        res.add(', ');
+        res.add('error:').add(obj.error);
+        res.add(', ');
+        res.add('parent:').add(obj.parent);
+        res.add(', ');
+        res.add('depth:').add(obj.depth);
+        res.add(', ');
+        res.add('rules:').add(obj.rules);
+        res.add(')');
+        
+    }
+    public serializeToBytes(obj: ClientApiSafeSendInboxArguments): Uint8Array  {
+        const d = new DataInOut();
+        // FastFutureContextStub is imported in aether_api_impl.ts
+        this.serialize(FastFutureContextStub, obj, d);
+        return d.toArray();
+        
+    }
+    public deserializeFromBytes(data: Uint8Array): ClientApiSafeSendInboxArguments  {
+        const d = new DataInOutStatic(data);
+        // FastFutureContextStub is imported in aether_api_impl.ts
+        return this.deserialize(FastFutureContextStub, d);
+        
+    }
+    public loadFromFile(file: string): ClientApiSafeSendInboxArguments  {
+        throw new Error("UnsupportedOperationException: loadFromFile requires Node.js/Filesystem access.");
+        
+    }
+    
+}
+export class ClientApiSafeSendPingAckArgumentsMetaBodyImpl implements FastMetaType<ClientApiSafeSendPingAckArguments>  {
+    serialize(sCtx_965: MetaContext, obj_967: ClientApiSafeSendPingAckArguments, _out_968: DataOut): void  {
+        
+    }
+    deserialize(sCtx_966: MetaContext, in__969: DataIn): ClientApiSafeSendPingAckArguments  {
         try  {
             return new ClientApiSafeSendPingAckArguments();
             
@@ -9259,15 +9457,15 @@ export class ClientApiSafeSendPingAckArgumentsMetaBodyImpl implements FastMetaTy
     
 }
 export class ClientApiSafeChangeParentArgumentsMetaBodyImpl implements FastMetaType<ClientApiSafeChangeParentArguments>  {
-    serialize(sCtx_960: MetaContext, obj_961: ClientApiSafeChangeParentArguments, _out_962: DataOut): void  {
-        FastMeta.META_UUID.serialize(sCtx_960, obj_961.uid, _out_962);
+    serialize(sCtx_970: MetaContext, obj_971: ClientApiSafeChangeParentArguments, _out_972: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_970, obj_971.uid, _out_972);
         
     }
-    deserialize(sCtx_960: MetaContext, in__963: DataIn): ClientApiSafeChangeParentArguments  {
+    deserialize(sCtx_970: MetaContext, in__973: DataIn): ClientApiSafeChangeParentArguments  {
         try  {
-            let uid_964: UUID;
-            uid_964 = FastMeta.META_UUID.deserialize(sCtx_960, in__963);
-            return new ClientApiSafeChangeParentArguments(uid_964);
+            let uid_974: UUID;
+            uid_974 = FastMeta.META_UUID.deserialize(sCtx_970, in__973);
+            return new ClientApiSafeChangeParentArguments(uid_974);
             
         }
         catch (e)  {
@@ -9322,15 +9520,15 @@ export class ClientApiSafeChangeParentArgumentsMetaBodyImpl implements FastMetaT
     
 }
 export class ClientApiSafeChangeAliasArgumentsMetaBodyImpl implements FastMetaType<ClientApiSafeChangeAliasArguments>  {
-    serialize(sCtx_965: MetaContext, obj_966: ClientApiSafeChangeAliasArguments, _out_967: DataOut): void  {
-        FastMeta.META_UUID.serialize(sCtx_965, obj_966.alias, _out_967);
+    serialize(sCtx_975: MetaContext, obj_976: ClientApiSafeChangeAliasArguments, _out_977: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_975, obj_976.alias, _out_977);
         
     }
-    deserialize(sCtx_965: MetaContext, in__968: DataIn): ClientApiSafeChangeAliasArguments  {
+    deserialize(sCtx_975: MetaContext, in__978: DataIn): ClientApiSafeChangeAliasArguments  {
         try  {
-            let alias_969: UUID;
-            alias_969 = FastMeta.META_UUID.deserialize(sCtx_965, in__968);
-            return new ClientApiSafeChangeAliasArguments(alias_969);
+            let alias_979: UUID;
+            alias_979 = FastMeta.META_UUID.deserialize(sCtx_975, in__978);
+            return new ClientApiSafeChangeAliasArguments(alias_979);
             
         }
         catch (e)  {
@@ -9385,26 +9583,26 @@ export class ClientApiSafeChangeAliasArgumentsMetaBodyImpl implements FastMetaTy
     
 }
 export class ClientApiSafeNewChildrenArgumentsMetaBodyImpl implements FastMetaType<ClientApiSafeNewChildrenArguments>  {
-    serialize(sCtx_970: MetaContext, obj_971: ClientApiSafeNewChildrenArguments, _out_972: DataOut): void  {
-        SerializerPackNumber.INSTANCE.put(_out_972, obj_971.uids.length);
-        for (const el_974 of obj_971.uids)  {
-            FastMeta.META_UUID.serialize(sCtx_970, el_974, _out_972);
+    serialize(sCtx_980: MetaContext, obj_981: ClientApiSafeNewChildrenArguments, _out_982: DataOut): void  {
+        SerializerPackNumber.INSTANCE.put(_out_982, obj_981.uids.length);
+        for (const el_984 of obj_981.uids)  {
+            FastMeta.META_UUID.serialize(sCtx_980, el_984, _out_982);
             
         }
         
     }
-    deserialize(sCtx_970: MetaContext, in__973: DataIn): ClientApiSafeNewChildrenArguments  {
+    deserialize(sCtx_980: MetaContext, in__983: DataIn): ClientApiSafeNewChildrenArguments  {
         try  {
-            let uids_975: UUID[];
-            const len_977 = Number(DeserializerPackNumber.INSTANCE.put(in__973));
-            uids_975 = new Array<UUID>(len_977);
-            for (let idx_976 = 0;
-            idx_976 < len_977;
-            idx_976++)  {
-                uids_975[idx_976] = FastMeta.META_UUID.deserialize(sCtx_970, in__973);
+            let uids_985: UUID[];
+            const len_987 = Number(DeserializerPackNumber.INSTANCE.put(in__983));
+            uids_985 = new Array<UUID>(len_987);
+            for (let idx_986 = 0;
+            idx_986 < len_987;
+            idx_986++)  {
+                uids_985[idx_986] = FastMeta.META_UUID.deserialize(sCtx_980, in__983);
                 
             }
-            return new ClientApiSafeNewChildrenArguments(uids_975);
+            return new ClientApiSafeNewChildrenArguments(uids_985);
             
         }
         catch (e)  {
@@ -9459,26 +9657,26 @@ export class ClientApiSafeNewChildrenArgumentsMetaBodyImpl implements FastMetaTy
     
 }
 export class ClientApiSafeSendMessagesArgumentsMetaBodyImpl implements FastMetaType<ClientApiSafeSendMessagesArguments>  {
-    serialize(sCtx_978: MetaContext, obj_979: ClientApiSafeSendMessagesArguments, _out_980: DataOut): void  {
-        SerializerPackNumber.INSTANCE.put(_out_980, obj_979.msg.length);
-        for (const el_982 of obj_979.msg)  {
-            Message.META.serialize(sCtx_978, el_982, _out_980);
+    serialize(sCtx_988: MetaContext, obj_989: ClientApiSafeSendMessagesArguments, _out_990: DataOut): void  {
+        SerializerPackNumber.INSTANCE.put(_out_990, obj_989.msg.length);
+        for (const el_992 of obj_989.msg)  {
+            Message.META.serialize(sCtx_988, el_992, _out_990);
             
         }
         
     }
-    deserialize(sCtx_978: MetaContext, in__981: DataIn): ClientApiSafeSendMessagesArguments  {
+    deserialize(sCtx_988: MetaContext, in__991: DataIn): ClientApiSafeSendMessagesArguments  {
         try  {
-            let msg_983: Message[];
-            const len_985 = Number(DeserializerPackNumber.INSTANCE.put(in__981));
-            msg_983 = new Array<Message>(len_985);
-            for (let idx_984 = 0;
-            idx_984 < len_985;
-            idx_984++)  {
-                msg_983[idx_984] = Message.META.deserialize(sCtx_978, in__981);
+            let msg_993: Message[];
+            const len_995 = Number(DeserializerPackNumber.INSTANCE.put(in__991));
+            msg_993 = new Array<Message>(len_995);
+            for (let idx_994 = 0;
+            idx_994 < len_995;
+            idx_994++)  {
+                msg_993[idx_994] = Message.META.deserialize(sCtx_988, in__991);
                 
             }
-            return new ClientApiSafeSendMessagesArguments(msg_983);
+            return new ClientApiSafeSendMessagesArguments(msg_993);
             
         }
         catch (e)  {
@@ -9533,15 +9731,15 @@ export class ClientApiSafeSendMessagesArgumentsMetaBodyImpl implements FastMetaT
     
 }
 export class ClientApiSafeSendServerDescriptorArgumentsMetaBodyImpl implements FastMetaType<ClientApiSafeSendServerDescriptorArguments>  {
-    serialize(sCtx_986: MetaContext, obj_987: ClientApiSafeSendServerDescriptorArguments, _out_988: DataOut): void  {
-        ServerDescriptor.META.serialize(sCtx_986, obj_987.serverDescriptor, _out_988);
+    serialize(sCtx_996: MetaContext, obj_997: ClientApiSafeSendServerDescriptorArguments, _out_998: DataOut): void  {
+        ServerDescriptor.META.serialize(sCtx_996, obj_997.serverDescriptor, _out_998);
         
     }
-    deserialize(sCtx_986: MetaContext, in__989: DataIn): ClientApiSafeSendServerDescriptorArguments  {
+    deserialize(sCtx_996: MetaContext, in__999: DataIn): ClientApiSafeSendServerDescriptorArguments  {
         try  {
-            let serverDescriptor_990: ServerDescriptor;
-            serverDescriptor_990 = ServerDescriptor.META.deserialize(sCtx_986, in__989);
-            return new ClientApiSafeSendServerDescriptorArguments(serverDescriptor_990);
+            let serverDescriptor_1000: ServerDescriptor;
+            serverDescriptor_1000 = ServerDescriptor.META.deserialize(sCtx_996, in__999);
+            return new ClientApiSafeSendServerDescriptorArguments(serverDescriptor_1000);
             
         }
         catch (e)  {
@@ -9596,26 +9794,26 @@ export class ClientApiSafeSendServerDescriptorArgumentsMetaBodyImpl implements F
     
 }
 export class ClientApiSafeSendServerDescriptorsArgumentsMetaBodyImpl implements FastMetaType<ClientApiSafeSendServerDescriptorsArguments>  {
-    serialize(sCtx_991: MetaContext, obj_992: ClientApiSafeSendServerDescriptorsArguments, _out_993: DataOut): void  {
-        SerializerPackNumber.INSTANCE.put(_out_993, obj_992.serverDescriptors.length);
-        for (const el_995 of obj_992.serverDescriptors)  {
-            ServerDescriptor.META.serialize(sCtx_991, el_995, _out_993);
+    serialize(sCtx_1001: MetaContext, obj_1002: ClientApiSafeSendServerDescriptorsArguments, _out_1003: DataOut): void  {
+        SerializerPackNumber.INSTANCE.put(_out_1003, obj_1002.serverDescriptors.length);
+        for (const el_1005 of obj_1002.serverDescriptors)  {
+            ServerDescriptor.META.serialize(sCtx_1001, el_1005, _out_1003);
             
         }
         
     }
-    deserialize(sCtx_991: MetaContext, in__994: DataIn): ClientApiSafeSendServerDescriptorsArguments  {
+    deserialize(sCtx_1001: MetaContext, in__1004: DataIn): ClientApiSafeSendServerDescriptorsArguments  {
         try  {
-            let serverDescriptors_996: ServerDescriptor[];
-            const len_998 = Number(DeserializerPackNumber.INSTANCE.put(in__994));
-            serverDescriptors_996 = new Array<ServerDescriptor>(len_998);
-            for (let idx_997 = 0;
-            idx_997 < len_998;
-            idx_997++)  {
-                serverDescriptors_996[idx_997] = ServerDescriptor.META.deserialize(sCtx_991, in__994);
+            let serverDescriptors_1006: ServerDescriptor[];
+            const len_1008 = Number(DeserializerPackNumber.INSTANCE.put(in__1004));
+            serverDescriptors_1006 = new Array<ServerDescriptor>(len_1008);
+            for (let idx_1007 = 0;
+            idx_1007 < len_1008;
+            idx_1007++)  {
+                serverDescriptors_1006[idx_1007] = ServerDescriptor.META.deserialize(sCtx_1001, in__1004);
                 
             }
-            return new ClientApiSafeSendServerDescriptorsArguments(serverDescriptors_996);
+            return new ClientApiSafeSendServerDescriptorsArguments(serverDescriptors_1006);
             
         }
         catch (e)  {
@@ -9670,15 +9868,15 @@ export class ClientApiSafeSendServerDescriptorsArgumentsMetaBodyImpl implements 
     
 }
 export class ClientApiSafeSendCloudArgumentsMetaBodyImpl implements FastMetaType<ClientApiSafeSendCloudArguments>  {
-    serialize(sCtx_999: MetaContext, obj_1000: ClientApiSafeSendCloudArguments, _out_1001: DataOut): void  {
-        UUIDAndCloud.META.serialize(sCtx_999, obj_1000.uidAndCloud, _out_1001);
+    serialize(sCtx_1009: MetaContext, obj_1010: ClientApiSafeSendCloudArguments, _out_1011: DataOut): void  {
+        UUIDAndCloud.META.serialize(sCtx_1009, obj_1010.uidAndCloud, _out_1011);
         
     }
-    deserialize(sCtx_999: MetaContext, in__1002: DataIn): ClientApiSafeSendCloudArguments  {
+    deserialize(sCtx_1009: MetaContext, in__1012: DataIn): ClientApiSafeSendCloudArguments  {
         try  {
-            let uidAndCloud_1003: UUIDAndCloud;
-            uidAndCloud_1003 = UUIDAndCloud.META.deserialize(sCtx_999, in__1002);
-            return new ClientApiSafeSendCloudArguments(uidAndCloud_1003);
+            let uidAndCloud_1013: UUIDAndCloud;
+            uidAndCloud_1013 = UUIDAndCloud.META.deserialize(sCtx_1009, in__1012);
+            return new ClientApiSafeSendCloudArguments(uidAndCloud_1013);
             
         }
         catch (e)  {
@@ -9733,26 +9931,26 @@ export class ClientApiSafeSendCloudArgumentsMetaBodyImpl implements FastMetaType
     
 }
 export class ClientApiSafeSendCloudsArgumentsMetaBodyImpl implements FastMetaType<ClientApiSafeSendCloudsArguments>  {
-    serialize(sCtx_1004: MetaContext, obj_1005: ClientApiSafeSendCloudsArguments, _out_1006: DataOut): void  {
-        SerializerPackNumber.INSTANCE.put(_out_1006, obj_1005.clouds.length);
-        for (const el_1008 of obj_1005.clouds)  {
-            UUIDAndCloud.META.serialize(sCtx_1004, el_1008, _out_1006);
+    serialize(sCtx_1014: MetaContext, obj_1015: ClientApiSafeSendCloudsArguments, _out_1016: DataOut): void  {
+        SerializerPackNumber.INSTANCE.put(_out_1016, obj_1015.clouds.length);
+        for (const el_1018 of obj_1015.clouds)  {
+            UUIDAndCloud.META.serialize(sCtx_1014, el_1018, _out_1016);
             
         }
         
     }
-    deserialize(sCtx_1004: MetaContext, in__1007: DataIn): ClientApiSafeSendCloudsArguments  {
+    deserialize(sCtx_1014: MetaContext, in__1017: DataIn): ClientApiSafeSendCloudsArguments  {
         try  {
-            let clouds_1009: UUIDAndCloud[];
-            const len_1011 = Number(DeserializerPackNumber.INSTANCE.put(in__1007));
-            clouds_1009 = new Array<UUIDAndCloud>(len_1011);
-            for (let idx_1010 = 0;
-            idx_1010 < len_1011;
-            idx_1010++)  {
-                clouds_1009[idx_1010] = UUIDAndCloud.META.deserialize(sCtx_1004, in__1007);
+            let clouds_1019: UUIDAndCloud[];
+            const len_1021 = Number(DeserializerPackNumber.INSTANCE.put(in__1017));
+            clouds_1019 = new Array<UUIDAndCloud>(len_1021);
+            for (let idx_1020 = 0;
+            idx_1020 < len_1021;
+            idx_1020++)  {
+                clouds_1019[idx_1020] = UUIDAndCloud.META.deserialize(sCtx_1014, in__1017);
                 
             }
-            return new ClientApiSafeSendCloudsArguments(clouds_1009);
+            return new ClientApiSafeSendCloudsArguments(clouds_1019);
             
         }
         catch (e)  {
@@ -9807,10 +10005,10 @@ export class ClientApiSafeSendCloudsArgumentsMetaBodyImpl implements FastMetaTyp
     
 }
 export class ClientApiSafeRequestTelemetryArgumentsMetaBodyImpl implements FastMetaType<ClientApiSafeRequestTelemetryArguments>  {
-    serialize(sCtx_1012: MetaContext, obj_1014: ClientApiSafeRequestTelemetryArguments, _out_1015: DataOut): void  {
+    serialize(sCtx_1022: MetaContext, obj_1024: ClientApiSafeRequestTelemetryArguments, _out_1025: DataOut): void  {
         
     }
-    deserialize(sCtx_1013: MetaContext, in__1016: DataIn): ClientApiSafeRequestTelemetryArguments  {
+    deserialize(sCtx_1023: MetaContext, in__1026: DataIn): ClientApiSafeRequestTelemetryArguments  {
         try  {
             return new ClientApiSafeRequestTelemetryArguments();
             
@@ -9864,26 +10062,26 @@ export class ClientApiSafeRequestTelemetryArgumentsMetaBodyImpl implements FastM
     
 }
 export class ClientApiSafeSendAccessGroupsArgumentsMetaBodyImpl implements FastMetaType<ClientApiSafeSendAccessGroupsArguments>  {
-    serialize(sCtx_1017: MetaContext, obj_1018: ClientApiSafeSendAccessGroupsArguments, _out_1019: DataOut): void  {
-        SerializerPackNumber.INSTANCE.put(_out_1019, obj_1018.groups.length);
-        for (const el_1021 of obj_1018.groups)  {
-            AccessGroup.META.serialize(sCtx_1017, el_1021, _out_1019);
+    serialize(sCtx_1027: MetaContext, obj_1028: ClientApiSafeSendAccessGroupsArguments, _out_1029: DataOut): void  {
+        SerializerPackNumber.INSTANCE.put(_out_1029, obj_1028.groups.length);
+        for (const el_1031 of obj_1028.groups)  {
+            AccessGroup.META.serialize(sCtx_1027, el_1031, _out_1029);
             
         }
         
     }
-    deserialize(sCtx_1017: MetaContext, in__1020: DataIn): ClientApiSafeSendAccessGroupsArguments  {
+    deserialize(sCtx_1027: MetaContext, in__1030: DataIn): ClientApiSafeSendAccessGroupsArguments  {
         try  {
-            let groups_1022: AccessGroup[];
-            const len_1024 = Number(DeserializerPackNumber.INSTANCE.put(in__1020));
-            groups_1022 = new Array<AccessGroup>(len_1024);
-            for (let idx_1023 = 0;
-            idx_1023 < len_1024;
-            idx_1023++)  {
-                groups_1022[idx_1023] = AccessGroup.META.deserialize(sCtx_1017, in__1020);
+            let groups_1032: AccessGroup[];
+            const len_1034 = Number(DeserializerPackNumber.INSTANCE.put(in__1030));
+            groups_1032 = new Array<AccessGroup>(len_1034);
+            for (let idx_1033 = 0;
+            idx_1033 < len_1034;
+            idx_1033++)  {
+                groups_1032[idx_1033] = AccessGroup.META.deserialize(sCtx_1027, in__1030);
                 
             }
-            return new ClientApiSafeSendAccessGroupsArguments(groups_1022);
+            return new ClientApiSafeSendAccessGroupsArguments(groups_1032);
             
         }
         catch (e)  {
@@ -9938,29 +10136,29 @@ export class ClientApiSafeSendAccessGroupsArgumentsMetaBodyImpl implements FastM
     
 }
 export class ClientApiSafeSendAccessGroupForClientArgumentsMetaBodyImpl implements FastMetaType<ClientApiSafeSendAccessGroupForClientArguments>  {
-    serialize(sCtx_1025: MetaContext, obj_1026: ClientApiSafeSendAccessGroupForClientArguments, _out_1027: DataOut): void  {
-        FastMeta.META_UUID.serialize(sCtx_1025, obj_1026.uid, _out_1027);
-        SerializerPackNumber.INSTANCE.put(_out_1027, obj_1026.groups.length);
-        for (const el_1029 of obj_1026.groups)  {
-            FastMeta.META_UUID.serialize(sCtx_1025, el_1029, _out_1027);
+    serialize(sCtx_1035: MetaContext, obj_1036: ClientApiSafeSendAccessGroupForClientArguments, _out_1037: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_1035, obj_1036.uid, _out_1037);
+        SerializerPackNumber.INSTANCE.put(_out_1037, obj_1036.groups.length);
+        for (const el_1039 of obj_1036.groups)  {
+            FastMeta.META_UUID.serialize(sCtx_1035, el_1039, _out_1037);
             
         }
         
     }
-    deserialize(sCtx_1025: MetaContext, in__1028: DataIn): ClientApiSafeSendAccessGroupForClientArguments  {
+    deserialize(sCtx_1035: MetaContext, in__1038: DataIn): ClientApiSafeSendAccessGroupForClientArguments  {
         try  {
-            let uid_1030: UUID;
-            let groups_1031: UUID[];
-            uid_1030 = FastMeta.META_UUID.deserialize(sCtx_1025, in__1028);
-            const len_1033 = Number(DeserializerPackNumber.INSTANCE.put(in__1028));
-            groups_1031 = new Array<UUID>(len_1033);
-            for (let idx_1032 = 0;
-            idx_1032 < len_1033;
-            idx_1032++)  {
-                groups_1031[idx_1032] = FastMeta.META_UUID.deserialize(sCtx_1025, in__1028);
+            let uid_1040: UUID;
+            let groups_1041: UUID[];
+            uid_1040 = FastMeta.META_UUID.deserialize(sCtx_1035, in__1038);
+            const len_1043 = Number(DeserializerPackNumber.INSTANCE.put(in__1038));
+            groups_1041 = new Array<UUID>(len_1043);
+            for (let idx_1042 = 0;
+            idx_1042 < len_1043;
+            idx_1042++)  {
+                groups_1041[idx_1042] = FastMeta.META_UUID.deserialize(sCtx_1035, in__1038);
                 
             }
-            return new ClientApiSafeSendAccessGroupForClientArguments(uid_1030, groups_1031);
+            return new ClientApiSafeSendAccessGroupForClientArguments(uid_1040, groups_1041);
             
         }
         catch (e)  {
@@ -10019,29 +10217,29 @@ export class ClientApiSafeSendAccessGroupForClientArgumentsMetaBodyImpl implemen
     
 }
 export class ClientApiSafeAddItemsToAccessGroupArgumentsMetaBodyImpl implements FastMetaType<ClientApiSafeAddItemsToAccessGroupArguments>  {
-    serialize(sCtx_1034: MetaContext, obj_1035: ClientApiSafeAddItemsToAccessGroupArguments, _out_1036: DataOut): void  {
-        FastMeta.META_UUID.serialize(sCtx_1034, obj_1035.id, _out_1036);
-        SerializerPackNumber.INSTANCE.put(_out_1036, obj_1035.groups.length);
-        for (const el_1038 of obj_1035.groups)  {
-            FastMeta.META_UUID.serialize(sCtx_1034, el_1038, _out_1036);
+    serialize(sCtx_1044: MetaContext, obj_1045: ClientApiSafeAddItemsToAccessGroupArguments, _out_1046: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_1044, obj_1045.id, _out_1046);
+        SerializerPackNumber.INSTANCE.put(_out_1046, obj_1045.groups.length);
+        for (const el_1048 of obj_1045.groups)  {
+            FastMeta.META_UUID.serialize(sCtx_1044, el_1048, _out_1046);
             
         }
         
     }
-    deserialize(sCtx_1034: MetaContext, in__1037: DataIn): ClientApiSafeAddItemsToAccessGroupArguments  {
+    deserialize(sCtx_1044: MetaContext, in__1047: DataIn): ClientApiSafeAddItemsToAccessGroupArguments  {
         try  {
-            let id_1039: UUID;
-            let groups_1040: UUID[];
-            id_1039 = FastMeta.META_UUID.deserialize(sCtx_1034, in__1037);
-            const len_1042 = Number(DeserializerPackNumber.INSTANCE.put(in__1037));
-            groups_1040 = new Array<UUID>(len_1042);
-            for (let idx_1041 = 0;
-            idx_1041 < len_1042;
-            idx_1041++)  {
-                groups_1040[idx_1041] = FastMeta.META_UUID.deserialize(sCtx_1034, in__1037);
+            let id_1049: UUID;
+            let groups_1050: UUID[];
+            id_1049 = FastMeta.META_UUID.deserialize(sCtx_1044, in__1047);
+            const len_1052 = Number(DeserializerPackNumber.INSTANCE.put(in__1047));
+            groups_1050 = new Array<UUID>(len_1052);
+            for (let idx_1051 = 0;
+            idx_1051 < len_1052;
+            idx_1051++)  {
+                groups_1050[idx_1051] = FastMeta.META_UUID.deserialize(sCtx_1044, in__1047);
                 
             }
-            return new ClientApiSafeAddItemsToAccessGroupArguments(id_1039, groups_1040);
+            return new ClientApiSafeAddItemsToAccessGroupArguments(id_1049, groups_1050);
             
         }
         catch (e)  {
@@ -10100,29 +10298,29 @@ export class ClientApiSafeAddItemsToAccessGroupArgumentsMetaBodyImpl implements 
     
 }
 export class ClientApiSafeRemoveItemsFromAccessGroupArgumentsMetaBodyImpl implements FastMetaType<ClientApiSafeRemoveItemsFromAccessGroupArguments>  {
-    serialize(sCtx_1043: MetaContext, obj_1044: ClientApiSafeRemoveItemsFromAccessGroupArguments, _out_1045: DataOut): void  {
-        FastMeta.META_UUID.serialize(sCtx_1043, obj_1044.id, _out_1045);
-        SerializerPackNumber.INSTANCE.put(_out_1045, obj_1044.groups.length);
-        for (const el_1047 of obj_1044.groups)  {
-            FastMeta.META_UUID.serialize(sCtx_1043, el_1047, _out_1045);
+    serialize(sCtx_1053: MetaContext, obj_1054: ClientApiSafeRemoveItemsFromAccessGroupArguments, _out_1055: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_1053, obj_1054.id, _out_1055);
+        SerializerPackNumber.INSTANCE.put(_out_1055, obj_1054.groups.length);
+        for (const el_1057 of obj_1054.groups)  {
+            FastMeta.META_UUID.serialize(sCtx_1053, el_1057, _out_1055);
             
         }
         
     }
-    deserialize(sCtx_1043: MetaContext, in__1046: DataIn): ClientApiSafeRemoveItemsFromAccessGroupArguments  {
+    deserialize(sCtx_1053: MetaContext, in__1056: DataIn): ClientApiSafeRemoveItemsFromAccessGroupArguments  {
         try  {
-            let id_1048: UUID;
-            let groups_1049: UUID[];
-            id_1048 = FastMeta.META_UUID.deserialize(sCtx_1043, in__1046);
-            const len_1051 = Number(DeserializerPackNumber.INSTANCE.put(in__1046));
-            groups_1049 = new Array<UUID>(len_1051);
-            for (let idx_1050 = 0;
-            idx_1050 < len_1051;
-            idx_1050++)  {
-                groups_1049[idx_1050] = FastMeta.META_UUID.deserialize(sCtx_1043, in__1046);
+            let id_1058: UUID;
+            let groups_1059: UUID[];
+            id_1058 = FastMeta.META_UUID.deserialize(sCtx_1053, in__1056);
+            const len_1061 = Number(DeserializerPackNumber.INSTANCE.put(in__1056));
+            groups_1059 = new Array<UUID>(len_1061);
+            for (let idx_1060 = 0;
+            idx_1060 < len_1061;
+            idx_1060++)  {
+                groups_1059[idx_1060] = FastMeta.META_UUID.deserialize(sCtx_1053, in__1056);
                 
             }
-            return new ClientApiSafeRemoveItemsFromAccessGroupArguments(id_1048, groups_1049);
+            return new ClientApiSafeRemoveItemsFromAccessGroupArguments(id_1058, groups_1059);
             
         }
         catch (e)  {
@@ -10181,29 +10379,29 @@ export class ClientApiSafeRemoveItemsFromAccessGroupArgumentsMetaBodyImpl implem
     
 }
 export class ClientApiSafeAddAccessGroupsToClientArgumentsMetaBodyImpl implements FastMetaType<ClientApiSafeAddAccessGroupsToClientArguments>  {
-    serialize(sCtx_1052: MetaContext, obj_1053: ClientApiSafeAddAccessGroupsToClientArguments, _out_1054: DataOut): void  {
-        FastMeta.META_UUID.serialize(sCtx_1052, obj_1053.uid, _out_1054);
-        SerializerPackNumber.INSTANCE.put(_out_1054, obj_1053.groups.length);
-        for (const el_1056 of obj_1053.groups)  {
-            FastMeta.META_UUID.serialize(sCtx_1052, el_1056, _out_1054);
+    serialize(sCtx_1062: MetaContext, obj_1063: ClientApiSafeAddAccessGroupsToClientArguments, _out_1064: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_1062, obj_1063.uid, _out_1064);
+        SerializerPackNumber.INSTANCE.put(_out_1064, obj_1063.groups.length);
+        for (const el_1066 of obj_1063.groups)  {
+            FastMeta.META_UUID.serialize(sCtx_1062, el_1066, _out_1064);
             
         }
         
     }
-    deserialize(sCtx_1052: MetaContext, in__1055: DataIn): ClientApiSafeAddAccessGroupsToClientArguments  {
+    deserialize(sCtx_1062: MetaContext, in__1065: DataIn): ClientApiSafeAddAccessGroupsToClientArguments  {
         try  {
-            let uid_1057: UUID;
-            let groups_1058: UUID[];
-            uid_1057 = FastMeta.META_UUID.deserialize(sCtx_1052, in__1055);
-            const len_1060 = Number(DeserializerPackNumber.INSTANCE.put(in__1055));
-            groups_1058 = new Array<UUID>(len_1060);
-            for (let idx_1059 = 0;
-            idx_1059 < len_1060;
-            idx_1059++)  {
-                groups_1058[idx_1059] = FastMeta.META_UUID.deserialize(sCtx_1052, in__1055);
+            let uid_1067: UUID;
+            let groups_1068: UUID[];
+            uid_1067 = FastMeta.META_UUID.deserialize(sCtx_1062, in__1065);
+            const len_1070 = Number(DeserializerPackNumber.INSTANCE.put(in__1065));
+            groups_1068 = new Array<UUID>(len_1070);
+            for (let idx_1069 = 0;
+            idx_1069 < len_1070;
+            idx_1069++)  {
+                groups_1068[idx_1069] = FastMeta.META_UUID.deserialize(sCtx_1062, in__1065);
                 
             }
-            return new ClientApiSafeAddAccessGroupsToClientArguments(uid_1057, groups_1058);
+            return new ClientApiSafeAddAccessGroupsToClientArguments(uid_1067, groups_1068);
             
         }
         catch (e)  {
@@ -10262,29 +10460,29 @@ export class ClientApiSafeAddAccessGroupsToClientArgumentsMetaBodyImpl implement
     
 }
 export class ClientApiSafeRemoveAccessGroupsFromClientArgumentsMetaBodyImpl implements FastMetaType<ClientApiSafeRemoveAccessGroupsFromClientArguments>  {
-    serialize(sCtx_1061: MetaContext, obj_1062: ClientApiSafeRemoveAccessGroupsFromClientArguments, _out_1063: DataOut): void  {
-        FastMeta.META_UUID.serialize(sCtx_1061, obj_1062.uid, _out_1063);
-        SerializerPackNumber.INSTANCE.put(_out_1063, obj_1062.groups.length);
-        for (const el_1065 of obj_1062.groups)  {
-            FastMeta.META_UUID.serialize(sCtx_1061, el_1065, _out_1063);
+    serialize(sCtx_1071: MetaContext, obj_1072: ClientApiSafeRemoveAccessGroupsFromClientArguments, _out_1073: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_1071, obj_1072.uid, _out_1073);
+        SerializerPackNumber.INSTANCE.put(_out_1073, obj_1072.groups.length);
+        for (const el_1075 of obj_1072.groups)  {
+            FastMeta.META_UUID.serialize(sCtx_1071, el_1075, _out_1073);
             
         }
         
     }
-    deserialize(sCtx_1061: MetaContext, in__1064: DataIn): ClientApiSafeRemoveAccessGroupsFromClientArguments  {
+    deserialize(sCtx_1071: MetaContext, in__1074: DataIn): ClientApiSafeRemoveAccessGroupsFromClientArguments  {
         try  {
-            let uid_1066: UUID;
-            let groups_1067: UUID[];
-            uid_1066 = FastMeta.META_UUID.deserialize(sCtx_1061, in__1064);
-            const len_1069 = Number(DeserializerPackNumber.INSTANCE.put(in__1064));
-            groups_1067 = new Array<UUID>(len_1069);
-            for (let idx_1068 = 0;
-            idx_1068 < len_1069;
-            idx_1068++)  {
-                groups_1067[idx_1068] = FastMeta.META_UUID.deserialize(sCtx_1061, in__1064);
+            let uid_1076: UUID;
+            let groups_1077: UUID[];
+            uid_1076 = FastMeta.META_UUID.deserialize(sCtx_1071, in__1074);
+            const len_1079 = Number(DeserializerPackNumber.INSTANCE.put(in__1074));
+            groups_1077 = new Array<UUID>(len_1079);
+            for (let idx_1078 = 0;
+            idx_1078 < len_1079;
+            idx_1078++)  {
+                groups_1077[idx_1078] = FastMeta.META_UUID.deserialize(sCtx_1071, in__1074);
                 
             }
-            return new ClientApiSafeRemoveAccessGroupsFromClientArguments(uid_1066, groups_1067);
+            return new ClientApiSafeRemoveAccessGroupsFromClientArguments(uid_1076, groups_1077);
             
         }
         catch (e)  {
@@ -10343,29 +10541,29 @@ export class ClientApiSafeRemoveAccessGroupsFromClientArgumentsMetaBodyImpl impl
     
 }
 export class ClientApiSafeSendAllAccessedClientsArgumentsMetaBodyImpl implements FastMetaType<ClientApiSafeSendAllAccessedClientsArguments>  {
-    serialize(sCtx_1070: MetaContext, obj_1071: ClientApiSafeSendAllAccessedClientsArguments, _out_1072: DataOut): void  {
-        FastMeta.META_UUID.serialize(sCtx_1070, obj_1071.uid, _out_1072);
-        SerializerPackNumber.INSTANCE.put(_out_1072, obj_1071.accessedClients.length);
-        for (const el_1074 of obj_1071.accessedClients)  {
-            FastMeta.META_UUID.serialize(sCtx_1070, el_1074, _out_1072);
+    serialize(sCtx_1080: MetaContext, obj_1081: ClientApiSafeSendAllAccessedClientsArguments, _out_1082: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_1080, obj_1081.uid, _out_1082);
+        SerializerPackNumber.INSTANCE.put(_out_1082, obj_1081.accessedClients.length);
+        for (const el_1084 of obj_1081.accessedClients)  {
+            FastMeta.META_UUID.serialize(sCtx_1080, el_1084, _out_1082);
             
         }
         
     }
-    deserialize(sCtx_1070: MetaContext, in__1073: DataIn): ClientApiSafeSendAllAccessedClientsArguments  {
+    deserialize(sCtx_1080: MetaContext, in__1083: DataIn): ClientApiSafeSendAllAccessedClientsArguments  {
         try  {
-            let uid_1075: UUID;
-            let accessedClients_1076: UUID[];
-            uid_1075 = FastMeta.META_UUID.deserialize(sCtx_1070, in__1073);
-            const len_1078 = Number(DeserializerPackNumber.INSTANCE.put(in__1073));
-            accessedClients_1076 = new Array<UUID>(len_1078);
-            for (let idx_1077 = 0;
-            idx_1077 < len_1078;
-            idx_1077++)  {
-                accessedClients_1076[idx_1077] = FastMeta.META_UUID.deserialize(sCtx_1070, in__1073);
+            let uid_1085: UUID;
+            let accessedClients_1086: UUID[];
+            uid_1085 = FastMeta.META_UUID.deserialize(sCtx_1080, in__1083);
+            const len_1088 = Number(DeserializerPackNumber.INSTANCE.put(in__1083));
+            accessedClients_1086 = new Array<UUID>(len_1088);
+            for (let idx_1087 = 0;
+            idx_1087 < len_1088;
+            idx_1087++)  {
+                accessedClients_1086[idx_1087] = FastMeta.META_UUID.deserialize(sCtx_1080, in__1083);
                 
             }
-            return new ClientApiSafeSendAllAccessedClientsArguments(uid_1075, accessedClients_1076);
+            return new ClientApiSafeSendAllAccessedClientsArguments(uid_1085, accessedClients_1086);
             
         }
         catch (e)  {
@@ -10424,26 +10622,26 @@ export class ClientApiSafeSendAllAccessedClientsArgumentsMetaBodyImpl implements
     
 }
 export class ClientApiSafeSendAccessCheckResultsArgumentsMetaBodyImpl implements FastMetaType<ClientApiSafeSendAccessCheckResultsArguments>  {
-    serialize(sCtx_1079: MetaContext, obj_1080: ClientApiSafeSendAccessCheckResultsArguments, _out_1081: DataOut): void  {
-        SerializerPackNumber.INSTANCE.put(_out_1081, obj_1080.results.length);
-        for (const el_1083 of obj_1080.results)  {
-            AccessCheckResult.META.serialize(sCtx_1079, el_1083, _out_1081);
+    serialize(sCtx_1089: MetaContext, obj_1090: ClientApiSafeSendAccessCheckResultsArguments, _out_1091: DataOut): void  {
+        SerializerPackNumber.INSTANCE.put(_out_1091, obj_1090.results.length);
+        for (const el_1093 of obj_1090.results)  {
+            AccessCheckResult.META.serialize(sCtx_1089, el_1093, _out_1091);
             
         }
         
     }
-    deserialize(sCtx_1079: MetaContext, in__1082: DataIn): ClientApiSafeSendAccessCheckResultsArguments  {
+    deserialize(sCtx_1089: MetaContext, in__1092: DataIn): ClientApiSafeSendAccessCheckResultsArguments  {
         try  {
-            let results_1084: AccessCheckResult[];
-            const len_1086 = Number(DeserializerPackNumber.INSTANCE.put(in__1082));
-            results_1084 = new Array<AccessCheckResult>(len_1086);
-            for (let idx_1085 = 0;
-            idx_1085 < len_1086;
-            idx_1085++)  {
-                results_1084[idx_1085] = AccessCheckResult.META.deserialize(sCtx_1079, in__1082);
+            let results_1094: AccessCheckResult[];
+            const len_1096 = Number(DeserializerPackNumber.INSTANCE.put(in__1092));
+            results_1094 = new Array<AccessCheckResult>(len_1096);
+            for (let idx_1095 = 0;
+            idx_1095 < len_1096;
+            idx_1095++)  {
+                results_1094[idx_1095] = AccessCheckResult.META.deserialize(sCtx_1089, in__1092);
                 
             }
-            return new ClientApiSafeSendAccessCheckResultsArguments(results_1084);
+            return new ClientApiSafeSendAccessCheckResultsArguments(results_1094);
             
         }
         catch (e)  {
@@ -10498,15 +10696,15 @@ export class ClientApiSafeSendAccessCheckResultsArgumentsMetaBodyImpl implements
     
 }
 export class ClientApiSafeSendMessageArgumentsMetaBodyImpl implements FastMetaType<ClientApiSafeSendMessageArguments>  {
-    serialize(sCtx_1087: MetaContext, obj_1088: ClientApiSafeSendMessageArguments, _out_1089: DataOut): void  {
-        Message.META.serialize(sCtx_1087, obj_1088.msg, _out_1089);
+    serialize(sCtx_1097: MetaContext, obj_1098: ClientApiSafeSendMessageArguments, _out_1099: DataOut): void  {
+        Message.META.serialize(sCtx_1097, obj_1098.msg, _out_1099);
         
     }
-    deserialize(sCtx_1087: MetaContext, in__1090: DataIn): ClientApiSafeSendMessageArguments  {
+    deserialize(sCtx_1097: MetaContext, in__1100: DataIn): ClientApiSafeSendMessageArguments  {
         try  {
-            let msg_1091: Message;
-            msg_1091 = Message.META.deserialize(sCtx_1087, in__1090);
-            return new ClientApiSafeSendMessageArguments(msg_1091);
+            let msg_1101: Message;
+            msg_1101 = Message.META.deserialize(sCtx_1097, in__1100);
+            return new ClientApiSafeSendMessageArguments(msg_1101);
             
         }
         catch (e)  {
@@ -10561,26 +10759,26 @@ export class ClientApiSafeSendMessageArgumentsMetaBodyImpl implements FastMetaTy
     
 }
 export class ClientApiSafeSendCloudConfigsArgumentsMetaBodyImpl implements FastMetaType<ClientApiSafeSendCloudConfigsArguments>  {
-    serialize(sCtx_1092: MetaContext, obj_1093: ClientApiSafeSendCloudConfigsArguments, _out_1094: DataOut): void  {
-        SerializerPackNumber.INSTANCE.put(_out_1094, obj_1093.configs.length);
-        for (const el_1096 of obj_1093.configs)  {
-            CloudConfig.META.serialize(sCtx_1092, el_1096, _out_1094);
+    serialize(sCtx_1102: MetaContext, obj_1103: ClientApiSafeSendCloudConfigsArguments, _out_1104: DataOut): void  {
+        SerializerPackNumber.INSTANCE.put(_out_1104, obj_1103.configs.length);
+        for (const el_1106 of obj_1103.configs)  {
+            CloudConfig.META.serialize(sCtx_1102, el_1106, _out_1104);
             
         }
         
     }
-    deserialize(sCtx_1092: MetaContext, in__1095: DataIn): ClientApiSafeSendCloudConfigsArguments  {
+    deserialize(sCtx_1102: MetaContext, in__1105: DataIn): ClientApiSafeSendCloudConfigsArguments  {
         try  {
-            let configs_1097: CloudConfig[];
-            const len_1099 = Number(DeserializerPackNumber.INSTANCE.put(in__1095));
-            configs_1097 = new Array<CloudConfig>(len_1099);
-            for (let idx_1098 = 0;
-            idx_1098 < len_1099;
-            idx_1098++)  {
-                configs_1097[idx_1098] = CloudConfig.META.deserialize(sCtx_1092, in__1095);
+            let configs_1107: CloudConfig[];
+            const len_1109 = Number(DeserializerPackNumber.INSTANCE.put(in__1105));
+            configs_1107 = new Array<CloudConfig>(len_1109);
+            for (let idx_1108 = 0;
+            idx_1108 < len_1109;
+            idx_1108++)  {
+                configs_1107[idx_1108] = CloudConfig.META.deserialize(sCtx_1102, in__1105);
                 
             }
-            return new ClientApiSafeSendCloudConfigsArguments(configs_1097);
+            return new ClientApiSafeSendCloudConfigsArguments(configs_1107);
             
         }
         catch (e)  {
@@ -10635,18 +10833,18 @@ export class ClientApiSafeSendCloudConfigsArgumentsMetaBodyImpl implements FastM
     
 }
 export class ClientApiSafeClientInteractionArgumentsMetaBodyImpl implements FastMetaType<ClientApiSafeClientInteractionArguments>  {
-    serialize(sCtx_1100: MetaContext, obj_1101: ClientApiSafeClientInteractionArguments, _out_1102: DataOut): void  {
-        FastMeta.META_UUID.serialize(sCtx_1100, obj_1101.uid, _out_1102);
-        ClientInteractionClientStream.META.serialize(sCtx_1100, obj_1101.stream, _out_1102);
+    serialize(sCtx_1110: MetaContext, obj_1111: ClientApiSafeClientInteractionArguments, _out_1112: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_1110, obj_1111.uid, _out_1112);
+        ClientInteractionClientStream.META.serialize(sCtx_1110, obj_1111.stream, _out_1112);
         
     }
-    deserialize(sCtx_1100: MetaContext, in__1103: DataIn): ClientApiSafeClientInteractionArguments  {
+    deserialize(sCtx_1110: MetaContext, in__1113: DataIn): ClientApiSafeClientInteractionArguments  {
         try  {
-            let uid_1104: UUID;
-            let stream_1105: ClientInteractionClientStream;
-            uid_1104 = FastMeta.META_UUID.deserialize(sCtx_1100, in__1103);
-            stream_1105 = ClientInteractionClientStream.META.deserialize(sCtx_1100, in__1103);
-            return new ClientApiSafeClientInteractionArguments(uid_1104, stream_1105);
+            let uid_1114: UUID;
+            let stream_1115: ClientInteractionClientStream;
+            uid_1114 = FastMeta.META_UUID.deserialize(sCtx_1110, in__1113);
+            stream_1115 = ClientInteractionClientStream.META.deserialize(sCtx_1110, in__1113);
+            return new ClientApiSafeClientInteractionArguments(uid_1114, stream_1115);
             
         }
         catch (e)  {
@@ -10705,15 +10903,15 @@ export class ClientApiSafeClientInteractionArgumentsMetaBodyImpl implements Fast
     
 }
 export class ClientApiSafeProbeReportArgumentsMetaBodyImpl implements FastMetaType<ClientApiSafeProbeReportArguments>  {
-    serialize(sCtx_1106: MetaContext, obj_1107: ClientApiSafeProbeReportArguments, _out_1108: DataOut): void  {
-        ProbeReport.META.serialize(sCtx_1106, obj_1107.report, _out_1108);
+    serialize(sCtx_1116: MetaContext, obj_1117: ClientApiSafeProbeReportArguments, _out_1118: DataOut): void  {
+        ProbeReport.META.serialize(sCtx_1116, obj_1117.report, _out_1118);
         
     }
-    deserialize(sCtx_1106: MetaContext, in__1109: DataIn): ClientApiSafeProbeReportArguments  {
+    deserialize(sCtx_1116: MetaContext, in__1119: DataIn): ClientApiSafeProbeReportArguments  {
         try  {
-            let report_1110: ProbeReport;
-            report_1110 = ProbeReport.META.deserialize(sCtx_1106, in__1109);
-            return new ClientApiSafeProbeReportArguments(report_1110);
+            let report_1120: ProbeReport;
+            report_1120 = ProbeReport.META.deserialize(sCtx_1116, in__1119);
+            return new ClientApiSafeProbeReportArguments(report_1120);
             
         }
         catch (e)  {
@@ -10790,368 +10988,401 @@ export class ClientApiSafeMetaImpl implements FastMetaApi<ClientApiSafe, ClientA
                     break;
                     
                 }
+                case 85:  {
+                    let requestId_1122: UUID;
+                    let receiver_1123: UUID;
+                    let error_1124: string;
+                    let parent_1125: UUID;
+                    let depth_1126: number;
+                    let rules_1127: InboxRule[];
+                    requestId_1122 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    receiver_1123 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    let stringBytes_1128: Uint8Array;
+                    const len_1130 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
+                    const bytes_1131 = dataIn.readBytes(len_1130);
+                    stringBytes_1128 = bytes_1131;
+                    error_1124 = new TextDecoder('utf-8').decode(stringBytes_1128);
+                    parent_1125 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    depth_1126 = dataIn.readInt();
+                    const len_1133 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
+                    rules_1127 = new Array<InboxRule>(len_1133);
+                    for (let idx_1132 = 0;
+                    idx_1132 < len_1133;
+                    idx_1132++)  {
+                        rules_1127[idx_1132] = InboxRule.META.deserialize(ctx, dataIn);
+                        
+                    }
+                    const argsObject_1134 = new ClientApiSafeSendInboxArguments(requestId_1122, receiver_1123, error_1124, parent_1125, depth_1126, rules_1127);
+                    const argsNames_1135: string[] = ["requestId", "receiver", "error", "parent", "depth", "rules"];
+                    const argsValues_1136: any[] = [requestId_1122, receiver_1123, error_1124, parent_1125, depth_1126, rules_1127];
+                    ctx.invokeLocalMethodBefore("sendInbox", argsNames_1135, argsValues_1136);
+                    (typeof (localApi as any).sendInboxArguments === "function" ? (localApi as any).sendInboxArguments(argsObject_1134) : localApi.sendInbox(requestId_1122, receiver_1123, error_1124, parent_1125, depth_1126, rules_1127));
+                    ctx.invokeLocalMethodAfter("sendInbox", null, argsNames_1135, argsValues_1136);
+                    break;
+                    
+                }
                 case 24:  {
-                    const argsObject_1112 = new ClientApiSafeSendPingAckArguments();
-                    const argsNames_1113: string[] = [];
-                    const argsValues_1114: any[] = [];
-                    ctx.invokeLocalMethodBefore("sendPingAck", argsNames_1113, argsValues_1114);
-                    (typeof (localApi as any).sendPingAckArguments === "function" ? (localApi as any).sendPingAckArguments(argsObject_1112) : localApi.sendPingAck());
-                    ctx.invokeLocalMethodAfter("sendPingAck", null, argsNames_1113, argsValues_1114);
+                    const argsObject_1138 = new ClientApiSafeSendPingAckArguments();
+                    const argsNames_1139: string[] = [];
+                    const argsValues_1140: any[] = [];
+                    ctx.invokeLocalMethodBefore("sendPingAck", argsNames_1139, argsValues_1140);
+                    (typeof (localApi as any).sendPingAckArguments === "function" ? (localApi as any).sendPingAckArguments(argsObject_1138) : localApi.sendPingAck());
+                    ctx.invokeLocalMethodAfter("sendPingAck", null, argsNames_1139, argsValues_1140);
                     break;
                     
                 }
                 case 3:  {
-                    let uid_1116: UUID;
-                    uid_1116 = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    const argsObject_1117 = new ClientApiSafeChangeParentArguments(uid_1116);
-                    const argsNames_1118: string[] = ["uid"];
-                    const argsValues_1119: any[] = [uid_1116];
-                    ctx.invokeLocalMethodBefore("changeParent", argsNames_1118, argsValues_1119);
-                    (typeof (localApi as any).changeParentArguments === "function" ? (localApi as any).changeParentArguments(argsObject_1117) : localApi.changeParent(uid_1116));
-                    ctx.invokeLocalMethodAfter("changeParent", null, argsNames_1118, argsValues_1119);
+                    let uid_1142: UUID;
+                    uid_1142 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    const argsObject_1143 = new ClientApiSafeChangeParentArguments(uid_1142);
+                    const argsNames_1144: string[] = ["uid"];
+                    const argsValues_1145: any[] = [uid_1142];
+                    ctx.invokeLocalMethodBefore("changeParent", argsNames_1144, argsValues_1145);
+                    (typeof (localApi as any).changeParentArguments === "function" ? (localApi as any).changeParentArguments(argsObject_1143) : localApi.changeParent(uid_1142));
+                    ctx.invokeLocalMethodAfter("changeParent", null, argsNames_1144, argsValues_1145);
                     break;
                     
                 }
                 case 4:  {
-                    let alias_1121: UUID;
-                    alias_1121 = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    const argsObject_1122 = new ClientApiSafeChangeAliasArguments(alias_1121);
-                    const argsNames_1123: string[] = ["alias"];
-                    const argsValues_1124: any[] = [alias_1121];
-                    ctx.invokeLocalMethodBefore("changeAlias", argsNames_1123, argsValues_1124);
-                    (typeof (localApi as any).changeAliasArguments === "function" ? (localApi as any).changeAliasArguments(argsObject_1122) : localApi.changeAlias(alias_1121));
-                    ctx.invokeLocalMethodAfter("changeAlias", null, argsNames_1123, argsValues_1124);
+                    let alias_1147: UUID;
+                    alias_1147 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    const argsObject_1148 = new ClientApiSafeChangeAliasArguments(alias_1147);
+                    const argsNames_1149: string[] = ["alias"];
+                    const argsValues_1150: any[] = [alias_1147];
+                    ctx.invokeLocalMethodBefore("changeAlias", argsNames_1149, argsValues_1150);
+                    (typeof (localApi as any).changeAliasArguments === "function" ? (localApi as any).changeAliasArguments(argsObject_1148) : localApi.changeAlias(alias_1147));
+                    ctx.invokeLocalMethodAfter("changeAlias", null, argsNames_1149, argsValues_1150);
                     break;
                     
                 }
                 case 5:  {
-                    let uids_1126: UUID[];
-                    const len_1128 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
-                    uids_1126 = new Array<UUID>(len_1128);
-                    for (let idx_1127 = 0;
-                    idx_1127 < len_1128;
-                    idx_1127++)  {
-                        uids_1126[idx_1127] = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    let uids_1152: UUID[];
+                    const len_1154 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
+                    uids_1152 = new Array<UUID>(len_1154);
+                    for (let idx_1153 = 0;
+                    idx_1153 < len_1154;
+                    idx_1153++)  {
+                        uids_1152[idx_1153] = FastMeta.META_UUID.deserialize(ctx, dataIn);
                         
                     }
-                    const argsObject_1129 = new ClientApiSafeNewChildrenArguments(uids_1126);
-                    const argsNames_1130: string[] = ["uids"];
-                    const argsValues_1131: any[] = [uids_1126];
-                    ctx.invokeLocalMethodBefore("newChildren", argsNames_1130, argsValues_1131);
-                    (typeof (localApi as any).newChildrenArguments === "function" ? (localApi as any).newChildrenArguments(argsObject_1129) : localApi.newChildren(uids_1126));
-                    ctx.invokeLocalMethodAfter("newChildren", null, argsNames_1130, argsValues_1131);
+                    const argsObject_1155 = new ClientApiSafeNewChildrenArguments(uids_1152);
+                    const argsNames_1156: string[] = ["uids"];
+                    const argsValues_1157: any[] = [uids_1152];
+                    ctx.invokeLocalMethodBefore("newChildren", argsNames_1156, argsValues_1157);
+                    (typeof (localApi as any).newChildrenArguments === "function" ? (localApi as any).newChildrenArguments(argsObject_1155) : localApi.newChildren(uids_1152));
+                    ctx.invokeLocalMethodAfter("newChildren", null, argsNames_1156, argsValues_1157);
                     break;
                     
                 }
                 case 6:  {
-                    let msg_1133: Message[];
-                    const len_1135 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
-                    msg_1133 = new Array<Message>(len_1135);
-                    for (let idx_1134 = 0;
-                    idx_1134 < len_1135;
-                    idx_1134++)  {
-                        msg_1133[idx_1134] = Message.META.deserialize(ctx, dataIn);
+                    let msg_1159: Message[];
+                    const len_1161 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
+                    msg_1159 = new Array<Message>(len_1161);
+                    for (let idx_1160 = 0;
+                    idx_1160 < len_1161;
+                    idx_1160++)  {
+                        msg_1159[idx_1160] = Message.META.deserialize(ctx, dataIn);
                         
                     }
-                    const argsObject_1136 = new ClientApiSafeSendMessagesArguments(msg_1133);
-                    const argsNames_1137: string[] = ["msg"];
-                    const argsValues_1138: any[] = [msg_1133];
-                    ctx.invokeLocalMethodBefore("sendMessages", argsNames_1137, argsValues_1138);
-                    (typeof (localApi as any).sendMessagesArguments === "function" ? (localApi as any).sendMessagesArguments(argsObject_1136) : localApi.sendMessages(msg_1133));
-                    ctx.invokeLocalMethodAfter("sendMessages", null, argsNames_1137, argsValues_1138);
+                    const argsObject_1162 = new ClientApiSafeSendMessagesArguments(msg_1159);
+                    const argsNames_1163: string[] = ["msg"];
+                    const argsValues_1164: any[] = [msg_1159];
+                    ctx.invokeLocalMethodBefore("sendMessages", argsNames_1163, argsValues_1164);
+                    (typeof (localApi as any).sendMessagesArguments === "function" ? (localApi as any).sendMessagesArguments(argsObject_1162) : localApi.sendMessages(msg_1159));
+                    ctx.invokeLocalMethodAfter("sendMessages", null, argsNames_1163, argsValues_1164);
                     break;
                     
                 }
                 case 7:  {
-                    let serverDescriptor_1140: ServerDescriptor;
-                    serverDescriptor_1140 = ServerDescriptor.META.deserialize(ctx, dataIn);
-                    const argsObject_1141 = new ClientApiSafeSendServerDescriptorArguments(serverDescriptor_1140);
-                    const argsNames_1142: string[] = ["serverDescriptor"];
-                    const argsValues_1143: any[] = [serverDescriptor_1140];
-                    ctx.invokeLocalMethodBefore("sendServerDescriptor", argsNames_1142, argsValues_1143);
-                    (typeof (localApi as any).sendServerDescriptorArguments === "function" ? (localApi as any).sendServerDescriptorArguments(argsObject_1141) : localApi.sendServerDescriptor(serverDescriptor_1140));
-                    ctx.invokeLocalMethodAfter("sendServerDescriptor", null, argsNames_1142, argsValues_1143);
+                    let serverDescriptor_1166: ServerDescriptor;
+                    serverDescriptor_1166 = ServerDescriptor.META.deserialize(ctx, dataIn);
+                    const argsObject_1167 = new ClientApiSafeSendServerDescriptorArguments(serverDescriptor_1166);
+                    const argsNames_1168: string[] = ["serverDescriptor"];
+                    const argsValues_1169: any[] = [serverDescriptor_1166];
+                    ctx.invokeLocalMethodBefore("sendServerDescriptor", argsNames_1168, argsValues_1169);
+                    (typeof (localApi as any).sendServerDescriptorArguments === "function" ? (localApi as any).sendServerDescriptorArguments(argsObject_1167) : localApi.sendServerDescriptor(serverDescriptor_1166));
+                    ctx.invokeLocalMethodAfter("sendServerDescriptor", null, argsNames_1168, argsValues_1169);
                     break;
                     
                 }
                 case 8:  {
-                    let serverDescriptors_1145: ServerDescriptor[];
-                    const len_1147 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
-                    serverDescriptors_1145 = new Array<ServerDescriptor>(len_1147);
-                    for (let idx_1146 = 0;
-                    idx_1146 < len_1147;
-                    idx_1146++)  {
-                        serverDescriptors_1145[idx_1146] = ServerDescriptor.META.deserialize(ctx, dataIn);
+                    let serverDescriptors_1171: ServerDescriptor[];
+                    const len_1173 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
+                    serverDescriptors_1171 = new Array<ServerDescriptor>(len_1173);
+                    for (let idx_1172 = 0;
+                    idx_1172 < len_1173;
+                    idx_1172++)  {
+                        serverDescriptors_1171[idx_1172] = ServerDescriptor.META.deserialize(ctx, dataIn);
                         
                     }
-                    const argsObject_1148 = new ClientApiSafeSendServerDescriptorsArguments(serverDescriptors_1145);
-                    const argsNames_1149: string[] = ["serverDescriptors"];
-                    const argsValues_1150: any[] = [serverDescriptors_1145];
-                    ctx.invokeLocalMethodBefore("sendServerDescriptors", argsNames_1149, argsValues_1150);
-                    (typeof (localApi as any).sendServerDescriptorsArguments === "function" ? (localApi as any).sendServerDescriptorsArguments(argsObject_1148) : localApi.sendServerDescriptors(serverDescriptors_1145));
-                    ctx.invokeLocalMethodAfter("sendServerDescriptors", null, argsNames_1149, argsValues_1150);
+                    const argsObject_1174 = new ClientApiSafeSendServerDescriptorsArguments(serverDescriptors_1171);
+                    const argsNames_1175: string[] = ["serverDescriptors"];
+                    const argsValues_1176: any[] = [serverDescriptors_1171];
+                    ctx.invokeLocalMethodBefore("sendServerDescriptors", argsNames_1175, argsValues_1176);
+                    (typeof (localApi as any).sendServerDescriptorsArguments === "function" ? (localApi as any).sendServerDescriptorsArguments(argsObject_1174) : localApi.sendServerDescriptors(serverDescriptors_1171));
+                    ctx.invokeLocalMethodAfter("sendServerDescriptors", null, argsNames_1175, argsValues_1176);
                     break;
                     
                 }
                 case 9:  {
-                    let uidAndCloud_1152: UUIDAndCloud;
-                    uidAndCloud_1152 = UUIDAndCloud.META.deserialize(ctx, dataIn);
-                    const argsObject_1153 = new ClientApiSafeSendCloudArguments(uidAndCloud_1152);
-                    const argsNames_1154: string[] = ["uidAndCloud"];
-                    const argsValues_1155: any[] = [uidAndCloud_1152];
-                    ctx.invokeLocalMethodBefore("sendCloud", argsNames_1154, argsValues_1155);
-                    (typeof (localApi as any).sendCloudArguments === "function" ? (localApi as any).sendCloudArguments(argsObject_1153) : localApi.sendCloud(uidAndCloud_1152));
-                    ctx.invokeLocalMethodAfter("sendCloud", null, argsNames_1154, argsValues_1155);
+                    let uidAndCloud_1178: UUIDAndCloud;
+                    uidAndCloud_1178 = UUIDAndCloud.META.deserialize(ctx, dataIn);
+                    const argsObject_1179 = new ClientApiSafeSendCloudArguments(uidAndCloud_1178);
+                    const argsNames_1180: string[] = ["uidAndCloud"];
+                    const argsValues_1181: any[] = [uidAndCloud_1178];
+                    ctx.invokeLocalMethodBefore("sendCloud", argsNames_1180, argsValues_1181);
+                    (typeof (localApi as any).sendCloudArguments === "function" ? (localApi as any).sendCloudArguments(argsObject_1179) : localApi.sendCloud(uidAndCloud_1178));
+                    ctx.invokeLocalMethodAfter("sendCloud", null, argsNames_1180, argsValues_1181);
                     break;
                     
                 }
                 case 10:  {
-                    let clouds_1157: UUIDAndCloud[];
-                    const len_1159 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
-                    clouds_1157 = new Array<UUIDAndCloud>(len_1159);
-                    for (let idx_1158 = 0;
-                    idx_1158 < len_1159;
-                    idx_1158++)  {
-                        clouds_1157[idx_1158] = UUIDAndCloud.META.deserialize(ctx, dataIn);
+                    let clouds_1183: UUIDAndCloud[];
+                    const len_1185 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
+                    clouds_1183 = new Array<UUIDAndCloud>(len_1185);
+                    for (let idx_1184 = 0;
+                    idx_1184 < len_1185;
+                    idx_1184++)  {
+                        clouds_1183[idx_1184] = UUIDAndCloud.META.deserialize(ctx, dataIn);
                         
                     }
-                    const argsObject_1160 = new ClientApiSafeSendCloudsArguments(clouds_1157);
-                    const argsNames_1161: string[] = ["clouds"];
-                    const argsValues_1162: any[] = [clouds_1157];
-                    ctx.invokeLocalMethodBefore("sendClouds", argsNames_1161, argsValues_1162);
-                    (typeof (localApi as any).sendCloudsArguments === "function" ? (localApi as any).sendCloudsArguments(argsObject_1160) : localApi.sendClouds(clouds_1157));
-                    ctx.invokeLocalMethodAfter("sendClouds", null, argsNames_1161, argsValues_1162);
+                    const argsObject_1186 = new ClientApiSafeSendCloudsArguments(clouds_1183);
+                    const argsNames_1187: string[] = ["clouds"];
+                    const argsValues_1188: any[] = [clouds_1183];
+                    ctx.invokeLocalMethodBefore("sendClouds", argsNames_1187, argsValues_1188);
+                    (typeof (localApi as any).sendCloudsArguments === "function" ? (localApi as any).sendCloudsArguments(argsObject_1186) : localApi.sendClouds(clouds_1183));
+                    ctx.invokeLocalMethodAfter("sendClouds", null, argsNames_1187, argsValues_1188);
                     break;
                     
                 }
                 case 11:  {
-                    const argsObject_1164 = new ClientApiSafeRequestTelemetryArguments();
-                    const argsNames_1165: string[] = [];
-                    const argsValues_1166: any[] = [];
-                    ctx.invokeLocalMethodBefore("requestTelemetry", argsNames_1165, argsValues_1166);
-                    (typeof (localApi as any).requestTelemetryArguments === "function" ? (localApi as any).requestTelemetryArguments(argsObject_1164) : localApi.requestTelemetry());
-                    ctx.invokeLocalMethodAfter("requestTelemetry", null, argsNames_1165, argsValues_1166);
+                    const argsObject_1190 = new ClientApiSafeRequestTelemetryArguments();
+                    const argsNames_1191: string[] = [];
+                    const argsValues_1192: any[] = [];
+                    ctx.invokeLocalMethodBefore("requestTelemetry", argsNames_1191, argsValues_1192);
+                    (typeof (localApi as any).requestTelemetryArguments === "function" ? (localApi as any).requestTelemetryArguments(argsObject_1190) : localApi.requestTelemetry());
+                    ctx.invokeLocalMethodAfter("requestTelemetry", null, argsNames_1191, argsValues_1192);
                     break;
                     
                 }
                 case 12:  {
-                    let groups_1168: AccessGroup[];
-                    const len_1170 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
-                    groups_1168 = new Array<AccessGroup>(len_1170);
-                    for (let idx_1169 = 0;
-                    idx_1169 < len_1170;
-                    idx_1169++)  {
-                        groups_1168[idx_1169] = AccessGroup.META.deserialize(ctx, dataIn);
+                    let groups_1194: AccessGroup[];
+                    const len_1196 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
+                    groups_1194 = new Array<AccessGroup>(len_1196);
+                    for (let idx_1195 = 0;
+                    idx_1195 < len_1196;
+                    idx_1195++)  {
+                        groups_1194[idx_1195] = AccessGroup.META.deserialize(ctx, dataIn);
                         
                     }
-                    const argsObject_1171 = new ClientApiSafeSendAccessGroupsArguments(groups_1168);
-                    const argsNames_1172: string[] = ["groups"];
-                    const argsValues_1173: any[] = [groups_1168];
-                    ctx.invokeLocalMethodBefore("sendAccessGroups", argsNames_1172, argsValues_1173);
-                    (typeof (localApi as any).sendAccessGroupsArguments === "function" ? (localApi as any).sendAccessGroupsArguments(argsObject_1171) : localApi.sendAccessGroups(groups_1168));
-                    ctx.invokeLocalMethodAfter("sendAccessGroups", null, argsNames_1172, argsValues_1173);
+                    const argsObject_1197 = new ClientApiSafeSendAccessGroupsArguments(groups_1194);
+                    const argsNames_1198: string[] = ["groups"];
+                    const argsValues_1199: any[] = [groups_1194];
+                    ctx.invokeLocalMethodBefore("sendAccessGroups", argsNames_1198, argsValues_1199);
+                    (typeof (localApi as any).sendAccessGroupsArguments === "function" ? (localApi as any).sendAccessGroupsArguments(argsObject_1197) : localApi.sendAccessGroups(groups_1194));
+                    ctx.invokeLocalMethodAfter("sendAccessGroups", null, argsNames_1198, argsValues_1199);
                     break;
                     
                 }
                 case 13:  {
-                    let uid_1175: UUID;
-                    let groups_1176: UUID[];
-                    uid_1175 = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    const len_1178 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
-                    groups_1176 = new Array<UUID>(len_1178);
-                    for (let idx_1177 = 0;
-                    idx_1177 < len_1178;
-                    idx_1177++)  {
-                        groups_1176[idx_1177] = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    let uid_1201: UUID;
+                    let groups_1202: UUID[];
+                    uid_1201 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    const len_1204 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
+                    groups_1202 = new Array<UUID>(len_1204);
+                    for (let idx_1203 = 0;
+                    idx_1203 < len_1204;
+                    idx_1203++)  {
+                        groups_1202[idx_1203] = FastMeta.META_UUID.deserialize(ctx, dataIn);
                         
                     }
-                    const argsObject_1179 = new ClientApiSafeSendAccessGroupForClientArguments(uid_1175, groups_1176);
-                    const argsNames_1180: string[] = ["uid", "groups"];
-                    const argsValues_1181: any[] = [uid_1175, groups_1176];
-                    ctx.invokeLocalMethodBefore("sendAccessGroupForClient", argsNames_1180, argsValues_1181);
-                    (typeof (localApi as any).sendAccessGroupForClientArguments === "function" ? (localApi as any).sendAccessGroupForClientArguments(argsObject_1179) : localApi.sendAccessGroupForClient(uid_1175, groups_1176));
-                    ctx.invokeLocalMethodAfter("sendAccessGroupForClient", null, argsNames_1180, argsValues_1181);
+                    const argsObject_1205 = new ClientApiSafeSendAccessGroupForClientArguments(uid_1201, groups_1202);
+                    const argsNames_1206: string[] = ["uid", "groups"];
+                    const argsValues_1207: any[] = [uid_1201, groups_1202];
+                    ctx.invokeLocalMethodBefore("sendAccessGroupForClient", argsNames_1206, argsValues_1207);
+                    (typeof (localApi as any).sendAccessGroupForClientArguments === "function" ? (localApi as any).sendAccessGroupForClientArguments(argsObject_1205) : localApi.sendAccessGroupForClient(uid_1201, groups_1202));
+                    ctx.invokeLocalMethodAfter("sendAccessGroupForClient", null, argsNames_1206, argsValues_1207);
                     break;
                     
                 }
                 case 14:  {
-                    let id_1183: UUID;
-                    let groups_1184: UUID[];
-                    id_1183 = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    const len_1186 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
-                    groups_1184 = new Array<UUID>(len_1186);
-                    for (let idx_1185 = 0;
-                    idx_1185 < len_1186;
-                    idx_1185++)  {
-                        groups_1184[idx_1185] = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    let id_1209: UUID;
+                    let groups_1210: UUID[];
+                    id_1209 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    const len_1212 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
+                    groups_1210 = new Array<UUID>(len_1212);
+                    for (let idx_1211 = 0;
+                    idx_1211 < len_1212;
+                    idx_1211++)  {
+                        groups_1210[idx_1211] = FastMeta.META_UUID.deserialize(ctx, dataIn);
                         
                     }
-                    const argsObject_1187 = new ClientApiSafeAddItemsToAccessGroupArguments(id_1183, groups_1184);
-                    const argsNames_1188: string[] = ["id", "groups"];
-                    const argsValues_1189: any[] = [id_1183, groups_1184];
-                    ctx.invokeLocalMethodBefore("addItemsToAccessGroup", argsNames_1188, argsValues_1189);
-                    (typeof (localApi as any).addItemsToAccessGroupArguments === "function" ? (localApi as any).addItemsToAccessGroupArguments(argsObject_1187) : localApi.addItemsToAccessGroup(id_1183, groups_1184));
-                    ctx.invokeLocalMethodAfter("addItemsToAccessGroup", null, argsNames_1188, argsValues_1189);
+                    const argsObject_1213 = new ClientApiSafeAddItemsToAccessGroupArguments(id_1209, groups_1210);
+                    const argsNames_1214: string[] = ["id", "groups"];
+                    const argsValues_1215: any[] = [id_1209, groups_1210];
+                    ctx.invokeLocalMethodBefore("addItemsToAccessGroup", argsNames_1214, argsValues_1215);
+                    (typeof (localApi as any).addItemsToAccessGroupArguments === "function" ? (localApi as any).addItemsToAccessGroupArguments(argsObject_1213) : localApi.addItemsToAccessGroup(id_1209, groups_1210));
+                    ctx.invokeLocalMethodAfter("addItemsToAccessGroup", null, argsNames_1214, argsValues_1215);
                     break;
                     
                 }
                 case 15:  {
-                    let id_1191: UUID;
-                    let groups_1192: UUID[];
-                    id_1191 = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    const len_1194 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
-                    groups_1192 = new Array<UUID>(len_1194);
-                    for (let idx_1193 = 0;
-                    idx_1193 < len_1194;
-                    idx_1193++)  {
-                        groups_1192[idx_1193] = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    let id_1217: UUID;
+                    let groups_1218: UUID[];
+                    id_1217 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    const len_1220 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
+                    groups_1218 = new Array<UUID>(len_1220);
+                    for (let idx_1219 = 0;
+                    idx_1219 < len_1220;
+                    idx_1219++)  {
+                        groups_1218[idx_1219] = FastMeta.META_UUID.deserialize(ctx, dataIn);
                         
                     }
-                    const argsObject_1195 = new ClientApiSafeRemoveItemsFromAccessGroupArguments(id_1191, groups_1192);
-                    const argsNames_1196: string[] = ["id", "groups"];
-                    const argsValues_1197: any[] = [id_1191, groups_1192];
-                    ctx.invokeLocalMethodBefore("removeItemsFromAccessGroup", argsNames_1196, argsValues_1197);
-                    (typeof (localApi as any).removeItemsFromAccessGroupArguments === "function" ? (localApi as any).removeItemsFromAccessGroupArguments(argsObject_1195) : localApi.removeItemsFromAccessGroup(id_1191, groups_1192));
-                    ctx.invokeLocalMethodAfter("removeItemsFromAccessGroup", null, argsNames_1196, argsValues_1197);
+                    const argsObject_1221 = new ClientApiSafeRemoveItemsFromAccessGroupArguments(id_1217, groups_1218);
+                    const argsNames_1222: string[] = ["id", "groups"];
+                    const argsValues_1223: any[] = [id_1217, groups_1218];
+                    ctx.invokeLocalMethodBefore("removeItemsFromAccessGroup", argsNames_1222, argsValues_1223);
+                    (typeof (localApi as any).removeItemsFromAccessGroupArguments === "function" ? (localApi as any).removeItemsFromAccessGroupArguments(argsObject_1221) : localApi.removeItemsFromAccessGroup(id_1217, groups_1218));
+                    ctx.invokeLocalMethodAfter("removeItemsFromAccessGroup", null, argsNames_1222, argsValues_1223);
                     break;
                     
                 }
                 case 16:  {
-                    let uid_1199: UUID;
-                    let groups_1200: UUID[];
-                    uid_1199 = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    const len_1202 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
-                    groups_1200 = new Array<UUID>(len_1202);
-                    for (let idx_1201 = 0;
-                    idx_1201 < len_1202;
-                    idx_1201++)  {
-                        groups_1200[idx_1201] = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    let uid_1225: UUID;
+                    let groups_1226: UUID[];
+                    uid_1225 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    const len_1228 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
+                    groups_1226 = new Array<UUID>(len_1228);
+                    for (let idx_1227 = 0;
+                    idx_1227 < len_1228;
+                    idx_1227++)  {
+                        groups_1226[idx_1227] = FastMeta.META_UUID.deserialize(ctx, dataIn);
                         
                     }
-                    const argsObject_1203 = new ClientApiSafeAddAccessGroupsToClientArguments(uid_1199, groups_1200);
-                    const argsNames_1204: string[] = ["uid", "groups"];
-                    const argsValues_1205: any[] = [uid_1199, groups_1200];
-                    ctx.invokeLocalMethodBefore("addAccessGroupsToClient", argsNames_1204, argsValues_1205);
-                    (typeof (localApi as any).addAccessGroupsToClientArguments === "function" ? (localApi as any).addAccessGroupsToClientArguments(argsObject_1203) : localApi.addAccessGroupsToClient(uid_1199, groups_1200));
-                    ctx.invokeLocalMethodAfter("addAccessGroupsToClient", null, argsNames_1204, argsValues_1205);
+                    const argsObject_1229 = new ClientApiSafeAddAccessGroupsToClientArguments(uid_1225, groups_1226);
+                    const argsNames_1230: string[] = ["uid", "groups"];
+                    const argsValues_1231: any[] = [uid_1225, groups_1226];
+                    ctx.invokeLocalMethodBefore("addAccessGroupsToClient", argsNames_1230, argsValues_1231);
+                    (typeof (localApi as any).addAccessGroupsToClientArguments === "function" ? (localApi as any).addAccessGroupsToClientArguments(argsObject_1229) : localApi.addAccessGroupsToClient(uid_1225, groups_1226));
+                    ctx.invokeLocalMethodAfter("addAccessGroupsToClient", null, argsNames_1230, argsValues_1231);
                     break;
                     
                 }
                 case 17:  {
-                    let uid_1207: UUID;
-                    let groups_1208: UUID[];
-                    uid_1207 = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    const len_1210 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
-                    groups_1208 = new Array<UUID>(len_1210);
-                    for (let idx_1209 = 0;
-                    idx_1209 < len_1210;
-                    idx_1209++)  {
-                        groups_1208[idx_1209] = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    let uid_1233: UUID;
+                    let groups_1234: UUID[];
+                    uid_1233 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    const len_1236 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
+                    groups_1234 = new Array<UUID>(len_1236);
+                    for (let idx_1235 = 0;
+                    idx_1235 < len_1236;
+                    idx_1235++)  {
+                        groups_1234[idx_1235] = FastMeta.META_UUID.deserialize(ctx, dataIn);
                         
                     }
-                    const argsObject_1211 = new ClientApiSafeRemoveAccessGroupsFromClientArguments(uid_1207, groups_1208);
-                    const argsNames_1212: string[] = ["uid", "groups"];
-                    const argsValues_1213: any[] = [uid_1207, groups_1208];
-                    ctx.invokeLocalMethodBefore("removeAccessGroupsFromClient", argsNames_1212, argsValues_1213);
-                    (typeof (localApi as any).removeAccessGroupsFromClientArguments === "function" ? (localApi as any).removeAccessGroupsFromClientArguments(argsObject_1211) : localApi.removeAccessGroupsFromClient(uid_1207, groups_1208));
-                    ctx.invokeLocalMethodAfter("removeAccessGroupsFromClient", null, argsNames_1212, argsValues_1213);
+                    const argsObject_1237 = new ClientApiSafeRemoveAccessGroupsFromClientArguments(uid_1233, groups_1234);
+                    const argsNames_1238: string[] = ["uid", "groups"];
+                    const argsValues_1239: any[] = [uid_1233, groups_1234];
+                    ctx.invokeLocalMethodBefore("removeAccessGroupsFromClient", argsNames_1238, argsValues_1239);
+                    (typeof (localApi as any).removeAccessGroupsFromClientArguments === "function" ? (localApi as any).removeAccessGroupsFromClientArguments(argsObject_1237) : localApi.removeAccessGroupsFromClient(uid_1233, groups_1234));
+                    ctx.invokeLocalMethodAfter("removeAccessGroupsFromClient", null, argsNames_1238, argsValues_1239);
                     break;
                     
                 }
                 case 18:  {
-                    let uid_1215: UUID;
-                    let accessedClients_1216: UUID[];
-                    uid_1215 = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    const len_1218 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
-                    accessedClients_1216 = new Array<UUID>(len_1218);
-                    for (let idx_1217 = 0;
-                    idx_1217 < len_1218;
-                    idx_1217++)  {
-                        accessedClients_1216[idx_1217] = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    let uid_1241: UUID;
+                    let accessedClients_1242: UUID[];
+                    uid_1241 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    const len_1244 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
+                    accessedClients_1242 = new Array<UUID>(len_1244);
+                    for (let idx_1243 = 0;
+                    idx_1243 < len_1244;
+                    idx_1243++)  {
+                        accessedClients_1242[idx_1243] = FastMeta.META_UUID.deserialize(ctx, dataIn);
                         
                     }
-                    const argsObject_1219 = new ClientApiSafeSendAllAccessedClientsArguments(uid_1215, accessedClients_1216);
-                    const argsNames_1220: string[] = ["uid", "accessedClients"];
-                    const argsValues_1221: any[] = [uid_1215, accessedClients_1216];
-                    ctx.invokeLocalMethodBefore("sendAllAccessedClients", argsNames_1220, argsValues_1221);
-                    (typeof (localApi as any).sendAllAccessedClientsArguments === "function" ? (localApi as any).sendAllAccessedClientsArguments(argsObject_1219) : localApi.sendAllAccessedClients(uid_1215, accessedClients_1216));
-                    ctx.invokeLocalMethodAfter("sendAllAccessedClients", null, argsNames_1220, argsValues_1221);
+                    const argsObject_1245 = new ClientApiSafeSendAllAccessedClientsArguments(uid_1241, accessedClients_1242);
+                    const argsNames_1246: string[] = ["uid", "accessedClients"];
+                    const argsValues_1247: any[] = [uid_1241, accessedClients_1242];
+                    ctx.invokeLocalMethodBefore("sendAllAccessedClients", argsNames_1246, argsValues_1247);
+                    (typeof (localApi as any).sendAllAccessedClientsArguments === "function" ? (localApi as any).sendAllAccessedClientsArguments(argsObject_1245) : localApi.sendAllAccessedClients(uid_1241, accessedClients_1242));
+                    ctx.invokeLocalMethodAfter("sendAllAccessedClients", null, argsNames_1246, argsValues_1247);
                     break;
                     
                 }
                 case 19:  {
-                    let results_1223: AccessCheckResult[];
-                    const len_1225 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
-                    results_1223 = new Array<AccessCheckResult>(len_1225);
-                    for (let idx_1224 = 0;
-                    idx_1224 < len_1225;
-                    idx_1224++)  {
-                        results_1223[idx_1224] = AccessCheckResult.META.deserialize(ctx, dataIn);
+                    let results_1249: AccessCheckResult[];
+                    const len_1251 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
+                    results_1249 = new Array<AccessCheckResult>(len_1251);
+                    for (let idx_1250 = 0;
+                    idx_1250 < len_1251;
+                    idx_1250++)  {
+                        results_1249[idx_1250] = AccessCheckResult.META.deserialize(ctx, dataIn);
                         
                     }
-                    const argsObject_1226 = new ClientApiSafeSendAccessCheckResultsArguments(results_1223);
-                    const argsNames_1227: string[] = ["results"];
-                    const argsValues_1228: any[] = [results_1223];
-                    ctx.invokeLocalMethodBefore("sendAccessCheckResults", argsNames_1227, argsValues_1228);
-                    (typeof (localApi as any).sendAccessCheckResultsArguments === "function" ? (localApi as any).sendAccessCheckResultsArguments(argsObject_1226) : localApi.sendAccessCheckResults(results_1223));
-                    ctx.invokeLocalMethodAfter("sendAccessCheckResults", null, argsNames_1227, argsValues_1228);
+                    const argsObject_1252 = new ClientApiSafeSendAccessCheckResultsArguments(results_1249);
+                    const argsNames_1253: string[] = ["results"];
+                    const argsValues_1254: any[] = [results_1249];
+                    ctx.invokeLocalMethodBefore("sendAccessCheckResults", argsNames_1253, argsValues_1254);
+                    (typeof (localApi as any).sendAccessCheckResultsArguments === "function" ? (localApi as any).sendAccessCheckResultsArguments(argsObject_1252) : localApi.sendAccessCheckResults(results_1249));
+                    ctx.invokeLocalMethodAfter("sendAccessCheckResults", null, argsNames_1253, argsValues_1254);
                     break;
                     
                 }
                 case 20:  {
-                    let msg_1230: Message;
-                    msg_1230 = Message.META.deserialize(ctx, dataIn);
-                    const argsObject_1231 = new ClientApiSafeSendMessageArguments(msg_1230);
-                    const argsNames_1232: string[] = ["msg"];
-                    const argsValues_1233: any[] = [msg_1230];
-                    ctx.invokeLocalMethodBefore("sendMessage", argsNames_1232, argsValues_1233);
-                    (typeof (localApi as any).sendMessageArguments === "function" ? (localApi as any).sendMessageArguments(argsObject_1231) : localApi.sendMessage(msg_1230));
-                    ctx.invokeLocalMethodAfter("sendMessage", null, argsNames_1232, argsValues_1233);
+                    let msg_1256: Message;
+                    msg_1256 = Message.META.deserialize(ctx, dataIn);
+                    const argsObject_1257 = new ClientApiSafeSendMessageArguments(msg_1256);
+                    const argsNames_1258: string[] = ["msg"];
+                    const argsValues_1259: any[] = [msg_1256];
+                    ctx.invokeLocalMethodBefore("sendMessage", argsNames_1258, argsValues_1259);
+                    (typeof (localApi as any).sendMessageArguments === "function" ? (localApi as any).sendMessageArguments(argsObject_1257) : localApi.sendMessage(msg_1256));
+                    ctx.invokeLocalMethodAfter("sendMessage", null, argsNames_1258, argsValues_1259);
                     break;
                     
                 }
                 case 21:  {
-                    let configs_1235: CloudConfig[];
-                    const len_1237 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
-                    configs_1235 = new Array<CloudConfig>(len_1237);
-                    for (let idx_1236 = 0;
-                    idx_1236 < len_1237;
-                    idx_1236++)  {
-                        configs_1235[idx_1236] = CloudConfig.META.deserialize(ctx, dataIn);
+                    let configs_1261: CloudConfig[];
+                    const len_1263 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
+                    configs_1261 = new Array<CloudConfig>(len_1263);
+                    for (let idx_1262 = 0;
+                    idx_1262 < len_1263;
+                    idx_1262++)  {
+                        configs_1261[idx_1262] = CloudConfig.META.deserialize(ctx, dataIn);
                         
                     }
-                    const argsObject_1238 = new ClientApiSafeSendCloudConfigsArguments(configs_1235);
-                    const argsNames_1239: string[] = ["configs"];
-                    const argsValues_1240: any[] = [configs_1235];
-                    ctx.invokeLocalMethodBefore("sendCloudConfigs", argsNames_1239, argsValues_1240);
-                    (typeof (localApi as any).sendCloudConfigsArguments === "function" ? (localApi as any).sendCloudConfigsArguments(argsObject_1238) : localApi.sendCloudConfigs(configs_1235));
-                    ctx.invokeLocalMethodAfter("sendCloudConfigs", null, argsNames_1239, argsValues_1240);
+                    const argsObject_1264 = new ClientApiSafeSendCloudConfigsArguments(configs_1261);
+                    const argsNames_1265: string[] = ["configs"];
+                    const argsValues_1266: any[] = [configs_1261];
+                    ctx.invokeLocalMethodBefore("sendCloudConfigs", argsNames_1265, argsValues_1266);
+                    (typeof (localApi as any).sendCloudConfigsArguments === "function" ? (localApi as any).sendCloudConfigsArguments(argsObject_1264) : localApi.sendCloudConfigs(configs_1261));
+                    ctx.invokeLocalMethodAfter("sendCloudConfigs", null, argsNames_1265, argsValues_1266);
                     break;
                     
                 }
                 case 22:  {
-                    let uid_1242: UUID;
-                    let stream_1243: ClientInteractionClientStream;
-                    uid_1242 = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    stream_1243 = ClientInteractionClientStream.META.deserialize(ctx, dataIn);
-                    const argsObject_1244 = new ClientApiSafeClientInteractionArguments(uid_1242, stream_1243);
-                    const argsNames_1245: string[] = ["uid", "stream"];
-                    const argsValues_1246: any[] = [uid_1242, stream_1243];
-                    ctx.invokeLocalMethodBefore("clientInteraction", argsNames_1245, argsValues_1246);
-                    (typeof (localApi as any).clientInteractionArguments === "function" ? (localApi as any).clientInteractionArguments(argsObject_1244) : localApi.clientInteraction(uid_1242, stream_1243));
-                    ctx.invokeLocalMethodAfter("clientInteraction", null, argsNames_1245, argsValues_1246);
+                    let uid_1268: UUID;
+                    let stream_1269: ClientInteractionClientStream;
+                    uid_1268 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    stream_1269 = ClientInteractionClientStream.META.deserialize(ctx, dataIn);
+                    const argsObject_1270 = new ClientApiSafeClientInteractionArguments(uid_1268, stream_1269);
+                    const argsNames_1271: string[] = ["uid", "stream"];
+                    const argsValues_1272: any[] = [uid_1268, stream_1269];
+                    ctx.invokeLocalMethodBefore("clientInteraction", argsNames_1271, argsValues_1272);
+                    (typeof (localApi as any).clientInteractionArguments === "function" ? (localApi as any).clientInteractionArguments(argsObject_1270) : localApi.clientInteraction(uid_1268, stream_1269));
+                    ctx.invokeLocalMethodAfter("clientInteraction", null, argsNames_1271, argsValues_1272);
                     break;
                     
                 }
                 case 23:  {
-                    let report_1248: ProbeReport;
-                    report_1248 = ProbeReport.META.deserialize(ctx, dataIn);
-                    const argsObject_1249 = new ClientApiSafeProbeReportArguments(report_1248);
-                    const argsNames_1250: string[] = ["report"];
-                    const argsValues_1251: any[] = [report_1248];
-                    ctx.invokeLocalMethodBefore("probeReport", argsNames_1250, argsValues_1251);
-                    (typeof (localApi as any).probeReportArguments === "function" ? (localApi as any).probeReportArguments(argsObject_1249) : localApi.probeReport(report_1248));
-                    ctx.invokeLocalMethodAfter("probeReport", null, argsNames_1250, argsValues_1251);
+                    let report_1274: ProbeReport;
+                    report_1274 = ProbeReport.META.deserialize(ctx, dataIn);
+                    const argsObject_1275 = new ClientApiSafeProbeReportArguments(report_1274);
+                    const argsNames_1276: string[] = ["report"];
+                    const argsValues_1277: any[] = [report_1274];
+                    ctx.invokeLocalMethodBefore("probeReport", argsNames_1276, argsValues_1277);
+                    (typeof (localApi as any).probeReportArguments === "function" ? (localApi as any).probeReportArguments(argsObject_1275) : localApi.probeReport(report_1274));
+                    ctx.invokeLocalMethodAfter("probeReport", null, argsNames_1276, argsValues_1277);
                     break;
                     
                 }
@@ -11179,296 +11410,317 @@ export class ClientApiSafeMetaImpl implements FastMetaApi<ClientApiSafe, ClientA
         this.makeLocal_fromDataIn(ctx, new DataInOutStatic(data), localApi);
         
     }
-    makeRemote(sCtx_1252: MetaContext): ClientApiSafeRemote  {
+    makeRemote(sCtx_1278: MetaContext): ClientApiSafeRemote  {
         const remoteApiImpl =  {
             destroy: (_force: boolean): AFuture =>  {
-                sCtx_1252.close();
+                sCtx_1278.close();
                 return AFuture.completed();
                 
             }
             , flush: (): void =>  {
-                sCtx_1252.flush();
+                sCtx_1278.flush();
                 
             }
-            , getFastMetaContext: () => sCtx_1252, as: <T, R extends RemoteApi>(meta: FastMetaApi<T, R>): R => sCtx_1252.makeRemote(meta), sendPingAck: (): void =>  {
-                const dataOut_1254 = new DataInOut();
-                dataOut_1254.writeByte(24);
-                const argsNames_1256: string[] = [];
-                const argsValues_1257: any[] = [];
-                sCtx_1252.invokeRemoteMethodAfter("sendPingAck", null, argsNames_1256, argsValues_1257);
-                sCtx_1252.sendToRemote(dataOut_1254.toArray());
+            , getFastMetaContext: () => sCtx_1278, as: <T, R extends RemoteApi>(meta: FastMetaApi<T, R>): R => sCtx_1278.makeRemote(meta), sendInbox: (requestId: UUID, receiver: UUID, error: string, parent: UUID, depth: number, rules: InboxRule[]): void =>  {
+                const dataOut_1280 = new DataInOut();
+                dataOut_1280.writeByte(85);
+                const argsNames_1282: string[] = ["requestId", "receiver", "error", "parent", "depth", "rules"];
+                const argsValues_1283: any[] = [requestId, receiver, error, parent, depth, rules];
+                sCtx_1278.invokeRemoteMethodAfter("sendInbox", null, argsNames_1282, argsValues_1283);
+                FastMeta.META_UUID.serialize(sCtx_1278, requestId, dataOut_1280);
+                FastMeta.META_UUID.serialize(sCtx_1278, receiver, dataOut_1280);
+                const stringBytes_1284 = new TextEncoder().encode(error);
+                SerializerPackNumber.INSTANCE.put(dataOut_1280, stringBytes_1284.length);
+                dataOut_1280.write(stringBytes_1284);
+                FastMeta.META_UUID.serialize(sCtx_1278, parent, dataOut_1280);
+                dataOut_1280.writeInt(depth);
+                SerializerPackNumber.INSTANCE.put(dataOut_1280, rules.length);
+                for (const el_1286 of rules)  {
+                    InboxRule.META.serialize(sCtx_1278, el_1286, dataOut_1280);
+                    
+                }
+                sCtx_1278.sendToRemote(dataOut_1280.toArray());
+                
+            }
+            , sendPingAck: (): void =>  {
+                const dataOut_1288 = new DataInOut();
+                dataOut_1288.writeByte(24);
+                const argsNames_1290: string[] = [];
+                const argsValues_1291: any[] = [];
+                sCtx_1278.invokeRemoteMethodAfter("sendPingAck", null, argsNames_1290, argsValues_1291);
+                sCtx_1278.sendToRemote(dataOut_1288.toArray());
                 
             }
             , changeParent: (uid: UUID): void =>  {
-                const dataOut_1259 = new DataInOut();
-                dataOut_1259.writeByte(3);
-                const argsNames_1261: string[] = ["uid"];
-                const argsValues_1262: any[] = [uid];
-                sCtx_1252.invokeRemoteMethodAfter("changeParent", null, argsNames_1261, argsValues_1262);
-                FastMeta.META_UUID.serialize(sCtx_1252, uid, dataOut_1259);
-                sCtx_1252.sendToRemote(dataOut_1259.toArray());
+                const dataOut_1293 = new DataInOut();
+                dataOut_1293.writeByte(3);
+                const argsNames_1295: string[] = ["uid"];
+                const argsValues_1296: any[] = [uid];
+                sCtx_1278.invokeRemoteMethodAfter("changeParent", null, argsNames_1295, argsValues_1296);
+                FastMeta.META_UUID.serialize(sCtx_1278, uid, dataOut_1293);
+                sCtx_1278.sendToRemote(dataOut_1293.toArray());
                 
             }
             , changeAlias: (alias: UUID): void =>  {
-                const dataOut_1264 = new DataInOut();
-                dataOut_1264.writeByte(4);
-                const argsNames_1266: string[] = ["alias"];
-                const argsValues_1267: any[] = [alias];
-                sCtx_1252.invokeRemoteMethodAfter("changeAlias", null, argsNames_1266, argsValues_1267);
-                FastMeta.META_UUID.serialize(sCtx_1252, alias, dataOut_1264);
-                sCtx_1252.sendToRemote(dataOut_1264.toArray());
+                const dataOut_1298 = new DataInOut();
+                dataOut_1298.writeByte(4);
+                const argsNames_1300: string[] = ["alias"];
+                const argsValues_1301: any[] = [alias];
+                sCtx_1278.invokeRemoteMethodAfter("changeAlias", null, argsNames_1300, argsValues_1301);
+                FastMeta.META_UUID.serialize(sCtx_1278, alias, dataOut_1298);
+                sCtx_1278.sendToRemote(dataOut_1298.toArray());
                 
             }
             , newChildren: (uids: UUID[]): void =>  {
-                const dataOut_1269 = new DataInOut();
-                dataOut_1269.writeByte(5);
-                const argsNames_1271: string[] = ["uids"];
-                const argsValues_1272: any[] = [uids];
-                sCtx_1252.invokeRemoteMethodAfter("newChildren", null, argsNames_1271, argsValues_1272);
-                SerializerPackNumber.INSTANCE.put(dataOut_1269, uids.length);
-                for (const el_1273 of uids)  {
-                    FastMeta.META_UUID.serialize(sCtx_1252, el_1273, dataOut_1269);
+                const dataOut_1303 = new DataInOut();
+                dataOut_1303.writeByte(5);
+                const argsNames_1305: string[] = ["uids"];
+                const argsValues_1306: any[] = [uids];
+                sCtx_1278.invokeRemoteMethodAfter("newChildren", null, argsNames_1305, argsValues_1306);
+                SerializerPackNumber.INSTANCE.put(dataOut_1303, uids.length);
+                for (const el_1307 of uids)  {
+                    FastMeta.META_UUID.serialize(sCtx_1278, el_1307, dataOut_1303);
                     
                 }
-                sCtx_1252.sendToRemote(dataOut_1269.toArray());
+                sCtx_1278.sendToRemote(dataOut_1303.toArray());
                 
             }
             , sendMessages: (msg: Message[]): void =>  {
-                const dataOut_1275 = new DataInOut();
-                dataOut_1275.writeByte(6);
-                const argsNames_1277: string[] = ["msg"];
-                const argsValues_1278: any[] = [msg];
-                sCtx_1252.invokeRemoteMethodAfter("sendMessages", null, argsNames_1277, argsValues_1278);
-                SerializerPackNumber.INSTANCE.put(dataOut_1275, msg.length);
-                for (const el_1279 of msg)  {
-                    Message.META.serialize(sCtx_1252, el_1279, dataOut_1275);
+                const dataOut_1309 = new DataInOut();
+                dataOut_1309.writeByte(6);
+                const argsNames_1311: string[] = ["msg"];
+                const argsValues_1312: any[] = [msg];
+                sCtx_1278.invokeRemoteMethodAfter("sendMessages", null, argsNames_1311, argsValues_1312);
+                SerializerPackNumber.INSTANCE.put(dataOut_1309, msg.length);
+                for (const el_1313 of msg)  {
+                    Message.META.serialize(sCtx_1278, el_1313, dataOut_1309);
                     
                 }
-                sCtx_1252.sendToRemote(dataOut_1275.toArray());
+                sCtx_1278.sendToRemote(dataOut_1309.toArray());
                 
             }
             , sendServerDescriptor: (serverDescriptor: ServerDescriptor): void =>  {
-                const dataOut_1281 = new DataInOut();
-                dataOut_1281.writeByte(7);
-                const argsNames_1283: string[] = ["serverDescriptor"];
-                const argsValues_1284: any[] = [serverDescriptor];
-                sCtx_1252.invokeRemoteMethodAfter("sendServerDescriptor", null, argsNames_1283, argsValues_1284);
-                ServerDescriptor.META.serialize(sCtx_1252, serverDescriptor, dataOut_1281);
-                sCtx_1252.sendToRemote(dataOut_1281.toArray());
+                const dataOut_1315 = new DataInOut();
+                dataOut_1315.writeByte(7);
+                const argsNames_1317: string[] = ["serverDescriptor"];
+                const argsValues_1318: any[] = [serverDescriptor];
+                sCtx_1278.invokeRemoteMethodAfter("sendServerDescriptor", null, argsNames_1317, argsValues_1318);
+                ServerDescriptor.META.serialize(sCtx_1278, serverDescriptor, dataOut_1315);
+                sCtx_1278.sendToRemote(dataOut_1315.toArray());
                 
             }
             , sendServerDescriptors: (serverDescriptors: ServerDescriptor[]): void =>  {
-                const dataOut_1286 = new DataInOut();
-                dataOut_1286.writeByte(8);
-                const argsNames_1288: string[] = ["serverDescriptors"];
-                const argsValues_1289: any[] = [serverDescriptors];
-                sCtx_1252.invokeRemoteMethodAfter("sendServerDescriptors", null, argsNames_1288, argsValues_1289);
-                SerializerPackNumber.INSTANCE.put(dataOut_1286, serverDescriptors.length);
-                for (const el_1290 of serverDescriptors)  {
-                    ServerDescriptor.META.serialize(sCtx_1252, el_1290, dataOut_1286);
+                const dataOut_1320 = new DataInOut();
+                dataOut_1320.writeByte(8);
+                const argsNames_1322: string[] = ["serverDescriptors"];
+                const argsValues_1323: any[] = [serverDescriptors];
+                sCtx_1278.invokeRemoteMethodAfter("sendServerDescriptors", null, argsNames_1322, argsValues_1323);
+                SerializerPackNumber.INSTANCE.put(dataOut_1320, serverDescriptors.length);
+                for (const el_1324 of serverDescriptors)  {
+                    ServerDescriptor.META.serialize(sCtx_1278, el_1324, dataOut_1320);
                     
                 }
-                sCtx_1252.sendToRemote(dataOut_1286.toArray());
+                sCtx_1278.sendToRemote(dataOut_1320.toArray());
                 
             }
             , sendCloud: (uidAndCloud: UUIDAndCloud): void =>  {
-                const dataOut_1292 = new DataInOut();
-                dataOut_1292.writeByte(9);
-                const argsNames_1294: string[] = ["uidAndCloud"];
-                const argsValues_1295: any[] = [uidAndCloud];
-                sCtx_1252.invokeRemoteMethodAfter("sendCloud", null, argsNames_1294, argsValues_1295);
-                UUIDAndCloud.META.serialize(sCtx_1252, uidAndCloud, dataOut_1292);
-                sCtx_1252.sendToRemote(dataOut_1292.toArray());
+                const dataOut_1326 = new DataInOut();
+                dataOut_1326.writeByte(9);
+                const argsNames_1328: string[] = ["uidAndCloud"];
+                const argsValues_1329: any[] = [uidAndCloud];
+                sCtx_1278.invokeRemoteMethodAfter("sendCloud", null, argsNames_1328, argsValues_1329);
+                UUIDAndCloud.META.serialize(sCtx_1278, uidAndCloud, dataOut_1326);
+                sCtx_1278.sendToRemote(dataOut_1326.toArray());
                 
             }
             , sendClouds: (clouds: UUIDAndCloud[]): void =>  {
-                const dataOut_1297 = new DataInOut();
-                dataOut_1297.writeByte(10);
-                const argsNames_1299: string[] = ["clouds"];
-                const argsValues_1300: any[] = [clouds];
-                sCtx_1252.invokeRemoteMethodAfter("sendClouds", null, argsNames_1299, argsValues_1300);
-                SerializerPackNumber.INSTANCE.put(dataOut_1297, clouds.length);
-                for (const el_1301 of clouds)  {
-                    UUIDAndCloud.META.serialize(sCtx_1252, el_1301, dataOut_1297);
+                const dataOut_1331 = new DataInOut();
+                dataOut_1331.writeByte(10);
+                const argsNames_1333: string[] = ["clouds"];
+                const argsValues_1334: any[] = [clouds];
+                sCtx_1278.invokeRemoteMethodAfter("sendClouds", null, argsNames_1333, argsValues_1334);
+                SerializerPackNumber.INSTANCE.put(dataOut_1331, clouds.length);
+                for (const el_1335 of clouds)  {
+                    UUIDAndCloud.META.serialize(sCtx_1278, el_1335, dataOut_1331);
                     
                 }
-                sCtx_1252.sendToRemote(dataOut_1297.toArray());
+                sCtx_1278.sendToRemote(dataOut_1331.toArray());
                 
             }
             , requestTelemetry: (): void =>  {
-                const dataOut_1303 = new DataInOut();
-                dataOut_1303.writeByte(11);
-                const argsNames_1305: string[] = [];
-                const argsValues_1306: any[] = [];
-                sCtx_1252.invokeRemoteMethodAfter("requestTelemetry", null, argsNames_1305, argsValues_1306);
-                sCtx_1252.sendToRemote(dataOut_1303.toArray());
+                const dataOut_1337 = new DataInOut();
+                dataOut_1337.writeByte(11);
+                const argsNames_1339: string[] = [];
+                const argsValues_1340: any[] = [];
+                sCtx_1278.invokeRemoteMethodAfter("requestTelemetry", null, argsNames_1339, argsValues_1340);
+                sCtx_1278.sendToRemote(dataOut_1337.toArray());
                 
             }
             , sendAccessGroups: (groups: AccessGroup[]): void =>  {
-                const dataOut_1308 = new DataInOut();
-                dataOut_1308.writeByte(12);
-                const argsNames_1310: string[] = ["groups"];
-                const argsValues_1311: any[] = [groups];
-                sCtx_1252.invokeRemoteMethodAfter("sendAccessGroups", null, argsNames_1310, argsValues_1311);
-                SerializerPackNumber.INSTANCE.put(dataOut_1308, groups.length);
-                for (const el_1312 of groups)  {
-                    AccessGroup.META.serialize(sCtx_1252, el_1312, dataOut_1308);
+                const dataOut_1342 = new DataInOut();
+                dataOut_1342.writeByte(12);
+                const argsNames_1344: string[] = ["groups"];
+                const argsValues_1345: any[] = [groups];
+                sCtx_1278.invokeRemoteMethodAfter("sendAccessGroups", null, argsNames_1344, argsValues_1345);
+                SerializerPackNumber.INSTANCE.put(dataOut_1342, groups.length);
+                for (const el_1346 of groups)  {
+                    AccessGroup.META.serialize(sCtx_1278, el_1346, dataOut_1342);
                     
                 }
-                sCtx_1252.sendToRemote(dataOut_1308.toArray());
+                sCtx_1278.sendToRemote(dataOut_1342.toArray());
                 
             }
             , sendAccessGroupForClient: (uid: UUID, groups: UUID[]): void =>  {
-                const dataOut_1314 = new DataInOut();
-                dataOut_1314.writeByte(13);
-                const argsNames_1316: string[] = ["uid", "groups"];
-                const argsValues_1317: any[] = [uid, groups];
-                sCtx_1252.invokeRemoteMethodAfter("sendAccessGroupForClient", null, argsNames_1316, argsValues_1317);
-                FastMeta.META_UUID.serialize(sCtx_1252, uid, dataOut_1314);
-                SerializerPackNumber.INSTANCE.put(dataOut_1314, groups.length);
-                for (const el_1318 of groups)  {
-                    FastMeta.META_UUID.serialize(sCtx_1252, el_1318, dataOut_1314);
+                const dataOut_1348 = new DataInOut();
+                dataOut_1348.writeByte(13);
+                const argsNames_1350: string[] = ["uid", "groups"];
+                const argsValues_1351: any[] = [uid, groups];
+                sCtx_1278.invokeRemoteMethodAfter("sendAccessGroupForClient", null, argsNames_1350, argsValues_1351);
+                FastMeta.META_UUID.serialize(sCtx_1278, uid, dataOut_1348);
+                SerializerPackNumber.INSTANCE.put(dataOut_1348, groups.length);
+                for (const el_1352 of groups)  {
+                    FastMeta.META_UUID.serialize(sCtx_1278, el_1352, dataOut_1348);
                     
                 }
-                sCtx_1252.sendToRemote(dataOut_1314.toArray());
+                sCtx_1278.sendToRemote(dataOut_1348.toArray());
                 
             }
             , addItemsToAccessGroup: (id: UUID, groups: UUID[]): void =>  {
-                const dataOut_1320 = new DataInOut();
-                dataOut_1320.writeByte(14);
-                const argsNames_1322: string[] = ["id", "groups"];
-                const argsValues_1323: any[] = [id, groups];
-                sCtx_1252.invokeRemoteMethodAfter("addItemsToAccessGroup", null, argsNames_1322, argsValues_1323);
-                FastMeta.META_UUID.serialize(sCtx_1252, id, dataOut_1320);
-                SerializerPackNumber.INSTANCE.put(dataOut_1320, groups.length);
-                for (const el_1324 of groups)  {
-                    FastMeta.META_UUID.serialize(sCtx_1252, el_1324, dataOut_1320);
+                const dataOut_1354 = new DataInOut();
+                dataOut_1354.writeByte(14);
+                const argsNames_1356: string[] = ["id", "groups"];
+                const argsValues_1357: any[] = [id, groups];
+                sCtx_1278.invokeRemoteMethodAfter("addItemsToAccessGroup", null, argsNames_1356, argsValues_1357);
+                FastMeta.META_UUID.serialize(sCtx_1278, id, dataOut_1354);
+                SerializerPackNumber.INSTANCE.put(dataOut_1354, groups.length);
+                for (const el_1358 of groups)  {
+                    FastMeta.META_UUID.serialize(sCtx_1278, el_1358, dataOut_1354);
                     
                 }
-                sCtx_1252.sendToRemote(dataOut_1320.toArray());
+                sCtx_1278.sendToRemote(dataOut_1354.toArray());
                 
             }
             , removeItemsFromAccessGroup: (id: UUID, groups: UUID[]): void =>  {
-                const dataOut_1326 = new DataInOut();
-                dataOut_1326.writeByte(15);
-                const argsNames_1328: string[] = ["id", "groups"];
-                const argsValues_1329: any[] = [id, groups];
-                sCtx_1252.invokeRemoteMethodAfter("removeItemsFromAccessGroup", null, argsNames_1328, argsValues_1329);
-                FastMeta.META_UUID.serialize(sCtx_1252, id, dataOut_1326);
-                SerializerPackNumber.INSTANCE.put(dataOut_1326, groups.length);
-                for (const el_1330 of groups)  {
-                    FastMeta.META_UUID.serialize(sCtx_1252, el_1330, dataOut_1326);
+                const dataOut_1360 = new DataInOut();
+                dataOut_1360.writeByte(15);
+                const argsNames_1362: string[] = ["id", "groups"];
+                const argsValues_1363: any[] = [id, groups];
+                sCtx_1278.invokeRemoteMethodAfter("removeItemsFromAccessGroup", null, argsNames_1362, argsValues_1363);
+                FastMeta.META_UUID.serialize(sCtx_1278, id, dataOut_1360);
+                SerializerPackNumber.INSTANCE.put(dataOut_1360, groups.length);
+                for (const el_1364 of groups)  {
+                    FastMeta.META_UUID.serialize(sCtx_1278, el_1364, dataOut_1360);
                     
                 }
-                sCtx_1252.sendToRemote(dataOut_1326.toArray());
+                sCtx_1278.sendToRemote(dataOut_1360.toArray());
                 
             }
             , addAccessGroupsToClient: (uid: UUID, groups: UUID[]): void =>  {
-                const dataOut_1332 = new DataInOut();
-                dataOut_1332.writeByte(16);
-                const argsNames_1334: string[] = ["uid", "groups"];
-                const argsValues_1335: any[] = [uid, groups];
-                sCtx_1252.invokeRemoteMethodAfter("addAccessGroupsToClient", null, argsNames_1334, argsValues_1335);
-                FastMeta.META_UUID.serialize(sCtx_1252, uid, dataOut_1332);
-                SerializerPackNumber.INSTANCE.put(dataOut_1332, groups.length);
-                for (const el_1336 of groups)  {
-                    FastMeta.META_UUID.serialize(sCtx_1252, el_1336, dataOut_1332);
+                const dataOut_1366 = new DataInOut();
+                dataOut_1366.writeByte(16);
+                const argsNames_1368: string[] = ["uid", "groups"];
+                const argsValues_1369: any[] = [uid, groups];
+                sCtx_1278.invokeRemoteMethodAfter("addAccessGroupsToClient", null, argsNames_1368, argsValues_1369);
+                FastMeta.META_UUID.serialize(sCtx_1278, uid, dataOut_1366);
+                SerializerPackNumber.INSTANCE.put(dataOut_1366, groups.length);
+                for (const el_1370 of groups)  {
+                    FastMeta.META_UUID.serialize(sCtx_1278, el_1370, dataOut_1366);
                     
                 }
-                sCtx_1252.sendToRemote(dataOut_1332.toArray());
+                sCtx_1278.sendToRemote(dataOut_1366.toArray());
                 
             }
             , removeAccessGroupsFromClient: (uid: UUID, groups: UUID[]): void =>  {
-                const dataOut_1338 = new DataInOut();
-                dataOut_1338.writeByte(17);
-                const argsNames_1340: string[] = ["uid", "groups"];
-                const argsValues_1341: any[] = [uid, groups];
-                sCtx_1252.invokeRemoteMethodAfter("removeAccessGroupsFromClient", null, argsNames_1340, argsValues_1341);
-                FastMeta.META_UUID.serialize(sCtx_1252, uid, dataOut_1338);
-                SerializerPackNumber.INSTANCE.put(dataOut_1338, groups.length);
-                for (const el_1342 of groups)  {
-                    FastMeta.META_UUID.serialize(sCtx_1252, el_1342, dataOut_1338);
+                const dataOut_1372 = new DataInOut();
+                dataOut_1372.writeByte(17);
+                const argsNames_1374: string[] = ["uid", "groups"];
+                const argsValues_1375: any[] = [uid, groups];
+                sCtx_1278.invokeRemoteMethodAfter("removeAccessGroupsFromClient", null, argsNames_1374, argsValues_1375);
+                FastMeta.META_UUID.serialize(sCtx_1278, uid, dataOut_1372);
+                SerializerPackNumber.INSTANCE.put(dataOut_1372, groups.length);
+                for (const el_1376 of groups)  {
+                    FastMeta.META_UUID.serialize(sCtx_1278, el_1376, dataOut_1372);
                     
                 }
-                sCtx_1252.sendToRemote(dataOut_1338.toArray());
+                sCtx_1278.sendToRemote(dataOut_1372.toArray());
                 
             }
             , sendAllAccessedClients: (uid: UUID, accessedClients: UUID[]): void =>  {
-                const dataOut_1344 = new DataInOut();
-                dataOut_1344.writeByte(18);
-                const argsNames_1346: string[] = ["uid", "accessedClients"];
-                const argsValues_1347: any[] = [uid, accessedClients];
-                sCtx_1252.invokeRemoteMethodAfter("sendAllAccessedClients", null, argsNames_1346, argsValues_1347);
-                FastMeta.META_UUID.serialize(sCtx_1252, uid, dataOut_1344);
-                SerializerPackNumber.INSTANCE.put(dataOut_1344, accessedClients.length);
-                for (const el_1348 of accessedClients)  {
-                    FastMeta.META_UUID.serialize(sCtx_1252, el_1348, dataOut_1344);
+                const dataOut_1378 = new DataInOut();
+                dataOut_1378.writeByte(18);
+                const argsNames_1380: string[] = ["uid", "accessedClients"];
+                const argsValues_1381: any[] = [uid, accessedClients];
+                sCtx_1278.invokeRemoteMethodAfter("sendAllAccessedClients", null, argsNames_1380, argsValues_1381);
+                FastMeta.META_UUID.serialize(sCtx_1278, uid, dataOut_1378);
+                SerializerPackNumber.INSTANCE.put(dataOut_1378, accessedClients.length);
+                for (const el_1382 of accessedClients)  {
+                    FastMeta.META_UUID.serialize(sCtx_1278, el_1382, dataOut_1378);
                     
                 }
-                sCtx_1252.sendToRemote(dataOut_1344.toArray());
+                sCtx_1278.sendToRemote(dataOut_1378.toArray());
                 
             }
             , sendAccessCheckResults: (results: AccessCheckResult[]): void =>  {
-                const dataOut_1350 = new DataInOut();
-                dataOut_1350.writeByte(19);
-                const argsNames_1352: string[] = ["results"];
-                const argsValues_1353: any[] = [results];
-                sCtx_1252.invokeRemoteMethodAfter("sendAccessCheckResults", null, argsNames_1352, argsValues_1353);
-                SerializerPackNumber.INSTANCE.put(dataOut_1350, results.length);
-                for (const el_1354 of results)  {
-                    AccessCheckResult.META.serialize(sCtx_1252, el_1354, dataOut_1350);
+                const dataOut_1384 = new DataInOut();
+                dataOut_1384.writeByte(19);
+                const argsNames_1386: string[] = ["results"];
+                const argsValues_1387: any[] = [results];
+                sCtx_1278.invokeRemoteMethodAfter("sendAccessCheckResults", null, argsNames_1386, argsValues_1387);
+                SerializerPackNumber.INSTANCE.put(dataOut_1384, results.length);
+                for (const el_1388 of results)  {
+                    AccessCheckResult.META.serialize(sCtx_1278, el_1388, dataOut_1384);
                     
                 }
-                sCtx_1252.sendToRemote(dataOut_1350.toArray());
+                sCtx_1278.sendToRemote(dataOut_1384.toArray());
                 
             }
             , sendMessage: (msg: Message): void =>  {
-                const dataOut_1356 = new DataInOut();
-                dataOut_1356.writeByte(20);
-                const argsNames_1358: string[] = ["msg"];
-                const argsValues_1359: any[] = [msg];
-                sCtx_1252.invokeRemoteMethodAfter("sendMessage", null, argsNames_1358, argsValues_1359);
-                Message.META.serialize(sCtx_1252, msg, dataOut_1356);
-                sCtx_1252.sendToRemote(dataOut_1356.toArray());
+                const dataOut_1390 = new DataInOut();
+                dataOut_1390.writeByte(20);
+                const argsNames_1392: string[] = ["msg"];
+                const argsValues_1393: any[] = [msg];
+                sCtx_1278.invokeRemoteMethodAfter("sendMessage", null, argsNames_1392, argsValues_1393);
+                Message.META.serialize(sCtx_1278, msg, dataOut_1390);
+                sCtx_1278.sendToRemote(dataOut_1390.toArray());
                 
             }
             , sendCloudConfigs: (configs: CloudConfig[]): void =>  {
-                const dataOut_1361 = new DataInOut();
-                dataOut_1361.writeByte(21);
-                const argsNames_1363: string[] = ["configs"];
-                const argsValues_1364: any[] = [configs];
-                sCtx_1252.invokeRemoteMethodAfter("sendCloudConfigs", null, argsNames_1363, argsValues_1364);
-                SerializerPackNumber.INSTANCE.put(dataOut_1361, configs.length);
-                for (const el_1365 of configs)  {
-                    CloudConfig.META.serialize(sCtx_1252, el_1365, dataOut_1361);
+                const dataOut_1395 = new DataInOut();
+                dataOut_1395.writeByte(21);
+                const argsNames_1397: string[] = ["configs"];
+                const argsValues_1398: any[] = [configs];
+                sCtx_1278.invokeRemoteMethodAfter("sendCloudConfigs", null, argsNames_1397, argsValues_1398);
+                SerializerPackNumber.INSTANCE.put(dataOut_1395, configs.length);
+                for (const el_1399 of configs)  {
+                    CloudConfig.META.serialize(sCtx_1278, el_1399, dataOut_1395);
                     
                 }
-                sCtx_1252.sendToRemote(dataOut_1361.toArray());
+                sCtx_1278.sendToRemote(dataOut_1395.toArray());
                 
             }
             , clientInteraction: (uid: UUID, stream: ClientInteractionClientStream): void =>  {
-                const dataOut_1367 = new DataInOut();
-                dataOut_1367.writeByte(22);
-                const argsNames_1369: string[] = ["uid", "stream"];
-                const argsValues_1370: any[] = [uid, stream];
-                sCtx_1252.invokeRemoteMethodAfter("clientInteraction", null, argsNames_1369, argsValues_1370);
-                FastMeta.META_UUID.serialize(sCtx_1252, uid, dataOut_1367);
-                ClientInteractionClientStream.META.serialize(sCtx_1252, stream, dataOut_1367);
-                sCtx_1252.sendToRemote(dataOut_1367.toArray());
+                const dataOut_1401 = new DataInOut();
+                dataOut_1401.writeByte(22);
+                const argsNames_1403: string[] = ["uid", "stream"];
+                const argsValues_1404: any[] = [uid, stream];
+                sCtx_1278.invokeRemoteMethodAfter("clientInteraction", null, argsNames_1403, argsValues_1404);
+                FastMeta.META_UUID.serialize(sCtx_1278, uid, dataOut_1401);
+                ClientInteractionClientStream.META.serialize(sCtx_1278, stream, dataOut_1401);
+                sCtx_1278.sendToRemote(dataOut_1401.toArray());
                 
             }
             , probeReport: (report: ProbeReport): void =>  {
-                const dataOut_1372 = new DataInOut();
-                dataOut_1372.writeByte(23);
-                const argsNames_1374: string[] = ["report"];
-                const argsValues_1375: any[] = [report];
-                sCtx_1252.invokeRemoteMethodAfter("probeReport", null, argsNames_1374, argsValues_1375);
-                ProbeReport.META.serialize(sCtx_1252, report, dataOut_1372);
-                sCtx_1252.sendToRemote(dataOut_1372.toArray());
+                const dataOut_1406 = new DataInOut();
+                dataOut_1406.writeByte(23);
+                const argsNames_1408: string[] = ["report"];
+                const argsValues_1409: any[] = [report];
+                sCtx_1278.invokeRemoteMethodAfter("probeReport", null, argsNames_1408, argsValues_1409);
+                ProbeReport.META.serialize(sCtx_1278, report, dataOut_1406);
+                sCtx_1278.sendToRemote(dataOut_1406.toArray());
                 
             }
             , openClientInteraction(uid: UUID, factory: (api: ServerApiByUidClientRemote) => any, converter: BytesConverter, ...keys: any[]): ServerApiByUidClientRemote  {
-                return sCtx_1252.findContext(ctx =>  {
+                return sCtx_1278.findContext(ctx =>  {
                     ctx.onFlushData(data => this.clientInteraction(uid, ClientInteractionClientStream.Out.send(converter(data))));
                     return factory(ctx.makeRemote((ServerApiByUidClient as any).META));
                     
@@ -11485,6 +11737,7 @@ export class ClientApiSafeMetaImpl implements FastMetaApi<ClientApiSafe, ClientA
         switch(commandId)  {
             case 0: // META_RESULT
             case 1: // META_ERROR
+            case 85: // sendInbox
             case 24: // sendPingAck
             case 3: // changeParent
             case 4: // changeAlias
@@ -11516,15 +11769,15 @@ export class ClientApiSafeMetaImpl implements FastMetaApi<ClientApiSafe, ClientA
     
 }
 export class AuthorizedApiBackIdArgumentsMetaBodyImpl implements FastMetaType<AuthorizedApiBackIdArguments>  {
-    serialize(sCtx_1376: MetaContext, obj_1377: AuthorizedApiBackIdArguments, _out_1378: DataOut): void  {
-        _out_1378.writeByte(obj_1377.id);
+    serialize(sCtx_1410: MetaContext, obj_1411: AuthorizedApiBackIdArguments, _out_1412: DataOut): void  {
+        _out_1412.writeByte(obj_1411.id);
         
     }
-    deserialize(sCtx_1376: MetaContext, in__1379: DataIn): AuthorizedApiBackIdArguments  {
+    deserialize(sCtx_1410: MetaContext, in__1413: DataIn): AuthorizedApiBackIdArguments  {
         try  {
-            let id_1380: number;
-            id_1380 = in__1379.readByte();
-            return new AuthorizedApiBackIdArguments(id_1380);
+            let id_1414: number;
+            id_1414 = in__1413.readByte();
+            return new AuthorizedApiBackIdArguments(id_1414);
             
         }
         catch (e)  {
@@ -11579,18 +11832,18 @@ export class AuthorizedApiBackIdArgumentsMetaBodyImpl implements FastMetaType<Au
     
 }
 export class AuthorizedApiPingArgumentsMetaBodyImpl implements FastMetaType<AuthorizedApiPingArguments>  {
-    serialize(sCtx_1381: MetaContext, obj_1382: AuthorizedApiPingArguments, _out_1383: DataOut): void  {
-        _out_1383.writeLong(obj_1382.nextConnectMsDuration);
-        _out_1383.writeLong(obj_1382.rxWindowMs);
+    serialize(sCtx_1415: MetaContext, obj_1416: AuthorizedApiPingArguments, _out_1417: DataOut): void  {
+        _out_1417.writeLong(obj_1416.nextConnectMsDuration);
+        _out_1417.writeLong(obj_1416.rxWindowMs);
         
     }
-    deserialize(sCtx_1381: MetaContext, in__1384: DataIn): AuthorizedApiPingArguments  {
+    deserialize(sCtx_1415: MetaContext, in__1418: DataIn): AuthorizedApiPingArguments  {
         try  {
-            let nextConnectMsDuration_1385: bigint;
-            let rxWindowMs_1386: bigint;
-            nextConnectMsDuration_1385 = in__1384.readLong();
-            rxWindowMs_1386 = in__1384.readLong();
-            return new AuthorizedApiPingArguments(nextConnectMsDuration_1385, rxWindowMs_1386);
+            let nextConnectMsDuration_1419: bigint;
+            let rxWindowMs_1420: bigint;
+            nextConnectMsDuration_1419 = in__1418.readLong();
+            rxWindowMs_1420 = in__1418.readLong();
+            return new AuthorizedApiPingArguments(nextConnectMsDuration_1419, rxWindowMs_1420);
             
         }
         catch (e)  {
@@ -11649,18 +11902,18 @@ export class AuthorizedApiPingArgumentsMetaBodyImpl implements FastMetaType<Auth
     
 }
 export class AuthorizedApiClientArgumentsMetaBodyImpl implements FastMetaType<AuthorizedApiClientArguments>  {
-    serialize(sCtx_1387: MetaContext, obj_1388: AuthorizedApiClientArguments, _out_1389: DataOut): void  {
-        FastMeta.META_UUID.serialize(sCtx_1387, obj_1388.uid, _out_1389);
-        ClientApiStream.META.serialize(sCtx_1387, obj_1388.stream, _out_1389);
+    serialize(sCtx_1421: MetaContext, obj_1422: AuthorizedApiClientArguments, _out_1423: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_1421, obj_1422.uid, _out_1423);
+        ClientApiStream.META.serialize(sCtx_1421, obj_1422.stream, _out_1423);
         
     }
-    deserialize(sCtx_1387: MetaContext, in__1390: DataIn): AuthorizedApiClientArguments  {
+    deserialize(sCtx_1421: MetaContext, in__1424: DataIn): AuthorizedApiClientArguments  {
         try  {
-            let uid_1391: UUID;
-            let stream_1392: ClientApiStream;
-            uid_1391 = FastMeta.META_UUID.deserialize(sCtx_1387, in__1390);
-            stream_1392 = ClientApiStream.META.deserialize(sCtx_1387, in__1390);
-            return new AuthorizedApiClientArguments(uid_1391, stream_1392);
+            let uid_1425: UUID;
+            let stream_1426: ClientApiStream;
+            uid_1425 = FastMeta.META_UUID.deserialize(sCtx_1421, in__1424);
+            stream_1426 = ClientApiStream.META.deserialize(sCtx_1421, in__1424);
+            return new AuthorizedApiClientArguments(uid_1425, stream_1426);
             
         }
         catch (e)  {
@@ -11719,15 +11972,15 @@ export class AuthorizedApiClientArgumentsMetaBodyImpl implements FastMetaType<Au
     
 }
 export class AuthorizedApiSendMessageArgumentsMetaBodyImpl implements FastMetaType<AuthorizedApiSendMessageArguments>  {
-    serialize(sCtx_1393: MetaContext, obj_1394: AuthorizedApiSendMessageArguments, _out_1395: DataOut): void  {
-        Message.META.serialize(sCtx_1393, obj_1394.msg, _out_1395);
+    serialize(sCtx_1427: MetaContext, obj_1428: AuthorizedApiSendMessageArguments, _out_1429: DataOut): void  {
+        Message.META.serialize(sCtx_1427, obj_1428.msg, _out_1429);
         
     }
-    deserialize(sCtx_1393: MetaContext, in__1396: DataIn): AuthorizedApiSendMessageArguments  {
+    deserialize(sCtx_1427: MetaContext, in__1430: DataIn): AuthorizedApiSendMessageArguments  {
         try  {
-            let msg_1397: Message;
-            msg_1397 = Message.META.deserialize(sCtx_1393, in__1396);
-            return new AuthorizedApiSendMessageArguments(msg_1397);
+            let msg_1431: Message;
+            msg_1431 = Message.META.deserialize(sCtx_1427, in__1430);
+            return new AuthorizedApiSendMessageArguments(msg_1431);
             
         }
         catch (e)  {
@@ -11782,26 +12035,26 @@ export class AuthorizedApiSendMessageArgumentsMetaBodyImpl implements FastMetaTy
     
 }
 export class AuthorizedApiSendMessagesArgumentsMetaBodyImpl implements FastMetaType<AuthorizedApiSendMessagesArguments>  {
-    serialize(sCtx_1398: MetaContext, obj_1399: AuthorizedApiSendMessagesArguments, _out_1400: DataOut): void  {
-        SerializerPackNumber.INSTANCE.put(_out_1400, obj_1399.msg.length);
-        for (const el_1402 of obj_1399.msg)  {
-            Message.META.serialize(sCtx_1398, el_1402, _out_1400);
+    serialize(sCtx_1432: MetaContext, obj_1433: AuthorizedApiSendMessagesArguments, _out_1434: DataOut): void  {
+        SerializerPackNumber.INSTANCE.put(_out_1434, obj_1433.msg.length);
+        for (const el_1436 of obj_1433.msg)  {
+            Message.META.serialize(sCtx_1432, el_1436, _out_1434);
             
         }
         
     }
-    deserialize(sCtx_1398: MetaContext, in__1401: DataIn): AuthorizedApiSendMessagesArguments  {
+    deserialize(sCtx_1432: MetaContext, in__1435: DataIn): AuthorizedApiSendMessagesArguments  {
         try  {
-            let msg_1403: Message[];
-            const len_1405 = Number(DeserializerPackNumber.INSTANCE.put(in__1401));
-            msg_1403 = new Array<Message>(len_1405);
-            for (let idx_1404 = 0;
-            idx_1404 < len_1405;
-            idx_1404++)  {
-                msg_1403[idx_1404] = Message.META.deserialize(sCtx_1398, in__1401);
+            let msg_1437: Message[];
+            const len_1439 = Number(DeserializerPackNumber.INSTANCE.put(in__1435));
+            msg_1437 = new Array<Message>(len_1439);
+            for (let idx_1438 = 0;
+            idx_1438 < len_1439;
+            idx_1438++)  {
+                msg_1437[idx_1438] = Message.META.deserialize(sCtx_1432, in__1435);
                 
             }
-            return new AuthorizedApiSendMessagesArguments(msg_1403);
+            return new AuthorizedApiSendMessagesArguments(msg_1437);
             
         }
         catch (e)  {
@@ -11856,32 +12109,32 @@ export class AuthorizedApiSendMessagesArgumentsMetaBodyImpl implements FastMetaT
     
 }
 export class AuthorizedApiSendMulticastArgumentsMetaBodyImpl implements FastMetaType<AuthorizedApiSendMulticastArguments>  {
-    serialize(sCtx_1406: MetaContext, obj_1407: AuthorizedApiSendMulticastArguments, _out_1408: DataOut): void  {
-        SerializerPackNumber.INSTANCE.put(_out_1408, obj_1407.uids.length);
-        for (const el_1410 of obj_1407.uids)  {
-            FastMeta.META_UUID.serialize(sCtx_1406, el_1410, _out_1408);
+    serialize(sCtx_1440: MetaContext, obj_1441: AuthorizedApiSendMulticastArguments, _out_1442: DataOut): void  {
+        SerializerPackNumber.INSTANCE.put(_out_1442, obj_1441.uids.length);
+        for (const el_1444 of obj_1441.uids)  {
+            FastMeta.META_UUID.serialize(sCtx_1440, el_1444, _out_1442);
             
         }
-        SerializerPackNumber.INSTANCE.put(_out_1408, obj_1407.data.length);
-        _out_1408.write(obj_1407.data);
+        SerializerPackNumber.INSTANCE.put(_out_1442, obj_1441.data.length);
+        _out_1442.write(obj_1441.data);
         
     }
-    deserialize(sCtx_1406: MetaContext, in__1409: DataIn): AuthorizedApiSendMulticastArguments  {
+    deserialize(sCtx_1440: MetaContext, in__1443: DataIn): AuthorizedApiSendMulticastArguments  {
         try  {
-            let uids_1412: UUID[];
-            let data_1413: Uint8Array;
-            const len_1415 = Number(DeserializerPackNumber.INSTANCE.put(in__1409));
-            uids_1412 = new Array<UUID>(len_1415);
-            for (let idx_1414 = 0;
-            idx_1414 < len_1415;
-            idx_1414++)  {
-                uids_1412[idx_1414] = FastMeta.META_UUID.deserialize(sCtx_1406, in__1409);
+            let uids_1446: UUID[];
+            let data_1447: Uint8Array;
+            const len_1449 = Number(DeserializerPackNumber.INSTANCE.put(in__1443));
+            uids_1446 = new Array<UUID>(len_1449);
+            for (let idx_1448 = 0;
+            idx_1448 < len_1449;
+            idx_1448++)  {
+                uids_1446[idx_1448] = FastMeta.META_UUID.deserialize(sCtx_1440, in__1443);
                 
             }
-            const len_1417 = Number(DeserializerPackNumber.INSTANCE.put(in__1409));
-            const bytes_1418 = in__1409.readBytes(len_1417);
-            data_1413 = bytes_1418;
-            return new AuthorizedApiSendMulticastArguments(uids_1412, data_1413);
+            const len_1451 = Number(DeserializerPackNumber.INSTANCE.put(in__1443));
+            const bytes_1452 = in__1443.readBytes(len_1451);
+            data_1447 = bytes_1452;
+            return new AuthorizedApiSendMulticastArguments(uids_1446, data_1447);
             
         }
         catch (e)  {
@@ -11940,15 +12193,15 @@ export class AuthorizedApiSendMulticastArgumentsMetaBodyImpl implements FastMeta
     
 }
 export class AuthorizedApiSendMessageWithResultArgumentsMetaBodyImpl implements FastMetaType<AuthorizedApiSendMessageWithResultArguments>  {
-    serialize(sCtx_1419: MetaContext, obj_1420: AuthorizedApiSendMessageWithResultArguments, _out_1421: DataOut): void  {
-        Message.META.serialize(sCtx_1419, obj_1420.msg, _out_1421);
+    serialize(sCtx_1453: MetaContext, obj_1454: AuthorizedApiSendMessageWithResultArguments, _out_1455: DataOut): void  {
+        Message.META.serialize(sCtx_1453, obj_1454.msg, _out_1455);
         
     }
-    deserialize(sCtx_1419: MetaContext, in__1422: DataIn): AuthorizedApiSendMessageWithResultArguments  {
+    deserialize(sCtx_1453: MetaContext, in__1456: DataIn): AuthorizedApiSendMessageWithResultArguments  {
         try  {
-            let msg_1423: Message;
-            msg_1423 = Message.META.deserialize(sCtx_1419, in__1422);
-            return new AuthorizedApiSendMessageWithResultArguments(msg_1423);
+            let msg_1457: Message;
+            msg_1457 = Message.META.deserialize(sCtx_1453, in__1456);
+            return new AuthorizedApiSendMessageWithResultArguments(msg_1457);
             
         }
         catch (e)  {
@@ -12003,29 +12256,29 @@ export class AuthorizedApiSendMessageWithResultArgumentsMetaBodyImpl implements 
     
 }
 export class AuthorizedApiCreateAccessGroupArgumentsMetaBodyImpl implements FastMetaType<AuthorizedApiCreateAccessGroupArguments>  {
-    serialize(sCtx_1424: MetaContext, obj_1425: AuthorizedApiCreateAccessGroupArguments, _out_1426: DataOut): void  {
-        FastMeta.META_UUID.serialize(sCtx_1424, obj_1425.owner, _out_1426);
-        SerializerPackNumber.INSTANCE.put(_out_1426, obj_1425.uids.length);
-        for (const el_1428 of obj_1425.uids)  {
-            FastMeta.META_UUID.serialize(sCtx_1424, el_1428, _out_1426);
+    serialize(sCtx_1458: MetaContext, obj_1459: AuthorizedApiCreateAccessGroupArguments, _out_1460: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_1458, obj_1459.owner, _out_1460);
+        SerializerPackNumber.INSTANCE.put(_out_1460, obj_1459.uids.length);
+        for (const el_1462 of obj_1459.uids)  {
+            FastMeta.META_UUID.serialize(sCtx_1458, el_1462, _out_1460);
             
         }
         
     }
-    deserialize(sCtx_1424: MetaContext, in__1427: DataIn): AuthorizedApiCreateAccessGroupArguments  {
+    deserialize(sCtx_1458: MetaContext, in__1461: DataIn): AuthorizedApiCreateAccessGroupArguments  {
         try  {
-            let owner_1429: UUID;
-            let uids_1430: UUID[];
-            owner_1429 = FastMeta.META_UUID.deserialize(sCtx_1424, in__1427);
-            const len_1432 = Number(DeserializerPackNumber.INSTANCE.put(in__1427));
-            uids_1430 = new Array<UUID>(len_1432);
-            for (let idx_1431 = 0;
-            idx_1431 < len_1432;
-            idx_1431++)  {
-                uids_1430[idx_1431] = FastMeta.META_UUID.deserialize(sCtx_1424, in__1427);
+            let owner_1463: UUID;
+            let uids_1464: UUID[];
+            owner_1463 = FastMeta.META_UUID.deserialize(sCtx_1458, in__1461);
+            const len_1466 = Number(DeserializerPackNumber.INSTANCE.put(in__1461));
+            uids_1464 = new Array<UUID>(len_1466);
+            for (let idx_1465 = 0;
+            idx_1465 < len_1466;
+            idx_1465++)  {
+                uids_1464[idx_1465] = FastMeta.META_UUID.deserialize(sCtx_1458, in__1461);
                 
             }
-            return new AuthorizedApiCreateAccessGroupArguments(owner_1429, uids_1430);
+            return new AuthorizedApiCreateAccessGroupArguments(owner_1463, uids_1464);
             
         }
         catch (e)  {
@@ -12084,18 +12337,18 @@ export class AuthorizedApiCreateAccessGroupArgumentsMetaBodyImpl implements Fast
     
 }
 export class AuthorizedApiAddToAccessGroupArgumentsMetaBodyImpl implements FastMetaType<AuthorizedApiAddToAccessGroupArguments>  {
-    serialize(sCtx_1433: MetaContext, obj_1434: AuthorizedApiAddToAccessGroupArguments, _out_1435: DataOut): void  {
-        FastMeta.META_UUID.serialize(sCtx_1433, obj_1434.groupId, _out_1435);
-        FastMeta.META_UUID.serialize(sCtx_1433, obj_1434.uid, _out_1435);
+    serialize(sCtx_1467: MetaContext, obj_1468: AuthorizedApiAddToAccessGroupArguments, _out_1469: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_1467, obj_1468.groupId, _out_1469);
+        FastMeta.META_UUID.serialize(sCtx_1467, obj_1468.uid, _out_1469);
         
     }
-    deserialize(sCtx_1433: MetaContext, in__1436: DataIn): AuthorizedApiAddToAccessGroupArguments  {
+    deserialize(sCtx_1467: MetaContext, in__1470: DataIn): AuthorizedApiAddToAccessGroupArguments  {
         try  {
-            let groupId_1437: UUID;
-            let uid_1438: UUID;
-            groupId_1437 = FastMeta.META_UUID.deserialize(sCtx_1433, in__1436);
-            uid_1438 = FastMeta.META_UUID.deserialize(sCtx_1433, in__1436);
-            return new AuthorizedApiAddToAccessGroupArguments(groupId_1437, uid_1438);
+            let groupId_1471: UUID;
+            let uid_1472: UUID;
+            groupId_1471 = FastMeta.META_UUID.deserialize(sCtx_1467, in__1470);
+            uid_1472 = FastMeta.META_UUID.deserialize(sCtx_1467, in__1470);
+            return new AuthorizedApiAddToAccessGroupArguments(groupId_1471, uid_1472);
             
         }
         catch (e)  {
@@ -12154,18 +12407,18 @@ export class AuthorizedApiAddToAccessGroupArgumentsMetaBodyImpl implements FastM
     
 }
 export class AuthorizedApiRemoveFromAccessGroupArgumentsMetaBodyImpl implements FastMetaType<AuthorizedApiRemoveFromAccessGroupArguments>  {
-    serialize(sCtx_1439: MetaContext, obj_1440: AuthorizedApiRemoveFromAccessGroupArguments, _out_1441: DataOut): void  {
-        FastMeta.META_UUID.serialize(sCtx_1439, obj_1440.groupId, _out_1441);
-        FastMeta.META_UUID.serialize(sCtx_1439, obj_1440.uid, _out_1441);
+    serialize(sCtx_1473: MetaContext, obj_1474: AuthorizedApiRemoveFromAccessGroupArguments, _out_1475: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_1473, obj_1474.groupId, _out_1475);
+        FastMeta.META_UUID.serialize(sCtx_1473, obj_1474.uid, _out_1475);
         
     }
-    deserialize(sCtx_1439: MetaContext, in__1442: DataIn): AuthorizedApiRemoveFromAccessGroupArguments  {
+    deserialize(sCtx_1473: MetaContext, in__1476: DataIn): AuthorizedApiRemoveFromAccessGroupArguments  {
         try  {
-            let groupId_1443: UUID;
-            let uid_1444: UUID;
-            groupId_1443 = FastMeta.META_UUID.deserialize(sCtx_1439, in__1442);
-            uid_1444 = FastMeta.META_UUID.deserialize(sCtx_1439, in__1442);
-            return new AuthorizedApiRemoveFromAccessGroupArguments(groupId_1443, uid_1444);
+            let groupId_1477: UUID;
+            let uid_1478: UUID;
+            groupId_1477 = FastMeta.META_UUID.deserialize(sCtx_1473, in__1476);
+            uid_1478 = FastMeta.META_UUID.deserialize(sCtx_1473, in__1476);
+            return new AuthorizedApiRemoveFromAccessGroupArguments(groupId_1477, uid_1478);
             
         }
         catch (e)  {
@@ -12224,15 +12477,15 @@ export class AuthorizedApiRemoveFromAccessGroupArgumentsMetaBodyImpl implements 
     
 }
 export class AuthorizedApiCheckAccessForSendMessageArgumentsMetaBodyImpl implements FastMetaType<AuthorizedApiCheckAccessForSendMessageArguments>  {
-    serialize(sCtx_1445: MetaContext, obj_1446: AuthorizedApiCheckAccessForSendMessageArguments, _out_1447: DataOut): void  {
-        FastMeta.META_UUID.serialize(sCtx_1445, obj_1446.uid, _out_1447);
+    serialize(sCtx_1479: MetaContext, obj_1480: AuthorizedApiCheckAccessForSendMessageArguments, _out_1481: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_1479, obj_1480.uid, _out_1481);
         
     }
-    deserialize(sCtx_1445: MetaContext, in__1448: DataIn): AuthorizedApiCheckAccessForSendMessageArguments  {
+    deserialize(sCtx_1479: MetaContext, in__1482: DataIn): AuthorizedApiCheckAccessForSendMessageArguments  {
         try  {
-            let uid_1449: UUID;
-            uid_1449 = FastMeta.META_UUID.deserialize(sCtx_1445, in__1448);
-            return new AuthorizedApiCheckAccessForSendMessageArguments(uid_1449);
+            let uid_1483: UUID;
+            uid_1483 = FastMeta.META_UUID.deserialize(sCtx_1479, in__1482);
+            return new AuthorizedApiCheckAccessForSendMessageArguments(uid_1483);
             
         }
         catch (e)  {
@@ -12287,26 +12540,26 @@ export class AuthorizedApiCheckAccessForSendMessageArgumentsMetaBodyImpl impleme
     
 }
 export class AuthorizedApiResolverServersArgumentsMetaBodyImpl implements FastMetaType<AuthorizedApiResolverServersArguments>  {
-    serialize(sCtx_1450: MetaContext, obj_1451: AuthorizedApiResolverServersArguments, _out_1452: DataOut): void  {
-        SerializerPackNumber.INSTANCE.put(_out_1452, obj_1451.sid.length);
-        for (const el_1454 of obj_1451.sid)  {
-            _out_1452.writeShort(el_1454);
+    serialize(sCtx_1484: MetaContext, obj_1485: AuthorizedApiResolverServersArguments, _out_1486: DataOut): void  {
+        SerializerPackNumber.INSTANCE.put(_out_1486, obj_1485.sid.length);
+        for (const el_1488 of obj_1485.sid)  {
+            _out_1486.writeShort(el_1488);
             
         }
         
     }
-    deserialize(sCtx_1450: MetaContext, in__1453: DataIn): AuthorizedApiResolverServersArguments  {
+    deserialize(sCtx_1484: MetaContext, in__1487: DataIn): AuthorizedApiResolverServersArguments  {
         try  {
-            let sid_1455: number[];
-            const len_1457 = Number(DeserializerPackNumber.INSTANCE.put(in__1453));
-            sid_1455 = new Array<number>(len_1457);
-            for (let idx_1456 = 0;
-            idx_1456 < len_1457;
-            idx_1456++)  {
-                sid_1455[idx_1456] = in__1453.readShort();
+            let sid_1489: number[];
+            const len_1491 = Number(DeserializerPackNumber.INSTANCE.put(in__1487));
+            sid_1489 = new Array<number>(len_1491);
+            for (let idx_1490 = 0;
+            idx_1490 < len_1491;
+            idx_1490++)  {
+                sid_1489[idx_1490] = in__1487.readShort();
                 
             }
-            return new AuthorizedApiResolverServersArguments(sid_1455);
+            return new AuthorizedApiResolverServersArguments(sid_1489);
             
         }
         catch (e)  {
@@ -12361,26 +12614,26 @@ export class AuthorizedApiResolverServersArgumentsMetaBodyImpl implements FastMe
     
 }
 export class AuthorizedApiResolveCloudsArgumentsMetaBodyImpl implements FastMetaType<AuthorizedApiResolveCloudsArguments>  {
-    serialize(sCtx_1458: MetaContext, obj_1459: AuthorizedApiResolveCloudsArguments, _out_1460: DataOut): void  {
-        SerializerPackNumber.INSTANCE.put(_out_1460, obj_1459.uids.length);
-        for (const el_1462 of obj_1459.uids)  {
-            FastMeta.META_UUID.serialize(sCtx_1458, el_1462, _out_1460);
+    serialize(sCtx_1492: MetaContext, obj_1493: AuthorizedApiResolveCloudsArguments, _out_1494: DataOut): void  {
+        SerializerPackNumber.INSTANCE.put(_out_1494, obj_1493.uids.length);
+        for (const el_1496 of obj_1493.uids)  {
+            FastMeta.META_UUID.serialize(sCtx_1492, el_1496, _out_1494);
             
         }
         
     }
-    deserialize(sCtx_1458: MetaContext, in__1461: DataIn): AuthorizedApiResolveCloudsArguments  {
+    deserialize(sCtx_1492: MetaContext, in__1495: DataIn): AuthorizedApiResolveCloudsArguments  {
         try  {
-            let uids_1463: UUID[];
-            const len_1465 = Number(DeserializerPackNumber.INSTANCE.put(in__1461));
-            uids_1463 = new Array<UUID>(len_1465);
-            for (let idx_1464 = 0;
-            idx_1464 < len_1465;
-            idx_1464++)  {
-                uids_1463[idx_1464] = FastMeta.META_UUID.deserialize(sCtx_1458, in__1461);
+            let uids_1497: UUID[];
+            const len_1499 = Number(DeserializerPackNumber.INSTANCE.put(in__1495));
+            uids_1497 = new Array<UUID>(len_1499);
+            for (let idx_1498 = 0;
+            idx_1498 < len_1499;
+            idx_1498++)  {
+                uids_1497[idx_1498] = FastMeta.META_UUID.deserialize(sCtx_1492, in__1495);
                 
             }
-            return new AuthorizedApiResolveCloudsArguments(uids_1463);
+            return new AuthorizedApiResolveCloudsArguments(uids_1497);
             
         }
         catch (e)  {
@@ -12435,26 +12688,26 @@ export class AuthorizedApiResolveCloudsArgumentsMetaBodyImpl implements FastMeta
     
 }
 export class AuthorizedApiReportAppliedConfigArgumentsMetaBodyImpl implements FastMetaType<AuthorizedApiReportAppliedConfigArguments>  {
-    serialize(sCtx_1466: MetaContext, obj_1467: AuthorizedApiReportAppliedConfigArguments, _out_1468: DataOut): void  {
-        SerializerPackNumber.INSTANCE.put(_out_1468, obj_1467.configs.length);
-        for (const el_1470 of obj_1467.configs)  {
-            AppliedConfig.META.serialize(sCtx_1466, el_1470, _out_1468);
+    serialize(sCtx_1500: MetaContext, obj_1501: AuthorizedApiReportAppliedConfigArguments, _out_1502: DataOut): void  {
+        SerializerPackNumber.INSTANCE.put(_out_1502, obj_1501.configs.length);
+        for (const el_1504 of obj_1501.configs)  {
+            AppliedConfig.META.serialize(sCtx_1500, el_1504, _out_1502);
             
         }
         
     }
-    deserialize(sCtx_1466: MetaContext, in__1469: DataIn): AuthorizedApiReportAppliedConfigArguments  {
+    deserialize(sCtx_1500: MetaContext, in__1503: DataIn): AuthorizedApiReportAppliedConfigArguments  {
         try  {
-            let configs_1471: AppliedConfig[];
-            const len_1473 = Number(DeserializerPackNumber.INSTANCE.put(in__1469));
-            configs_1471 = new Array<AppliedConfig>(len_1473);
-            for (let idx_1472 = 0;
-            idx_1472 < len_1473;
-            idx_1472++)  {
-                configs_1471[idx_1472] = AppliedConfig.META.deserialize(sCtx_1466, in__1469);
+            let configs_1505: AppliedConfig[];
+            const len_1507 = Number(DeserializerPackNumber.INSTANCE.put(in__1503));
+            configs_1505 = new Array<AppliedConfig>(len_1507);
+            for (let idx_1506 = 0;
+            idx_1506 < len_1507;
+            idx_1506++)  {
+                configs_1505[idx_1506] = AppliedConfig.META.deserialize(sCtx_1500, in__1503);
                 
             }
-            return new AuthorizedApiReportAppliedConfigArguments(configs_1471);
+            return new AuthorizedApiReportAppliedConfigArguments(configs_1505);
             
         }
         catch (e)  {
@@ -12509,15 +12762,15 @@ export class AuthorizedApiReportAppliedConfigArgumentsMetaBodyImpl implements Fa
     
 }
 export class AuthorizedApiGetAccessGroupsArgumentsMetaBodyImpl implements FastMetaType<AuthorizedApiGetAccessGroupsArguments>  {
-    serialize(sCtx_1474: MetaContext, obj_1475: AuthorizedApiGetAccessGroupsArguments, _out_1476: DataOut): void  {
-        FastMeta.META_UUID.serialize(sCtx_1474, obj_1475.uid, _out_1476);
+    serialize(sCtx_1508: MetaContext, obj_1509: AuthorizedApiGetAccessGroupsArguments, _out_1510: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_1508, obj_1509.uid, _out_1510);
         
     }
-    deserialize(sCtx_1474: MetaContext, in__1477: DataIn): AuthorizedApiGetAccessGroupsArguments  {
+    deserialize(sCtx_1508: MetaContext, in__1511: DataIn): AuthorizedApiGetAccessGroupsArguments  {
         try  {
-            let uid_1478: UUID;
-            uid_1478 = FastMeta.META_UUID.deserialize(sCtx_1474, in__1477);
-            return new AuthorizedApiGetAccessGroupsArguments(uid_1478);
+            let uid_1512: UUID;
+            uid_1512 = FastMeta.META_UUID.deserialize(sCtx_1508, in__1511);
+            return new AuthorizedApiGetAccessGroupsArguments(uid_1512);
             
         }
         catch (e)  {
@@ -12572,15 +12825,15 @@ export class AuthorizedApiGetAccessGroupsArgumentsMetaBodyImpl implements FastMe
     
 }
 export class AuthorizedApiGetAccessGroupArgumentsMetaBodyImpl implements FastMetaType<AuthorizedApiGetAccessGroupArguments>  {
-    serialize(sCtx_1479: MetaContext, obj_1480: AuthorizedApiGetAccessGroupArguments, _out_1481: DataOut): void  {
-        FastMeta.META_UUID.serialize(sCtx_1479, obj_1480.groupId, _out_1481);
+    serialize(sCtx_1513: MetaContext, obj_1514: AuthorizedApiGetAccessGroupArguments, _out_1515: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_1513, obj_1514.groupId, _out_1515);
         
     }
-    deserialize(sCtx_1479: MetaContext, in__1482: DataIn): AuthorizedApiGetAccessGroupArguments  {
+    deserialize(sCtx_1513: MetaContext, in__1516: DataIn): AuthorizedApiGetAccessGroupArguments  {
         try  {
-            let groupId_1483: UUID;
-            groupId_1483 = FastMeta.META_UUID.deserialize(sCtx_1479, in__1482);
-            return new AuthorizedApiGetAccessGroupArguments(groupId_1483);
+            let groupId_1517: UUID;
+            groupId_1517 = FastMeta.META_UUID.deserialize(sCtx_1513, in__1516);
+            return new AuthorizedApiGetAccessGroupArguments(groupId_1517);
             
         }
         catch (e)  {
@@ -12635,15 +12888,15 @@ export class AuthorizedApiGetAccessGroupArgumentsMetaBodyImpl implements FastMet
     
 }
 export class AuthorizedApiGetAllAccessedClientsArgumentsMetaBodyImpl implements FastMetaType<AuthorizedApiGetAllAccessedClientsArguments>  {
-    serialize(sCtx_1484: MetaContext, obj_1485: AuthorizedApiGetAllAccessedClientsArguments, _out_1486: DataOut): void  {
-        FastMeta.META_UUID.serialize(sCtx_1484, obj_1485.uid, _out_1486);
+    serialize(sCtx_1518: MetaContext, obj_1519: AuthorizedApiGetAllAccessedClientsArguments, _out_1520: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_1518, obj_1519.uid, _out_1520);
         
     }
-    deserialize(sCtx_1484: MetaContext, in__1487: DataIn): AuthorizedApiGetAllAccessedClientsArguments  {
+    deserialize(sCtx_1518: MetaContext, in__1521: DataIn): AuthorizedApiGetAllAccessedClientsArguments  {
         try  {
-            let uid_1488: UUID;
-            uid_1488 = FastMeta.META_UUID.deserialize(sCtx_1484, in__1487);
-            return new AuthorizedApiGetAllAccessedClientsArguments(uid_1488);
+            let uid_1522: UUID;
+            uid_1522 = FastMeta.META_UUID.deserialize(sCtx_1518, in__1521);
+            return new AuthorizedApiGetAllAccessedClientsArguments(uid_1522);
             
         }
         catch (e)  {
@@ -12698,18 +12951,18 @@ export class AuthorizedApiGetAllAccessedClientsArgumentsMetaBodyImpl implements 
     
 }
 export class AuthorizedApiCheckAccessForSendMessage2ArgumentsMetaBodyImpl implements FastMetaType<AuthorizedApiCheckAccessForSendMessage2Arguments>  {
-    serialize(sCtx_1489: MetaContext, obj_1490: AuthorizedApiCheckAccessForSendMessage2Arguments, _out_1491: DataOut): void  {
-        FastMeta.META_UUID.serialize(sCtx_1489, obj_1490.uid1, _out_1491);
-        FastMeta.META_UUID.serialize(sCtx_1489, obj_1490.uid2, _out_1491);
+    serialize(sCtx_1523: MetaContext, obj_1524: AuthorizedApiCheckAccessForSendMessage2Arguments, _out_1525: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_1523, obj_1524.uid1, _out_1525);
+        FastMeta.META_UUID.serialize(sCtx_1523, obj_1524.uid2, _out_1525);
         
     }
-    deserialize(sCtx_1489: MetaContext, in__1492: DataIn): AuthorizedApiCheckAccessForSendMessage2Arguments  {
+    deserialize(sCtx_1523: MetaContext, in__1526: DataIn): AuthorizedApiCheckAccessForSendMessage2Arguments  {
         try  {
-            let uid1_1493: UUID;
-            let uid2_1494: UUID;
-            uid1_1493 = FastMeta.META_UUID.deserialize(sCtx_1489, in__1492);
-            uid2_1494 = FastMeta.META_UUID.deserialize(sCtx_1489, in__1492);
-            return new AuthorizedApiCheckAccessForSendMessage2Arguments(uid1_1493, uid2_1494);
+            let uid1_1527: UUID;
+            let uid2_1528: UUID;
+            uid1_1527 = FastMeta.META_UUID.deserialize(sCtx_1523, in__1526);
+            uid2_1528 = FastMeta.META_UUID.deserialize(sCtx_1523, in__1526);
+            return new AuthorizedApiCheckAccessForSendMessage2Arguments(uid1_1527, uid2_1528);
             
         }
         catch (e)  {
@@ -12768,15 +13021,15 @@ export class AuthorizedApiCheckAccessForSendMessage2ArgumentsMetaBodyImpl implem
     
 }
 export class AuthorizedApiSendTelemetryArgumentsMetaBodyImpl implements FastMetaType<AuthorizedApiSendTelemetryArguments>  {
-    serialize(sCtx_1495: MetaContext, obj_1496: AuthorizedApiSendTelemetryArguments, _out_1497: DataOut): void  {
-        Telemetry.META.serialize(sCtx_1495, obj_1496.telemetry, _out_1497);
+    serialize(sCtx_1529: MetaContext, obj_1530: AuthorizedApiSendTelemetryArguments, _out_1531: DataOut): void  {
+        Telemetry.META.serialize(sCtx_1529, obj_1530.telemetry, _out_1531);
         
     }
-    deserialize(sCtx_1495: MetaContext, in__1498: DataIn): AuthorizedApiSendTelemetryArguments  {
+    deserialize(sCtx_1529: MetaContext, in__1532: DataIn): AuthorizedApiSendTelemetryArguments  {
         try  {
-            let telemetry_1499: Telemetry;
-            telemetry_1499 = Telemetry.META.deserialize(sCtx_1495, in__1498);
-            return new AuthorizedApiSendTelemetryArguments(telemetry_1499);
+            let telemetry_1533: Telemetry;
+            telemetry_1533 = Telemetry.META.deserialize(sCtx_1529, in__1532);
+            return new AuthorizedApiSendTelemetryArguments(telemetry_1533);
             
         }
         catch (e)  {
@@ -12831,26 +13084,26 @@ export class AuthorizedApiSendTelemetryArgumentsMetaBodyImpl implements FastMeta
     
 }
 export class AuthorizedApiRequestAccessGroupsForClientsArgumentsMetaBodyImpl implements FastMetaType<AuthorizedApiRequestAccessGroupsForClientsArguments>  {
-    serialize(sCtx_1500: MetaContext, obj_1501: AuthorizedApiRequestAccessGroupsForClientsArguments, _out_1502: DataOut): void  {
-        SerializerPackNumber.INSTANCE.put(_out_1502, obj_1501.uids.length);
-        for (const el_1504 of obj_1501.uids)  {
-            FastMeta.META_UUID.serialize(sCtx_1500, el_1504, _out_1502);
+    serialize(sCtx_1534: MetaContext, obj_1535: AuthorizedApiRequestAccessGroupsForClientsArguments, _out_1536: DataOut): void  {
+        SerializerPackNumber.INSTANCE.put(_out_1536, obj_1535.uids.length);
+        for (const el_1538 of obj_1535.uids)  {
+            FastMeta.META_UUID.serialize(sCtx_1534, el_1538, _out_1536);
             
         }
         
     }
-    deserialize(sCtx_1500: MetaContext, in__1503: DataIn): AuthorizedApiRequestAccessGroupsForClientsArguments  {
+    deserialize(sCtx_1534: MetaContext, in__1537: DataIn): AuthorizedApiRequestAccessGroupsForClientsArguments  {
         try  {
-            let uids_1505: UUID[];
-            const len_1507 = Number(DeserializerPackNumber.INSTANCE.put(in__1503));
-            uids_1505 = new Array<UUID>(len_1507);
-            for (let idx_1506 = 0;
-            idx_1506 < len_1507;
-            idx_1506++)  {
-                uids_1505[idx_1506] = FastMeta.META_UUID.deserialize(sCtx_1500, in__1503);
+            let uids_1539: UUID[];
+            const len_1541 = Number(DeserializerPackNumber.INSTANCE.put(in__1537));
+            uids_1539 = new Array<UUID>(len_1541);
+            for (let idx_1540 = 0;
+            idx_1540 < len_1541;
+            idx_1540++)  {
+                uids_1539[idx_1540] = FastMeta.META_UUID.deserialize(sCtx_1534, in__1537);
                 
             }
-            return new AuthorizedApiRequestAccessGroupsForClientsArguments(uids_1505);
+            return new AuthorizedApiRequestAccessGroupsForClientsArguments(uids_1539);
             
         }
         catch (e)  {
@@ -12905,26 +13158,26 @@ export class AuthorizedApiRequestAccessGroupsForClientsArgumentsMetaBodyImpl imp
     
 }
 export class AuthorizedApiRequestAccessGroupsItemsArgumentsMetaBodyImpl implements FastMetaType<AuthorizedApiRequestAccessGroupsItemsArguments>  {
-    serialize(sCtx_1508: MetaContext, obj_1509: AuthorizedApiRequestAccessGroupsItemsArguments, _out_1510: DataOut): void  {
-        SerializerPackNumber.INSTANCE.put(_out_1510, obj_1509.ids.length);
-        for (const el_1512 of obj_1509.ids)  {
-            FastMeta.META_UUID.serialize(sCtx_1508, el_1512, _out_1510);
+    serialize(sCtx_1542: MetaContext, obj_1543: AuthorizedApiRequestAccessGroupsItemsArguments, _out_1544: DataOut): void  {
+        SerializerPackNumber.INSTANCE.put(_out_1544, obj_1543.ids.length);
+        for (const el_1546 of obj_1543.ids)  {
+            FastMeta.META_UUID.serialize(sCtx_1542, el_1546, _out_1544);
             
         }
         
     }
-    deserialize(sCtx_1508: MetaContext, in__1511: DataIn): AuthorizedApiRequestAccessGroupsItemsArguments  {
+    deserialize(sCtx_1542: MetaContext, in__1545: DataIn): AuthorizedApiRequestAccessGroupsItemsArguments  {
         try  {
-            let ids_1513: UUID[];
-            const len_1515 = Number(DeserializerPackNumber.INSTANCE.put(in__1511));
-            ids_1513 = new Array<UUID>(len_1515);
-            for (let idx_1514 = 0;
-            idx_1514 < len_1515;
-            idx_1514++)  {
-                ids_1513[idx_1514] = FastMeta.META_UUID.deserialize(sCtx_1508, in__1511);
+            let ids_1547: UUID[];
+            const len_1549 = Number(DeserializerPackNumber.INSTANCE.put(in__1545));
+            ids_1547 = new Array<UUID>(len_1549);
+            for (let idx_1548 = 0;
+            idx_1548 < len_1549;
+            idx_1548++)  {
+                ids_1547[idx_1548] = FastMeta.META_UUID.deserialize(sCtx_1542, in__1545);
                 
             }
-            return new AuthorizedApiRequestAccessGroupsItemsArguments(ids_1513);
+            return new AuthorizedApiRequestAccessGroupsItemsArguments(ids_1547);
             
         }
         catch (e)  {
@@ -12979,29 +13232,29 @@ export class AuthorizedApiRequestAccessGroupsItemsArgumentsMetaBodyImpl implemen
     
 }
 export class AuthorizedApiSendAccessGroupForClientArgumentsMetaBodyImpl implements FastMetaType<AuthorizedApiSendAccessGroupForClientArguments>  {
-    serialize(sCtx_1516: MetaContext, obj_1517: AuthorizedApiSendAccessGroupForClientArguments, _out_1518: DataOut): void  {
-        FastMeta.META_UUID.serialize(sCtx_1516, obj_1517.uid, _out_1518);
-        SerializerPackNumber.INSTANCE.put(_out_1518, obj_1517.groups.length);
-        for (const el_1520 of obj_1517.groups)  {
-            FastMeta.META_UUID.serialize(sCtx_1516, el_1520, _out_1518);
+    serialize(sCtx_1550: MetaContext, obj_1551: AuthorizedApiSendAccessGroupForClientArguments, _out_1552: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_1550, obj_1551.uid, _out_1552);
+        SerializerPackNumber.INSTANCE.put(_out_1552, obj_1551.groups.length);
+        for (const el_1554 of obj_1551.groups)  {
+            FastMeta.META_UUID.serialize(sCtx_1550, el_1554, _out_1552);
             
         }
         
     }
-    deserialize(sCtx_1516: MetaContext, in__1519: DataIn): AuthorizedApiSendAccessGroupForClientArguments  {
+    deserialize(sCtx_1550: MetaContext, in__1553: DataIn): AuthorizedApiSendAccessGroupForClientArguments  {
         try  {
-            let uid_1521: UUID;
-            let groups_1522: UUID[];
-            uid_1521 = FastMeta.META_UUID.deserialize(sCtx_1516, in__1519);
-            const len_1524 = Number(DeserializerPackNumber.INSTANCE.put(in__1519));
-            groups_1522 = new Array<UUID>(len_1524);
-            for (let idx_1523 = 0;
-            idx_1523 < len_1524;
-            idx_1523++)  {
-                groups_1522[idx_1523] = FastMeta.META_UUID.deserialize(sCtx_1516, in__1519);
+            let uid_1555: UUID;
+            let groups_1556: UUID[];
+            uid_1555 = FastMeta.META_UUID.deserialize(sCtx_1550, in__1553);
+            const len_1558 = Number(DeserializerPackNumber.INSTANCE.put(in__1553));
+            groups_1556 = new Array<UUID>(len_1558);
+            for (let idx_1557 = 0;
+            idx_1557 < len_1558;
+            idx_1557++)  {
+                groups_1556[idx_1557] = FastMeta.META_UUID.deserialize(sCtx_1550, in__1553);
                 
             }
-            return new AuthorizedApiSendAccessGroupForClientArguments(uid_1521, groups_1522);
+            return new AuthorizedApiSendAccessGroupForClientArguments(uid_1555, groups_1556);
             
         }
         catch (e)  {
@@ -13060,29 +13313,29 @@ export class AuthorizedApiSendAccessGroupForClientArgumentsMetaBodyImpl implemen
     
 }
 export class AuthorizedApiAddItemsToAccessGroupArgumentsMetaBodyImpl implements FastMetaType<AuthorizedApiAddItemsToAccessGroupArguments>  {
-    serialize(sCtx_1525: MetaContext, obj_1526: AuthorizedApiAddItemsToAccessGroupArguments, _out_1527: DataOut): void  {
-        FastMeta.META_UUID.serialize(sCtx_1525, obj_1526.id, _out_1527);
-        SerializerPackNumber.INSTANCE.put(_out_1527, obj_1526.groups.length);
-        for (const el_1529 of obj_1526.groups)  {
-            FastMeta.META_UUID.serialize(sCtx_1525, el_1529, _out_1527);
+    serialize(sCtx_1559: MetaContext, obj_1560: AuthorizedApiAddItemsToAccessGroupArguments, _out_1561: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_1559, obj_1560.id, _out_1561);
+        SerializerPackNumber.INSTANCE.put(_out_1561, obj_1560.groups.length);
+        for (const el_1563 of obj_1560.groups)  {
+            FastMeta.META_UUID.serialize(sCtx_1559, el_1563, _out_1561);
             
         }
         
     }
-    deserialize(sCtx_1525: MetaContext, in__1528: DataIn): AuthorizedApiAddItemsToAccessGroupArguments  {
+    deserialize(sCtx_1559: MetaContext, in__1562: DataIn): AuthorizedApiAddItemsToAccessGroupArguments  {
         try  {
-            let id_1530: UUID;
-            let groups_1531: UUID[];
-            id_1530 = FastMeta.META_UUID.deserialize(sCtx_1525, in__1528);
-            const len_1533 = Number(DeserializerPackNumber.INSTANCE.put(in__1528));
-            groups_1531 = new Array<UUID>(len_1533);
-            for (let idx_1532 = 0;
-            idx_1532 < len_1533;
-            idx_1532++)  {
-                groups_1531[idx_1532] = FastMeta.META_UUID.deserialize(sCtx_1525, in__1528);
+            let id_1564: UUID;
+            let groups_1565: UUID[];
+            id_1564 = FastMeta.META_UUID.deserialize(sCtx_1559, in__1562);
+            const len_1567 = Number(DeserializerPackNumber.INSTANCE.put(in__1562));
+            groups_1565 = new Array<UUID>(len_1567);
+            for (let idx_1566 = 0;
+            idx_1566 < len_1567;
+            idx_1566++)  {
+                groups_1565[idx_1566] = FastMeta.META_UUID.deserialize(sCtx_1559, in__1562);
                 
             }
-            return new AuthorizedApiAddItemsToAccessGroupArguments(id_1530, groups_1531);
+            return new AuthorizedApiAddItemsToAccessGroupArguments(id_1564, groups_1565);
             
         }
         catch (e)  {
@@ -13141,29 +13394,29 @@ export class AuthorizedApiAddItemsToAccessGroupArgumentsMetaBodyImpl implements 
     
 }
 export class AuthorizedApiRemoveItemsFromAccessGroupArgumentsMetaBodyImpl implements FastMetaType<AuthorizedApiRemoveItemsFromAccessGroupArguments>  {
-    serialize(sCtx_1534: MetaContext, obj_1535: AuthorizedApiRemoveItemsFromAccessGroupArguments, _out_1536: DataOut): void  {
-        FastMeta.META_UUID.serialize(sCtx_1534, obj_1535.id, _out_1536);
-        SerializerPackNumber.INSTANCE.put(_out_1536, obj_1535.groups.length);
-        for (const el_1538 of obj_1535.groups)  {
-            FastMeta.META_UUID.serialize(sCtx_1534, el_1538, _out_1536);
+    serialize(sCtx_1568: MetaContext, obj_1569: AuthorizedApiRemoveItemsFromAccessGroupArguments, _out_1570: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_1568, obj_1569.id, _out_1570);
+        SerializerPackNumber.INSTANCE.put(_out_1570, obj_1569.groups.length);
+        for (const el_1572 of obj_1569.groups)  {
+            FastMeta.META_UUID.serialize(sCtx_1568, el_1572, _out_1570);
             
         }
         
     }
-    deserialize(sCtx_1534: MetaContext, in__1537: DataIn): AuthorizedApiRemoveItemsFromAccessGroupArguments  {
+    deserialize(sCtx_1568: MetaContext, in__1571: DataIn): AuthorizedApiRemoveItemsFromAccessGroupArguments  {
         try  {
-            let id_1539: UUID;
-            let groups_1540: UUID[];
-            id_1539 = FastMeta.META_UUID.deserialize(sCtx_1534, in__1537);
-            const len_1542 = Number(DeserializerPackNumber.INSTANCE.put(in__1537));
-            groups_1540 = new Array<UUID>(len_1542);
-            for (let idx_1541 = 0;
-            idx_1541 < len_1542;
-            idx_1541++)  {
-                groups_1540[idx_1541] = FastMeta.META_UUID.deserialize(sCtx_1534, in__1537);
+            let id_1573: UUID;
+            let groups_1574: UUID[];
+            id_1573 = FastMeta.META_UUID.deserialize(sCtx_1568, in__1571);
+            const len_1576 = Number(DeserializerPackNumber.INSTANCE.put(in__1571));
+            groups_1574 = new Array<UUID>(len_1576);
+            for (let idx_1575 = 0;
+            idx_1575 < len_1576;
+            idx_1575++)  {
+                groups_1574[idx_1575] = FastMeta.META_UUID.deserialize(sCtx_1568, in__1571);
                 
             }
-            return new AuthorizedApiRemoveItemsFromAccessGroupArguments(id_1539, groups_1540);
+            return new AuthorizedApiRemoveItemsFromAccessGroupArguments(id_1573, groups_1574);
             
         }
         catch (e)  {
@@ -13222,29 +13475,29 @@ export class AuthorizedApiRemoveItemsFromAccessGroupArgumentsMetaBodyImpl implem
     
 }
 export class AuthorizedApiAddAccessGroupsToClientArgumentsMetaBodyImpl implements FastMetaType<AuthorizedApiAddAccessGroupsToClientArguments>  {
-    serialize(sCtx_1543: MetaContext, obj_1544: AuthorizedApiAddAccessGroupsToClientArguments, _out_1545: DataOut): void  {
-        FastMeta.META_UUID.serialize(sCtx_1543, obj_1544.uid, _out_1545);
-        SerializerPackNumber.INSTANCE.put(_out_1545, obj_1544.groups.length);
-        for (const el_1547 of obj_1544.groups)  {
-            FastMeta.META_UUID.serialize(sCtx_1543, el_1547, _out_1545);
+    serialize(sCtx_1577: MetaContext, obj_1578: AuthorizedApiAddAccessGroupsToClientArguments, _out_1579: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_1577, obj_1578.uid, _out_1579);
+        SerializerPackNumber.INSTANCE.put(_out_1579, obj_1578.groups.length);
+        for (const el_1581 of obj_1578.groups)  {
+            FastMeta.META_UUID.serialize(sCtx_1577, el_1581, _out_1579);
             
         }
         
     }
-    deserialize(sCtx_1543: MetaContext, in__1546: DataIn): AuthorizedApiAddAccessGroupsToClientArguments  {
+    deserialize(sCtx_1577: MetaContext, in__1580: DataIn): AuthorizedApiAddAccessGroupsToClientArguments  {
         try  {
-            let uid_1548: UUID;
-            let groups_1549: UUID[];
-            uid_1548 = FastMeta.META_UUID.deserialize(sCtx_1543, in__1546);
-            const len_1551 = Number(DeserializerPackNumber.INSTANCE.put(in__1546));
-            groups_1549 = new Array<UUID>(len_1551);
-            for (let idx_1550 = 0;
-            idx_1550 < len_1551;
-            idx_1550++)  {
-                groups_1549[idx_1550] = FastMeta.META_UUID.deserialize(sCtx_1543, in__1546);
+            let uid_1582: UUID;
+            let groups_1583: UUID[];
+            uid_1582 = FastMeta.META_UUID.deserialize(sCtx_1577, in__1580);
+            const len_1585 = Number(DeserializerPackNumber.INSTANCE.put(in__1580));
+            groups_1583 = new Array<UUID>(len_1585);
+            for (let idx_1584 = 0;
+            idx_1584 < len_1585;
+            idx_1584++)  {
+                groups_1583[idx_1584] = FastMeta.META_UUID.deserialize(sCtx_1577, in__1580);
                 
             }
-            return new AuthorizedApiAddAccessGroupsToClientArguments(uid_1548, groups_1549);
+            return new AuthorizedApiAddAccessGroupsToClientArguments(uid_1582, groups_1583);
             
         }
         catch (e)  {
@@ -13303,29 +13556,29 @@ export class AuthorizedApiAddAccessGroupsToClientArgumentsMetaBodyImpl implement
     
 }
 export class AuthorizedApiRemoveAccessGroupsFromClientArgumentsMetaBodyImpl implements FastMetaType<AuthorizedApiRemoveAccessGroupsFromClientArguments>  {
-    serialize(sCtx_1552: MetaContext, obj_1553: AuthorizedApiRemoveAccessGroupsFromClientArguments, _out_1554: DataOut): void  {
-        FastMeta.META_UUID.serialize(sCtx_1552, obj_1553.uid, _out_1554);
-        SerializerPackNumber.INSTANCE.put(_out_1554, obj_1553.groups.length);
-        for (const el_1556 of obj_1553.groups)  {
-            FastMeta.META_UUID.serialize(sCtx_1552, el_1556, _out_1554);
+    serialize(sCtx_1586: MetaContext, obj_1587: AuthorizedApiRemoveAccessGroupsFromClientArguments, _out_1588: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_1586, obj_1587.uid, _out_1588);
+        SerializerPackNumber.INSTANCE.put(_out_1588, obj_1587.groups.length);
+        for (const el_1590 of obj_1587.groups)  {
+            FastMeta.META_UUID.serialize(sCtx_1586, el_1590, _out_1588);
             
         }
         
     }
-    deserialize(sCtx_1552: MetaContext, in__1555: DataIn): AuthorizedApiRemoveAccessGroupsFromClientArguments  {
+    deserialize(sCtx_1586: MetaContext, in__1589: DataIn): AuthorizedApiRemoveAccessGroupsFromClientArguments  {
         try  {
-            let uid_1557: UUID;
-            let groups_1558: UUID[];
-            uid_1557 = FastMeta.META_UUID.deserialize(sCtx_1552, in__1555);
-            const len_1560 = Number(DeserializerPackNumber.INSTANCE.put(in__1555));
-            groups_1558 = new Array<UUID>(len_1560);
-            for (let idx_1559 = 0;
-            idx_1559 < len_1560;
-            idx_1559++)  {
-                groups_1558[idx_1559] = FastMeta.META_UUID.deserialize(sCtx_1552, in__1555);
+            let uid_1591: UUID;
+            let groups_1592: UUID[];
+            uid_1591 = FastMeta.META_UUID.deserialize(sCtx_1586, in__1589);
+            const len_1594 = Number(DeserializerPackNumber.INSTANCE.put(in__1589));
+            groups_1592 = new Array<UUID>(len_1594);
+            for (let idx_1593 = 0;
+            idx_1593 < len_1594;
+            idx_1593++)  {
+                groups_1592[idx_1593] = FastMeta.META_UUID.deserialize(sCtx_1586, in__1589);
                 
             }
-            return new AuthorizedApiRemoveAccessGroupsFromClientArguments(uid_1557, groups_1558);
+            return new AuthorizedApiRemoveAccessGroupsFromClientArguments(uid_1591, groups_1592);
             
         }
         catch (e)  {
@@ -13384,26 +13637,26 @@ export class AuthorizedApiRemoveAccessGroupsFromClientArgumentsMetaBodyImpl impl
     
 }
 export class AuthorizedApiRequestAllAccessedClientsArgumentsMetaBodyImpl implements FastMetaType<AuthorizedApiRequestAllAccessedClientsArguments>  {
-    serialize(sCtx_1561: MetaContext, obj_1562: AuthorizedApiRequestAllAccessedClientsArguments, _out_1563: DataOut): void  {
-        SerializerPackNumber.INSTANCE.put(_out_1563, obj_1562.uids.length);
-        for (const el_1565 of obj_1562.uids)  {
-            FastMeta.META_UUID.serialize(sCtx_1561, el_1565, _out_1563);
+    serialize(sCtx_1595: MetaContext, obj_1596: AuthorizedApiRequestAllAccessedClientsArguments, _out_1597: DataOut): void  {
+        SerializerPackNumber.INSTANCE.put(_out_1597, obj_1596.uids.length);
+        for (const el_1599 of obj_1596.uids)  {
+            FastMeta.META_UUID.serialize(sCtx_1595, el_1599, _out_1597);
             
         }
         
     }
-    deserialize(sCtx_1561: MetaContext, in__1564: DataIn): AuthorizedApiRequestAllAccessedClientsArguments  {
+    deserialize(sCtx_1595: MetaContext, in__1598: DataIn): AuthorizedApiRequestAllAccessedClientsArguments  {
         try  {
-            let uids_1566: UUID[];
-            const len_1568 = Number(DeserializerPackNumber.INSTANCE.put(in__1564));
-            uids_1566 = new Array<UUID>(len_1568);
-            for (let idx_1567 = 0;
-            idx_1567 < len_1568;
-            idx_1567++)  {
-                uids_1566[idx_1567] = FastMeta.META_UUID.deserialize(sCtx_1561, in__1564);
+            let uids_1600: UUID[];
+            const len_1602 = Number(DeserializerPackNumber.INSTANCE.put(in__1598));
+            uids_1600 = new Array<UUID>(len_1602);
+            for (let idx_1601 = 0;
+            idx_1601 < len_1602;
+            idx_1601++)  {
+                uids_1600[idx_1601] = FastMeta.META_UUID.deserialize(sCtx_1595, in__1598);
                 
             }
-            return new AuthorizedApiRequestAllAccessedClientsArguments(uids_1566);
+            return new AuthorizedApiRequestAllAccessedClientsArguments(uids_1600);
             
         }
         catch (e)  {
@@ -13458,26 +13711,26 @@ export class AuthorizedApiRequestAllAccessedClientsArgumentsMetaBodyImpl impleme
     
 }
 export class AuthorizedApiRequestAccessCheckArgumentsMetaBodyImpl implements FastMetaType<AuthorizedApiRequestAccessCheckArguments>  {
-    serialize(sCtx_1569: MetaContext, obj_1570: AuthorizedApiRequestAccessCheckArguments, _out_1571: DataOut): void  {
-        SerializerPackNumber.INSTANCE.put(_out_1571, obj_1570.requests.length);
-        for (const el_1573 of obj_1570.requests)  {
-            AccessCheckPair.META.serialize(sCtx_1569, el_1573, _out_1571);
+    serialize(sCtx_1603: MetaContext, obj_1604: AuthorizedApiRequestAccessCheckArguments, _out_1605: DataOut): void  {
+        SerializerPackNumber.INSTANCE.put(_out_1605, obj_1604.requests.length);
+        for (const el_1607 of obj_1604.requests)  {
+            AccessCheckPair.META.serialize(sCtx_1603, el_1607, _out_1605);
             
         }
         
     }
-    deserialize(sCtx_1569: MetaContext, in__1572: DataIn): AuthorizedApiRequestAccessCheckArguments  {
+    deserialize(sCtx_1603: MetaContext, in__1606: DataIn): AuthorizedApiRequestAccessCheckArguments  {
         try  {
-            let requests_1574: AccessCheckPair[];
-            const len_1576 = Number(DeserializerPackNumber.INSTANCE.put(in__1572));
-            requests_1574 = new Array<AccessCheckPair>(len_1576);
-            for (let idx_1575 = 0;
-            idx_1575 < len_1576;
-            idx_1575++)  {
-                requests_1574[idx_1575] = AccessCheckPair.META.deserialize(sCtx_1569, in__1572);
+            let requests_1608: AccessCheckPair[];
+            const len_1610 = Number(DeserializerPackNumber.INSTANCE.put(in__1606));
+            requests_1608 = new Array<AccessCheckPair>(len_1610);
+            for (let idx_1609 = 0;
+            idx_1609 < len_1610;
+            idx_1609++)  {
+                requests_1608[idx_1609] = AccessCheckPair.META.deserialize(sCtx_1603, in__1606);
                 
             }
-            return new AuthorizedApiRequestAccessCheckArguments(requests_1574);
+            return new AuthorizedApiRequestAccessCheckArguments(requests_1608);
             
         }
         catch (e)  {
@@ -13532,24 +13785,24 @@ export class AuthorizedApiRequestAccessCheckArgumentsMetaBodyImpl implements Fas
     
 }
 export class AuthorizedApiGetClientActivityArgumentsMetaBodyImpl implements FastMetaType<AuthorizedApiGetClientActivityArguments>  {
-    serialize(sCtx_1577: MetaContext, obj_1578: AuthorizedApiGetClientActivityArguments, _out_1579: DataOut): void  {
-        FastMeta.META_UUID.serialize(sCtx_1577, obj_1578.uid, _out_1579);
-        _out_1579.writeLong(obj_1578.fromTime);
-        _out_1579.writeLong(obj_1578.toTime);
-        _out_1579.writeInt(obj_1578.limit);
+    serialize(sCtx_1611: MetaContext, obj_1612: AuthorizedApiGetClientActivityArguments, _out_1613: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_1611, obj_1612.uid, _out_1613);
+        _out_1613.writeLong(obj_1612.fromTime);
+        _out_1613.writeLong(obj_1612.toTime);
+        _out_1613.writeInt(obj_1612.limit);
         
     }
-    deserialize(sCtx_1577: MetaContext, in__1580: DataIn): AuthorizedApiGetClientActivityArguments  {
+    deserialize(sCtx_1611: MetaContext, in__1614: DataIn): AuthorizedApiGetClientActivityArguments  {
         try  {
-            let uid_1581: UUID;
-            let fromTime_1582: bigint;
-            let toTime_1583: bigint;
-            let limit_1584: number;
-            uid_1581 = FastMeta.META_UUID.deserialize(sCtx_1577, in__1580);
-            fromTime_1582 = in__1580.readLong();
-            toTime_1583 = in__1580.readLong();
-            limit_1584 = in__1580.readInt();
-            return new AuthorizedApiGetClientActivityArguments(uid_1581, fromTime_1582, toTime_1583, limit_1584);
+            let uid_1615: UUID;
+            let fromTime_1616: bigint;
+            let toTime_1617: bigint;
+            let limit_1618: number;
+            uid_1615 = FastMeta.META_UUID.deserialize(sCtx_1611, in__1614);
+            fromTime_1616 = in__1614.readLong();
+            toTime_1617 = in__1614.readLong();
+            limit_1618 = in__1614.readInt();
+            return new AuthorizedApiGetClientActivityArguments(uid_1615, fromTime_1616, toTime_1617, limit_1618);
             
         }
         catch (e)  {
@@ -13616,27 +13869,27 @@ export class AuthorizedApiGetClientActivityArgumentsMetaBodyImpl implements Fast
     
 }
 export class AuthorizedApiSearchClientLogsArgumentsMetaBodyImpl implements FastMetaType<AuthorizedApiSearchClientLogsArguments>  {
-    serialize(sCtx_1585: MetaContext, obj_1586: AuthorizedApiSearchClientLogsArguments, _out_1587: DataOut): void  {
-        FastMeta.META_UUID.serialize(sCtx_1585, obj_1586.uid, _out_1587);
-        const stringBytes_1589 = new TextEncoder().encode(obj_1586.query);
-        SerializerPackNumber.INSTANCE.put(_out_1587, stringBytes_1589.length);
-        _out_1587.write(stringBytes_1589);
-        _out_1587.writeInt(obj_1586.limit);
+    serialize(sCtx_1619: MetaContext, obj_1620: AuthorizedApiSearchClientLogsArguments, _out_1621: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_1619, obj_1620.uid, _out_1621);
+        const stringBytes_1623 = new TextEncoder().encode(obj_1620.query);
+        SerializerPackNumber.INSTANCE.put(_out_1621, stringBytes_1623.length);
+        _out_1621.write(stringBytes_1623);
+        _out_1621.writeInt(obj_1620.limit);
         
     }
-    deserialize(sCtx_1585: MetaContext, in__1588: DataIn): AuthorizedApiSearchClientLogsArguments  {
+    deserialize(sCtx_1619: MetaContext, in__1622: DataIn): AuthorizedApiSearchClientLogsArguments  {
         try  {
-            let uid_1591: UUID;
-            let query_1592: string;
-            let limit_1593: number;
-            uid_1591 = FastMeta.META_UUID.deserialize(sCtx_1585, in__1588);
-            let stringBytes_1594: Uint8Array;
-            const len_1596 = Number(DeserializerPackNumber.INSTANCE.put(in__1588));
-            const bytes_1597 = in__1588.readBytes(len_1596);
-            stringBytes_1594 = bytes_1597;
-            query_1592 = new TextDecoder('utf-8').decode(stringBytes_1594);
-            limit_1593 = in__1588.readInt();
-            return new AuthorizedApiSearchClientLogsArguments(uid_1591, query_1592, limit_1593);
+            let uid_1625: UUID;
+            let query_1626: string;
+            let limit_1627: number;
+            uid_1625 = FastMeta.META_UUID.deserialize(sCtx_1619, in__1622);
+            let stringBytes_1628: Uint8Array;
+            const len_1630 = Number(DeserializerPackNumber.INSTANCE.put(in__1622));
+            const bytes_1631 = in__1622.readBytes(len_1630);
+            stringBytes_1628 = bytes_1631;
+            query_1626 = new TextDecoder('utf-8').decode(stringBytes_1628);
+            limit_1627 = in__1622.readInt();
+            return new AuthorizedApiSearchClientLogsArguments(uid_1625, query_1626, limit_1627);
             
         }
         catch (e)  {
@@ -13699,18 +13952,18 @@ export class AuthorizedApiSearchClientLogsArgumentsMetaBodyImpl implements FastM
     
 }
 export class AuthorizedApiGetClientConnectionsArgumentsMetaBodyImpl implements FastMetaType<AuthorizedApiGetClientConnectionsArguments>  {
-    serialize(sCtx_1598: MetaContext, obj_1599: AuthorizedApiGetClientConnectionsArguments, _out_1600: DataOut): void  {
-        FastMeta.META_UUID.serialize(sCtx_1598, obj_1599.uid, _out_1600);
-        _out_1600.writeInt(obj_1599.limit);
+    serialize(sCtx_1632: MetaContext, obj_1633: AuthorizedApiGetClientConnectionsArguments, _out_1634: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_1632, obj_1633.uid, _out_1634);
+        _out_1634.writeInt(obj_1633.limit);
         
     }
-    deserialize(sCtx_1598: MetaContext, in__1601: DataIn): AuthorizedApiGetClientConnectionsArguments  {
+    deserialize(sCtx_1632: MetaContext, in__1635: DataIn): AuthorizedApiGetClientConnectionsArguments  {
         try  {
-            let uid_1602: UUID;
-            let limit_1603: number;
-            uid_1602 = FastMeta.META_UUID.deserialize(sCtx_1598, in__1601);
-            limit_1603 = in__1601.readInt();
-            return new AuthorizedApiGetClientConnectionsArguments(uid_1602, limit_1603);
+            let uid_1636: UUID;
+            let limit_1637: number;
+            uid_1636 = FastMeta.META_UUID.deserialize(sCtx_1632, in__1635);
+            limit_1637 = in__1635.readInt();
+            return new AuthorizedApiGetClientConnectionsArguments(uid_1636, limit_1637);
             
         }
         catch (e)  {
@@ -13769,24 +14022,24 @@ export class AuthorizedApiGetClientConnectionsArgumentsMetaBodyImpl implements F
     
 }
 export class AuthorizedApiGetClientMessagesArgumentsMetaBodyImpl implements FastMetaType<AuthorizedApiGetClientMessagesArguments>  {
-    serialize(sCtx_1604: MetaContext, obj_1605: AuthorizedApiGetClientMessagesArguments, _out_1606: DataOut): void  {
-        FastMeta.META_UUID.serialize(sCtx_1604, obj_1605.uid, _out_1606);
-        _out_1606.writeLong(obj_1605.fromTime);
-        _out_1606.writeLong(obj_1605.toTime);
-        _out_1606.writeInt(obj_1605.limit);
+    serialize(sCtx_1638: MetaContext, obj_1639: AuthorizedApiGetClientMessagesArguments, _out_1640: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_1638, obj_1639.uid, _out_1640);
+        _out_1640.writeLong(obj_1639.fromTime);
+        _out_1640.writeLong(obj_1639.toTime);
+        _out_1640.writeInt(obj_1639.limit);
         
     }
-    deserialize(sCtx_1604: MetaContext, in__1607: DataIn): AuthorizedApiGetClientMessagesArguments  {
+    deserialize(sCtx_1638: MetaContext, in__1641: DataIn): AuthorizedApiGetClientMessagesArguments  {
         try  {
-            let uid_1608: UUID;
-            let fromTime_1609: bigint;
-            let toTime_1610: bigint;
-            let limit_1611: number;
-            uid_1608 = FastMeta.META_UUID.deserialize(sCtx_1604, in__1607);
-            fromTime_1609 = in__1607.readLong();
-            toTime_1610 = in__1607.readLong();
-            limit_1611 = in__1607.readInt();
-            return new AuthorizedApiGetClientMessagesArguments(uid_1608, fromTime_1609, toTime_1610, limit_1611);
+            let uid_1642: UUID;
+            let fromTime_1643: bigint;
+            let toTime_1644: bigint;
+            let limit_1645: number;
+            uid_1642 = FastMeta.META_UUID.deserialize(sCtx_1638, in__1641);
+            fromTime_1643 = in__1641.readLong();
+            toTime_1644 = in__1641.readLong();
+            limit_1645 = in__1641.readInt();
+            return new AuthorizedApiGetClientMessagesArguments(uid_1642, fromTime_1643, toTime_1644, limit_1645);
             
         }
         catch (e)  {
@@ -13853,15 +14106,15 @@ export class AuthorizedApiGetClientMessagesArgumentsMetaBodyImpl implements Fast
     
 }
 export class AuthorizedApiSetNextReadDelayArgumentsMetaBodyImpl implements FastMetaType<AuthorizedApiSetNextReadDelayArguments>  {
-    serialize(sCtx_1612: MetaContext, obj_1613: AuthorizedApiSetNextReadDelayArguments, _out_1614: DataOut): void  {
-        _out_1614.writeLong(obj_1613.delayMillis);
+    serialize(sCtx_1646: MetaContext, obj_1647: AuthorizedApiSetNextReadDelayArguments, _out_1648: DataOut): void  {
+        _out_1648.writeLong(obj_1647.delayMillis);
         
     }
-    deserialize(sCtx_1612: MetaContext, in__1615: DataIn): AuthorizedApiSetNextReadDelayArguments  {
+    deserialize(sCtx_1646: MetaContext, in__1649: DataIn): AuthorizedApiSetNextReadDelayArguments  {
         try  {
-            let delayMillis_1616: bigint;
-            delayMillis_1616 = in__1615.readLong();
-            return new AuthorizedApiSetNextReadDelayArguments(delayMillis_1616);
+            let delayMillis_1650: bigint;
+            delayMillis_1650 = in__1649.readLong();
+            return new AuthorizedApiSetNextReadDelayArguments(delayMillis_1650);
             
         }
         catch (e)  {
@@ -13916,15 +14169,15 @@ export class AuthorizedApiSetNextReadDelayArgumentsMetaBodyImpl implements FastM
     
 }
 export class AuthorizedApiGetUapArgumentsMetaBodyImpl implements FastMetaType<AuthorizedApiGetUapArguments>  {
-    serialize(sCtx_1617: MetaContext, obj_1618: AuthorizedApiGetUapArguments, _out_1619: DataOut): void  {
-        FastMeta.META_UUID.serialize(sCtx_1617, obj_1618.uid, _out_1619);
+    serialize(sCtx_1651: MetaContext, obj_1652: AuthorizedApiGetUapArguments, _out_1653: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_1651, obj_1652.uid, _out_1653);
         
     }
-    deserialize(sCtx_1617: MetaContext, in__1620: DataIn): AuthorizedApiGetUapArguments  {
+    deserialize(sCtx_1651: MetaContext, in__1654: DataIn): AuthorizedApiGetUapArguments  {
         try  {
-            let uid_1621: UUID;
-            uid_1621 = FastMeta.META_UUID.deserialize(sCtx_1617, in__1620);
-            return new AuthorizedApiGetUapArguments(uid_1621);
+            let uid_1655: UUID;
+            uid_1655 = FastMeta.META_UUID.deserialize(sCtx_1651, in__1654);
+            return new AuthorizedApiGetUapArguments(uid_1655);
             
         }
         catch (e)  {
@@ -13979,10 +14232,10 @@ export class AuthorizedApiGetUapArgumentsMetaBodyImpl implements FastMetaType<Au
     
 }
 export class AuthorizedApiSelfDestructArgumentsMetaBodyImpl implements FastMetaType<AuthorizedApiSelfDestructArguments>  {
-    serialize(sCtx_1632: MetaContext, obj_1634: AuthorizedApiSelfDestructArguments, _out_1635: DataOut): void  {
+    serialize(sCtx_1656: MetaContext, obj_1658: AuthorizedApiSelfDestructArguments, _out_1659: DataOut): void  {
         
     }
-    deserialize(sCtx_1633: MetaContext, in__1636: DataIn): AuthorizedApiSelfDestructArguments  {
+    deserialize(sCtx_1657: MetaContext, in__1660: DataIn): AuthorizedApiSelfDestructArguments  {
         try  {
             return new AuthorizedApiSelfDestructArguments();
             
@@ -14036,10 +14289,10 @@ export class AuthorizedApiSelfDestructArgumentsMetaBodyImpl implements FastMetaT
     
 }
 export class AuthorizedApiGetServersArgumentsMetaBodyImpl implements FastMetaType<AuthorizedApiGetServersArguments>  {
-    serialize(sCtx_1637: MetaContext, obj_1639: AuthorizedApiGetServersArguments, _out_1640: DataOut): void  {
+    serialize(sCtx_1661: MetaContext, obj_1663: AuthorizedApiGetServersArguments, _out_1664: DataOut): void  {
         
     }
-    deserialize(sCtx_1638: MetaContext, in__1641: DataIn): AuthorizedApiGetServersArguments  {
+    deserialize(sCtx_1662: MetaContext, in__1665: DataIn): AuthorizedApiGetServersArguments  {
         try  {
             return new AuthorizedApiGetServersArguments();
             
@@ -14093,15 +14346,15 @@ export class AuthorizedApiGetServersArgumentsMetaBodyImpl implements FastMetaTyp
     
 }
 export class AuthorizedApiGetClientTimingArgumentsMetaBodyImpl implements FastMetaType<AuthorizedApiGetClientTimingArguments>  {
-    serialize(sCtx_1642: MetaContext, obj_1643: AuthorizedApiGetClientTimingArguments, _out_1644: DataOut): void  {
-        FastMeta.META_UUID.serialize(sCtx_1642, obj_1643.uid, _out_1644);
+    serialize(sCtx_1666: MetaContext, obj_1667: AuthorizedApiGetClientTimingArguments, _out_1668: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_1666, obj_1667.uid, _out_1668);
         
     }
-    deserialize(sCtx_1642: MetaContext, in__1645: DataIn): AuthorizedApiGetClientTimingArguments  {
+    deserialize(sCtx_1666: MetaContext, in__1669: DataIn): AuthorizedApiGetClientTimingArguments  {
         try  {
-            let uid_1646: UUID;
-            uid_1646 = FastMeta.META_UUID.deserialize(sCtx_1642, in__1645);
-            return new AuthorizedApiGetClientTimingArguments(uid_1646);
+            let uid_1670: UUID;
+            uid_1670 = FastMeta.META_UUID.deserialize(sCtx_1666, in__1669);
+            return new AuthorizedApiGetClientTimingArguments(uid_1670);
             
         }
         catch (e)  {
@@ -14156,15 +14409,15 @@ export class AuthorizedApiGetClientTimingArgumentsMetaBodyImpl implements FastMe
     
 }
 export class AuthorizedApiOpenReceiveWindowArgumentsMetaBodyImpl implements FastMetaType<AuthorizedApiOpenReceiveWindowArguments>  {
-    serialize(sCtx_1647: MetaContext, obj_1648: AuthorizedApiOpenReceiveWindowArguments, _out_1649: DataOut): void  {
-        _out_1649.writeLong(obj_1648.durationMs);
+    serialize(sCtx_1671: MetaContext, obj_1672: AuthorizedApiOpenReceiveWindowArguments, _out_1673: DataOut): void  {
+        _out_1673.writeLong(obj_1672.durationMs);
         
     }
-    deserialize(sCtx_1647: MetaContext, in__1650: DataIn): AuthorizedApiOpenReceiveWindowArguments  {
+    deserialize(sCtx_1671: MetaContext, in__1674: DataIn): AuthorizedApiOpenReceiveWindowArguments  {
         try  {
-            let durationMs_1651: bigint;
-            durationMs_1651 = in__1650.readLong();
-            return new AuthorizedApiOpenReceiveWindowArguments(durationMs_1651);
+            let durationMs_1675: bigint;
+            durationMs_1675 = in__1674.readLong();
+            return new AuthorizedApiOpenReceiveWindowArguments(durationMs_1675);
             
         }
         catch (e)  {
@@ -14219,15 +14472,15 @@ export class AuthorizedApiOpenReceiveWindowArgumentsMetaBodyImpl implements Fast
     
 }
 export class AuthorizedApiSwitchVersionArgumentsMetaBodyImpl implements FastMetaType<AuthorizedApiSwitchVersionArguments>  {
-    serialize(sCtx_1652: MetaContext, obj_1653: AuthorizedApiSwitchVersionArguments, _out_1654: DataOut): void  {
-        _out_1654.writeInt(obj_1653.version);
+    serialize(sCtx_1676: MetaContext, obj_1677: AuthorizedApiSwitchVersionArguments, _out_1678: DataOut): void  {
+        _out_1678.writeInt(obj_1677.version);
         
     }
-    deserialize(sCtx_1652: MetaContext, in__1655: DataIn): AuthorizedApiSwitchVersionArguments  {
+    deserialize(sCtx_1676: MetaContext, in__1679: DataIn): AuthorizedApiSwitchVersionArguments  {
         try  {
-            let version_1656: number;
-            version_1656 = in__1655.readInt();
-            return new AuthorizedApiSwitchVersionArguments(version_1656);
+            let version_1680: number;
+            version_1680 = in__1679.readInt();
+            return new AuthorizedApiSwitchVersionArguments(version_1680);
             
         }
         catch (e)  {
@@ -14282,18 +14535,18 @@ export class AuthorizedApiSwitchVersionArgumentsMetaBodyImpl implements FastMeta
     
 }
 export class AuthorizedApiSetReceiveWindowArgumentsMetaBodyImpl implements FastMetaType<AuthorizedApiSetReceiveWindowArguments>  {
-    serialize(sCtx_1657: MetaContext, obj_1658: AuthorizedApiSetReceiveWindowArguments, _out_1659: DataOut): void  {
-        _out_1659.writeLong(obj_1658.startsInMs);
-        _out_1659.writeLong(obj_1658.durationMs);
+    serialize(sCtx_1681: MetaContext, obj_1682: AuthorizedApiSetReceiveWindowArguments, _out_1683: DataOut): void  {
+        _out_1683.writeLong(obj_1682.startsInMs);
+        _out_1683.writeLong(obj_1682.durationMs);
         
     }
-    deserialize(sCtx_1657: MetaContext, in__1660: DataIn): AuthorizedApiSetReceiveWindowArguments  {
+    deserialize(sCtx_1681: MetaContext, in__1684: DataIn): AuthorizedApiSetReceiveWindowArguments  {
         try  {
-            let startsInMs_1661: bigint;
-            let durationMs_1662: bigint;
-            startsInMs_1661 = in__1660.readLong();
-            durationMs_1662 = in__1660.readLong();
-            return new AuthorizedApiSetReceiveWindowArguments(startsInMs_1661, durationMs_1662);
+            let startsInMs_1685: bigint;
+            let durationMs_1686: bigint;
+            startsInMs_1685 = in__1684.readLong();
+            durationMs_1686 = in__1684.readLong();
+            return new AuthorizedApiSetReceiveWindowArguments(startsInMs_1685, durationMs_1686);
             
         }
         catch (e)  {
@@ -14352,24 +14605,24 @@ export class AuthorizedApiSetReceiveWindowArgumentsMetaBodyImpl implements FastM
     
 }
 export class AuthorizedApiProbePacketArgumentsMetaBodyImpl implements FastMetaType<AuthorizedApiProbePacketArguments>  {
-    serialize(sCtx_1663: MetaContext, obj_1664: AuthorizedApiProbePacketArguments, _out_1665: DataOut): void  {
-        _out_1665.writeInt(obj_1664.testId);
-        _out_1665.writeInt(obj_1664.sequence);
-        SerializerPackNumber.INSTANCE.put(_out_1665, obj_1664.payload.length);
-        _out_1665.write(obj_1664.payload);
+    serialize(sCtx_1687: MetaContext, obj_1688: AuthorizedApiProbePacketArguments, _out_1689: DataOut): void  {
+        _out_1689.writeInt(obj_1688.testId);
+        _out_1689.writeInt(obj_1688.sequence);
+        SerializerPackNumber.INSTANCE.put(_out_1689, obj_1688.payload.length);
+        _out_1689.write(obj_1688.payload);
         
     }
-    deserialize(sCtx_1663: MetaContext, in__1666: DataIn): AuthorizedApiProbePacketArguments  {
+    deserialize(sCtx_1687: MetaContext, in__1690: DataIn): AuthorizedApiProbePacketArguments  {
         try  {
-            let testId_1668: number;
-            let sequence_1669: number;
-            let payload_1670: Uint8Array;
-            testId_1668 = in__1666.readInt();
-            sequence_1669 = in__1666.readInt();
-            const len_1672 = Number(DeserializerPackNumber.INSTANCE.put(in__1666));
-            const bytes_1673 = in__1666.readBytes(len_1672);
-            payload_1670 = bytes_1673;
-            return new AuthorizedApiProbePacketArguments(testId_1668, sequence_1669, payload_1670);
+            let testId_1692: number;
+            let sequence_1693: number;
+            let payload_1694: Uint8Array;
+            testId_1692 = in__1690.readInt();
+            sequence_1693 = in__1690.readInt();
+            const len_1696 = Number(DeserializerPackNumber.INSTANCE.put(in__1690));
+            const bytes_1697 = in__1690.readBytes(len_1696);
+            payload_1694 = bytes_1697;
+            return new AuthorizedApiProbePacketArguments(testId_1692, sequence_1693, payload_1694);
             
         }
         catch (e)  {
@@ -14432,21 +14685,21 @@ export class AuthorizedApiProbePacketArgumentsMetaBodyImpl implements FastMetaTy
     
 }
 export class AuthorizedApiRequestProbeReportArgumentsMetaBodyImpl implements FastMetaType<AuthorizedApiRequestProbeReportArguments>  {
-    serialize(sCtx_1674: MetaContext, obj_1675: AuthorizedApiRequestProbeReportArguments, _out_1676: DataOut): void  {
-        _out_1676.writeInt(obj_1675.testId);
-        _out_1676.writeInt(obj_1675.firstSequence);
-        _out_1676.writeInt(obj_1675.count);
+    serialize(sCtx_1698: MetaContext, obj_1699: AuthorizedApiRequestProbeReportArguments, _out_1700: DataOut): void  {
+        _out_1700.writeInt(obj_1699.testId);
+        _out_1700.writeInt(obj_1699.firstSequence);
+        _out_1700.writeInt(obj_1699.count);
         
     }
-    deserialize(sCtx_1674: MetaContext, in__1677: DataIn): AuthorizedApiRequestProbeReportArguments  {
+    deserialize(sCtx_1698: MetaContext, in__1701: DataIn): AuthorizedApiRequestProbeReportArguments  {
         try  {
-            let testId_1678: number;
-            let firstSequence_1679: number;
-            let count_1680: number;
-            testId_1678 = in__1677.readInt();
-            firstSequence_1679 = in__1677.readInt();
-            count_1680 = in__1677.readInt();
-            return new AuthorizedApiRequestProbeReportArguments(testId_1678, firstSequence_1679, count_1680);
+            let testId_1702: number;
+            let firstSequence_1703: number;
+            let count_1704: number;
+            testId_1702 = in__1701.readInt();
+            firstSequence_1703 = in__1701.readInt();
+            count_1704 = in__1701.readInt();
+            return new AuthorizedApiRequestProbeReportArguments(testId_1702, firstSequence_1703, count_1704);
             
         }
         catch (e)  {
@@ -14508,6 +14761,116 @@ export class AuthorizedApiRequestProbeReportArgumentsMetaBodyImpl implements Fas
     }
     
 }
+export class AuthorizedApiInboxArgumentsMetaBodyImpl implements FastMetaType<AuthorizedApiInboxArguments>  {
+    serialize(sCtx_1705: MetaContext, obj_1706: AuthorizedApiInboxArguments, _out_1707: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_1705, obj_1706.requestId, _out_1707);
+        FastMeta.META_UUID.serialize(sCtx_1705, obj_1706.receiver, _out_1707);
+        const stringBytes_1709 = new TextEncoder().encode(obj_1706.action);
+        SerializerPackNumber.INSTANCE.put(_out_1707, stringBytes_1709.length);
+        _out_1707.write(stringBytes_1709);
+        const stringBytes_1711 = new TextEncoder().encode(obj_1706.scope);
+        SerializerPackNumber.INSTANCE.put(_out_1707, stringBytes_1711.length);
+        _out_1707.write(stringBytes_1711);
+        FastMeta.META_UUID.serialize(sCtx_1705, obj_1706.source, _out_1707);
+        _out_1707.writeInt(obj_1706.depth);
+        
+    }
+    deserialize(sCtx_1705: MetaContext, in__1708: DataIn): AuthorizedApiInboxArguments  {
+        try  {
+            let requestId_1713: UUID;
+            let receiver_1714: UUID;
+            let action_1715: string;
+            let scope_1716: string;
+            let source_1717: UUID;
+            let depth_1718: number;
+            requestId_1713 = FastMeta.META_UUID.deserialize(sCtx_1705, in__1708);
+            receiver_1714 = FastMeta.META_UUID.deserialize(sCtx_1705, in__1708);
+            let stringBytes_1719: Uint8Array;
+            const len_1721 = Number(DeserializerPackNumber.INSTANCE.put(in__1708));
+            const bytes_1722 = in__1708.readBytes(len_1721);
+            stringBytes_1719 = bytes_1722;
+            action_1715 = new TextDecoder('utf-8').decode(stringBytes_1719);
+            let stringBytes_1723: Uint8Array;
+            const len_1725 = Number(DeserializerPackNumber.INSTANCE.put(in__1708));
+            const bytes_1726 = in__1708.readBytes(len_1725);
+            stringBytes_1723 = bytes_1726;
+            scope_1716 = new TextDecoder('utf-8').decode(stringBytes_1723);
+            source_1717 = FastMeta.META_UUID.deserialize(sCtx_1705, in__1708);
+            depth_1718 = in__1708.readInt();
+            return new AuthorizedApiInboxArguments(requestId_1713, receiver_1714, action_1715, scope_1716, source_1717, depth_1718);
+            
+        }
+        catch (e)  {
+            throw new SecurityConnectionDropException("Body error: " + (e instanceof Error ? e.message : String(e)));
+            
+        }
+        
+    }
+    metaHashCode(obj: AuthorizedApiInboxArguments | null | undefined): number  {
+        if (obj === null || obj === undefined) return 0;
+        let hash = 17;
+        hash = 37 * hash + FastMeta.META_UUID.metaHashCode(obj.requestId);
+        hash = 37 * hash + FastMeta.META_UUID.metaHashCode(obj.receiver);
+        hash = 37 * hash + FastMeta.META_STRING.metaHashCode(obj.action);
+        hash = 37 * hash + FastMeta.META_STRING.metaHashCode(obj.scope);
+        hash = 37 * hash + FastMeta.META_UUID.metaHashCode(obj.source);
+        hash = 37 * hash + FastMeta.META_INT.metaHashCode(obj.depth);
+        return hash | 0;
+        
+    }
+    metaEquals(v1: AuthorizedApiInboxArguments | null | undefined, v2: any | null | undefined): boolean  {
+        if (v1 === v2) return true;
+        if (v1 === null || v1 === undefined) return (v2 === null || v2 === undefined);
+        if (v2 === null || v2 === undefined || !(v2 instanceof AuthorizedApiInboxArguments)) return false;
+        if (!FastMeta.META_UUID.metaEquals(v1.requestId, v2.requestId)) return false;
+        if (!FastMeta.META_UUID.metaEquals(v1.receiver, v2.receiver)) return false;
+        if (!FastMeta.META_STRING.metaEquals(v1.action, v2.action)) return false;
+        if (!FastMeta.META_STRING.metaEquals(v1.scope, v2.scope)) return false;
+        if (!FastMeta.META_UUID.metaEquals(v1.source, v2.source)) return false;
+        if (!FastMeta.META_INT.metaEquals(v1.depth, v2.depth)) return false;
+        return true;
+        
+    }
+    metaToString(obj: AuthorizedApiInboxArguments | null | undefined, res: AString): void  {
+        if (obj === null || obj === undefined)  {
+            res.add('null');
+            return;
+            
+        }
+        res.add('AuthorizedApiInboxArguments(');
+        res.add('requestId:').add(obj.requestId);
+        res.add(', ');
+        res.add('receiver:').add(obj.receiver);
+        res.add(', ');
+        res.add('action:').add(obj.action);
+        res.add(', ');
+        res.add('scope:').add(obj.scope);
+        res.add(', ');
+        res.add('source:').add(obj.source);
+        res.add(', ');
+        res.add('depth:').add(obj.depth);
+        res.add(')');
+        
+    }
+    public serializeToBytes(obj: AuthorizedApiInboxArguments): Uint8Array  {
+        const d = new DataInOut();
+        // FastFutureContextStub is imported in aether_api_impl.ts
+        this.serialize(FastFutureContextStub, obj, d);
+        return d.toArray();
+        
+    }
+    public deserializeFromBytes(data: Uint8Array): AuthorizedApiInboxArguments  {
+        const d = new DataInOutStatic(data);
+        // FastFutureContextStub is imported in aether_api_impl.ts
+        return this.deserialize(FastFutureContextStub, d);
+        
+    }
+    public loadFromFile(file: string): AuthorizedApiInboxArguments  {
+        throw new Error("UnsupportedOperationException: loadFromFile requires Node.js/Filesystem access.");
+        
+    }
+    
+}
 export class AuthorizedApiMetaImpl implements FastMetaApi<AuthorizedApi, AuthorizedApiRemote>  {
     makeLocal(ctx: MetaContext, dataIn: DataIn): void  {
         this.makeLocal_fromDataIn(ctx, dataIn, ctx.getLocalApi() as AuthorizedApi);
@@ -14532,135 +14895,135 @@ export class AuthorizedApiMetaImpl implements FastMetaApi<AuthorizedApi, Authori
                     
                 }
                 case 3:  {
-                    let id_1682: number;
-                    id_1682 = dataIn.readByte();
-                    const argsObject_1683 = new AuthorizedApiBackIdArguments(id_1682);
-                    const argsNames_1684: string[] = ["id"];
-                    const argsValues_1685: any[] = [id_1682];
-                    ctx.invokeLocalMethodBefore("backId", argsNames_1684, argsValues_1685);
-                    (typeof (localApi as any).backIdArguments === "function" ? (localApi as any).backIdArguments(argsObject_1683) : localApi.backId(id_1682));
-                    ctx.invokeLocalMethodAfter("backId", null, argsNames_1684, argsValues_1685);
+                    let id_1728: number;
+                    id_1728 = dataIn.readByte();
+                    const argsObject_1729 = new AuthorizedApiBackIdArguments(id_1728);
+                    const argsNames_1730: string[] = ["id"];
+                    const argsValues_1731: any[] = [id_1728];
+                    ctx.invokeLocalMethodBefore("backId", argsNames_1730, argsValues_1731);
+                    (typeof (localApi as any).backIdArguments === "function" ? (localApi as any).backIdArguments(argsObject_1729) : localApi.backId(id_1728));
+                    ctx.invokeLocalMethodAfter("backId", null, argsNames_1730, argsValues_1731);
                     break;
                     
                 }
                 case 4:  {
-                    let nextConnectMsDuration_1687: bigint;
-                    let rxWindowMs_1688: bigint;
-                    nextConnectMsDuration_1687 = dataIn.readLong();
-                    rxWindowMs_1688 = dataIn.readLong();
-                    const argsObject_1689 = new AuthorizedApiPingArguments(nextConnectMsDuration_1687, rxWindowMs_1688);
-                    const argsNames_1690: string[] = ["nextConnectMsDuration", "rxWindowMs"];
-                    const argsValues_1691: any[] = [nextConnectMsDuration_1687, rxWindowMs_1688];
-                    ctx.invokeLocalMethodBefore("ping", argsNames_1690, argsValues_1691);
-                    (typeof (localApi as any).pingArguments === "function" ? (localApi as any).pingArguments(argsObject_1689) : localApi.ping(nextConnectMsDuration_1687, rxWindowMs_1688));
-                    ctx.invokeLocalMethodAfter("ping", null, argsNames_1690, argsValues_1691);
+                    let nextConnectMsDuration_1733: bigint;
+                    let rxWindowMs_1734: bigint;
+                    nextConnectMsDuration_1733 = dataIn.readLong();
+                    rxWindowMs_1734 = dataIn.readLong();
+                    const argsObject_1735 = new AuthorizedApiPingArguments(nextConnectMsDuration_1733, rxWindowMs_1734);
+                    const argsNames_1736: string[] = ["nextConnectMsDuration", "rxWindowMs"];
+                    const argsValues_1737: any[] = [nextConnectMsDuration_1733, rxWindowMs_1734];
+                    ctx.invokeLocalMethodBefore("ping", argsNames_1736, argsValues_1737);
+                    (typeof (localApi as any).pingArguments === "function" ? (localApi as any).pingArguments(argsObject_1735) : localApi.ping(nextConnectMsDuration_1733, rxWindowMs_1734));
+                    ctx.invokeLocalMethodAfter("ping", null, argsNames_1736, argsValues_1737);
                     break;
                     
                 }
                 case 5:  {
-                    let uid_1693: UUID;
-                    let stream_1694: ClientApiStream;
-                    uid_1693 = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    stream_1694 = ClientApiStream.META.deserialize(ctx, dataIn);
-                    const argsObject_1695 = new AuthorizedApiClientArguments(uid_1693, stream_1694);
-                    const argsNames_1696: string[] = ["uid", "stream"];
-                    const argsValues_1697: any[] = [uid_1693, stream_1694];
-                    ctx.invokeLocalMethodBefore("client", argsNames_1696, argsValues_1697);
-                    (typeof (localApi as any).clientArguments === "function" ? (localApi as any).clientArguments(argsObject_1695) : localApi.client(uid_1693, stream_1694));
-                    ctx.invokeLocalMethodAfter("client", null, argsNames_1696, argsValues_1697);
+                    let uid_1739: UUID;
+                    let stream_1740: ClientApiStream;
+                    uid_1739 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    stream_1740 = ClientApiStream.META.deserialize(ctx, dataIn);
+                    const argsObject_1741 = new AuthorizedApiClientArguments(uid_1739, stream_1740);
+                    const argsNames_1742: string[] = ["uid", "stream"];
+                    const argsValues_1743: any[] = [uid_1739, stream_1740];
+                    ctx.invokeLocalMethodBefore("client", argsNames_1742, argsValues_1743);
+                    (typeof (localApi as any).clientArguments === "function" ? (localApi as any).clientArguments(argsObject_1741) : localApi.client(uid_1739, stream_1740));
+                    ctx.invokeLocalMethodAfter("client", null, argsNames_1742, argsValues_1743);
                     break;
                     
                 }
                 case 6:  {
-                    let msg_1699: Message;
-                    msg_1699 = Message.META.deserialize(ctx, dataIn);
-                    const argsObject_1700 = new AuthorizedApiSendMessageArguments(msg_1699);
-                    const argsNames_1701: string[] = ["msg"];
-                    const argsValues_1702: any[] = [msg_1699];
-                    ctx.invokeLocalMethodBefore("sendMessage", argsNames_1701, argsValues_1702);
-                    (typeof (localApi as any).sendMessageArguments === "function" ? (localApi as any).sendMessageArguments(argsObject_1700) : localApi.sendMessage(msg_1699));
-                    ctx.invokeLocalMethodAfter("sendMessage", null, argsNames_1701, argsValues_1702);
+                    let msg_1745: Message;
+                    msg_1745 = Message.META.deserialize(ctx, dataIn);
+                    const argsObject_1746 = new AuthorizedApiSendMessageArguments(msg_1745);
+                    const argsNames_1747: string[] = ["msg"];
+                    const argsValues_1748: any[] = [msg_1745];
+                    ctx.invokeLocalMethodBefore("sendMessage", argsNames_1747, argsValues_1748);
+                    (typeof (localApi as any).sendMessageArguments === "function" ? (localApi as any).sendMessageArguments(argsObject_1746) : localApi.sendMessage(msg_1745));
+                    ctx.invokeLocalMethodAfter("sendMessage", null, argsNames_1747, argsValues_1748);
                     break;
                     
                 }
                 case 7:  {
-                    let msg_1704: Message[];
-                    const len_1706 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
-                    msg_1704 = new Array<Message>(len_1706);
-                    for (let idx_1705 = 0;
-                    idx_1705 < len_1706;
-                    idx_1705++)  {
-                        msg_1704[idx_1705] = Message.META.deserialize(ctx, dataIn);
+                    let msg_1750: Message[];
+                    const len_1752 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
+                    msg_1750 = new Array<Message>(len_1752);
+                    for (let idx_1751 = 0;
+                    idx_1751 < len_1752;
+                    idx_1751++)  {
+                        msg_1750[idx_1751] = Message.META.deserialize(ctx, dataIn);
                         
                     }
-                    const argsObject_1707 = new AuthorizedApiSendMessagesArguments(msg_1704);
-                    const argsNames_1708: string[] = ["msg"];
-                    const argsValues_1709: any[] = [msg_1704];
-                    ctx.invokeLocalMethodBefore("sendMessages", argsNames_1708, argsValues_1709);
-                    (typeof (localApi as any).sendMessagesArguments === "function" ? (localApi as any).sendMessagesArguments(argsObject_1707) : localApi.sendMessages(msg_1704));
-                    ctx.invokeLocalMethodAfter("sendMessages", null, argsNames_1708, argsValues_1709);
+                    const argsObject_1753 = new AuthorizedApiSendMessagesArguments(msg_1750);
+                    const argsNames_1754: string[] = ["msg"];
+                    const argsValues_1755: any[] = [msg_1750];
+                    ctx.invokeLocalMethodBefore("sendMessages", argsNames_1754, argsValues_1755);
+                    (typeof (localApi as any).sendMessagesArguments === "function" ? (localApi as any).sendMessagesArguments(argsObject_1753) : localApi.sendMessages(msg_1750));
+                    ctx.invokeLocalMethodAfter("sendMessages", null, argsNames_1754, argsValues_1755);
                     break;
                     
                 }
                 case 37:  {
-                    let uids_1711: UUID[];
-                    let data_1712: Uint8Array;
-                    const len_1714 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
-                    uids_1711 = new Array<UUID>(len_1714);
-                    for (let idx_1713 = 0;
-                    idx_1713 < len_1714;
-                    idx_1713++)  {
-                        uids_1711[idx_1713] = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    let uids_1757: UUID[];
+                    let data_1758: Uint8Array;
+                    const len_1760 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
+                    uids_1757 = new Array<UUID>(len_1760);
+                    for (let idx_1759 = 0;
+                    idx_1759 < len_1760;
+                    idx_1759++)  {
+                        uids_1757[idx_1759] = FastMeta.META_UUID.deserialize(ctx, dataIn);
                         
                     }
-                    const len_1716 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
-                    const bytes_1717 = dataIn.readBytes(len_1716);
-                    data_1712 = bytes_1717;
-                    const argsObject_1718 = new AuthorizedApiSendMulticastArguments(uids_1711, data_1712);
-                    const argsNames_1719: string[] = ["uids", "data"];
-                    const argsValues_1720: any[] = [uids_1711, data_1712];
-                    ctx.invokeLocalMethodBefore("sendMulticast", argsNames_1719, argsValues_1720);
-                    (typeof (localApi as any).sendMulticastArguments === "function" ? (localApi as any).sendMulticastArguments(argsObject_1718) : localApi.sendMulticast(uids_1711, data_1712));
-                    ctx.invokeLocalMethodAfter("sendMulticast", null, argsNames_1719, argsValues_1720);
+                    const len_1762 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
+                    const bytes_1763 = dataIn.readBytes(len_1762);
+                    data_1758 = bytes_1763;
+                    const argsObject_1764 = new AuthorizedApiSendMulticastArguments(uids_1757, data_1758);
+                    const argsNames_1765: string[] = ["uids", "data"];
+                    const argsValues_1766: any[] = [uids_1757, data_1758];
+                    ctx.invokeLocalMethodBefore("sendMulticast", argsNames_1765, argsValues_1766);
+                    (typeof (localApi as any).sendMulticastArguments === "function" ? (localApi as any).sendMulticastArguments(argsObject_1764) : localApi.sendMulticast(uids_1757, data_1758));
+                    ctx.invokeLocalMethodAfter("sendMulticast", null, argsNames_1765, argsValues_1766);
                     break;
                     
                 }
                 case 39:  {
-                    let msg_1722: Message;
-                    msg_1722 = Message.META.deserialize(ctx, dataIn);
-                    const argsObject_1723 = new AuthorizedApiSendMessageWithResultArguments(msg_1722);
-                    const argsNames_1724: string[] = ["msg"];
-                    const argsValues_1725: any[] = [msg_1722];
-                    ctx.invokeLocalMethodBefore("sendMessageWithResult", argsNames_1724, argsValues_1725);
-                    (typeof (localApi as any).sendMessageWithResultArguments === "function" ? (localApi as any).sendMessageWithResultArguments(argsObject_1723) : localApi.sendMessageWithResult(msg_1722));
-                    ctx.invokeLocalMethodAfter("sendMessageWithResult", null, argsNames_1724, argsValues_1725);
+                    let msg_1768: Message;
+                    msg_1768 = Message.META.deserialize(ctx, dataIn);
+                    const argsObject_1769 = new AuthorizedApiSendMessageWithResultArguments(msg_1768);
+                    const argsNames_1770: string[] = ["msg"];
+                    const argsValues_1771: any[] = [msg_1768];
+                    ctx.invokeLocalMethodBefore("sendMessageWithResult", argsNames_1770, argsValues_1771);
+                    (typeof (localApi as any).sendMessageWithResultArguments === "function" ? (localApi as any).sendMessageWithResultArguments(argsObject_1769) : localApi.sendMessageWithResult(msg_1768));
+                    ctx.invokeLocalMethodAfter("sendMessageWithResult", null, argsNames_1770, argsValues_1771);
                     break;
                     
                 }
                 case 8:  {
-                    const reqId_1726 = dataIn.readInt();
-                    let owner_1727: UUID;
-                    let uids_1728: UUID[];
-                    owner_1727 = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    const len_1730 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
-                    uids_1728 = new Array<UUID>(len_1730);
-                    for (let idx_1729 = 0;
-                    idx_1729 < len_1730;
-                    idx_1729++)  {
-                        uids_1728[idx_1729] = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    const reqId_1772 = dataIn.readInt();
+                    let owner_1773: UUID;
+                    let uids_1774: UUID[];
+                    owner_1773 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    const len_1776 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
+                    uids_1774 = new Array<UUID>(len_1776);
+                    for (let idx_1775 = 0;
+                    idx_1775 < len_1776;
+                    idx_1775++)  {
+                        uids_1774[idx_1775] = FastMeta.META_UUID.deserialize(ctx, dataIn);
                         
                     }
-                    const argsObject_1731 = new AuthorizedApiCreateAccessGroupArguments(owner_1727, uids_1728);
-                    const argsNames_1732: string[] = ["owner", "uids"];
-                    const argsValues_1733: any[] = [owner_1727, uids_1728];
-                    ctx.invokeLocalMethodBefore("createAccessGroup", argsNames_1732, argsValues_1733);
+                    const argsObject_1777 = new AuthorizedApiCreateAccessGroupArguments(owner_1773, uids_1774);
+                    const argsNames_1778: string[] = ["owner", "uids"];
+                    const argsValues_1779: any[] = [owner_1773, uids_1774];
+                    ctx.invokeLocalMethodBefore("createAccessGroup", argsNames_1778, argsValues_1779);
                     ctx.regLocalFuture();
-                    const resultFuture = (typeof (localApi as any).createAccessGroupArguments === "function" ? (localApi as any).createAccessGroupArguments(argsObject_1731) : localApi.createAccessGroup(owner_1727, uids_1728));
-                    ctx.invokeLocalMethodAfter("createAccessGroup", resultFuture, argsNames_1732, argsValues_1733);
-                    resultFuture.to((v_1735: UUID) =>  {
-                        const data_1734 = new DataInOut();
-                        FastMeta.META_UUID.serialize(ctx, v_1735, data_1734);
-                        ctx.sendResultToRemote(reqId_1726, data_1734.toArray());
+                    const resultFuture = (typeof (localApi as any).createAccessGroupArguments === "function" ? (localApi as any).createAccessGroupArguments(argsObject_1777) : localApi.createAccessGroup(owner_1773, uids_1774));
+                    ctx.invokeLocalMethodAfter("createAccessGroup", resultFuture, argsNames_1778, argsValues_1779);
+                    resultFuture.to((v_1781: UUID) =>  {
+                        const data_1780 = new DataInOut();
+                        FastMeta.META_UUID.serialize(ctx, v_1781, data_1780);
+                        ctx.sendResultToRemote(reqId_1772, data_1780.toArray());
                         
                     }
                     );
@@ -14668,22 +15031,22 @@ export class AuthorizedApiMetaImpl implements FastMetaApi<AuthorizedApi, Authori
                     
                 }
                 case 9:  {
-                    const reqId_1736 = dataIn.readInt();
-                    let groupId_1737: UUID;
-                    let uid_1738: UUID;
-                    groupId_1737 = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    uid_1738 = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    const argsObject_1739 = new AuthorizedApiAddToAccessGroupArguments(groupId_1737, uid_1738);
-                    const argsNames_1740: string[] = ["groupId", "uid"];
-                    const argsValues_1741: any[] = [groupId_1737, uid_1738];
-                    ctx.invokeLocalMethodBefore("addToAccessGroup", argsNames_1740, argsValues_1741);
+                    const reqId_1782 = dataIn.readInt();
+                    let groupId_1783: UUID;
+                    let uid_1784: UUID;
+                    groupId_1783 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    uid_1784 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    const argsObject_1785 = new AuthorizedApiAddToAccessGroupArguments(groupId_1783, uid_1784);
+                    const argsNames_1786: string[] = ["groupId", "uid"];
+                    const argsValues_1787: any[] = [groupId_1783, uid_1784];
+                    ctx.invokeLocalMethodBefore("addToAccessGroup", argsNames_1786, argsValues_1787);
                     ctx.regLocalFuture();
-                    const resultFuture = (typeof (localApi as any).addToAccessGroupArguments === "function" ? (localApi as any).addToAccessGroupArguments(argsObject_1739) : localApi.addToAccessGroup(groupId_1737, uid_1738));
-                    ctx.invokeLocalMethodAfter("addToAccessGroup", resultFuture, argsNames_1740, argsValues_1741);
-                    resultFuture.to((v_1743: boolean) =>  {
-                        const data_1742 = new DataInOut();
-                        data_1742.writeBoolean(v_1743);
-                        ctx.sendResultToRemote(reqId_1736, data_1742.toArray());
+                    const resultFuture = (typeof (localApi as any).addToAccessGroupArguments === "function" ? (localApi as any).addToAccessGroupArguments(argsObject_1785) : localApi.addToAccessGroup(groupId_1783, uid_1784));
+                    ctx.invokeLocalMethodAfter("addToAccessGroup", resultFuture, argsNames_1786, argsValues_1787);
+                    resultFuture.to((v_1789: boolean) =>  {
+                        const data_1788 = new DataInOut();
+                        data_1788.writeBoolean(v_1789);
+                        ctx.sendResultToRemote(reqId_1782, data_1788.toArray());
                         
                     }
                     );
@@ -14691,22 +15054,22 @@ export class AuthorizedApiMetaImpl implements FastMetaApi<AuthorizedApi, Authori
                     
                 }
                 case 10:  {
-                    const reqId_1744 = dataIn.readInt();
-                    let groupId_1745: UUID;
-                    let uid_1746: UUID;
-                    groupId_1745 = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    uid_1746 = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    const argsObject_1747 = new AuthorizedApiRemoveFromAccessGroupArguments(groupId_1745, uid_1746);
-                    const argsNames_1748: string[] = ["groupId", "uid"];
-                    const argsValues_1749: any[] = [groupId_1745, uid_1746];
-                    ctx.invokeLocalMethodBefore("removeFromAccessGroup", argsNames_1748, argsValues_1749);
+                    const reqId_1790 = dataIn.readInt();
+                    let groupId_1791: UUID;
+                    let uid_1792: UUID;
+                    groupId_1791 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    uid_1792 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    const argsObject_1793 = new AuthorizedApiRemoveFromAccessGroupArguments(groupId_1791, uid_1792);
+                    const argsNames_1794: string[] = ["groupId", "uid"];
+                    const argsValues_1795: any[] = [groupId_1791, uid_1792];
+                    ctx.invokeLocalMethodBefore("removeFromAccessGroup", argsNames_1794, argsValues_1795);
                     ctx.regLocalFuture();
-                    const resultFuture = (typeof (localApi as any).removeFromAccessGroupArguments === "function" ? (localApi as any).removeFromAccessGroupArguments(argsObject_1747) : localApi.removeFromAccessGroup(groupId_1745, uid_1746));
-                    ctx.invokeLocalMethodAfter("removeFromAccessGroup", resultFuture, argsNames_1748, argsValues_1749);
-                    resultFuture.to((v_1751: boolean) =>  {
-                        const data_1750 = new DataInOut();
-                        data_1750.writeBoolean(v_1751);
-                        ctx.sendResultToRemote(reqId_1744, data_1750.toArray());
+                    const resultFuture = (typeof (localApi as any).removeFromAccessGroupArguments === "function" ? (localApi as any).removeFromAccessGroupArguments(argsObject_1793) : localApi.removeFromAccessGroup(groupId_1791, uid_1792));
+                    ctx.invokeLocalMethodAfter("removeFromAccessGroup", resultFuture, argsNames_1794, argsValues_1795);
+                    resultFuture.to((v_1797: boolean) =>  {
+                        const data_1796 = new DataInOut();
+                        data_1796.writeBoolean(v_1797);
+                        ctx.sendResultToRemote(reqId_1790, data_1796.toArray());
                         
                     }
                     );
@@ -14714,18 +15077,18 @@ export class AuthorizedApiMetaImpl implements FastMetaApi<AuthorizedApi, Authori
                     
                 }
                 case 11:  {
-                    const reqId_1752 = dataIn.readInt();
-                    let uid_1753: UUID;
-                    uid_1753 = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    const argsObject_1754 = new AuthorizedApiCheckAccessForSendMessageArguments(uid_1753);
-                    const argsNames_1755: string[] = ["uid"];
-                    const argsValues_1756: any[] = [uid_1753];
-                    ctx.invokeLocalMethodBefore("checkAccessForSendMessage", argsNames_1755, argsValues_1756);
+                    const reqId_1798 = dataIn.readInt();
+                    let uid_1799: UUID;
+                    uid_1799 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    const argsObject_1800 = new AuthorizedApiCheckAccessForSendMessageArguments(uid_1799);
+                    const argsNames_1801: string[] = ["uid"];
+                    const argsValues_1802: any[] = [uid_1799];
+                    ctx.invokeLocalMethodBefore("checkAccessForSendMessage", argsNames_1801, argsValues_1802);
                     ctx.regLocalFuture();
-                    const resultFuture = (typeof (localApi as any).checkAccessForSendMessageArguments === "function" ? (localApi as any).checkAccessForSendMessageArguments(argsObject_1754) : localApi.checkAccessForSendMessage(uid_1753));
-                    ctx.invokeLocalMethodAfter("checkAccessForSendMessage", resultFuture, argsNames_1755, argsValues_1756);
+                    const resultFuture = (typeof (localApi as any).checkAccessForSendMessageArguments === "function" ? (localApi as any).checkAccessForSendMessageArguments(argsObject_1800) : localApi.checkAccessForSendMessage(uid_1799));
+                    ctx.invokeLocalMethodAfter("checkAccessForSendMessage", resultFuture, argsNames_1801, argsValues_1802);
                     resultFuture.to(() =>  {
-                        ctx.sendResultToRemoteNoData(reqId_1752);
+                        ctx.sendResultToRemoteNoData(reqId_1798);
                         
                     }
                     );
@@ -14733,81 +15096,81 @@ export class AuthorizedApiMetaImpl implements FastMetaApi<AuthorizedApi, Authori
                     
                 }
                 case 12:  {
-                    let sid_1758: number[];
-                    const len_1760 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
-                    sid_1758 = new Array<number>(len_1760);
-                    for (let idx_1759 = 0;
-                    idx_1759 < len_1760;
-                    idx_1759++)  {
-                        sid_1758[idx_1759] = dataIn.readShort();
+                    let sid_1804: number[];
+                    const len_1806 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
+                    sid_1804 = new Array<number>(len_1806);
+                    for (let idx_1805 = 0;
+                    idx_1805 < len_1806;
+                    idx_1805++)  {
+                        sid_1804[idx_1805] = dataIn.readShort();
                         
                     }
-                    const argsObject_1761 = new AuthorizedApiResolverServersArguments(sid_1758);
-                    const argsNames_1762: string[] = ["sid"];
-                    const argsValues_1763: any[] = [sid_1758];
-                    ctx.invokeLocalMethodBefore("resolverServers", argsNames_1762, argsValues_1763);
-                    (typeof (localApi as any).resolverServersArguments === "function" ? (localApi as any).resolverServersArguments(argsObject_1761) : localApi.resolverServers(sid_1758));
-                    ctx.invokeLocalMethodAfter("resolverServers", null, argsNames_1762, argsValues_1763);
+                    const argsObject_1807 = new AuthorizedApiResolverServersArguments(sid_1804);
+                    const argsNames_1808: string[] = ["sid"];
+                    const argsValues_1809: any[] = [sid_1804];
+                    ctx.invokeLocalMethodBefore("resolverServers", argsNames_1808, argsValues_1809);
+                    (typeof (localApi as any).resolverServersArguments === "function" ? (localApi as any).resolverServersArguments(argsObject_1807) : localApi.resolverServers(sid_1804));
+                    ctx.invokeLocalMethodAfter("resolverServers", null, argsNames_1808, argsValues_1809);
                     break;
                     
                 }
                 case 13:  {
-                    let uids_1765: UUID[];
-                    const len_1767 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
-                    uids_1765 = new Array<UUID>(len_1767);
-                    for (let idx_1766 = 0;
-                    idx_1766 < len_1767;
-                    idx_1766++)  {
-                        uids_1765[idx_1766] = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    let uids_1811: UUID[];
+                    const len_1813 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
+                    uids_1811 = new Array<UUID>(len_1813);
+                    for (let idx_1812 = 0;
+                    idx_1812 < len_1813;
+                    idx_1812++)  {
+                        uids_1811[idx_1812] = FastMeta.META_UUID.deserialize(ctx, dataIn);
                         
                     }
-                    const argsObject_1768 = new AuthorizedApiResolveCloudsArguments(uids_1765);
-                    const argsNames_1769: string[] = ["uids"];
-                    const argsValues_1770: any[] = [uids_1765];
-                    ctx.invokeLocalMethodBefore("resolveClouds", argsNames_1769, argsValues_1770);
-                    (typeof (localApi as any).resolveCloudsArguments === "function" ? (localApi as any).resolveCloudsArguments(argsObject_1768) : localApi.resolveClouds(uids_1765));
-                    ctx.invokeLocalMethodAfter("resolveClouds", null, argsNames_1769, argsValues_1770);
+                    const argsObject_1814 = new AuthorizedApiResolveCloudsArguments(uids_1811);
+                    const argsNames_1815: string[] = ["uids"];
+                    const argsValues_1816: any[] = [uids_1811];
+                    ctx.invokeLocalMethodBefore("resolveClouds", argsNames_1815, argsValues_1816);
+                    (typeof (localApi as any).resolveCloudsArguments === "function" ? (localApi as any).resolveCloudsArguments(argsObject_1814) : localApi.resolveClouds(uids_1811));
+                    ctx.invokeLocalMethodAfter("resolveClouds", null, argsNames_1815, argsValues_1816);
                     break;
                     
                 }
                 case 38:  {
-                    let configs_1772: AppliedConfig[];
-                    const len_1774 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
-                    configs_1772 = new Array<AppliedConfig>(len_1774);
-                    for (let idx_1773 = 0;
-                    idx_1773 < len_1774;
-                    idx_1773++)  {
-                        configs_1772[idx_1773] = AppliedConfig.META.deserialize(ctx, dataIn);
+                    let configs_1818: AppliedConfig[];
+                    const len_1820 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
+                    configs_1818 = new Array<AppliedConfig>(len_1820);
+                    for (let idx_1819 = 0;
+                    idx_1819 < len_1820;
+                    idx_1819++)  {
+                        configs_1818[idx_1819] = AppliedConfig.META.deserialize(ctx, dataIn);
                         
                     }
-                    const argsObject_1775 = new AuthorizedApiReportAppliedConfigArguments(configs_1772);
-                    const argsNames_1776: string[] = ["configs"];
-                    const argsValues_1777: any[] = [configs_1772];
-                    ctx.invokeLocalMethodBefore("reportAppliedConfig", argsNames_1776, argsValues_1777);
-                    (typeof (localApi as any).reportAppliedConfigArguments === "function" ? (localApi as any).reportAppliedConfigArguments(argsObject_1775) : localApi.reportAppliedConfig(configs_1772));
-                    ctx.invokeLocalMethodAfter("reportAppliedConfig", null, argsNames_1776, argsValues_1777);
+                    const argsObject_1821 = new AuthorizedApiReportAppliedConfigArguments(configs_1818);
+                    const argsNames_1822: string[] = ["configs"];
+                    const argsValues_1823: any[] = [configs_1818];
+                    ctx.invokeLocalMethodBefore("reportAppliedConfig", argsNames_1822, argsValues_1823);
+                    (typeof (localApi as any).reportAppliedConfigArguments === "function" ? (localApi as any).reportAppliedConfigArguments(argsObject_1821) : localApi.reportAppliedConfig(configs_1818));
+                    ctx.invokeLocalMethodAfter("reportAppliedConfig", null, argsNames_1822, argsValues_1823);
                     break;
                     
                 }
                 case 14:  {
-                    const reqId_1778 = dataIn.readInt();
-                    let uid_1779: UUID;
-                    uid_1779 = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    const argsObject_1780 = new AuthorizedApiGetAccessGroupsArguments(uid_1779);
-                    const argsNames_1781: string[] = ["uid"];
-                    const argsValues_1782: any[] = [uid_1779];
-                    ctx.invokeLocalMethodBefore("getAccessGroups", argsNames_1781, argsValues_1782);
+                    const reqId_1824 = dataIn.readInt();
+                    let uid_1825: UUID;
+                    uid_1825 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    const argsObject_1826 = new AuthorizedApiGetAccessGroupsArguments(uid_1825);
+                    const argsNames_1827: string[] = ["uid"];
+                    const argsValues_1828: any[] = [uid_1825];
+                    ctx.invokeLocalMethodBefore("getAccessGroups", argsNames_1827, argsValues_1828);
                     ctx.regLocalFuture();
-                    const resultFuture = (typeof (localApi as any).getAccessGroupsArguments === "function" ? (localApi as any).getAccessGroupsArguments(argsObject_1780) : localApi.getAccessGroups(uid_1779));
-                    ctx.invokeLocalMethodAfter("getAccessGroups", resultFuture, argsNames_1781, argsValues_1782);
-                    resultFuture.to((v_1784: UUID[]) =>  {
-                        const data_1783 = new DataInOut();
-                        SerializerPackNumber.INSTANCE.put(data_1783, v_1784.length);
-                        for (const el_1785 of v_1784)  {
-                            FastMeta.META_UUID.serialize(ctx, el_1785, data_1783);
+                    const resultFuture = (typeof (localApi as any).getAccessGroupsArguments === "function" ? (localApi as any).getAccessGroupsArguments(argsObject_1826) : localApi.getAccessGroups(uid_1825));
+                    ctx.invokeLocalMethodAfter("getAccessGroups", resultFuture, argsNames_1827, argsValues_1828);
+                    resultFuture.to((v_1830: UUID[]) =>  {
+                        const data_1829 = new DataInOut();
+                        SerializerPackNumber.INSTANCE.put(data_1829, v_1830.length);
+                        for (const el_1831 of v_1830)  {
+                            FastMeta.META_UUID.serialize(ctx, el_1831, data_1829);
                             
                         }
-                        ctx.sendResultToRemote(reqId_1778, data_1783.toArray());
+                        ctx.sendResultToRemote(reqId_1824, data_1829.toArray());
                         
                     }
                     );
@@ -14815,20 +15178,20 @@ export class AuthorizedApiMetaImpl implements FastMetaApi<AuthorizedApi, Authori
                     
                 }
                 case 15:  {
-                    const reqId_1786 = dataIn.readInt();
-                    let groupId_1787: UUID;
-                    groupId_1787 = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    const argsObject_1788 = new AuthorizedApiGetAccessGroupArguments(groupId_1787);
-                    const argsNames_1789: string[] = ["groupId"];
-                    const argsValues_1790: any[] = [groupId_1787];
-                    ctx.invokeLocalMethodBefore("getAccessGroup", argsNames_1789, argsValues_1790);
+                    const reqId_1832 = dataIn.readInt();
+                    let groupId_1833: UUID;
+                    groupId_1833 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    const argsObject_1834 = new AuthorizedApiGetAccessGroupArguments(groupId_1833);
+                    const argsNames_1835: string[] = ["groupId"];
+                    const argsValues_1836: any[] = [groupId_1833];
+                    ctx.invokeLocalMethodBefore("getAccessGroup", argsNames_1835, argsValues_1836);
                     ctx.regLocalFuture();
-                    const resultFuture = (typeof (localApi as any).getAccessGroupArguments === "function" ? (localApi as any).getAccessGroupArguments(argsObject_1788) : localApi.getAccessGroup(groupId_1787));
-                    ctx.invokeLocalMethodAfter("getAccessGroup", resultFuture, argsNames_1789, argsValues_1790);
-                    resultFuture.to((v_1792: AccessGroup) =>  {
-                        const data_1791 = new DataInOut();
-                        AccessGroup.META.serialize(ctx, v_1792, data_1791);
-                        ctx.sendResultToRemote(reqId_1786, data_1791.toArray());
+                    const resultFuture = (typeof (localApi as any).getAccessGroupArguments === "function" ? (localApi as any).getAccessGroupArguments(argsObject_1834) : localApi.getAccessGroup(groupId_1833));
+                    ctx.invokeLocalMethodAfter("getAccessGroup", resultFuture, argsNames_1835, argsValues_1836);
+                    resultFuture.to((v_1838: AccessGroup) =>  {
+                        const data_1837 = new DataInOut();
+                        AccessGroup.META.serialize(ctx, v_1838, data_1837);
+                        ctx.sendResultToRemote(reqId_1832, data_1837.toArray());
                         
                     }
                     );
@@ -14836,24 +15199,24 @@ export class AuthorizedApiMetaImpl implements FastMetaApi<AuthorizedApi, Authori
                     
                 }
                 case 16:  {
-                    const reqId_1793 = dataIn.readInt();
-                    let uid_1794: UUID;
-                    uid_1794 = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    const argsObject_1795 = new AuthorizedApiGetAllAccessedClientsArguments(uid_1794);
-                    const argsNames_1796: string[] = ["uid"];
-                    const argsValues_1797: any[] = [uid_1794];
-                    ctx.invokeLocalMethodBefore("getAllAccessedClients", argsNames_1796, argsValues_1797);
+                    const reqId_1839 = dataIn.readInt();
+                    let uid_1840: UUID;
+                    uid_1840 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    const argsObject_1841 = new AuthorizedApiGetAllAccessedClientsArguments(uid_1840);
+                    const argsNames_1842: string[] = ["uid"];
+                    const argsValues_1843: any[] = [uid_1840];
+                    ctx.invokeLocalMethodBefore("getAllAccessedClients", argsNames_1842, argsValues_1843);
                     ctx.regLocalFuture();
-                    const resultFuture = (typeof (localApi as any).getAllAccessedClientsArguments === "function" ? (localApi as any).getAllAccessedClientsArguments(argsObject_1795) : localApi.getAllAccessedClients(uid_1794));
-                    ctx.invokeLocalMethodAfter("getAllAccessedClients", resultFuture, argsNames_1796, argsValues_1797);
-                    resultFuture.to((v_1799: UUID[]) =>  {
-                        const data_1798 = new DataInOut();
-                        SerializerPackNumber.INSTANCE.put(data_1798, v_1799.length);
-                        for (const el_1800 of v_1799)  {
-                            FastMeta.META_UUID.serialize(ctx, el_1800, data_1798);
+                    const resultFuture = (typeof (localApi as any).getAllAccessedClientsArguments === "function" ? (localApi as any).getAllAccessedClientsArguments(argsObject_1841) : localApi.getAllAccessedClients(uid_1840));
+                    ctx.invokeLocalMethodAfter("getAllAccessedClients", resultFuture, argsNames_1842, argsValues_1843);
+                    resultFuture.to((v_1845: UUID[]) =>  {
+                        const data_1844 = new DataInOut();
+                        SerializerPackNumber.INSTANCE.put(data_1844, v_1845.length);
+                        for (const el_1846 of v_1845)  {
+                            FastMeta.META_UUID.serialize(ctx, el_1846, data_1844);
                             
                         }
-                        ctx.sendResultToRemote(reqId_1793, data_1798.toArray());
+                        ctx.sendResultToRemote(reqId_1839, data_1844.toArray());
                         
                     }
                     );
@@ -14861,22 +15224,22 @@ export class AuthorizedApiMetaImpl implements FastMetaApi<AuthorizedApi, Authori
                     
                 }
                 case 17:  {
-                    const reqId_1801 = dataIn.readInt();
-                    let uid1_1802: UUID;
-                    let uid2_1803: UUID;
-                    uid1_1802 = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    uid2_1803 = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    const argsObject_1804 = new AuthorizedApiCheckAccessForSendMessage2Arguments(uid1_1802, uid2_1803);
-                    const argsNames_1805: string[] = ["uid1", "uid2"];
-                    const argsValues_1806: any[] = [uid1_1802, uid2_1803];
-                    ctx.invokeLocalMethodBefore("checkAccessForSendMessage2", argsNames_1805, argsValues_1806);
+                    const reqId_1847 = dataIn.readInt();
+                    let uid1_1848: UUID;
+                    let uid2_1849: UUID;
+                    uid1_1848 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    uid2_1849 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    const argsObject_1850 = new AuthorizedApiCheckAccessForSendMessage2Arguments(uid1_1848, uid2_1849);
+                    const argsNames_1851: string[] = ["uid1", "uid2"];
+                    const argsValues_1852: any[] = [uid1_1848, uid2_1849];
+                    ctx.invokeLocalMethodBefore("checkAccessForSendMessage2", argsNames_1851, argsValues_1852);
                     ctx.regLocalFuture();
-                    const resultFuture = (typeof (localApi as any).checkAccessForSendMessage2Arguments === "function" ? (localApi as any).checkAccessForSendMessage2Arguments(argsObject_1804) : localApi.checkAccessForSendMessage2(uid1_1802, uid2_1803));
-                    ctx.invokeLocalMethodAfter("checkAccessForSendMessage2", resultFuture, argsNames_1805, argsValues_1806);
-                    resultFuture.to((v_1808: boolean) =>  {
-                        const data_1807 = new DataInOut();
-                        data_1807.writeBoolean(v_1808);
-                        ctx.sendResultToRemote(reqId_1801, data_1807.toArray());
+                    const resultFuture = (typeof (localApi as any).checkAccessForSendMessage2Arguments === "function" ? (localApi as any).checkAccessForSendMessage2Arguments(argsObject_1850) : localApi.checkAccessForSendMessage2(uid1_1848, uid2_1849));
+                    ctx.invokeLocalMethodAfter("checkAccessForSendMessage2", resultFuture, argsNames_1851, argsValues_1852);
+                    resultFuture.to((v_1854: boolean) =>  {
+                        const data_1853 = new DataInOut();
+                        data_1853.writeBoolean(v_1854);
+                        ctx.sendResultToRemote(reqId_1847, data_1853.toArray());
                         
                     }
                     );
@@ -14884,223 +15247,223 @@ export class AuthorizedApiMetaImpl implements FastMetaApi<AuthorizedApi, Authori
                     
                 }
                 case 18:  {
-                    let telemetry_1810: Telemetry;
-                    telemetry_1810 = Telemetry.META.deserialize(ctx, dataIn);
-                    const argsObject_1811 = new AuthorizedApiSendTelemetryArguments(telemetry_1810);
-                    const argsNames_1812: string[] = ["telemetry"];
-                    const argsValues_1813: any[] = [telemetry_1810];
-                    ctx.invokeLocalMethodBefore("sendTelemetry", argsNames_1812, argsValues_1813);
-                    (typeof (localApi as any).sendTelemetryArguments === "function" ? (localApi as any).sendTelemetryArguments(argsObject_1811) : localApi.sendTelemetry(telemetry_1810));
-                    ctx.invokeLocalMethodAfter("sendTelemetry", null, argsNames_1812, argsValues_1813);
+                    let telemetry_1856: Telemetry;
+                    telemetry_1856 = Telemetry.META.deserialize(ctx, dataIn);
+                    const argsObject_1857 = new AuthorizedApiSendTelemetryArguments(telemetry_1856);
+                    const argsNames_1858: string[] = ["telemetry"];
+                    const argsValues_1859: any[] = [telemetry_1856];
+                    ctx.invokeLocalMethodBefore("sendTelemetry", argsNames_1858, argsValues_1859);
+                    (typeof (localApi as any).sendTelemetryArguments === "function" ? (localApi as any).sendTelemetryArguments(argsObject_1857) : localApi.sendTelemetry(telemetry_1856));
+                    ctx.invokeLocalMethodAfter("sendTelemetry", null, argsNames_1858, argsValues_1859);
                     break;
                     
                 }
                 case 19:  {
-                    let uids_1815: UUID[];
-                    const len_1817 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
-                    uids_1815 = new Array<UUID>(len_1817);
-                    for (let idx_1816 = 0;
-                    idx_1816 < len_1817;
-                    idx_1816++)  {
-                        uids_1815[idx_1816] = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    let uids_1861: UUID[];
+                    const len_1863 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
+                    uids_1861 = new Array<UUID>(len_1863);
+                    for (let idx_1862 = 0;
+                    idx_1862 < len_1863;
+                    idx_1862++)  {
+                        uids_1861[idx_1862] = FastMeta.META_UUID.deserialize(ctx, dataIn);
                         
                     }
-                    const argsObject_1818 = new AuthorizedApiRequestAccessGroupsForClientsArguments(uids_1815);
-                    const argsNames_1819: string[] = ["uids"];
-                    const argsValues_1820: any[] = [uids_1815];
-                    ctx.invokeLocalMethodBefore("requestAccessGroupsForClients", argsNames_1819, argsValues_1820);
-                    (typeof (localApi as any).requestAccessGroupsForClientsArguments === "function" ? (localApi as any).requestAccessGroupsForClientsArguments(argsObject_1818) : localApi.requestAccessGroupsForClients(uids_1815));
-                    ctx.invokeLocalMethodAfter("requestAccessGroupsForClients", null, argsNames_1819, argsValues_1820);
+                    const argsObject_1864 = new AuthorizedApiRequestAccessGroupsForClientsArguments(uids_1861);
+                    const argsNames_1865: string[] = ["uids"];
+                    const argsValues_1866: any[] = [uids_1861];
+                    ctx.invokeLocalMethodBefore("requestAccessGroupsForClients", argsNames_1865, argsValues_1866);
+                    (typeof (localApi as any).requestAccessGroupsForClientsArguments === "function" ? (localApi as any).requestAccessGroupsForClientsArguments(argsObject_1864) : localApi.requestAccessGroupsForClients(uids_1861));
+                    ctx.invokeLocalMethodAfter("requestAccessGroupsForClients", null, argsNames_1865, argsValues_1866);
                     break;
                     
                 }
                 case 20:  {
-                    let ids_1822: UUID[];
-                    const len_1824 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
-                    ids_1822 = new Array<UUID>(len_1824);
-                    for (let idx_1823 = 0;
-                    idx_1823 < len_1824;
-                    idx_1823++)  {
-                        ids_1822[idx_1823] = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    let ids_1868: UUID[];
+                    const len_1870 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
+                    ids_1868 = new Array<UUID>(len_1870);
+                    for (let idx_1869 = 0;
+                    idx_1869 < len_1870;
+                    idx_1869++)  {
+                        ids_1868[idx_1869] = FastMeta.META_UUID.deserialize(ctx, dataIn);
                         
                     }
-                    const argsObject_1825 = new AuthorizedApiRequestAccessGroupsItemsArguments(ids_1822);
-                    const argsNames_1826: string[] = ["ids"];
-                    const argsValues_1827: any[] = [ids_1822];
-                    ctx.invokeLocalMethodBefore("requestAccessGroupsItems", argsNames_1826, argsValues_1827);
-                    (typeof (localApi as any).requestAccessGroupsItemsArguments === "function" ? (localApi as any).requestAccessGroupsItemsArguments(argsObject_1825) : localApi.requestAccessGroupsItems(ids_1822));
-                    ctx.invokeLocalMethodAfter("requestAccessGroupsItems", null, argsNames_1826, argsValues_1827);
+                    const argsObject_1871 = new AuthorizedApiRequestAccessGroupsItemsArguments(ids_1868);
+                    const argsNames_1872: string[] = ["ids"];
+                    const argsValues_1873: any[] = [ids_1868];
+                    ctx.invokeLocalMethodBefore("requestAccessGroupsItems", argsNames_1872, argsValues_1873);
+                    (typeof (localApi as any).requestAccessGroupsItemsArguments === "function" ? (localApi as any).requestAccessGroupsItemsArguments(argsObject_1871) : localApi.requestAccessGroupsItems(ids_1868));
+                    ctx.invokeLocalMethodAfter("requestAccessGroupsItems", null, argsNames_1872, argsValues_1873);
                     break;
                     
                 }
                 case 22:  {
-                    let uid_1829: UUID;
-                    let groups_1830: UUID[];
-                    uid_1829 = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    const len_1832 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
-                    groups_1830 = new Array<UUID>(len_1832);
-                    for (let idx_1831 = 0;
-                    idx_1831 < len_1832;
-                    idx_1831++)  {
-                        groups_1830[idx_1831] = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    let uid_1875: UUID;
+                    let groups_1876: UUID[];
+                    uid_1875 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    const len_1878 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
+                    groups_1876 = new Array<UUID>(len_1878);
+                    for (let idx_1877 = 0;
+                    idx_1877 < len_1878;
+                    idx_1877++)  {
+                        groups_1876[idx_1877] = FastMeta.META_UUID.deserialize(ctx, dataIn);
                         
                     }
-                    const argsObject_1833 = new AuthorizedApiSendAccessGroupForClientArguments(uid_1829, groups_1830);
-                    const argsNames_1834: string[] = ["uid", "groups"];
-                    const argsValues_1835: any[] = [uid_1829, groups_1830];
-                    ctx.invokeLocalMethodBefore("sendAccessGroupForClient", argsNames_1834, argsValues_1835);
-                    (typeof (localApi as any).sendAccessGroupForClientArguments === "function" ? (localApi as any).sendAccessGroupForClientArguments(argsObject_1833) : localApi.sendAccessGroupForClient(uid_1829, groups_1830));
-                    ctx.invokeLocalMethodAfter("sendAccessGroupForClient", null, argsNames_1834, argsValues_1835);
+                    const argsObject_1879 = new AuthorizedApiSendAccessGroupForClientArguments(uid_1875, groups_1876);
+                    const argsNames_1880: string[] = ["uid", "groups"];
+                    const argsValues_1881: any[] = [uid_1875, groups_1876];
+                    ctx.invokeLocalMethodBefore("sendAccessGroupForClient", argsNames_1880, argsValues_1881);
+                    (typeof (localApi as any).sendAccessGroupForClientArguments === "function" ? (localApi as any).sendAccessGroupForClientArguments(argsObject_1879) : localApi.sendAccessGroupForClient(uid_1875, groups_1876));
+                    ctx.invokeLocalMethodAfter("sendAccessGroupForClient", null, argsNames_1880, argsValues_1881);
                     break;
                     
                 }
                 case 23:  {
-                    let id_1837: UUID;
-                    let groups_1838: UUID[];
-                    id_1837 = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    const len_1840 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
-                    groups_1838 = new Array<UUID>(len_1840);
-                    for (let idx_1839 = 0;
-                    idx_1839 < len_1840;
-                    idx_1839++)  {
-                        groups_1838[idx_1839] = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    let id_1883: UUID;
+                    let groups_1884: UUID[];
+                    id_1883 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    const len_1886 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
+                    groups_1884 = new Array<UUID>(len_1886);
+                    for (let idx_1885 = 0;
+                    idx_1885 < len_1886;
+                    idx_1885++)  {
+                        groups_1884[idx_1885] = FastMeta.META_UUID.deserialize(ctx, dataIn);
                         
                     }
-                    const argsObject_1841 = new AuthorizedApiAddItemsToAccessGroupArguments(id_1837, groups_1838);
-                    const argsNames_1842: string[] = ["id", "groups"];
-                    const argsValues_1843: any[] = [id_1837, groups_1838];
-                    ctx.invokeLocalMethodBefore("addItemsToAccessGroup", argsNames_1842, argsValues_1843);
-                    (typeof (localApi as any).addItemsToAccessGroupArguments === "function" ? (localApi as any).addItemsToAccessGroupArguments(argsObject_1841) : localApi.addItemsToAccessGroup(id_1837, groups_1838));
-                    ctx.invokeLocalMethodAfter("addItemsToAccessGroup", null, argsNames_1842, argsValues_1843);
+                    const argsObject_1887 = new AuthorizedApiAddItemsToAccessGroupArguments(id_1883, groups_1884);
+                    const argsNames_1888: string[] = ["id", "groups"];
+                    const argsValues_1889: any[] = [id_1883, groups_1884];
+                    ctx.invokeLocalMethodBefore("addItemsToAccessGroup", argsNames_1888, argsValues_1889);
+                    (typeof (localApi as any).addItemsToAccessGroupArguments === "function" ? (localApi as any).addItemsToAccessGroupArguments(argsObject_1887) : localApi.addItemsToAccessGroup(id_1883, groups_1884));
+                    ctx.invokeLocalMethodAfter("addItemsToAccessGroup", null, argsNames_1888, argsValues_1889);
                     break;
                     
                 }
                 case 24:  {
-                    let id_1845: UUID;
-                    let groups_1846: UUID[];
-                    id_1845 = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    const len_1848 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
-                    groups_1846 = new Array<UUID>(len_1848);
-                    for (let idx_1847 = 0;
-                    idx_1847 < len_1848;
-                    idx_1847++)  {
-                        groups_1846[idx_1847] = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    let id_1891: UUID;
+                    let groups_1892: UUID[];
+                    id_1891 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    const len_1894 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
+                    groups_1892 = new Array<UUID>(len_1894);
+                    for (let idx_1893 = 0;
+                    idx_1893 < len_1894;
+                    idx_1893++)  {
+                        groups_1892[idx_1893] = FastMeta.META_UUID.deserialize(ctx, dataIn);
                         
                     }
-                    const argsObject_1849 = new AuthorizedApiRemoveItemsFromAccessGroupArguments(id_1845, groups_1846);
-                    const argsNames_1850: string[] = ["id", "groups"];
-                    const argsValues_1851: any[] = [id_1845, groups_1846];
-                    ctx.invokeLocalMethodBefore("removeItemsFromAccessGroup", argsNames_1850, argsValues_1851);
-                    (typeof (localApi as any).removeItemsFromAccessGroupArguments === "function" ? (localApi as any).removeItemsFromAccessGroupArguments(argsObject_1849) : localApi.removeItemsFromAccessGroup(id_1845, groups_1846));
-                    ctx.invokeLocalMethodAfter("removeItemsFromAccessGroup", null, argsNames_1850, argsValues_1851);
+                    const argsObject_1895 = new AuthorizedApiRemoveItemsFromAccessGroupArguments(id_1891, groups_1892);
+                    const argsNames_1896: string[] = ["id", "groups"];
+                    const argsValues_1897: any[] = [id_1891, groups_1892];
+                    ctx.invokeLocalMethodBefore("removeItemsFromAccessGroup", argsNames_1896, argsValues_1897);
+                    (typeof (localApi as any).removeItemsFromAccessGroupArguments === "function" ? (localApi as any).removeItemsFromAccessGroupArguments(argsObject_1895) : localApi.removeItemsFromAccessGroup(id_1891, groups_1892));
+                    ctx.invokeLocalMethodAfter("removeItemsFromAccessGroup", null, argsNames_1896, argsValues_1897);
                     break;
                     
                 }
                 case 25:  {
-                    let uid_1853: UUID;
-                    let groups_1854: UUID[];
-                    uid_1853 = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    const len_1856 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
-                    groups_1854 = new Array<UUID>(len_1856);
-                    for (let idx_1855 = 0;
-                    idx_1855 < len_1856;
-                    idx_1855++)  {
-                        groups_1854[idx_1855] = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    let uid_1899: UUID;
+                    let groups_1900: UUID[];
+                    uid_1899 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    const len_1902 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
+                    groups_1900 = new Array<UUID>(len_1902);
+                    for (let idx_1901 = 0;
+                    idx_1901 < len_1902;
+                    idx_1901++)  {
+                        groups_1900[idx_1901] = FastMeta.META_UUID.deserialize(ctx, dataIn);
                         
                     }
-                    const argsObject_1857 = new AuthorizedApiAddAccessGroupsToClientArguments(uid_1853, groups_1854);
-                    const argsNames_1858: string[] = ["uid", "groups"];
-                    const argsValues_1859: any[] = [uid_1853, groups_1854];
-                    ctx.invokeLocalMethodBefore("addAccessGroupsToClient", argsNames_1858, argsValues_1859);
-                    (typeof (localApi as any).addAccessGroupsToClientArguments === "function" ? (localApi as any).addAccessGroupsToClientArguments(argsObject_1857) : localApi.addAccessGroupsToClient(uid_1853, groups_1854));
-                    ctx.invokeLocalMethodAfter("addAccessGroupsToClient", null, argsNames_1858, argsValues_1859);
+                    const argsObject_1903 = new AuthorizedApiAddAccessGroupsToClientArguments(uid_1899, groups_1900);
+                    const argsNames_1904: string[] = ["uid", "groups"];
+                    const argsValues_1905: any[] = [uid_1899, groups_1900];
+                    ctx.invokeLocalMethodBefore("addAccessGroupsToClient", argsNames_1904, argsValues_1905);
+                    (typeof (localApi as any).addAccessGroupsToClientArguments === "function" ? (localApi as any).addAccessGroupsToClientArguments(argsObject_1903) : localApi.addAccessGroupsToClient(uid_1899, groups_1900));
+                    ctx.invokeLocalMethodAfter("addAccessGroupsToClient", null, argsNames_1904, argsValues_1905);
                     break;
                     
                 }
                 case 26:  {
-                    let uid_1861: UUID;
-                    let groups_1862: UUID[];
-                    uid_1861 = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    const len_1864 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
-                    groups_1862 = new Array<UUID>(len_1864);
-                    for (let idx_1863 = 0;
-                    idx_1863 < len_1864;
-                    idx_1863++)  {
-                        groups_1862[idx_1863] = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    let uid_1907: UUID;
+                    let groups_1908: UUID[];
+                    uid_1907 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    const len_1910 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
+                    groups_1908 = new Array<UUID>(len_1910);
+                    for (let idx_1909 = 0;
+                    idx_1909 < len_1910;
+                    idx_1909++)  {
+                        groups_1908[idx_1909] = FastMeta.META_UUID.deserialize(ctx, dataIn);
                         
                     }
-                    const argsObject_1865 = new AuthorizedApiRemoveAccessGroupsFromClientArguments(uid_1861, groups_1862);
-                    const argsNames_1866: string[] = ["uid", "groups"];
-                    const argsValues_1867: any[] = [uid_1861, groups_1862];
-                    ctx.invokeLocalMethodBefore("removeAccessGroupsFromClient", argsNames_1866, argsValues_1867);
-                    (typeof (localApi as any).removeAccessGroupsFromClientArguments === "function" ? (localApi as any).removeAccessGroupsFromClientArguments(argsObject_1865) : localApi.removeAccessGroupsFromClient(uid_1861, groups_1862));
-                    ctx.invokeLocalMethodAfter("removeAccessGroupsFromClient", null, argsNames_1866, argsValues_1867);
+                    const argsObject_1911 = new AuthorizedApiRemoveAccessGroupsFromClientArguments(uid_1907, groups_1908);
+                    const argsNames_1912: string[] = ["uid", "groups"];
+                    const argsValues_1913: any[] = [uid_1907, groups_1908];
+                    ctx.invokeLocalMethodBefore("removeAccessGroupsFromClient", argsNames_1912, argsValues_1913);
+                    (typeof (localApi as any).removeAccessGroupsFromClientArguments === "function" ? (localApi as any).removeAccessGroupsFromClientArguments(argsObject_1911) : localApi.removeAccessGroupsFromClient(uid_1907, groups_1908));
+                    ctx.invokeLocalMethodAfter("removeAccessGroupsFromClient", null, argsNames_1912, argsValues_1913);
                     break;
                     
                 }
                 case 27:  {
-                    let uids_1869: UUID[];
-                    const len_1871 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
-                    uids_1869 = new Array<UUID>(len_1871);
-                    for (let idx_1870 = 0;
-                    idx_1870 < len_1871;
-                    idx_1870++)  {
-                        uids_1869[idx_1870] = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    let uids_1915: UUID[];
+                    const len_1917 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
+                    uids_1915 = new Array<UUID>(len_1917);
+                    for (let idx_1916 = 0;
+                    idx_1916 < len_1917;
+                    idx_1916++)  {
+                        uids_1915[idx_1916] = FastMeta.META_UUID.deserialize(ctx, dataIn);
                         
                     }
-                    const argsObject_1872 = new AuthorizedApiRequestAllAccessedClientsArguments(uids_1869);
-                    const argsNames_1873: string[] = ["uids"];
-                    const argsValues_1874: any[] = [uids_1869];
-                    ctx.invokeLocalMethodBefore("requestAllAccessedClients", argsNames_1873, argsValues_1874);
-                    (typeof (localApi as any).requestAllAccessedClientsArguments === "function" ? (localApi as any).requestAllAccessedClientsArguments(argsObject_1872) : localApi.requestAllAccessedClients(uids_1869));
-                    ctx.invokeLocalMethodAfter("requestAllAccessedClients", null, argsNames_1873, argsValues_1874);
+                    const argsObject_1918 = new AuthorizedApiRequestAllAccessedClientsArguments(uids_1915);
+                    const argsNames_1919: string[] = ["uids"];
+                    const argsValues_1920: any[] = [uids_1915];
+                    ctx.invokeLocalMethodBefore("requestAllAccessedClients", argsNames_1919, argsValues_1920);
+                    (typeof (localApi as any).requestAllAccessedClientsArguments === "function" ? (localApi as any).requestAllAccessedClientsArguments(argsObject_1918) : localApi.requestAllAccessedClients(uids_1915));
+                    ctx.invokeLocalMethodAfter("requestAllAccessedClients", null, argsNames_1919, argsValues_1920);
                     break;
                     
                 }
                 case 28:  {
-                    let requests_1876: AccessCheckPair[];
-                    const len_1878 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
-                    requests_1876 = new Array<AccessCheckPair>(len_1878);
-                    for (let idx_1877 = 0;
-                    idx_1877 < len_1878;
-                    idx_1877++)  {
-                        requests_1876[idx_1877] = AccessCheckPair.META.deserialize(ctx, dataIn);
+                    let requests_1922: AccessCheckPair[];
+                    const len_1924 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
+                    requests_1922 = new Array<AccessCheckPair>(len_1924);
+                    for (let idx_1923 = 0;
+                    idx_1923 < len_1924;
+                    idx_1923++)  {
+                        requests_1922[idx_1923] = AccessCheckPair.META.deserialize(ctx, dataIn);
                         
                     }
-                    const argsObject_1879 = new AuthorizedApiRequestAccessCheckArguments(requests_1876);
-                    const argsNames_1880: string[] = ["requests"];
-                    const argsValues_1881: any[] = [requests_1876];
-                    ctx.invokeLocalMethodBefore("requestAccessCheck", argsNames_1880, argsValues_1881);
-                    (typeof (localApi as any).requestAccessCheckArguments === "function" ? (localApi as any).requestAccessCheckArguments(argsObject_1879) : localApi.requestAccessCheck(requests_1876));
-                    ctx.invokeLocalMethodAfter("requestAccessCheck", null, argsNames_1880, argsValues_1881);
+                    const argsObject_1925 = new AuthorizedApiRequestAccessCheckArguments(requests_1922);
+                    const argsNames_1926: string[] = ["requests"];
+                    const argsValues_1927: any[] = [requests_1922];
+                    ctx.invokeLocalMethodBefore("requestAccessCheck", argsNames_1926, argsValues_1927);
+                    (typeof (localApi as any).requestAccessCheckArguments === "function" ? (localApi as any).requestAccessCheckArguments(argsObject_1925) : localApi.requestAccessCheck(requests_1922));
+                    ctx.invokeLocalMethodAfter("requestAccessCheck", null, argsNames_1926, argsValues_1927);
                     break;
                     
                 }
                 case 29:  {
-                    const reqId_1882 = dataIn.readInt();
-                    let uid_1883: UUID;
-                    let fromTime_1884: bigint;
-                    let toTime_1885: bigint;
-                    let limit_1886: number;
-                    uid_1883 = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    fromTime_1884 = dataIn.readLong();
-                    toTime_1885 = dataIn.readLong();
-                    limit_1886 = dataIn.readInt();
-                    const argsObject_1887 = new AuthorizedApiGetClientActivityArguments(uid_1883, fromTime_1884, toTime_1885, limit_1886);
-                    const argsNames_1888: string[] = ["uid", "fromTime", "toTime", "limit"];
-                    const argsValues_1889: any[] = [uid_1883, fromTime_1884, toTime_1885, limit_1886];
-                    ctx.invokeLocalMethodBefore("getClientActivity", argsNames_1888, argsValues_1889);
+                    const reqId_1928 = dataIn.readInt();
+                    let uid_1929: UUID;
+                    let fromTime_1930: bigint;
+                    let toTime_1931: bigint;
+                    let limit_1932: number;
+                    uid_1929 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    fromTime_1930 = dataIn.readLong();
+                    toTime_1931 = dataIn.readLong();
+                    limit_1932 = dataIn.readInt();
+                    const argsObject_1933 = new AuthorizedApiGetClientActivityArguments(uid_1929, fromTime_1930, toTime_1931, limit_1932);
+                    const argsNames_1934: string[] = ["uid", "fromTime", "toTime", "limit"];
+                    const argsValues_1935: any[] = [uid_1929, fromTime_1930, toTime_1931, limit_1932];
+                    ctx.invokeLocalMethodBefore("getClientActivity", argsNames_1934, argsValues_1935);
                     ctx.regLocalFuture();
-                    const resultFuture = (typeof (localApi as any).getClientActivityArguments === "function" ? (localApi as any).getClientActivityArguments(argsObject_1887) : localApi.getClientActivity(uid_1883, fromTime_1884, toTime_1885, limit_1886));
-                    ctx.invokeLocalMethodAfter("getClientActivity", resultFuture, argsNames_1888, argsValues_1889);
-                    resultFuture.to((v_1891: ClientActivity[]) =>  {
-                        const data_1890 = new DataInOut();
-                        SerializerPackNumber.INSTANCE.put(data_1890, v_1891.length);
-                        for (const el_1892 of v_1891)  {
-                            ClientActivity.META.serialize(ctx, el_1892, data_1890);
+                    const resultFuture = (typeof (localApi as any).getClientActivityArguments === "function" ? (localApi as any).getClientActivityArguments(argsObject_1933) : localApi.getClientActivity(uid_1929, fromTime_1930, toTime_1931, limit_1932));
+                    ctx.invokeLocalMethodAfter("getClientActivity", resultFuture, argsNames_1934, argsValues_1935);
+                    resultFuture.to((v_1937: ClientActivity[]) =>  {
+                        const data_1936 = new DataInOut();
+                        SerializerPackNumber.INSTANCE.put(data_1936, v_1937.length);
+                        for (const el_1938 of v_1937)  {
+                            ClientActivity.META.serialize(ctx, el_1938, data_1936);
                             
                         }
-                        ctx.sendResultToRemote(reqId_1882, data_1890.toArray());
+                        ctx.sendResultToRemote(reqId_1928, data_1936.toArray());
                         
                     }
                     );
@@ -15108,32 +15471,32 @@ export class AuthorizedApiMetaImpl implements FastMetaApi<AuthorizedApi, Authori
                     
                 }
                 case 30:  {
-                    const reqId_1893 = dataIn.readInt();
-                    let uid_1894: UUID;
-                    let query_1895: string;
-                    let limit_1896: number;
-                    uid_1894 = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    let stringBytes_1897: Uint8Array;
-                    const len_1899 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
-                    const bytes_1900 = dataIn.readBytes(len_1899);
-                    stringBytes_1897 = bytes_1900;
-                    query_1895 = new TextDecoder('utf-8').decode(stringBytes_1897);
-                    limit_1896 = dataIn.readInt();
-                    const argsObject_1901 = new AuthorizedApiSearchClientLogsArguments(uid_1894, query_1895, limit_1896);
-                    const argsNames_1902: string[] = ["uid", "query", "limit"];
-                    const argsValues_1903: any[] = [uid_1894, query_1895, limit_1896];
-                    ctx.invokeLocalMethodBefore("searchClientLogs", argsNames_1902, argsValues_1903);
+                    const reqId_1939 = dataIn.readInt();
+                    let uid_1940: UUID;
+                    let query_1941: string;
+                    let limit_1942: number;
+                    uid_1940 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    let stringBytes_1943: Uint8Array;
+                    const len_1945 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
+                    const bytes_1946 = dataIn.readBytes(len_1945);
+                    stringBytes_1943 = bytes_1946;
+                    query_1941 = new TextDecoder('utf-8').decode(stringBytes_1943);
+                    limit_1942 = dataIn.readInt();
+                    const argsObject_1947 = new AuthorizedApiSearchClientLogsArguments(uid_1940, query_1941, limit_1942);
+                    const argsNames_1948: string[] = ["uid", "query", "limit"];
+                    const argsValues_1949: any[] = [uid_1940, query_1941, limit_1942];
+                    ctx.invokeLocalMethodBefore("searchClientLogs", argsNames_1948, argsValues_1949);
                     ctx.regLocalFuture();
-                    const resultFuture = (typeof (localApi as any).searchClientLogsArguments === "function" ? (localApi as any).searchClientLogsArguments(argsObject_1901) : localApi.searchClientLogs(uid_1894, query_1895, limit_1896));
-                    ctx.invokeLocalMethodAfter("searchClientLogs", resultFuture, argsNames_1902, argsValues_1903);
-                    resultFuture.to((v_1905: ClientLogEntry[]) =>  {
-                        const data_1904 = new DataInOut();
-                        SerializerPackNumber.INSTANCE.put(data_1904, v_1905.length);
-                        for (const el_1906 of v_1905)  {
-                            ClientLogEntry.META.serialize(ctx, el_1906, data_1904);
+                    const resultFuture = (typeof (localApi as any).searchClientLogsArguments === "function" ? (localApi as any).searchClientLogsArguments(argsObject_1947) : localApi.searchClientLogs(uid_1940, query_1941, limit_1942));
+                    ctx.invokeLocalMethodAfter("searchClientLogs", resultFuture, argsNames_1948, argsValues_1949);
+                    resultFuture.to((v_1951: ClientLogEntry[]) =>  {
+                        const data_1950 = new DataInOut();
+                        SerializerPackNumber.INSTANCE.put(data_1950, v_1951.length);
+                        for (const el_1952 of v_1951)  {
+                            ClientLogEntry.META.serialize(ctx, el_1952, data_1950);
                             
                         }
-                        ctx.sendResultToRemote(reqId_1893, data_1904.toArray());
+                        ctx.sendResultToRemote(reqId_1939, data_1950.toArray());
                         
                     }
                     );
@@ -15141,26 +15504,26 @@ export class AuthorizedApiMetaImpl implements FastMetaApi<AuthorizedApi, Authori
                     
                 }
                 case 31:  {
-                    const reqId_1907 = dataIn.readInt();
-                    let uid_1908: UUID;
-                    let limit_1909: number;
-                    uid_1908 = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    limit_1909 = dataIn.readInt();
-                    const argsObject_1910 = new AuthorizedApiGetClientConnectionsArguments(uid_1908, limit_1909);
-                    const argsNames_1911: string[] = ["uid", "limit"];
-                    const argsValues_1912: any[] = [uid_1908, limit_1909];
-                    ctx.invokeLocalMethodBefore("getClientConnections", argsNames_1911, argsValues_1912);
+                    const reqId_1953 = dataIn.readInt();
+                    let uid_1954: UUID;
+                    let limit_1955: number;
+                    uid_1954 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    limit_1955 = dataIn.readInt();
+                    const argsObject_1956 = new AuthorizedApiGetClientConnectionsArguments(uid_1954, limit_1955);
+                    const argsNames_1957: string[] = ["uid", "limit"];
+                    const argsValues_1958: any[] = [uid_1954, limit_1955];
+                    ctx.invokeLocalMethodBefore("getClientConnections", argsNames_1957, argsValues_1958);
                     ctx.regLocalFuture();
-                    const resultFuture = (typeof (localApi as any).getClientConnectionsArguments === "function" ? (localApi as any).getClientConnectionsArguments(argsObject_1910) : localApi.getClientConnections(uid_1908, limit_1909));
-                    ctx.invokeLocalMethodAfter("getClientConnections", resultFuture, argsNames_1911, argsValues_1912);
-                    resultFuture.to((v_1914: ClientConnectionInfo[]) =>  {
-                        const data_1913 = new DataInOut();
-                        SerializerPackNumber.INSTANCE.put(data_1913, v_1914.length);
-                        for (const el_1915 of v_1914)  {
-                            ClientConnectionInfo.META.serialize(ctx, el_1915, data_1913);
+                    const resultFuture = (typeof (localApi as any).getClientConnectionsArguments === "function" ? (localApi as any).getClientConnectionsArguments(argsObject_1956) : localApi.getClientConnections(uid_1954, limit_1955));
+                    ctx.invokeLocalMethodAfter("getClientConnections", resultFuture, argsNames_1957, argsValues_1958);
+                    resultFuture.to((v_1960: ClientConnectionInfo[]) =>  {
+                        const data_1959 = new DataInOut();
+                        SerializerPackNumber.INSTANCE.put(data_1959, v_1960.length);
+                        for (const el_1961 of v_1960)  {
+                            ClientConnectionInfo.META.serialize(ctx, el_1961, data_1959);
                             
                         }
-                        ctx.sendResultToRemote(reqId_1907, data_1913.toArray());
+                        ctx.sendResultToRemote(reqId_1953, data_1959.toArray());
                         
                     }
                     );
@@ -15168,30 +15531,30 @@ export class AuthorizedApiMetaImpl implements FastMetaApi<AuthorizedApi, Authori
                     
                 }
                 case 32:  {
-                    const reqId_1916 = dataIn.readInt();
-                    let uid_1917: UUID;
-                    let fromTime_1918: bigint;
-                    let toTime_1919: bigint;
-                    let limit_1920: number;
-                    uid_1917 = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    fromTime_1918 = dataIn.readLong();
-                    toTime_1919 = dataIn.readLong();
-                    limit_1920 = dataIn.readInt();
-                    const argsObject_1921 = new AuthorizedApiGetClientMessagesArguments(uid_1917, fromTime_1918, toTime_1919, limit_1920);
-                    const argsNames_1922: string[] = ["uid", "fromTime", "toTime", "limit"];
-                    const argsValues_1923: any[] = [uid_1917, fromTime_1918, toTime_1919, limit_1920];
-                    ctx.invokeLocalMethodBefore("getClientMessages", argsNames_1922, argsValues_1923);
+                    const reqId_1962 = dataIn.readInt();
+                    let uid_1963: UUID;
+                    let fromTime_1964: bigint;
+                    let toTime_1965: bigint;
+                    let limit_1966: number;
+                    uid_1963 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    fromTime_1964 = dataIn.readLong();
+                    toTime_1965 = dataIn.readLong();
+                    limit_1966 = dataIn.readInt();
+                    const argsObject_1967 = new AuthorizedApiGetClientMessagesArguments(uid_1963, fromTime_1964, toTime_1965, limit_1966);
+                    const argsNames_1968: string[] = ["uid", "fromTime", "toTime", "limit"];
+                    const argsValues_1969: any[] = [uid_1963, fromTime_1964, toTime_1965, limit_1966];
+                    ctx.invokeLocalMethodBefore("getClientMessages", argsNames_1968, argsValues_1969);
                     ctx.regLocalFuture();
-                    const resultFuture = (typeof (localApi as any).getClientMessagesArguments === "function" ? (localApi as any).getClientMessagesArguments(argsObject_1921) : localApi.getClientMessages(uid_1917, fromTime_1918, toTime_1919, limit_1920));
-                    ctx.invokeLocalMethodAfter("getClientMessages", resultFuture, argsNames_1922, argsValues_1923);
-                    resultFuture.to((v_1925: MessageInfo[]) =>  {
-                        const data_1924 = new DataInOut();
-                        SerializerPackNumber.INSTANCE.put(data_1924, v_1925.length);
-                        for (const el_1926 of v_1925)  {
-                            MessageInfo.META.serialize(ctx, el_1926, data_1924);
+                    const resultFuture = (typeof (localApi as any).getClientMessagesArguments === "function" ? (localApi as any).getClientMessagesArguments(argsObject_1967) : localApi.getClientMessages(uid_1963, fromTime_1964, toTime_1965, limit_1966));
+                    ctx.invokeLocalMethodAfter("getClientMessages", resultFuture, argsNames_1968, argsValues_1969);
+                    resultFuture.to((v_1971: MessageInfo[]) =>  {
+                        const data_1970 = new DataInOut();
+                        SerializerPackNumber.INSTANCE.put(data_1970, v_1971.length);
+                        for (const el_1972 of v_1971)  {
+                            MessageInfo.META.serialize(ctx, el_1972, data_1970);
                             
                         }
-                        ctx.sendResultToRemote(reqId_1916, data_1924.toArray());
+                        ctx.sendResultToRemote(reqId_1962, data_1970.toArray());
                         
                     }
                     );
@@ -15199,32 +15562,32 @@ export class AuthorizedApiMetaImpl implements FastMetaApi<AuthorizedApi, Authori
                     
                 }
                 case 33:  {
-                    let delayMillis_1928: bigint;
-                    delayMillis_1928 = dataIn.readLong();
-                    const argsObject_1929 = new AuthorizedApiSetNextReadDelayArguments(delayMillis_1928);
-                    const argsNames_1930: string[] = ["delayMillis"];
-                    const argsValues_1931: any[] = [delayMillis_1928];
-                    ctx.invokeLocalMethodBefore("setNextReadDelay", argsNames_1930, argsValues_1931);
-                    (typeof (localApi as any).setNextReadDelayArguments === "function" ? (localApi as any).setNextReadDelayArguments(argsObject_1929) : localApi.setNextReadDelay(delayMillis_1928));
-                    ctx.invokeLocalMethodAfter("setNextReadDelay", null, argsNames_1930, argsValues_1931);
+                    let delayMillis_1974: bigint;
+                    delayMillis_1974 = dataIn.readLong();
+                    const argsObject_1975 = new AuthorizedApiSetNextReadDelayArguments(delayMillis_1974);
+                    const argsNames_1976: string[] = ["delayMillis"];
+                    const argsValues_1977: any[] = [delayMillis_1974];
+                    ctx.invokeLocalMethodBefore("setNextReadDelay", argsNames_1976, argsValues_1977);
+                    (typeof (localApi as any).setNextReadDelayArguments === "function" ? (localApi as any).setNextReadDelayArguments(argsObject_1975) : localApi.setNextReadDelay(delayMillis_1974));
+                    ctx.invokeLocalMethodAfter("setNextReadDelay", null, argsNames_1976, argsValues_1977);
                     break;
                     
                 }
                 case 34:  {
-                    const reqId_1932 = dataIn.readInt();
-                    let uid_1933: UUID;
-                    uid_1933 = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    const argsObject_1934 = new AuthorizedApiGetUapArguments(uid_1933);
-                    const argsNames_1935: string[] = ["uid"];
-                    const argsValues_1936: any[] = [uid_1933];
-                    ctx.invokeLocalMethodBefore("getUap", argsNames_1935, argsValues_1936);
+                    const reqId_1978 = dataIn.readInt();
+                    let uid_1979: UUID;
+                    uid_1979 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    const argsObject_1980 = new AuthorizedApiGetUapArguments(uid_1979);
+                    const argsNames_1981: string[] = ["uid"];
+                    const argsValues_1982: any[] = [uid_1979];
+                    ctx.invokeLocalMethodBefore("getUap", argsNames_1981, argsValues_1982);
                     ctx.regLocalFuture();
-                    const resultFuture = (typeof (localApi as any).getUapArguments === "function" ? (localApi as any).getUapArguments(argsObject_1934) : localApi.getUap(uid_1933));
-                    ctx.invokeLocalMethodAfter("getUap", resultFuture, argsNames_1935, argsValues_1936);
-                    resultFuture.to((v_1938: Uap) =>  {
-                        const data_1937 = new DataInOut();
-                        Uap.META.serialize(ctx, v_1938, data_1937);
-                        ctx.sendResultToRemote(reqId_1932, data_1937.toArray());
+                    const resultFuture = (typeof (localApi as any).getUapArguments === "function" ? (localApi as any).getUapArguments(argsObject_1980) : localApi.getUap(uid_1979));
+                    ctx.invokeLocalMethodAfter("getUap", resultFuture, argsNames_1981, argsValues_1982);
+                    resultFuture.to((v_1984: Uap) =>  {
+                        const data_1983 = new DataInOut();
+                        Uap.META.serialize(ctx, v_1984, data_1983);
+                        ctx.sendResultToRemote(reqId_1978, data_1983.toArray());
                         
                     }
                     );
@@ -15232,16 +15595,16 @@ export class AuthorizedApiMetaImpl implements FastMetaApi<AuthorizedApi, Authori
                     
                 }
                 case 42:  {
-                    const reqId_1951 = dataIn.readInt();
-                    const argsObject_1952 = new AuthorizedApiSelfDestructArguments();
-                    const argsNames_1953: string[] = [];
-                    const argsValues_1954: any[] = [];
-                    ctx.invokeLocalMethodBefore("selfDestruct", argsNames_1953, argsValues_1954);
+                    const reqId_1985 = dataIn.readInt();
+                    const argsObject_1986 = new AuthorizedApiSelfDestructArguments();
+                    const argsNames_1987: string[] = [];
+                    const argsValues_1988: any[] = [];
+                    ctx.invokeLocalMethodBefore("selfDestruct", argsNames_1987, argsValues_1988);
                     ctx.regLocalFuture();
-                    const resultFuture = (typeof (localApi as any).selfDestructArguments === "function" ? (localApi as any).selfDestructArguments(argsObject_1952) : localApi.selfDestruct());
-                    ctx.invokeLocalMethodAfter("selfDestruct", resultFuture, argsNames_1953, argsValues_1954);
+                    const resultFuture = (typeof (localApi as any).selfDestructArguments === "function" ? (localApi as any).selfDestructArguments(argsObject_1986) : localApi.selfDestruct());
+                    ctx.invokeLocalMethodAfter("selfDestruct", resultFuture, argsNames_1987, argsValues_1988);
                     resultFuture.to(() =>  {
-                        ctx.sendResultToRemoteNoData(reqId_1951);
+                        ctx.sendResultToRemoteNoData(reqId_1985);
                         
                     }
                     );
@@ -15249,22 +15612,22 @@ export class AuthorizedApiMetaImpl implements FastMetaApi<AuthorizedApi, Authori
                     
                 }
                 case 43:  {
-                    const reqId_1955 = dataIn.readInt();
-                    const argsObject_1956 = new AuthorizedApiGetServersArguments();
-                    const argsNames_1957: string[] = [];
-                    const argsValues_1958: any[] = [];
-                    ctx.invokeLocalMethodBefore("getServers", argsNames_1957, argsValues_1958);
+                    const reqId_1989 = dataIn.readInt();
+                    const argsObject_1990 = new AuthorizedApiGetServersArguments();
+                    const argsNames_1991: string[] = [];
+                    const argsValues_1992: any[] = [];
+                    ctx.invokeLocalMethodBefore("getServers", argsNames_1991, argsValues_1992);
                     ctx.regLocalFuture();
-                    const resultFuture = (typeof (localApi as any).getServersArguments === "function" ? (localApi as any).getServersArguments(argsObject_1956) : localApi.getServers());
-                    ctx.invokeLocalMethodAfter("getServers", resultFuture, argsNames_1957, argsValues_1958);
-                    resultFuture.to((v_1960: ServerDescriptorWithGeo[]) =>  {
-                        const data_1959 = new DataInOut();
-                        SerializerPackNumber.INSTANCE.put(data_1959, v_1960.length);
-                        for (const el_1961 of v_1960)  {
-                            ServerDescriptorWithGeo.META.serialize(ctx, el_1961, data_1959);
+                    const resultFuture = (typeof (localApi as any).getServersArguments === "function" ? (localApi as any).getServersArguments(argsObject_1990) : localApi.getServers());
+                    ctx.invokeLocalMethodAfter("getServers", resultFuture, argsNames_1991, argsValues_1992);
+                    resultFuture.to((v_1994: ServerDescriptorWithGeo[]) =>  {
+                        const data_1993 = new DataInOut();
+                        SerializerPackNumber.INSTANCE.put(data_1993, v_1994.length);
+                        for (const el_1995 of v_1994)  {
+                            ServerDescriptorWithGeo.META.serialize(ctx, el_1995, data_1993);
                             
                         }
-                        ctx.sendResultToRemote(reqId_1955, data_1959.toArray());
+                        ctx.sendResultToRemote(reqId_1989, data_1993.toArray());
                         
                     }
                     );
@@ -15272,20 +15635,20 @@ export class AuthorizedApiMetaImpl implements FastMetaApi<AuthorizedApi, Authori
                     
                 }
                 case 35:  {
-                    const reqId_1962 = dataIn.readInt();
-                    let uid_1963: UUID;
-                    uid_1963 = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    const argsObject_1964 = new AuthorizedApiGetClientTimingArguments(uid_1963);
-                    const argsNames_1965: string[] = ["uid"];
-                    const argsValues_1966: any[] = [uid_1963];
-                    ctx.invokeLocalMethodBefore("getClientTiming", argsNames_1965, argsValues_1966);
+                    const reqId_1996 = dataIn.readInt();
+                    let uid_1997: UUID;
+                    uid_1997 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    const argsObject_1998 = new AuthorizedApiGetClientTimingArguments(uid_1997);
+                    const argsNames_1999: string[] = ["uid"];
+                    const argsValues_2000: any[] = [uid_1997];
+                    ctx.invokeLocalMethodBefore("getClientTiming", argsNames_1999, argsValues_2000);
                     ctx.regLocalFuture();
-                    const resultFuture = (typeof (localApi as any).getClientTimingArguments === "function" ? (localApi as any).getClientTimingArguments(argsObject_1964) : localApi.getClientTiming(uid_1963));
-                    ctx.invokeLocalMethodAfter("getClientTiming", resultFuture, argsNames_1965, argsValues_1966);
-                    resultFuture.to((v_1968: ClientTiming) =>  {
-                        const data_1967 = new DataInOut();
-                        ClientTiming.META.serialize(ctx, v_1968, data_1967);
-                        ctx.sendResultToRemote(reqId_1962, data_1967.toArray());
+                    const resultFuture = (typeof (localApi as any).getClientTimingArguments === "function" ? (localApi as any).getClientTimingArguments(argsObject_1998) : localApi.getClientTiming(uid_1997));
+                    ctx.invokeLocalMethodAfter("getClientTiming", resultFuture, argsNames_1999, argsValues_2000);
+                    resultFuture.to((v_2002: ClientTiming) =>  {
+                        const data_2001 = new DataInOut();
+                        ClientTiming.META.serialize(ctx, v_2002, data_2001);
+                        ctx.sendResultToRemote(reqId_1996, data_2001.toArray());
                         
                     }
                     );
@@ -15293,18 +15656,18 @@ export class AuthorizedApiMetaImpl implements FastMetaApi<AuthorizedApi, Authori
                     
                 }
                 case 36:  {
-                    const reqId_1969 = dataIn.readInt();
-                    let durationMs_1970: bigint;
-                    durationMs_1970 = dataIn.readLong();
-                    const argsObject_1971 = new AuthorizedApiOpenReceiveWindowArguments(durationMs_1970);
-                    const argsNames_1972: string[] = ["durationMs"];
-                    const argsValues_1973: any[] = [durationMs_1970];
-                    ctx.invokeLocalMethodBefore("openReceiveWindow", argsNames_1972, argsValues_1973);
+                    const reqId_2003 = dataIn.readInt();
+                    let durationMs_2004: bigint;
+                    durationMs_2004 = dataIn.readLong();
+                    const argsObject_2005 = new AuthorizedApiOpenReceiveWindowArguments(durationMs_2004);
+                    const argsNames_2006: string[] = ["durationMs"];
+                    const argsValues_2007: any[] = [durationMs_2004];
+                    ctx.invokeLocalMethodBefore("openReceiveWindow", argsNames_2006, argsValues_2007);
                     ctx.regLocalFuture();
-                    const resultFuture = (typeof (localApi as any).openReceiveWindowArguments === "function" ? (localApi as any).openReceiveWindowArguments(argsObject_1971) : localApi.openReceiveWindow(durationMs_1970));
-                    ctx.invokeLocalMethodAfter("openReceiveWindow", resultFuture, argsNames_1972, argsValues_1973);
+                    const resultFuture = (typeof (localApi as any).openReceiveWindowArguments === "function" ? (localApi as any).openReceiveWindowArguments(argsObject_2005) : localApi.openReceiveWindow(durationMs_2004));
+                    ctx.invokeLocalMethodAfter("openReceiveWindow", resultFuture, argsNames_2006, argsValues_2007);
                     resultFuture.to(() =>  {
-                        ctx.sendResultToRemoteNoData(reqId_1969);
+                        ctx.sendResultToRemoteNoData(reqId_2003);
                         
                     }
                     );
@@ -15312,62 +15675,92 @@ export class AuthorizedApiMetaImpl implements FastMetaApi<AuthorizedApi, Authori
                     
                 }
                 case 44:  {
-                    let version_1975: number;
-                    version_1975 = dataIn.readInt();
-                    const argsObject_1976 = new AuthorizedApiSwitchVersionArguments(version_1975);
-                    const argsNames_1977: string[] = ["version"];
-                    const argsValues_1978: any[] = [version_1975];
-                    ctx.invokeLocalMethodBefore("switchVersion", argsNames_1977, argsValues_1978);
-                    (typeof (localApi as any).switchVersionArguments === "function" ? (localApi as any).switchVersionArguments(argsObject_1976) : localApi.switchVersion(version_1975));
-                    ctx.invokeLocalMethodAfter("switchVersion", null, argsNames_1977, argsValues_1978);
+                    let version_2009: number;
+                    version_2009 = dataIn.readInt();
+                    const argsObject_2010 = new AuthorizedApiSwitchVersionArguments(version_2009);
+                    const argsNames_2011: string[] = ["version"];
+                    const argsValues_2012: any[] = [version_2009];
+                    ctx.invokeLocalMethodBefore("switchVersion", argsNames_2011, argsValues_2012);
+                    (typeof (localApi as any).switchVersionArguments === "function" ? (localApi as any).switchVersionArguments(argsObject_2010) : localApi.switchVersion(version_2009));
+                    ctx.invokeLocalMethodAfter("switchVersion", null, argsNames_2011, argsValues_2012);
                     break;
                     
                 }
                 case 45:  {
-                    let startsInMs_1980: bigint;
-                    let durationMs_1981: bigint;
-                    startsInMs_1980 = dataIn.readLong();
-                    durationMs_1981 = dataIn.readLong();
-                    const argsObject_1982 = new AuthorizedApiSetReceiveWindowArguments(startsInMs_1980, durationMs_1981);
-                    const argsNames_1983: string[] = ["startsInMs", "durationMs"];
-                    const argsValues_1984: any[] = [startsInMs_1980, durationMs_1981];
-                    ctx.invokeLocalMethodBefore("setReceiveWindow", argsNames_1983, argsValues_1984);
-                    (typeof (localApi as any).setReceiveWindowArguments === "function" ? (localApi as any).setReceiveWindowArguments(argsObject_1982) : localApi.setReceiveWindow(startsInMs_1980, durationMs_1981));
-                    ctx.invokeLocalMethodAfter("setReceiveWindow", null, argsNames_1983, argsValues_1984);
+                    let startsInMs_2014: bigint;
+                    let durationMs_2015: bigint;
+                    startsInMs_2014 = dataIn.readLong();
+                    durationMs_2015 = dataIn.readLong();
+                    const argsObject_2016 = new AuthorizedApiSetReceiveWindowArguments(startsInMs_2014, durationMs_2015);
+                    const argsNames_2017: string[] = ["startsInMs", "durationMs"];
+                    const argsValues_2018: any[] = [startsInMs_2014, durationMs_2015];
+                    ctx.invokeLocalMethodBefore("setReceiveWindow", argsNames_2017, argsValues_2018);
+                    (typeof (localApi as any).setReceiveWindowArguments === "function" ? (localApi as any).setReceiveWindowArguments(argsObject_2016) : localApi.setReceiveWindow(startsInMs_2014, durationMs_2015));
+                    ctx.invokeLocalMethodAfter("setReceiveWindow", null, argsNames_2017, argsValues_2018);
                     break;
                     
                 }
                 case 46:  {
-                    let testId_1986: number;
-                    let sequence_1987: number;
-                    let payload_1988: Uint8Array;
-                    testId_1986 = dataIn.readInt();
-                    sequence_1987 = dataIn.readInt();
-                    const len_1990 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
-                    const bytes_1991 = dataIn.readBytes(len_1990);
-                    payload_1988 = bytes_1991;
-                    const argsObject_1992 = new AuthorizedApiProbePacketArguments(testId_1986, sequence_1987, payload_1988);
-                    const argsNames_1993: string[] = ["testId", "sequence", "payload"];
-                    const argsValues_1994: any[] = [testId_1986, sequence_1987, payload_1988];
-                    ctx.invokeLocalMethodBefore("probePacket", argsNames_1993, argsValues_1994);
-                    (typeof (localApi as any).probePacketArguments === "function" ? (localApi as any).probePacketArguments(argsObject_1992) : localApi.probePacket(testId_1986, sequence_1987, payload_1988));
-                    ctx.invokeLocalMethodAfter("probePacket", null, argsNames_1993, argsValues_1994);
+                    let testId_2020: number;
+                    let sequence_2021: number;
+                    let payload_2022: Uint8Array;
+                    testId_2020 = dataIn.readInt();
+                    sequence_2021 = dataIn.readInt();
+                    const len_2024 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
+                    const bytes_2025 = dataIn.readBytes(len_2024);
+                    payload_2022 = bytes_2025;
+                    const argsObject_2026 = new AuthorizedApiProbePacketArguments(testId_2020, sequence_2021, payload_2022);
+                    const argsNames_2027: string[] = ["testId", "sequence", "payload"];
+                    const argsValues_2028: any[] = [testId_2020, sequence_2021, payload_2022];
+                    ctx.invokeLocalMethodBefore("probePacket", argsNames_2027, argsValues_2028);
+                    (typeof (localApi as any).probePacketArguments === "function" ? (localApi as any).probePacketArguments(argsObject_2026) : localApi.probePacket(testId_2020, sequence_2021, payload_2022));
+                    ctx.invokeLocalMethodAfter("probePacket", null, argsNames_2027, argsValues_2028);
                     break;
                     
                 }
                 case 47:  {
-                    let testId_1996: number;
-                    let firstSequence_1997: number;
-                    let count_1998: number;
-                    testId_1996 = dataIn.readInt();
-                    firstSequence_1997 = dataIn.readInt();
-                    count_1998 = dataIn.readInt();
-                    const argsObject_1999 = new AuthorizedApiRequestProbeReportArguments(testId_1996, firstSequence_1997, count_1998);
-                    const argsNames_2000: string[] = ["testId", "firstSequence", "count"];
-                    const argsValues_2001: any[] = [testId_1996, firstSequence_1997, count_1998];
-                    ctx.invokeLocalMethodBefore("requestProbeReport", argsNames_2000, argsValues_2001);
-                    (typeof (localApi as any).requestProbeReportArguments === "function" ? (localApi as any).requestProbeReportArguments(argsObject_1999) : localApi.requestProbeReport(testId_1996, firstSequence_1997, count_1998));
-                    ctx.invokeLocalMethodAfter("requestProbeReport", null, argsNames_2000, argsValues_2001);
+                    let testId_2030: number;
+                    let firstSequence_2031: number;
+                    let count_2032: number;
+                    testId_2030 = dataIn.readInt();
+                    firstSequence_2031 = dataIn.readInt();
+                    count_2032 = dataIn.readInt();
+                    const argsObject_2033 = new AuthorizedApiRequestProbeReportArguments(testId_2030, firstSequence_2031, count_2032);
+                    const argsNames_2034: string[] = ["testId", "firstSequence", "count"];
+                    const argsValues_2035: any[] = [testId_2030, firstSequence_2031, count_2032];
+                    ctx.invokeLocalMethodBefore("requestProbeReport", argsNames_2034, argsValues_2035);
+                    (typeof (localApi as any).requestProbeReportArguments === "function" ? (localApi as any).requestProbeReportArguments(argsObject_2033) : localApi.requestProbeReport(testId_2030, firstSequence_2031, count_2032));
+                    ctx.invokeLocalMethodAfter("requestProbeReport", null, argsNames_2034, argsValues_2035);
+                    break;
+                    
+                }
+                case 73:  {
+                    let requestId_2037: UUID;
+                    let receiver_2038: UUID;
+                    let action_2039: string;
+                    let scope_2040: string;
+                    let source_2041: UUID;
+                    let depth_2042: number;
+                    requestId_2037 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    receiver_2038 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    let stringBytes_2043: Uint8Array;
+                    const len_2045 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
+                    const bytes_2046 = dataIn.readBytes(len_2045);
+                    stringBytes_2043 = bytes_2046;
+                    action_2039 = new TextDecoder('utf-8').decode(stringBytes_2043);
+                    let stringBytes_2047: Uint8Array;
+                    const len_2049 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
+                    const bytes_2050 = dataIn.readBytes(len_2049);
+                    stringBytes_2047 = bytes_2050;
+                    scope_2040 = new TextDecoder('utf-8').decode(stringBytes_2047);
+                    source_2041 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    depth_2042 = dataIn.readInt();
+                    const argsObject_2051 = new AuthorizedApiInboxArguments(requestId_2037, receiver_2038, action_2039, scope_2040, source_2041, depth_2042);
+                    const argsNames_2052: string[] = ["requestId", "receiver", "action", "scope", "source", "depth"];
+                    const argsValues_2053: any[] = [requestId_2037, receiver_2038, action_2039, scope_2040, source_2041, depth_2042];
+                    ctx.invokeLocalMethodBefore("inbox", argsNames_2052, argsValues_2053);
+                    (typeof (localApi as any).inboxArguments === "function" ? (localApi as any).inboxArguments(argsObject_2051) : localApi.inbox(requestId_2037, receiver_2038, action_2039, scope_2040, source_2041, depth_2042));
+                    ctx.invokeLocalMethodAfter("inbox", null, argsNames_2052, argsValues_2053);
                     break;
                     
                 }
@@ -15395,694 +15788,500 @@ export class AuthorizedApiMetaImpl implements FastMetaApi<AuthorizedApi, Authori
         this.makeLocal_fromDataIn(ctx, new DataInOutStatic(data), localApi);
         
     }
-    makeRemote(sCtx_2002: MetaContext): AuthorizedApiRemote  {
+    makeRemote(sCtx_2054: MetaContext): AuthorizedApiRemote  {
         const remoteApiImpl =  {
             destroy: (_force: boolean): AFuture =>  {
-                sCtx_2002.close();
+                sCtx_2054.close();
                 return AFuture.completed();
                 
             }
             , flush: (): void =>  {
-                sCtx_2002.flush();
+                sCtx_2054.flush();
                 
             }
-            , getFastMetaContext: () => sCtx_2002, as: <T, R extends RemoteApi>(meta: FastMetaApi<T, R>): R => sCtx_2002.makeRemote(meta), backId: (id: number): void =>  {
-                const dataOut_2004 = new DataInOut();
-                dataOut_2004.writeByte(3);
-                const argsNames_2006: string[] = ["id"];
-                const argsValues_2007: any[] = [id];
-                sCtx_2002.invokeRemoteMethodAfter("backId", null, argsNames_2006, argsValues_2007);
-                dataOut_2004.writeByte(id);
-                sCtx_2002.sendToRemote(dataOut_2004.toArray());
+            , getFastMetaContext: () => sCtx_2054, as: <T, R extends RemoteApi>(meta: FastMetaApi<T, R>): R => sCtx_2054.makeRemote(meta), backId: (id: number): void =>  {
+                const dataOut_2056 = new DataInOut();
+                dataOut_2056.writeByte(3);
+                const argsNames_2058: string[] = ["id"];
+                const argsValues_2059: any[] = [id];
+                sCtx_2054.invokeRemoteMethodAfter("backId", null, argsNames_2058, argsValues_2059);
+                dataOut_2056.writeByte(id);
+                sCtx_2054.sendToRemote(dataOut_2056.toArray());
                 
             }
             , ping: (nextConnectMsDuration: bigint, rxWindowMs: bigint): void =>  {
-                const dataOut_2009 = new DataInOut();
-                dataOut_2009.writeByte(4);
-                const argsNames_2011: string[] = ["nextConnectMsDuration", "rxWindowMs"];
-                const argsValues_2012: any[] = [nextConnectMsDuration, rxWindowMs];
-                sCtx_2002.invokeRemoteMethodAfter("ping", null, argsNames_2011, argsValues_2012);
-                dataOut_2009.writeLong(nextConnectMsDuration);
-                dataOut_2009.writeLong(rxWindowMs);
-                sCtx_2002.sendToRemote(dataOut_2009.toArray());
+                const dataOut_2061 = new DataInOut();
+                dataOut_2061.writeByte(4);
+                const argsNames_2063: string[] = ["nextConnectMsDuration", "rxWindowMs"];
+                const argsValues_2064: any[] = [nextConnectMsDuration, rxWindowMs];
+                sCtx_2054.invokeRemoteMethodAfter("ping", null, argsNames_2063, argsValues_2064);
+                dataOut_2061.writeLong(nextConnectMsDuration);
+                dataOut_2061.writeLong(rxWindowMs);
+                sCtx_2054.sendToRemote(dataOut_2061.toArray());
                 
             }
             , client: (uid: UUID, stream: ClientApiStream): void =>  {
-                const dataOut_2014 = new DataInOut();
-                dataOut_2014.writeByte(5);
-                const argsNames_2016: string[] = ["uid", "stream"];
-                const argsValues_2017: any[] = [uid, stream];
-                sCtx_2002.invokeRemoteMethodAfter("client", null, argsNames_2016, argsValues_2017);
-                FastMeta.META_UUID.serialize(sCtx_2002, uid, dataOut_2014);
-                ClientApiStream.META.serialize(sCtx_2002, stream, dataOut_2014);
-                sCtx_2002.sendToRemote(dataOut_2014.toArray());
+                const dataOut_2066 = new DataInOut();
+                dataOut_2066.writeByte(5);
+                const argsNames_2068: string[] = ["uid", "stream"];
+                const argsValues_2069: any[] = [uid, stream];
+                sCtx_2054.invokeRemoteMethodAfter("client", null, argsNames_2068, argsValues_2069);
+                FastMeta.META_UUID.serialize(sCtx_2054, uid, dataOut_2066);
+                ClientApiStream.META.serialize(sCtx_2054, stream, dataOut_2066);
+                sCtx_2054.sendToRemote(dataOut_2066.toArray());
                 
             }
             , sendMessage: (msg: Message): void =>  {
-                const dataOut_2019 = new DataInOut();
-                dataOut_2019.writeByte(6);
-                const argsNames_2021: string[] = ["msg"];
-                const argsValues_2022: any[] = [msg];
-                sCtx_2002.invokeRemoteMethodAfter("sendMessage", null, argsNames_2021, argsValues_2022);
-                Message.META.serialize(sCtx_2002, msg, dataOut_2019);
-                sCtx_2002.sendToRemote(dataOut_2019.toArray());
+                const dataOut_2071 = new DataInOut();
+                dataOut_2071.writeByte(6);
+                const argsNames_2073: string[] = ["msg"];
+                const argsValues_2074: any[] = [msg];
+                sCtx_2054.invokeRemoteMethodAfter("sendMessage", null, argsNames_2073, argsValues_2074);
+                Message.META.serialize(sCtx_2054, msg, dataOut_2071);
+                sCtx_2054.sendToRemote(dataOut_2071.toArray());
                 
             }
             , sendMessages: (msg: Message[]): void =>  {
-                const dataOut_2024 = new DataInOut();
-                dataOut_2024.writeByte(7);
-                const argsNames_2026: string[] = ["msg"];
-                const argsValues_2027: any[] = [msg];
-                sCtx_2002.invokeRemoteMethodAfter("sendMessages", null, argsNames_2026, argsValues_2027);
-                SerializerPackNumber.INSTANCE.put(dataOut_2024, msg.length);
-                for (const el_2028 of msg)  {
-                    Message.META.serialize(sCtx_2002, el_2028, dataOut_2024);
+                const dataOut_2076 = new DataInOut();
+                dataOut_2076.writeByte(7);
+                const argsNames_2078: string[] = ["msg"];
+                const argsValues_2079: any[] = [msg];
+                sCtx_2054.invokeRemoteMethodAfter("sendMessages", null, argsNames_2078, argsValues_2079);
+                SerializerPackNumber.INSTANCE.put(dataOut_2076, msg.length);
+                for (const el_2080 of msg)  {
+                    Message.META.serialize(sCtx_2054, el_2080, dataOut_2076);
                     
                 }
-                sCtx_2002.sendToRemote(dataOut_2024.toArray());
+                sCtx_2054.sendToRemote(dataOut_2076.toArray());
                 
             }
             , sendMulticast: (uids: UUID[], data: Uint8Array): void =>  {
-                const dataOut_2030 = new DataInOut();
-                dataOut_2030.writeByte(37);
-                const argsNames_2032: string[] = ["uids", "data"];
-                const argsValues_2033: any[] = [uids, data];
-                sCtx_2002.invokeRemoteMethodAfter("sendMulticast", null, argsNames_2032, argsValues_2033);
-                SerializerPackNumber.INSTANCE.put(dataOut_2030, uids.length);
-                for (const el_2034 of uids)  {
-                    FastMeta.META_UUID.serialize(sCtx_2002, el_2034, dataOut_2030);
+                const dataOut_2082 = new DataInOut();
+                dataOut_2082.writeByte(37);
+                const argsNames_2084: string[] = ["uids", "data"];
+                const argsValues_2085: any[] = [uids, data];
+                sCtx_2054.invokeRemoteMethodAfter("sendMulticast", null, argsNames_2084, argsValues_2085);
+                SerializerPackNumber.INSTANCE.put(dataOut_2082, uids.length);
+                for (const el_2086 of uids)  {
+                    FastMeta.META_UUID.serialize(sCtx_2054, el_2086, dataOut_2082);
                     
                 }
-                SerializerPackNumber.INSTANCE.put(dataOut_2030, data.length);
-                dataOut_2030.write(data);
-                sCtx_2002.sendToRemote(dataOut_2030.toArray());
+                SerializerPackNumber.INSTANCE.put(dataOut_2082, data.length);
+                dataOut_2082.write(data);
+                sCtx_2054.sendToRemote(dataOut_2082.toArray());
                 
             }
             , sendMessageWithResult: (msg: Message): void =>  {
-                const dataOut_2037 = new DataInOut();
-                dataOut_2037.writeByte(39);
-                const argsNames_2039: string[] = ["msg"];
-                const argsValues_2040: any[] = [msg];
-                sCtx_2002.invokeRemoteMethodAfter("sendMessageWithResult", null, argsNames_2039, argsValues_2040);
-                Message.META.serialize(sCtx_2002, msg, dataOut_2037);
-                sCtx_2002.sendToRemote(dataOut_2037.toArray());
+                const dataOut_2089 = new DataInOut();
+                dataOut_2089.writeByte(39);
+                const argsNames_2091: string[] = ["msg"];
+                const argsValues_2092: any[] = [msg];
+                sCtx_2054.invokeRemoteMethodAfter("sendMessageWithResult", null, argsNames_2091, argsValues_2092);
+                Message.META.serialize(sCtx_2054, msg, dataOut_2089);
+                sCtx_2054.sendToRemote(dataOut_2089.toArray());
                 
             }
             , createAccessGroup: (owner: UUID, uids: UUID[]): ARFuture<UUID> =>  {
-                const dataOut_2042 = new DataInOut();
-                dataOut_2042.writeByte(8);
-                const argsNames_2044: string[] = ["owner", "uids"];
-                const argsValues_2045: any[] = [owner, uids];
-                const result_2043 = ARFuture.of<UUID>();
-                sCtx_2002.invokeRemoteMethodAfter("createAccessGroup", result_2043, argsNames_2044, argsValues_2045);
-                const reqId_2041 = sCtx_2002.regFuture( {
+                const dataOut_2094 = new DataInOut();
+                dataOut_2094.writeByte(8);
+                const argsNames_2096: string[] = ["owner", "uids"];
+                const argsValues_2097: any[] = [owner, uids];
+                const result_2095 = ARFuture.of<UUID>();
+                sCtx_2054.invokeRemoteMethodAfter("createAccessGroup", result_2095, argsNames_2096, argsValues_2097);
+                const reqId_2093 = sCtx_2054.regFuture( {
                     onDone: (in_: DataIn) =>  {
-                        (result_2043 as ARFuture<UUID>).tryDone(FastMeta.META_UUID.deserialize(sCtx_2002, in_));
+                        (result_2095 as ARFuture<UUID>).tryDone(FastMeta.META_UUID.deserialize(sCtx_2054, in_));
                         
                     }
                     , onError: (_in_: DataIn) =>  {
-                        result_2043.error(new AetherException("Remote call failed without a typed exception"));
+                        result_2095.error(new AetherException("Remote call failed without a typed exception"));
                         
                     }
                     
                 }
                 );
-                dataOut_2042.writeInt(reqId_2041);
-                FastMeta.META_UUID.serialize(sCtx_2002, owner, dataOut_2042);
-                SerializerPackNumber.INSTANCE.put(dataOut_2042, uids.length);
-                for (const el_2046 of uids)  {
-                    FastMeta.META_UUID.serialize(sCtx_2002, el_2046, dataOut_2042);
+                dataOut_2094.writeInt(reqId_2093);
+                FastMeta.META_UUID.serialize(sCtx_2054, owner, dataOut_2094);
+                SerializerPackNumber.INSTANCE.put(dataOut_2094, uids.length);
+                for (const el_2098 of uids)  {
+                    FastMeta.META_UUID.serialize(sCtx_2054, el_2098, dataOut_2094);
                     
                 }
-                sCtx_2002.sendToRemote(dataOut_2042.toArray());
-                return result_2043;
+                sCtx_2054.sendToRemote(dataOut_2094.toArray());
+                return result_2095;
                 
             }
             , addToAccessGroup: (groupId: UUID, uid: UUID): ARFuture<boolean> =>  {
-                const dataOut_2048 = new DataInOut();
-                dataOut_2048.writeByte(9);
-                const argsNames_2050: string[] = ["groupId", "uid"];
-                const argsValues_2051: any[] = [groupId, uid];
-                const result_2049 = ARFuture.of<boolean>();
-                sCtx_2002.invokeRemoteMethodAfter("addToAccessGroup", result_2049, argsNames_2050, argsValues_2051);
-                const reqId_2047 = sCtx_2002.regFuture( {
+                const dataOut_2100 = new DataInOut();
+                dataOut_2100.writeByte(9);
+                const argsNames_2102: string[] = ["groupId", "uid"];
+                const argsValues_2103: any[] = [groupId, uid];
+                const result_2101 = ARFuture.of<boolean>();
+                sCtx_2054.invokeRemoteMethodAfter("addToAccessGroup", result_2101, argsNames_2102, argsValues_2103);
+                const reqId_2099 = sCtx_2054.regFuture( {
                     onDone: (in_: DataIn) =>  {
-                        (result_2049 as ARFuture<boolean>).tryDone(FastMeta.META_BOOLEAN.deserialize(sCtx_2002, in_));
+                        (result_2101 as ARFuture<boolean>).tryDone(FastMeta.META_BOOLEAN.deserialize(sCtx_2054, in_));
                         
                     }
                     , onError: (_in_: DataIn) =>  {
-                        result_2049.error(new AetherException("Remote call failed without a typed exception"));
+                        result_2101.error(new AetherException("Remote call failed without a typed exception"));
                         
                     }
                     
                 }
                 );
-                dataOut_2048.writeInt(reqId_2047);
-                FastMeta.META_UUID.serialize(sCtx_2002, groupId, dataOut_2048);
-                FastMeta.META_UUID.serialize(sCtx_2002, uid, dataOut_2048);
-                sCtx_2002.sendToRemote(dataOut_2048.toArray());
-                return result_2049;
+                dataOut_2100.writeInt(reqId_2099);
+                FastMeta.META_UUID.serialize(sCtx_2054, groupId, dataOut_2100);
+                FastMeta.META_UUID.serialize(sCtx_2054, uid, dataOut_2100);
+                sCtx_2054.sendToRemote(dataOut_2100.toArray());
+                return result_2101;
                 
             }
             , removeFromAccessGroup: (groupId: UUID, uid: UUID): ARFuture<boolean> =>  {
-                const dataOut_2053 = new DataInOut();
-                dataOut_2053.writeByte(10);
-                const argsNames_2055: string[] = ["groupId", "uid"];
-                const argsValues_2056: any[] = [groupId, uid];
-                const result_2054 = ARFuture.of<boolean>();
-                sCtx_2002.invokeRemoteMethodAfter("removeFromAccessGroup", result_2054, argsNames_2055, argsValues_2056);
-                const reqId_2052 = sCtx_2002.regFuture( {
+                const dataOut_2105 = new DataInOut();
+                dataOut_2105.writeByte(10);
+                const argsNames_2107: string[] = ["groupId", "uid"];
+                const argsValues_2108: any[] = [groupId, uid];
+                const result_2106 = ARFuture.of<boolean>();
+                sCtx_2054.invokeRemoteMethodAfter("removeFromAccessGroup", result_2106, argsNames_2107, argsValues_2108);
+                const reqId_2104 = sCtx_2054.regFuture( {
                     onDone: (in_: DataIn) =>  {
-                        (result_2054 as ARFuture<boolean>).tryDone(FastMeta.META_BOOLEAN.deserialize(sCtx_2002, in_));
+                        (result_2106 as ARFuture<boolean>).tryDone(FastMeta.META_BOOLEAN.deserialize(sCtx_2054, in_));
                         
                     }
                     , onError: (_in_: DataIn) =>  {
-                        result_2054.error(new AetherException("Remote call failed without a typed exception"));
+                        result_2106.error(new AetherException("Remote call failed without a typed exception"));
                         
                     }
                     
                 }
                 );
-                dataOut_2053.writeInt(reqId_2052);
-                FastMeta.META_UUID.serialize(sCtx_2002, groupId, dataOut_2053);
-                FastMeta.META_UUID.serialize(sCtx_2002, uid, dataOut_2053);
-                sCtx_2002.sendToRemote(dataOut_2053.toArray());
-                return result_2054;
+                dataOut_2105.writeInt(reqId_2104);
+                FastMeta.META_UUID.serialize(sCtx_2054, groupId, dataOut_2105);
+                FastMeta.META_UUID.serialize(sCtx_2054, uid, dataOut_2105);
+                sCtx_2054.sendToRemote(dataOut_2105.toArray());
+                return result_2106;
                 
             }
             , checkAccessForSendMessage: (uid: UUID): AFuture =>  {
-                const dataOut_2058 = new DataInOut();
-                dataOut_2058.writeByte(11);
-                const argsNames_2060: string[] = ["uid"];
-                const argsValues_2061: any[] = [uid];
-                const result_2059 = AFuture.make();
-                sCtx_2002.invokeRemoteMethodAfter("checkAccessForSendMessage", result_2059, argsNames_2060, argsValues_2061);
-                const reqId_2057 = sCtx_2002.regFuture( {
+                const dataOut_2110 = new DataInOut();
+                dataOut_2110.writeByte(11);
+                const argsNames_2112: string[] = ["uid"];
+                const argsValues_2113: any[] = [uid];
+                const result_2111 = AFuture.make();
+                sCtx_2054.invokeRemoteMethodAfter("checkAccessForSendMessage", result_2111, argsNames_2112, argsValues_2113);
+                const reqId_2109 = sCtx_2054.regFuture( {
                     onDone: (in_: DataIn) =>  {
-                        (result_2059 as AFuture).tryDone();
+                        (result_2111 as AFuture).tryDone();
                         
                     }
                     , onError: (_in_: DataIn) =>  {
-                        result_2059.error(new AetherException("Remote call failed without a typed exception"));
+                        result_2111.error(new AetherException("Remote call failed without a typed exception"));
                         
                     }
                     
                 }
                 );
-                dataOut_2058.writeInt(reqId_2057);
-                FastMeta.META_UUID.serialize(sCtx_2002, uid, dataOut_2058);
-                sCtx_2002.sendToRemote(dataOut_2058.toArray());
-                return result_2059;
+                dataOut_2110.writeInt(reqId_2109);
+                FastMeta.META_UUID.serialize(sCtx_2054, uid, dataOut_2110);
+                sCtx_2054.sendToRemote(dataOut_2110.toArray());
+                return result_2111;
                 
             }
             , resolverServers: (sid: number[]): void =>  {
-                const dataOut_2063 = new DataInOut();
-                dataOut_2063.writeByte(12);
-                const argsNames_2065: string[] = ["sid"];
-                const argsValues_2066: any[] = [sid];
-                sCtx_2002.invokeRemoteMethodAfter("resolverServers", null, argsNames_2065, argsValues_2066);
-                SerializerPackNumber.INSTANCE.put(dataOut_2063, sid.length);
-                for (const el_2067 of sid)  {
-                    dataOut_2063.writeShort(el_2067);
+                const dataOut_2115 = new DataInOut();
+                dataOut_2115.writeByte(12);
+                const argsNames_2117: string[] = ["sid"];
+                const argsValues_2118: any[] = [sid];
+                sCtx_2054.invokeRemoteMethodAfter("resolverServers", null, argsNames_2117, argsValues_2118);
+                SerializerPackNumber.INSTANCE.put(dataOut_2115, sid.length);
+                for (const el_2119 of sid)  {
+                    dataOut_2115.writeShort(el_2119);
                     
                 }
-                sCtx_2002.sendToRemote(dataOut_2063.toArray());
+                sCtx_2054.sendToRemote(dataOut_2115.toArray());
                 
             }
             , resolveClouds: (uids: UUID[]): void =>  {
-                const dataOut_2069 = new DataInOut();
-                dataOut_2069.writeByte(13);
-                const argsNames_2071: string[] = ["uids"];
-                const argsValues_2072: any[] = [uids];
-                sCtx_2002.invokeRemoteMethodAfter("resolveClouds", null, argsNames_2071, argsValues_2072);
-                SerializerPackNumber.INSTANCE.put(dataOut_2069, uids.length);
-                for (const el_2073 of uids)  {
-                    FastMeta.META_UUID.serialize(sCtx_2002, el_2073, dataOut_2069);
+                const dataOut_2121 = new DataInOut();
+                dataOut_2121.writeByte(13);
+                const argsNames_2123: string[] = ["uids"];
+                const argsValues_2124: any[] = [uids];
+                sCtx_2054.invokeRemoteMethodAfter("resolveClouds", null, argsNames_2123, argsValues_2124);
+                SerializerPackNumber.INSTANCE.put(dataOut_2121, uids.length);
+                for (const el_2125 of uids)  {
+                    FastMeta.META_UUID.serialize(sCtx_2054, el_2125, dataOut_2121);
                     
                 }
-                sCtx_2002.sendToRemote(dataOut_2069.toArray());
+                sCtx_2054.sendToRemote(dataOut_2121.toArray());
                 
             }
             , reportAppliedConfig: (configs: AppliedConfig[]): void =>  {
-                const dataOut_2075 = new DataInOut();
-                dataOut_2075.writeByte(38);
-                const argsNames_2077: string[] = ["configs"];
-                const argsValues_2078: any[] = [configs];
-                sCtx_2002.invokeRemoteMethodAfter("reportAppliedConfig", null, argsNames_2077, argsValues_2078);
-                SerializerPackNumber.INSTANCE.put(dataOut_2075, configs.length);
-                for (const el_2079 of configs)  {
-                    AppliedConfig.META.serialize(sCtx_2002, el_2079, dataOut_2075);
+                const dataOut_2127 = new DataInOut();
+                dataOut_2127.writeByte(38);
+                const argsNames_2129: string[] = ["configs"];
+                const argsValues_2130: any[] = [configs];
+                sCtx_2054.invokeRemoteMethodAfter("reportAppliedConfig", null, argsNames_2129, argsValues_2130);
+                SerializerPackNumber.INSTANCE.put(dataOut_2127, configs.length);
+                for (const el_2131 of configs)  {
+                    AppliedConfig.META.serialize(sCtx_2054, el_2131, dataOut_2127);
                     
                 }
-                sCtx_2002.sendToRemote(dataOut_2075.toArray());
+                sCtx_2054.sendToRemote(dataOut_2127.toArray());
                 
             }
             , getAccessGroups: (uid: UUID): ARFuture<UUID[]> =>  {
-                const dataOut_2081 = new DataInOut();
-                dataOut_2081.writeByte(14);
-                const argsNames_2083: string[] = ["uid"];
-                const argsValues_2084: any[] = [uid];
-                const result_2082 = ARFuture.of<UUID[]>();
-                sCtx_2002.invokeRemoteMethodAfter("getAccessGroups", result_2082, argsNames_2083, argsValues_2084);
-                const reqId_2080 = sCtx_2002.regFuture( {
+                const dataOut_2133 = new DataInOut();
+                dataOut_2133.writeByte(14);
+                const argsNames_2135: string[] = ["uid"];
+                const argsValues_2136: any[] = [uid];
+                const result_2134 = ARFuture.of<UUID[]>();
+                sCtx_2054.invokeRemoteMethodAfter("getAccessGroups", result_2134, argsNames_2135, argsValues_2136);
+                const reqId_2132 = sCtx_2054.regFuture( {
                     onDone: (in_: DataIn) =>  {
-                        (result_2082 as ARFuture<UUID[]>).tryDone(FastMeta.getMetaArray(FastMeta.META_UUID).deserialize(sCtx_2002, in_));
+                        (result_2134 as ARFuture<UUID[]>).tryDone(FastMeta.getMetaArray(FastMeta.META_UUID).deserialize(sCtx_2054, in_));
                         
                     }
                     , onError: (_in_: DataIn) =>  {
-                        result_2082.error(new AetherException("Remote call failed without a typed exception"));
+                        result_2134.error(new AetherException("Remote call failed without a typed exception"));
                         
                     }
                     
                 }
                 );
-                dataOut_2081.writeInt(reqId_2080);
-                FastMeta.META_UUID.serialize(sCtx_2002, uid, dataOut_2081);
-                sCtx_2002.sendToRemote(dataOut_2081.toArray());
-                return result_2082;
+                dataOut_2133.writeInt(reqId_2132);
+                FastMeta.META_UUID.serialize(sCtx_2054, uid, dataOut_2133);
+                sCtx_2054.sendToRemote(dataOut_2133.toArray());
+                return result_2134;
                 
             }
             , getAccessGroup: (groupId: UUID): ARFuture<AccessGroup> =>  {
-                const dataOut_2086 = new DataInOut();
-                dataOut_2086.writeByte(15);
-                const argsNames_2088: string[] = ["groupId"];
-                const argsValues_2089: any[] = [groupId];
-                const result_2087 = ARFuture.of<AccessGroup>();
-                sCtx_2002.invokeRemoteMethodAfter("getAccessGroup", result_2087, argsNames_2088, argsValues_2089);
-                const reqId_2085 = sCtx_2002.regFuture( {
+                const dataOut_2138 = new DataInOut();
+                dataOut_2138.writeByte(15);
+                const argsNames_2140: string[] = ["groupId"];
+                const argsValues_2141: any[] = [groupId];
+                const result_2139 = ARFuture.of<AccessGroup>();
+                sCtx_2054.invokeRemoteMethodAfter("getAccessGroup", result_2139, argsNames_2140, argsValues_2141);
+                const reqId_2137 = sCtx_2054.regFuture( {
                     onDone: (in_: DataIn) =>  {
-                        (result_2087 as ARFuture<AccessGroup>).tryDone(AccessGroup.META.deserialize(sCtx_2002, in_));
+                        (result_2139 as ARFuture<AccessGroup>).tryDone(AccessGroup.META.deserialize(sCtx_2054, in_));
                         
                     }
                     , onError: (_in_: DataIn) =>  {
-                        result_2087.error(new AetherException("Remote call failed without a typed exception"));
+                        result_2139.error(new AetherException("Remote call failed without a typed exception"));
                         
                     }
                     
                 }
                 );
-                dataOut_2086.writeInt(reqId_2085);
-                FastMeta.META_UUID.serialize(sCtx_2002, groupId, dataOut_2086);
-                sCtx_2002.sendToRemote(dataOut_2086.toArray());
-                return result_2087;
+                dataOut_2138.writeInt(reqId_2137);
+                FastMeta.META_UUID.serialize(sCtx_2054, groupId, dataOut_2138);
+                sCtx_2054.sendToRemote(dataOut_2138.toArray());
+                return result_2139;
                 
             }
             , getAllAccessedClients: (uid: UUID): ARFuture<UUID[]> =>  {
-                const dataOut_2091 = new DataInOut();
-                dataOut_2091.writeByte(16);
-                const argsNames_2093: string[] = ["uid"];
-                const argsValues_2094: any[] = [uid];
-                const result_2092 = ARFuture.of<UUID[]>();
-                sCtx_2002.invokeRemoteMethodAfter("getAllAccessedClients", result_2092, argsNames_2093, argsValues_2094);
-                const reqId_2090 = sCtx_2002.regFuture( {
+                const dataOut_2143 = new DataInOut();
+                dataOut_2143.writeByte(16);
+                const argsNames_2145: string[] = ["uid"];
+                const argsValues_2146: any[] = [uid];
+                const result_2144 = ARFuture.of<UUID[]>();
+                sCtx_2054.invokeRemoteMethodAfter("getAllAccessedClients", result_2144, argsNames_2145, argsValues_2146);
+                const reqId_2142 = sCtx_2054.regFuture( {
                     onDone: (in_: DataIn) =>  {
-                        (result_2092 as ARFuture<UUID[]>).tryDone(FastMeta.getMetaArray(FastMeta.META_UUID).deserialize(sCtx_2002, in_));
+                        (result_2144 as ARFuture<UUID[]>).tryDone(FastMeta.getMetaArray(FastMeta.META_UUID).deserialize(sCtx_2054, in_));
                         
                     }
                     , onError: (_in_: DataIn) =>  {
-                        result_2092.error(new AetherException("Remote call failed without a typed exception"));
+                        result_2144.error(new AetherException("Remote call failed without a typed exception"));
                         
                     }
                     
                 }
                 );
-                dataOut_2091.writeInt(reqId_2090);
-                FastMeta.META_UUID.serialize(sCtx_2002, uid, dataOut_2091);
-                sCtx_2002.sendToRemote(dataOut_2091.toArray());
-                return result_2092;
+                dataOut_2143.writeInt(reqId_2142);
+                FastMeta.META_UUID.serialize(sCtx_2054, uid, dataOut_2143);
+                sCtx_2054.sendToRemote(dataOut_2143.toArray());
+                return result_2144;
                 
             }
             , checkAccessForSendMessage2: (uid1: UUID, uid2: UUID): ARFuture<boolean> =>  {
-                const dataOut_2096 = new DataInOut();
-                dataOut_2096.writeByte(17);
-                const argsNames_2098: string[] = ["uid1", "uid2"];
-                const argsValues_2099: any[] = [uid1, uid2];
-                const result_2097 = ARFuture.of<boolean>();
-                sCtx_2002.invokeRemoteMethodAfter("checkAccessForSendMessage2", result_2097, argsNames_2098, argsValues_2099);
-                const reqId_2095 = sCtx_2002.regFuture( {
+                const dataOut_2148 = new DataInOut();
+                dataOut_2148.writeByte(17);
+                const argsNames_2150: string[] = ["uid1", "uid2"];
+                const argsValues_2151: any[] = [uid1, uid2];
+                const result_2149 = ARFuture.of<boolean>();
+                sCtx_2054.invokeRemoteMethodAfter("checkAccessForSendMessage2", result_2149, argsNames_2150, argsValues_2151);
+                const reqId_2147 = sCtx_2054.regFuture( {
                     onDone: (in_: DataIn) =>  {
-                        (result_2097 as ARFuture<boolean>).tryDone(FastMeta.META_BOOLEAN.deserialize(sCtx_2002, in_));
+                        (result_2149 as ARFuture<boolean>).tryDone(FastMeta.META_BOOLEAN.deserialize(sCtx_2054, in_));
                         
                     }
                     , onError: (_in_: DataIn) =>  {
-                        result_2097.error(new AetherException("Remote call failed without a typed exception"));
+                        result_2149.error(new AetherException("Remote call failed without a typed exception"));
                         
                     }
                     
                 }
                 );
-                dataOut_2096.writeInt(reqId_2095);
-                FastMeta.META_UUID.serialize(sCtx_2002, uid1, dataOut_2096);
-                FastMeta.META_UUID.serialize(sCtx_2002, uid2, dataOut_2096);
-                sCtx_2002.sendToRemote(dataOut_2096.toArray());
-                return result_2097;
+                dataOut_2148.writeInt(reqId_2147);
+                FastMeta.META_UUID.serialize(sCtx_2054, uid1, dataOut_2148);
+                FastMeta.META_UUID.serialize(sCtx_2054, uid2, dataOut_2148);
+                sCtx_2054.sendToRemote(dataOut_2148.toArray());
+                return result_2149;
                 
             }
             , sendTelemetry: (telemetry: Telemetry): void =>  {
-                const dataOut_2101 = new DataInOut();
-                dataOut_2101.writeByte(18);
-                const argsNames_2103: string[] = ["telemetry"];
-                const argsValues_2104: any[] = [telemetry];
-                sCtx_2002.invokeRemoteMethodAfter("sendTelemetry", null, argsNames_2103, argsValues_2104);
-                Telemetry.META.serialize(sCtx_2002, telemetry, dataOut_2101);
-                sCtx_2002.sendToRemote(dataOut_2101.toArray());
+                const dataOut_2153 = new DataInOut();
+                dataOut_2153.writeByte(18);
+                const argsNames_2155: string[] = ["telemetry"];
+                const argsValues_2156: any[] = [telemetry];
+                sCtx_2054.invokeRemoteMethodAfter("sendTelemetry", null, argsNames_2155, argsValues_2156);
+                Telemetry.META.serialize(sCtx_2054, telemetry, dataOut_2153);
+                sCtx_2054.sendToRemote(dataOut_2153.toArray());
                 
             }
             , requestAccessGroupsForClients: (uids: UUID[]): void =>  {
-                const dataOut_2106 = new DataInOut();
-                dataOut_2106.writeByte(19);
-                const argsNames_2108: string[] = ["uids"];
-                const argsValues_2109: any[] = [uids];
-                sCtx_2002.invokeRemoteMethodAfter("requestAccessGroupsForClients", null, argsNames_2108, argsValues_2109);
-                SerializerPackNumber.INSTANCE.put(dataOut_2106, uids.length);
-                for (const el_2110 of uids)  {
-                    FastMeta.META_UUID.serialize(sCtx_2002, el_2110, dataOut_2106);
+                const dataOut_2158 = new DataInOut();
+                dataOut_2158.writeByte(19);
+                const argsNames_2160: string[] = ["uids"];
+                const argsValues_2161: any[] = [uids];
+                sCtx_2054.invokeRemoteMethodAfter("requestAccessGroupsForClients", null, argsNames_2160, argsValues_2161);
+                SerializerPackNumber.INSTANCE.put(dataOut_2158, uids.length);
+                for (const el_2162 of uids)  {
+                    FastMeta.META_UUID.serialize(sCtx_2054, el_2162, dataOut_2158);
                     
                 }
-                sCtx_2002.sendToRemote(dataOut_2106.toArray());
+                sCtx_2054.sendToRemote(dataOut_2158.toArray());
                 
             }
             , requestAccessGroupsItems: (ids: UUID[]): void =>  {
-                const dataOut_2112 = new DataInOut();
-                dataOut_2112.writeByte(20);
-                const argsNames_2114: string[] = ["ids"];
-                const argsValues_2115: any[] = [ids];
-                sCtx_2002.invokeRemoteMethodAfter("requestAccessGroupsItems", null, argsNames_2114, argsValues_2115);
-                SerializerPackNumber.INSTANCE.put(dataOut_2112, ids.length);
-                for (const el_2116 of ids)  {
-                    FastMeta.META_UUID.serialize(sCtx_2002, el_2116, dataOut_2112);
+                const dataOut_2164 = new DataInOut();
+                dataOut_2164.writeByte(20);
+                const argsNames_2166: string[] = ["ids"];
+                const argsValues_2167: any[] = [ids];
+                sCtx_2054.invokeRemoteMethodAfter("requestAccessGroupsItems", null, argsNames_2166, argsValues_2167);
+                SerializerPackNumber.INSTANCE.put(dataOut_2164, ids.length);
+                for (const el_2168 of ids)  {
+                    FastMeta.META_UUID.serialize(sCtx_2054, el_2168, dataOut_2164);
                     
                 }
-                sCtx_2002.sendToRemote(dataOut_2112.toArray());
+                sCtx_2054.sendToRemote(dataOut_2164.toArray());
                 
             }
             , sendAccessGroupForClient: (uid: UUID, groups: UUID[]): void =>  {
-                const dataOut_2118 = new DataInOut();
-                dataOut_2118.writeByte(22);
-                const argsNames_2120: string[] = ["uid", "groups"];
-                const argsValues_2121: any[] = [uid, groups];
-                sCtx_2002.invokeRemoteMethodAfter("sendAccessGroupForClient", null, argsNames_2120, argsValues_2121);
-                FastMeta.META_UUID.serialize(sCtx_2002, uid, dataOut_2118);
-                SerializerPackNumber.INSTANCE.put(dataOut_2118, groups.length);
-                for (const el_2122 of groups)  {
-                    FastMeta.META_UUID.serialize(sCtx_2002, el_2122, dataOut_2118);
+                const dataOut_2170 = new DataInOut();
+                dataOut_2170.writeByte(22);
+                const argsNames_2172: string[] = ["uid", "groups"];
+                const argsValues_2173: any[] = [uid, groups];
+                sCtx_2054.invokeRemoteMethodAfter("sendAccessGroupForClient", null, argsNames_2172, argsValues_2173);
+                FastMeta.META_UUID.serialize(sCtx_2054, uid, dataOut_2170);
+                SerializerPackNumber.INSTANCE.put(dataOut_2170, groups.length);
+                for (const el_2174 of groups)  {
+                    FastMeta.META_UUID.serialize(sCtx_2054, el_2174, dataOut_2170);
                     
                 }
-                sCtx_2002.sendToRemote(dataOut_2118.toArray());
+                sCtx_2054.sendToRemote(dataOut_2170.toArray());
                 
             }
             , addItemsToAccessGroup: (id: UUID, groups: UUID[]): void =>  {
-                const dataOut_2124 = new DataInOut();
-                dataOut_2124.writeByte(23);
-                const argsNames_2126: string[] = ["id", "groups"];
-                const argsValues_2127: any[] = [id, groups];
-                sCtx_2002.invokeRemoteMethodAfter("addItemsToAccessGroup", null, argsNames_2126, argsValues_2127);
-                FastMeta.META_UUID.serialize(sCtx_2002, id, dataOut_2124);
-                SerializerPackNumber.INSTANCE.put(dataOut_2124, groups.length);
-                for (const el_2128 of groups)  {
-                    FastMeta.META_UUID.serialize(sCtx_2002, el_2128, dataOut_2124);
+                const dataOut_2176 = new DataInOut();
+                dataOut_2176.writeByte(23);
+                const argsNames_2178: string[] = ["id", "groups"];
+                const argsValues_2179: any[] = [id, groups];
+                sCtx_2054.invokeRemoteMethodAfter("addItemsToAccessGroup", null, argsNames_2178, argsValues_2179);
+                FastMeta.META_UUID.serialize(sCtx_2054, id, dataOut_2176);
+                SerializerPackNumber.INSTANCE.put(dataOut_2176, groups.length);
+                for (const el_2180 of groups)  {
+                    FastMeta.META_UUID.serialize(sCtx_2054, el_2180, dataOut_2176);
                     
                 }
-                sCtx_2002.sendToRemote(dataOut_2124.toArray());
+                sCtx_2054.sendToRemote(dataOut_2176.toArray());
                 
             }
             , removeItemsFromAccessGroup: (id: UUID, groups: UUID[]): void =>  {
-                const dataOut_2130 = new DataInOut();
-                dataOut_2130.writeByte(24);
-                const argsNames_2132: string[] = ["id", "groups"];
-                const argsValues_2133: any[] = [id, groups];
-                sCtx_2002.invokeRemoteMethodAfter("removeItemsFromAccessGroup", null, argsNames_2132, argsValues_2133);
-                FastMeta.META_UUID.serialize(sCtx_2002, id, dataOut_2130);
-                SerializerPackNumber.INSTANCE.put(dataOut_2130, groups.length);
-                for (const el_2134 of groups)  {
-                    FastMeta.META_UUID.serialize(sCtx_2002, el_2134, dataOut_2130);
+                const dataOut_2182 = new DataInOut();
+                dataOut_2182.writeByte(24);
+                const argsNames_2184: string[] = ["id", "groups"];
+                const argsValues_2185: any[] = [id, groups];
+                sCtx_2054.invokeRemoteMethodAfter("removeItemsFromAccessGroup", null, argsNames_2184, argsValues_2185);
+                FastMeta.META_UUID.serialize(sCtx_2054, id, dataOut_2182);
+                SerializerPackNumber.INSTANCE.put(dataOut_2182, groups.length);
+                for (const el_2186 of groups)  {
+                    FastMeta.META_UUID.serialize(sCtx_2054, el_2186, dataOut_2182);
                     
                 }
-                sCtx_2002.sendToRemote(dataOut_2130.toArray());
+                sCtx_2054.sendToRemote(dataOut_2182.toArray());
                 
             }
             , addAccessGroupsToClient: (uid: UUID, groups: UUID[]): void =>  {
-                const dataOut_2136 = new DataInOut();
-                dataOut_2136.writeByte(25);
-                const argsNames_2138: string[] = ["uid", "groups"];
-                const argsValues_2139: any[] = [uid, groups];
-                sCtx_2002.invokeRemoteMethodAfter("addAccessGroupsToClient", null, argsNames_2138, argsValues_2139);
-                FastMeta.META_UUID.serialize(sCtx_2002, uid, dataOut_2136);
-                SerializerPackNumber.INSTANCE.put(dataOut_2136, groups.length);
-                for (const el_2140 of groups)  {
-                    FastMeta.META_UUID.serialize(sCtx_2002, el_2140, dataOut_2136);
+                const dataOut_2188 = new DataInOut();
+                dataOut_2188.writeByte(25);
+                const argsNames_2190: string[] = ["uid", "groups"];
+                const argsValues_2191: any[] = [uid, groups];
+                sCtx_2054.invokeRemoteMethodAfter("addAccessGroupsToClient", null, argsNames_2190, argsValues_2191);
+                FastMeta.META_UUID.serialize(sCtx_2054, uid, dataOut_2188);
+                SerializerPackNumber.INSTANCE.put(dataOut_2188, groups.length);
+                for (const el_2192 of groups)  {
+                    FastMeta.META_UUID.serialize(sCtx_2054, el_2192, dataOut_2188);
                     
                 }
-                sCtx_2002.sendToRemote(dataOut_2136.toArray());
+                sCtx_2054.sendToRemote(dataOut_2188.toArray());
                 
             }
             , removeAccessGroupsFromClient: (uid: UUID, groups: UUID[]): void =>  {
-                const dataOut_2142 = new DataInOut();
-                dataOut_2142.writeByte(26);
-                const argsNames_2144: string[] = ["uid", "groups"];
-                const argsValues_2145: any[] = [uid, groups];
-                sCtx_2002.invokeRemoteMethodAfter("removeAccessGroupsFromClient", null, argsNames_2144, argsValues_2145);
-                FastMeta.META_UUID.serialize(sCtx_2002, uid, dataOut_2142);
-                SerializerPackNumber.INSTANCE.put(dataOut_2142, groups.length);
-                for (const el_2146 of groups)  {
-                    FastMeta.META_UUID.serialize(sCtx_2002, el_2146, dataOut_2142);
+                const dataOut_2194 = new DataInOut();
+                dataOut_2194.writeByte(26);
+                const argsNames_2196: string[] = ["uid", "groups"];
+                const argsValues_2197: any[] = [uid, groups];
+                sCtx_2054.invokeRemoteMethodAfter("removeAccessGroupsFromClient", null, argsNames_2196, argsValues_2197);
+                FastMeta.META_UUID.serialize(sCtx_2054, uid, dataOut_2194);
+                SerializerPackNumber.INSTANCE.put(dataOut_2194, groups.length);
+                for (const el_2198 of groups)  {
+                    FastMeta.META_UUID.serialize(sCtx_2054, el_2198, dataOut_2194);
                     
                 }
-                sCtx_2002.sendToRemote(dataOut_2142.toArray());
+                sCtx_2054.sendToRemote(dataOut_2194.toArray());
                 
             }
             , requestAllAccessedClients: (uids: UUID[]): void =>  {
-                const dataOut_2148 = new DataInOut();
-                dataOut_2148.writeByte(27);
-                const argsNames_2150: string[] = ["uids"];
-                const argsValues_2151: any[] = [uids];
-                sCtx_2002.invokeRemoteMethodAfter("requestAllAccessedClients", null, argsNames_2150, argsValues_2151);
-                SerializerPackNumber.INSTANCE.put(dataOut_2148, uids.length);
-                for (const el_2152 of uids)  {
-                    FastMeta.META_UUID.serialize(sCtx_2002, el_2152, dataOut_2148);
+                const dataOut_2200 = new DataInOut();
+                dataOut_2200.writeByte(27);
+                const argsNames_2202: string[] = ["uids"];
+                const argsValues_2203: any[] = [uids];
+                sCtx_2054.invokeRemoteMethodAfter("requestAllAccessedClients", null, argsNames_2202, argsValues_2203);
+                SerializerPackNumber.INSTANCE.put(dataOut_2200, uids.length);
+                for (const el_2204 of uids)  {
+                    FastMeta.META_UUID.serialize(sCtx_2054, el_2204, dataOut_2200);
                     
                 }
-                sCtx_2002.sendToRemote(dataOut_2148.toArray());
+                sCtx_2054.sendToRemote(dataOut_2200.toArray());
                 
             }
             , requestAccessCheck: (requests: AccessCheckPair[]): void =>  {
-                const dataOut_2154 = new DataInOut();
-                dataOut_2154.writeByte(28);
-                const argsNames_2156: string[] = ["requests"];
-                const argsValues_2157: any[] = [requests];
-                sCtx_2002.invokeRemoteMethodAfter("requestAccessCheck", null, argsNames_2156, argsValues_2157);
-                SerializerPackNumber.INSTANCE.put(dataOut_2154, requests.length);
-                for (const el_2158 of requests)  {
-                    AccessCheckPair.META.serialize(sCtx_2002, el_2158, dataOut_2154);
+                const dataOut_2206 = new DataInOut();
+                dataOut_2206.writeByte(28);
+                const argsNames_2208: string[] = ["requests"];
+                const argsValues_2209: any[] = [requests];
+                sCtx_2054.invokeRemoteMethodAfter("requestAccessCheck", null, argsNames_2208, argsValues_2209);
+                SerializerPackNumber.INSTANCE.put(dataOut_2206, requests.length);
+                for (const el_2210 of requests)  {
+                    AccessCheckPair.META.serialize(sCtx_2054, el_2210, dataOut_2206);
                     
                 }
-                sCtx_2002.sendToRemote(dataOut_2154.toArray());
+                sCtx_2054.sendToRemote(dataOut_2206.toArray());
                 
             }
             , getClientActivity: (uid: UUID, fromTime: bigint, toTime: bigint, limit: number): ARFuture<ClientActivity[]> =>  {
-                const dataOut_2160 = new DataInOut();
-                dataOut_2160.writeByte(29);
-                const argsNames_2162: string[] = ["uid", "fromTime", "toTime", "limit"];
-                const argsValues_2163: any[] = [uid, fromTime, toTime, limit];
-                const result_2161 = ARFuture.of<ClientActivity[]>();
-                sCtx_2002.invokeRemoteMethodAfter("getClientActivity", result_2161, argsNames_2162, argsValues_2163);
-                const reqId_2159 = sCtx_2002.regFuture( {
-                    onDone: (in_: DataIn) =>  {
-                        (result_2161 as ARFuture<ClientActivity[]>).tryDone(FastMeta.getMetaArray(ClientActivity.META).deserialize(sCtx_2002, in_));
-                        
-                    }
-                    , onError: (_in_: DataIn) =>  {
-                        result_2161.error(new AetherException("Remote call failed without a typed exception"));
-                        
-                    }
-                    
-                }
-                );
-                dataOut_2160.writeInt(reqId_2159);
-                FastMeta.META_UUID.serialize(sCtx_2002, uid, dataOut_2160);
-                dataOut_2160.writeLong(fromTime);
-                dataOut_2160.writeLong(toTime);
-                dataOut_2160.writeInt(limit);
-                sCtx_2002.sendToRemote(dataOut_2160.toArray());
-                return result_2161;
-                
-            }
-            , searchClientLogs: (uid: UUID, query: string, limit: number): ARFuture<ClientLogEntry[]> =>  {
-                const dataOut_2165 = new DataInOut();
-                dataOut_2165.writeByte(30);
-                const argsNames_2167: string[] = ["uid", "query", "limit"];
-                const argsValues_2168: any[] = [uid, query, limit];
-                const result_2166 = ARFuture.of<ClientLogEntry[]>();
-                sCtx_2002.invokeRemoteMethodAfter("searchClientLogs", result_2166, argsNames_2167, argsValues_2168);
-                const reqId_2164 = sCtx_2002.regFuture( {
-                    onDone: (in_: DataIn) =>  {
-                        (result_2166 as ARFuture<ClientLogEntry[]>).tryDone(FastMeta.getMetaArray(ClientLogEntry.META).deserialize(sCtx_2002, in_));
-                        
-                    }
-                    , onError: (_in_: DataIn) =>  {
-                        result_2166.error(new AetherException("Remote call failed without a typed exception"));
-                        
-                    }
-                    
-                }
-                );
-                dataOut_2165.writeInt(reqId_2164);
-                FastMeta.META_UUID.serialize(sCtx_2002, uid, dataOut_2165);
-                const stringBytes_2169 = new TextEncoder().encode(query);
-                SerializerPackNumber.INSTANCE.put(dataOut_2165, stringBytes_2169.length);
-                dataOut_2165.write(stringBytes_2169);
-                dataOut_2165.writeInt(limit);
-                sCtx_2002.sendToRemote(dataOut_2165.toArray());
-                return result_2166;
-                
-            }
-            , getClientConnections: (uid: UUID, limit: number): ARFuture<ClientConnectionInfo[]> =>  {
-                const dataOut_2172 = new DataInOut();
-                dataOut_2172.writeByte(31);
-                const argsNames_2174: string[] = ["uid", "limit"];
-                const argsValues_2175: any[] = [uid, limit];
-                const result_2173 = ARFuture.of<ClientConnectionInfo[]>();
-                sCtx_2002.invokeRemoteMethodAfter("getClientConnections", result_2173, argsNames_2174, argsValues_2175);
-                const reqId_2171 = sCtx_2002.regFuture( {
-                    onDone: (in_: DataIn) =>  {
-                        (result_2173 as ARFuture<ClientConnectionInfo[]>).tryDone(FastMeta.getMetaArray(ClientConnectionInfo.META).deserialize(sCtx_2002, in_));
-                        
-                    }
-                    , onError: (_in_: DataIn) =>  {
-                        result_2173.error(new AetherException("Remote call failed without a typed exception"));
-                        
-                    }
-                    
-                }
-                );
-                dataOut_2172.writeInt(reqId_2171);
-                FastMeta.META_UUID.serialize(sCtx_2002, uid, dataOut_2172);
-                dataOut_2172.writeInt(limit);
-                sCtx_2002.sendToRemote(dataOut_2172.toArray());
-                return result_2173;
-                
-            }
-            , getClientMessages: (uid: UUID, fromTime: bigint, toTime: bigint, limit: number): ARFuture<MessageInfo[]> =>  {
-                const dataOut_2177 = new DataInOut();
-                dataOut_2177.writeByte(32);
-                const argsNames_2179: string[] = ["uid", "fromTime", "toTime", "limit"];
-                const argsValues_2180: any[] = [uid, fromTime, toTime, limit];
-                const result_2178 = ARFuture.of<MessageInfo[]>();
-                sCtx_2002.invokeRemoteMethodAfter("getClientMessages", result_2178, argsNames_2179, argsValues_2180);
-                const reqId_2176 = sCtx_2002.regFuture( {
-                    onDone: (in_: DataIn) =>  {
-                        (result_2178 as ARFuture<MessageInfo[]>).tryDone(FastMeta.getMetaArray(MessageInfo.META).deserialize(sCtx_2002, in_));
-                        
-                    }
-                    , onError: (_in_: DataIn) =>  {
-                        result_2178.error(new AetherException("Remote call failed without a typed exception"));
-                        
-                    }
-                    
-                }
-                );
-                dataOut_2177.writeInt(reqId_2176);
-                FastMeta.META_UUID.serialize(sCtx_2002, uid, dataOut_2177);
-                dataOut_2177.writeLong(fromTime);
-                dataOut_2177.writeLong(toTime);
-                dataOut_2177.writeInt(limit);
-                sCtx_2002.sendToRemote(dataOut_2177.toArray());
-                return result_2178;
-                
-            }
-            , setNextReadDelay: (delayMillis: bigint): void =>  {
-                const dataOut_2182 = new DataInOut();
-                dataOut_2182.writeByte(33);
-                const argsNames_2184: string[] = ["delayMillis"];
-                const argsValues_2185: any[] = [delayMillis];
-                sCtx_2002.invokeRemoteMethodAfter("setNextReadDelay", null, argsNames_2184, argsValues_2185);
-                dataOut_2182.writeLong(delayMillis);
-                sCtx_2002.sendToRemote(dataOut_2182.toArray());
-                
-            }
-            , getUap: (uid: UUID): ARFuture<Uap> =>  {
-                const dataOut_2187 = new DataInOut();
-                dataOut_2187.writeByte(34);
-                const argsNames_2189: string[] = ["uid"];
-                const argsValues_2190: any[] = [uid];
-                const result_2188 = ARFuture.of<Uap>();
-                sCtx_2002.invokeRemoteMethodAfter("getUap", result_2188, argsNames_2189, argsValues_2190);
-                const reqId_2186 = sCtx_2002.regFuture( {
-                    onDone: (in_: DataIn) =>  {
-                        (result_2188 as ARFuture<Uap>).tryDone(Uap.META.deserialize(sCtx_2002, in_));
-                        
-                    }
-                    , onError: (_in_: DataIn) =>  {
-                        result_2188.error(new AetherException("Remote call failed without a typed exception"));
-                        
-                    }
-                    
-                }
-                );
-                dataOut_2187.writeInt(reqId_2186);
-                FastMeta.META_UUID.serialize(sCtx_2002, uid, dataOut_2187);
-                sCtx_2002.sendToRemote(dataOut_2187.toArray());
-                return result_2188;
-                
-            }
-            , selfDestruct: (): AFuture =>  {
-                const dataOut_2202 = new DataInOut();
-                dataOut_2202.writeByte(42);
-                const argsNames_2204: string[] = [];
-                const argsValues_2205: any[] = [];
-                const result_2203 = AFuture.make();
-                sCtx_2002.invokeRemoteMethodAfter("selfDestruct", result_2203, argsNames_2204, argsValues_2205);
-                const reqId_2201 = sCtx_2002.regFuture( {
-                    onDone: (in_: DataIn) =>  {
-                        (result_2203 as AFuture).tryDone();
-                        
-                    }
-                    , onError: (_in_: DataIn) =>  {
-                        result_2203.error(new AetherException("Remote call failed without a typed exception"));
-                        
-                    }
-                    
-                }
-                );
-                dataOut_2202.writeInt(reqId_2201);
-                sCtx_2002.sendToRemote(dataOut_2202.toArray());
-                return result_2203;
-                
-            }
-            , getServers: (): ARFuture<ServerDescriptorWithGeo[]> =>  {
-                const dataOut_2207 = new DataInOut();
-                dataOut_2207.writeByte(43);
-                const argsNames_2209: string[] = [];
-                const argsValues_2210: any[] = [];
-                const result_2208 = ARFuture.of<ServerDescriptorWithGeo[]>();
-                sCtx_2002.invokeRemoteMethodAfter("getServers", result_2208, argsNames_2209, argsValues_2210);
-                const reqId_2206 = sCtx_2002.regFuture( {
-                    onDone: (in_: DataIn) =>  {
-                        (result_2208 as ARFuture<ServerDescriptorWithGeo[]>).tryDone(FastMeta.getMetaArray(ServerDescriptorWithGeo.META).deserialize(sCtx_2002, in_));
-                        
-                    }
-                    , onError: (_in_: DataIn) =>  {
-                        result_2208.error(new AetherException("Remote call failed without a typed exception"));
-                        
-                    }
-                    
-                }
-                );
-                dataOut_2207.writeInt(reqId_2206);
-                sCtx_2002.sendToRemote(dataOut_2207.toArray());
-                return result_2208;
-                
-            }
-            , getClientTiming: (uid: UUID): ARFuture<ClientTiming> =>  {
                 const dataOut_2212 = new DataInOut();
-                dataOut_2212.writeByte(35);
-                const argsNames_2214: string[] = ["uid"];
-                const argsValues_2215: any[] = [uid];
-                const result_2213 = ARFuture.of<ClientTiming>();
-                sCtx_2002.invokeRemoteMethodAfter("getClientTiming", result_2213, argsNames_2214, argsValues_2215);
-                const reqId_2211 = sCtx_2002.regFuture( {
+                dataOut_2212.writeByte(29);
+                const argsNames_2214: string[] = ["uid", "fromTime", "toTime", "limit"];
+                const argsValues_2215: any[] = [uid, fromTime, toTime, limit];
+                const result_2213 = ARFuture.of<ClientActivity[]>();
+                sCtx_2054.invokeRemoteMethodAfter("getClientActivity", result_2213, argsNames_2214, argsValues_2215);
+                const reqId_2211 = sCtx_2054.regFuture( {
                     onDone: (in_: DataIn) =>  {
-                        (result_2213 as ARFuture<ClientTiming>).tryDone(ClientTiming.META.deserialize(sCtx_2002, in_));
+                        (result_2213 as ARFuture<ClientActivity[]>).tryDone(FastMeta.getMetaArray(ClientActivity.META).deserialize(sCtx_2054, in_));
                         
                     }
                     , onError: (_in_: DataIn) =>  {
@@ -16093,21 +16292,24 @@ export class AuthorizedApiMetaImpl implements FastMetaApi<AuthorizedApi, Authori
                 }
                 );
                 dataOut_2212.writeInt(reqId_2211);
-                FastMeta.META_UUID.serialize(sCtx_2002, uid, dataOut_2212);
-                sCtx_2002.sendToRemote(dataOut_2212.toArray());
+                FastMeta.META_UUID.serialize(sCtx_2054, uid, dataOut_2212);
+                dataOut_2212.writeLong(fromTime);
+                dataOut_2212.writeLong(toTime);
+                dataOut_2212.writeInt(limit);
+                sCtx_2054.sendToRemote(dataOut_2212.toArray());
                 return result_2213;
                 
             }
-            , openReceiveWindow: (durationMs: bigint): AFuture =>  {
+            , searchClientLogs: (uid: UUID, query: string, limit: number): ARFuture<ClientLogEntry[]> =>  {
                 const dataOut_2217 = new DataInOut();
-                dataOut_2217.writeByte(36);
-                const argsNames_2219: string[] = ["durationMs"];
-                const argsValues_2220: any[] = [durationMs];
-                const result_2218 = AFuture.make();
-                sCtx_2002.invokeRemoteMethodAfter("openReceiveWindow", result_2218, argsNames_2219, argsValues_2220);
-                const reqId_2216 = sCtx_2002.regFuture( {
+                dataOut_2217.writeByte(30);
+                const argsNames_2219: string[] = ["uid", "query", "limit"];
+                const argsValues_2220: any[] = [uid, query, limit];
+                const result_2218 = ARFuture.of<ClientLogEntry[]>();
+                sCtx_2054.invokeRemoteMethodAfter("searchClientLogs", result_2218, argsNames_2219, argsValues_2220);
+                const reqId_2216 = sCtx_2054.regFuture( {
                     onDone: (in_: DataIn) =>  {
-                        (result_2218 as AFuture).tryDone();
+                        (result_2218 as ARFuture<ClientLogEntry[]>).tryDone(FastMeta.getMetaArray(ClientLogEntry.META).deserialize(sCtx_2054, in_));
                         
                     }
                     , onError: (_in_: DataIn) =>  {
@@ -16118,59 +16320,269 @@ export class AuthorizedApiMetaImpl implements FastMetaApi<AuthorizedApi, Authori
                 }
                 );
                 dataOut_2217.writeInt(reqId_2216);
-                dataOut_2217.writeLong(durationMs);
-                sCtx_2002.sendToRemote(dataOut_2217.toArray());
+                FastMeta.META_UUID.serialize(sCtx_2054, uid, dataOut_2217);
+                const stringBytes_2221 = new TextEncoder().encode(query);
+                SerializerPackNumber.INSTANCE.put(dataOut_2217, stringBytes_2221.length);
+                dataOut_2217.write(stringBytes_2221);
+                dataOut_2217.writeInt(limit);
+                sCtx_2054.sendToRemote(dataOut_2217.toArray());
                 return result_2218;
                 
             }
+            , getClientConnections: (uid: UUID, limit: number): ARFuture<ClientConnectionInfo[]> =>  {
+                const dataOut_2224 = new DataInOut();
+                dataOut_2224.writeByte(31);
+                const argsNames_2226: string[] = ["uid", "limit"];
+                const argsValues_2227: any[] = [uid, limit];
+                const result_2225 = ARFuture.of<ClientConnectionInfo[]>();
+                sCtx_2054.invokeRemoteMethodAfter("getClientConnections", result_2225, argsNames_2226, argsValues_2227);
+                const reqId_2223 = sCtx_2054.regFuture( {
+                    onDone: (in_: DataIn) =>  {
+                        (result_2225 as ARFuture<ClientConnectionInfo[]>).tryDone(FastMeta.getMetaArray(ClientConnectionInfo.META).deserialize(sCtx_2054, in_));
+                        
+                    }
+                    , onError: (_in_: DataIn) =>  {
+                        result_2225.error(new AetherException("Remote call failed without a typed exception"));
+                        
+                    }
+                    
+                }
+                );
+                dataOut_2224.writeInt(reqId_2223);
+                FastMeta.META_UUID.serialize(sCtx_2054, uid, dataOut_2224);
+                dataOut_2224.writeInt(limit);
+                sCtx_2054.sendToRemote(dataOut_2224.toArray());
+                return result_2225;
+                
+            }
+            , getClientMessages: (uid: UUID, fromTime: bigint, toTime: bigint, limit: number): ARFuture<MessageInfo[]> =>  {
+                const dataOut_2229 = new DataInOut();
+                dataOut_2229.writeByte(32);
+                const argsNames_2231: string[] = ["uid", "fromTime", "toTime", "limit"];
+                const argsValues_2232: any[] = [uid, fromTime, toTime, limit];
+                const result_2230 = ARFuture.of<MessageInfo[]>();
+                sCtx_2054.invokeRemoteMethodAfter("getClientMessages", result_2230, argsNames_2231, argsValues_2232);
+                const reqId_2228 = sCtx_2054.regFuture( {
+                    onDone: (in_: DataIn) =>  {
+                        (result_2230 as ARFuture<MessageInfo[]>).tryDone(FastMeta.getMetaArray(MessageInfo.META).deserialize(sCtx_2054, in_));
+                        
+                    }
+                    , onError: (_in_: DataIn) =>  {
+                        result_2230.error(new AetherException("Remote call failed without a typed exception"));
+                        
+                    }
+                    
+                }
+                );
+                dataOut_2229.writeInt(reqId_2228);
+                FastMeta.META_UUID.serialize(sCtx_2054, uid, dataOut_2229);
+                dataOut_2229.writeLong(fromTime);
+                dataOut_2229.writeLong(toTime);
+                dataOut_2229.writeInt(limit);
+                sCtx_2054.sendToRemote(dataOut_2229.toArray());
+                return result_2230;
+                
+            }
+            , setNextReadDelay: (delayMillis: bigint): void =>  {
+                const dataOut_2234 = new DataInOut();
+                dataOut_2234.writeByte(33);
+                const argsNames_2236: string[] = ["delayMillis"];
+                const argsValues_2237: any[] = [delayMillis];
+                sCtx_2054.invokeRemoteMethodAfter("setNextReadDelay", null, argsNames_2236, argsValues_2237);
+                dataOut_2234.writeLong(delayMillis);
+                sCtx_2054.sendToRemote(dataOut_2234.toArray());
+                
+            }
+            , getUap: (uid: UUID): ARFuture<Uap> =>  {
+                const dataOut_2239 = new DataInOut();
+                dataOut_2239.writeByte(34);
+                const argsNames_2241: string[] = ["uid"];
+                const argsValues_2242: any[] = [uid];
+                const result_2240 = ARFuture.of<Uap>();
+                sCtx_2054.invokeRemoteMethodAfter("getUap", result_2240, argsNames_2241, argsValues_2242);
+                const reqId_2238 = sCtx_2054.regFuture( {
+                    onDone: (in_: DataIn) =>  {
+                        (result_2240 as ARFuture<Uap>).tryDone(Uap.META.deserialize(sCtx_2054, in_));
+                        
+                    }
+                    , onError: (_in_: DataIn) =>  {
+                        result_2240.error(new AetherException("Remote call failed without a typed exception"));
+                        
+                    }
+                    
+                }
+                );
+                dataOut_2239.writeInt(reqId_2238);
+                FastMeta.META_UUID.serialize(sCtx_2054, uid, dataOut_2239);
+                sCtx_2054.sendToRemote(dataOut_2239.toArray());
+                return result_2240;
+                
+            }
+            , selfDestruct: (): AFuture =>  {
+                const dataOut_2244 = new DataInOut();
+                dataOut_2244.writeByte(42);
+                const argsNames_2246: string[] = [];
+                const argsValues_2247: any[] = [];
+                const result_2245 = AFuture.make();
+                sCtx_2054.invokeRemoteMethodAfter("selfDestruct", result_2245, argsNames_2246, argsValues_2247);
+                const reqId_2243 = sCtx_2054.regFuture( {
+                    onDone: (in_: DataIn) =>  {
+                        (result_2245 as AFuture).tryDone();
+                        
+                    }
+                    , onError: (_in_: DataIn) =>  {
+                        result_2245.error(new AetherException("Remote call failed without a typed exception"));
+                        
+                    }
+                    
+                }
+                );
+                dataOut_2244.writeInt(reqId_2243);
+                sCtx_2054.sendToRemote(dataOut_2244.toArray());
+                return result_2245;
+                
+            }
+            , getServers: (): ARFuture<ServerDescriptorWithGeo[]> =>  {
+                const dataOut_2249 = new DataInOut();
+                dataOut_2249.writeByte(43);
+                const argsNames_2251: string[] = [];
+                const argsValues_2252: any[] = [];
+                const result_2250 = ARFuture.of<ServerDescriptorWithGeo[]>();
+                sCtx_2054.invokeRemoteMethodAfter("getServers", result_2250, argsNames_2251, argsValues_2252);
+                const reqId_2248 = sCtx_2054.regFuture( {
+                    onDone: (in_: DataIn) =>  {
+                        (result_2250 as ARFuture<ServerDescriptorWithGeo[]>).tryDone(FastMeta.getMetaArray(ServerDescriptorWithGeo.META).deserialize(sCtx_2054, in_));
+                        
+                    }
+                    , onError: (_in_: DataIn) =>  {
+                        result_2250.error(new AetherException("Remote call failed without a typed exception"));
+                        
+                    }
+                    
+                }
+                );
+                dataOut_2249.writeInt(reqId_2248);
+                sCtx_2054.sendToRemote(dataOut_2249.toArray());
+                return result_2250;
+                
+            }
+            , getClientTiming: (uid: UUID): ARFuture<ClientTiming> =>  {
+                const dataOut_2254 = new DataInOut();
+                dataOut_2254.writeByte(35);
+                const argsNames_2256: string[] = ["uid"];
+                const argsValues_2257: any[] = [uid];
+                const result_2255 = ARFuture.of<ClientTiming>();
+                sCtx_2054.invokeRemoteMethodAfter("getClientTiming", result_2255, argsNames_2256, argsValues_2257);
+                const reqId_2253 = sCtx_2054.regFuture( {
+                    onDone: (in_: DataIn) =>  {
+                        (result_2255 as ARFuture<ClientTiming>).tryDone(ClientTiming.META.deserialize(sCtx_2054, in_));
+                        
+                    }
+                    , onError: (_in_: DataIn) =>  {
+                        result_2255.error(new AetherException("Remote call failed without a typed exception"));
+                        
+                    }
+                    
+                }
+                );
+                dataOut_2254.writeInt(reqId_2253);
+                FastMeta.META_UUID.serialize(sCtx_2054, uid, dataOut_2254);
+                sCtx_2054.sendToRemote(dataOut_2254.toArray());
+                return result_2255;
+                
+            }
+            , openReceiveWindow: (durationMs: bigint): AFuture =>  {
+                const dataOut_2259 = new DataInOut();
+                dataOut_2259.writeByte(36);
+                const argsNames_2261: string[] = ["durationMs"];
+                const argsValues_2262: any[] = [durationMs];
+                const result_2260 = AFuture.make();
+                sCtx_2054.invokeRemoteMethodAfter("openReceiveWindow", result_2260, argsNames_2261, argsValues_2262);
+                const reqId_2258 = sCtx_2054.regFuture( {
+                    onDone: (in_: DataIn) =>  {
+                        (result_2260 as AFuture).tryDone();
+                        
+                    }
+                    , onError: (_in_: DataIn) =>  {
+                        result_2260.error(new AetherException("Remote call failed without a typed exception"));
+                        
+                    }
+                    
+                }
+                );
+                dataOut_2259.writeInt(reqId_2258);
+                dataOut_2259.writeLong(durationMs);
+                sCtx_2054.sendToRemote(dataOut_2259.toArray());
+                return result_2260;
+                
+            }
             , switchVersion: (version: number): void =>  {
-                const dataOut_2222 = new DataInOut();
-                dataOut_2222.writeByte(44);
-                const argsNames_2224: string[] = ["version"];
-                const argsValues_2225: any[] = [version];
-                sCtx_2002.invokeRemoteMethodAfter("switchVersion", null, argsNames_2224, argsValues_2225);
-                dataOut_2222.writeInt(version);
-                sCtx_2002.sendToRemote(dataOut_2222.toArray());
+                const dataOut_2264 = new DataInOut();
+                dataOut_2264.writeByte(44);
+                const argsNames_2266: string[] = ["version"];
+                const argsValues_2267: any[] = [version];
+                sCtx_2054.invokeRemoteMethodAfter("switchVersion", null, argsNames_2266, argsValues_2267);
+                dataOut_2264.writeInt(version);
+                sCtx_2054.sendToRemote(dataOut_2264.toArray());
                 
             }
             , setReceiveWindow: (startsInMs: bigint, durationMs: bigint): void =>  {
-                const dataOut_2227 = new DataInOut();
-                dataOut_2227.writeByte(45);
-                const argsNames_2229: string[] = ["startsInMs", "durationMs"];
-                const argsValues_2230: any[] = [startsInMs, durationMs];
-                sCtx_2002.invokeRemoteMethodAfter("setReceiveWindow", null, argsNames_2229, argsValues_2230);
-                dataOut_2227.writeLong(startsInMs);
-                dataOut_2227.writeLong(durationMs);
-                sCtx_2002.sendToRemote(dataOut_2227.toArray());
+                const dataOut_2269 = new DataInOut();
+                dataOut_2269.writeByte(45);
+                const argsNames_2271: string[] = ["startsInMs", "durationMs"];
+                const argsValues_2272: any[] = [startsInMs, durationMs];
+                sCtx_2054.invokeRemoteMethodAfter("setReceiveWindow", null, argsNames_2271, argsValues_2272);
+                dataOut_2269.writeLong(startsInMs);
+                dataOut_2269.writeLong(durationMs);
+                sCtx_2054.sendToRemote(dataOut_2269.toArray());
                 
             }
             , probePacket: (testId: number, sequence: number, payload: Uint8Array): void =>  {
-                const dataOut_2232 = new DataInOut();
-                dataOut_2232.writeByte(46);
-                const argsNames_2234: string[] = ["testId", "sequence", "payload"];
-                const argsValues_2235: any[] = [testId, sequence, payload];
-                sCtx_2002.invokeRemoteMethodAfter("probePacket", null, argsNames_2234, argsValues_2235);
-                dataOut_2232.writeInt(testId);
-                dataOut_2232.writeInt(sequence);
-                SerializerPackNumber.INSTANCE.put(dataOut_2232, payload.length);
-                dataOut_2232.write(payload);
-                sCtx_2002.sendToRemote(dataOut_2232.toArray());
+                const dataOut_2274 = new DataInOut();
+                dataOut_2274.writeByte(46);
+                const argsNames_2276: string[] = ["testId", "sequence", "payload"];
+                const argsValues_2277: any[] = [testId, sequence, payload];
+                sCtx_2054.invokeRemoteMethodAfter("probePacket", null, argsNames_2276, argsValues_2277);
+                dataOut_2274.writeInt(testId);
+                dataOut_2274.writeInt(sequence);
+                SerializerPackNumber.INSTANCE.put(dataOut_2274, payload.length);
+                dataOut_2274.write(payload);
+                sCtx_2054.sendToRemote(dataOut_2274.toArray());
                 
             }
             , requestProbeReport: (testId: number, firstSequence: number, count: number): void =>  {
-                const dataOut_2238 = new DataInOut();
-                dataOut_2238.writeByte(47);
-                const argsNames_2240: string[] = ["testId", "firstSequence", "count"];
-                const argsValues_2241: any[] = [testId, firstSequence, count];
-                sCtx_2002.invokeRemoteMethodAfter("requestProbeReport", null, argsNames_2240, argsValues_2241);
-                dataOut_2238.writeInt(testId);
-                dataOut_2238.writeInt(firstSequence);
-                dataOut_2238.writeInt(count);
-                sCtx_2002.sendToRemote(dataOut_2238.toArray());
+                const dataOut_2280 = new DataInOut();
+                dataOut_2280.writeByte(47);
+                const argsNames_2282: string[] = ["testId", "firstSequence", "count"];
+                const argsValues_2283: any[] = [testId, firstSequence, count];
+                sCtx_2054.invokeRemoteMethodAfter("requestProbeReport", null, argsNames_2282, argsValues_2283);
+                dataOut_2280.writeInt(testId);
+                dataOut_2280.writeInt(firstSequence);
+                dataOut_2280.writeInt(count);
+                sCtx_2054.sendToRemote(dataOut_2280.toArray());
+                
+            }
+            , inbox: (requestId: UUID, receiver: UUID, action: string, scope: string, source: UUID, depth: number): void =>  {
+                const dataOut_2285 = new DataInOut();
+                dataOut_2285.writeByte(73);
+                const argsNames_2287: string[] = ["requestId", "receiver", "action", "scope", "source", "depth"];
+                const argsValues_2288: any[] = [requestId, receiver, action, scope, source, depth];
+                sCtx_2054.invokeRemoteMethodAfter("inbox", null, argsNames_2287, argsValues_2288);
+                FastMeta.META_UUID.serialize(sCtx_2054, requestId, dataOut_2285);
+                FastMeta.META_UUID.serialize(sCtx_2054, receiver, dataOut_2285);
+                const stringBytes_2289 = new TextEncoder().encode(action);
+                SerializerPackNumber.INSTANCE.put(dataOut_2285, stringBytes_2289.length);
+                dataOut_2285.write(stringBytes_2289);
+                const stringBytes_2291 = new TextEncoder().encode(scope);
+                SerializerPackNumber.INSTANCE.put(dataOut_2285, stringBytes_2291.length);
+                dataOut_2285.write(stringBytes_2291);
+                FastMeta.META_UUID.serialize(sCtx_2054, source, dataOut_2285);
+                dataOut_2285.writeInt(depth);
+                sCtx_2054.sendToRemote(dataOut_2285.toArray());
                 
             }
             , openClient(uid: UUID, factory: (api: ServerApiByUidRemote) => any, converter: BytesConverter, ...keys: any[]): ServerApiByUidRemote  {
-                return sCtx_2002.findContext(ctx =>  {
+                return sCtx_2054.findContext(ctx =>  {
                     ctx.onFlushData(data => this.client(uid, ClientApiStream.Out.send(converter(data))));
                     return factory(ctx.makeRemote((ServerApiByUid as any).META));
                     
@@ -16229,6 +16641,7 @@ export class AuthorizedApiMetaImpl implements FastMetaApi<AuthorizedApi, Authori
             case 45: // setReceiveWindow
             case 46: // probePacket
             case 47: // requestProbeReport
+            case 73: // inbox
             return true;
             default: return false;
             
@@ -16238,10 +16651,10 @@ export class AuthorizedApiMetaImpl implements FastMetaApi<AuthorizedApi, Authori
     
 }
 export class LoginApiGetTimeUTCArgumentsMetaBodyImpl implements FastMetaType<LoginApiGetTimeUTCArguments>  {
-    serialize(sCtx_2242: MetaContext, obj_2244: LoginApiGetTimeUTCArguments, _out_2245: DataOut): void  {
+    serialize(sCtx_2293: MetaContext, obj_2295: LoginApiGetTimeUTCArguments, _out_2296: DataOut): void  {
         
     }
-    deserialize(sCtx_2243: MetaContext, in__2246: DataIn): LoginApiGetTimeUTCArguments  {
+    deserialize(sCtx_2294: MetaContext, in__2297: DataIn): LoginApiGetTimeUTCArguments  {
         try  {
             return new LoginApiGetTimeUTCArguments();
             
@@ -16295,18 +16708,18 @@ export class LoginApiGetTimeUTCArgumentsMetaBodyImpl implements FastMetaType<Log
     
 }
 export class LoginApiLoginByUIDArgumentsMetaBodyImpl implements FastMetaType<LoginApiLoginByUIDArguments>  {
-    serialize(sCtx_2247: MetaContext, obj_2248: LoginApiLoginByUIDArguments, _out_2249: DataOut): void  {
-        FastMeta.META_UUID.serialize(sCtx_2247, obj_2248.uid, _out_2249);
-        LoginStream.META.serialize(sCtx_2247, obj_2248.data, _out_2249);
+    serialize(sCtx_2298: MetaContext, obj_2299: LoginApiLoginByUIDArguments, _out_2300: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_2298, obj_2299.uid, _out_2300);
+        LoginStream.META.serialize(sCtx_2298, obj_2299.data, _out_2300);
         
     }
-    deserialize(sCtx_2247: MetaContext, in__2250: DataIn): LoginApiLoginByUIDArguments  {
+    deserialize(sCtx_2298: MetaContext, in__2301: DataIn): LoginApiLoginByUIDArguments  {
         try  {
-            let uid_2251: UUID;
-            let data_2252: LoginStream;
-            uid_2251 = FastMeta.META_UUID.deserialize(sCtx_2247, in__2250);
-            data_2252 = LoginStream.META.deserialize(sCtx_2247, in__2250);
-            return new LoginApiLoginByUIDArguments(uid_2251, data_2252);
+            let uid_2302: UUID;
+            let data_2303: LoginStream;
+            uid_2302 = FastMeta.META_UUID.deserialize(sCtx_2298, in__2301);
+            data_2303 = LoginStream.META.deserialize(sCtx_2298, in__2301);
+            return new LoginApiLoginByUIDArguments(uid_2302, data_2303);
             
         }
         catch (e)  {
@@ -16365,18 +16778,18 @@ export class LoginApiLoginByUIDArgumentsMetaBodyImpl implements FastMetaType<Log
     
 }
 export class LoginApiLoginByAliasArgumentsMetaBodyImpl implements FastMetaType<LoginApiLoginByAliasArguments>  {
-    serialize(sCtx_2253: MetaContext, obj_2254: LoginApiLoginByAliasArguments, _out_2255: DataOut): void  {
-        FastMeta.META_UUID.serialize(sCtx_2253, obj_2254.alias, _out_2255);
-        LoginStream.META.serialize(sCtx_2253, obj_2254.data, _out_2255);
+    serialize(sCtx_2304: MetaContext, obj_2305: LoginApiLoginByAliasArguments, _out_2306: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_2304, obj_2305.alias, _out_2306);
+        LoginStream.META.serialize(sCtx_2304, obj_2305.data, _out_2306);
         
     }
-    deserialize(sCtx_2253: MetaContext, in__2256: DataIn): LoginApiLoginByAliasArguments  {
+    deserialize(sCtx_2304: MetaContext, in__2307: DataIn): LoginApiLoginByAliasArguments  {
         try  {
-            let alias_2257: UUID;
-            let data_2258: LoginStream;
-            alias_2257 = FastMeta.META_UUID.deserialize(sCtx_2253, in__2256);
-            data_2258 = LoginStream.META.deserialize(sCtx_2253, in__2256);
-            return new LoginApiLoginByAliasArguments(alias_2257, data_2258);
+            let alias_2308: UUID;
+            let data_2309: LoginStream;
+            alias_2308 = FastMeta.META_UUID.deserialize(sCtx_2304, in__2307);
+            data_2309 = LoginStream.META.deserialize(sCtx_2304, in__2307);
+            return new LoginApiLoginByAliasArguments(alias_2308, data_2309);
             
         }
         catch (e)  {
@@ -16435,10 +16848,10 @@ export class LoginApiLoginByAliasArgumentsMetaBodyImpl implements FastMetaType<L
     
 }
 export class LoginApiGetMyIpArgumentsMetaBodyImpl implements FastMetaType<LoginApiGetMyIpArguments>  {
-    serialize(sCtx_2259: MetaContext, obj_2261: LoginApiGetMyIpArguments, _out_2262: DataOut): void  {
+    serialize(sCtx_2310: MetaContext, obj_2312: LoginApiGetMyIpArguments, _out_2313: DataOut): void  {
         
     }
-    deserialize(sCtx_2260: MetaContext, in__2263: DataIn): LoginApiGetMyIpArguments  {
+    deserialize(sCtx_2311: MetaContext, in__2314: DataIn): LoginApiGetMyIpArguments  {
         try  {
             return new LoginApiGetMyIpArguments();
             
@@ -16515,18 +16928,18 @@ export class LoginApiMetaImpl implements FastMetaApi<LoginApi, LoginApiRemote>  
                     
                 }
                 case 3:  {
-                    const reqId_2264 = dataIn.readInt();
-                    const argsObject_2265 = new LoginApiGetTimeUTCArguments();
-                    const argsNames_2266: string[] = [];
-                    const argsValues_2267: any[] = [];
-                    ctx.invokeLocalMethodBefore("getTimeUTC", argsNames_2266, argsValues_2267);
+                    const reqId_2315 = dataIn.readInt();
+                    const argsObject_2316 = new LoginApiGetTimeUTCArguments();
+                    const argsNames_2317: string[] = [];
+                    const argsValues_2318: any[] = [];
+                    ctx.invokeLocalMethodBefore("getTimeUTC", argsNames_2317, argsValues_2318);
                     ctx.regLocalFuture();
-                    const resultFuture = (typeof (localApi as any).getTimeUTCArguments === "function" ? (localApi as any).getTimeUTCArguments(argsObject_2265) : localApi.getTimeUTC());
-                    ctx.invokeLocalMethodAfter("getTimeUTC", resultFuture, argsNames_2266, argsValues_2267);
-                    resultFuture.to((v_2269: bigint) =>  {
-                        const data_2268 = new DataInOut();
-                        data_2268.writeLong(v_2269);
-                        ctx.sendResultToRemote(reqId_2264, data_2268.toArray());
+                    const resultFuture = (typeof (localApi as any).getTimeUTCArguments === "function" ? (localApi as any).getTimeUTCArguments(argsObject_2316) : localApi.getTimeUTC());
+                    ctx.invokeLocalMethodAfter("getTimeUTC", resultFuture, argsNames_2317, argsValues_2318);
+                    resultFuture.to((v_2320: bigint) =>  {
+                        const data_2319 = new DataInOut();
+                        data_2319.writeLong(v_2320);
+                        ctx.sendResultToRemote(reqId_2315, data_2319.toArray());
                         
                     }
                     );
@@ -16534,46 +16947,46 @@ export class LoginApiMetaImpl implements FastMetaApi<LoginApi, LoginApiRemote>  
                     
                 }
                 case 4:  {
-                    let uid_2271: UUID;
-                    let data_2272: LoginStream;
-                    uid_2271 = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    data_2272 = LoginStream.META.deserialize(ctx, dataIn);
-                    const argsObject_2273 = new LoginApiLoginByUIDArguments(uid_2271, data_2272);
-                    const argsNames_2274: string[] = ["uid", "data"];
-                    const argsValues_2275: any[] = [uid_2271, data_2272];
-                    ctx.invokeLocalMethodBefore("loginByUID", argsNames_2274, argsValues_2275);
-                    (typeof (localApi as any).loginByUIDArguments === "function" ? (localApi as any).loginByUIDArguments(argsObject_2273) : localApi.loginByUID(uid_2271, data_2272));
-                    ctx.invokeLocalMethodAfter("loginByUID", null, argsNames_2274, argsValues_2275);
+                    let uid_2322: UUID;
+                    let data_2323: LoginStream;
+                    uid_2322 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    data_2323 = LoginStream.META.deserialize(ctx, dataIn);
+                    const argsObject_2324 = new LoginApiLoginByUIDArguments(uid_2322, data_2323);
+                    const argsNames_2325: string[] = ["uid", "data"];
+                    const argsValues_2326: any[] = [uid_2322, data_2323];
+                    ctx.invokeLocalMethodBefore("loginByUID", argsNames_2325, argsValues_2326);
+                    (typeof (localApi as any).loginByUIDArguments === "function" ? (localApi as any).loginByUIDArguments(argsObject_2324) : localApi.loginByUID(uid_2322, data_2323));
+                    ctx.invokeLocalMethodAfter("loginByUID", null, argsNames_2325, argsValues_2326);
                     break;
                     
                 }
                 case 5:  {
-                    let alias_2277: UUID;
-                    let data_2278: LoginStream;
-                    alias_2277 = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    data_2278 = LoginStream.META.deserialize(ctx, dataIn);
-                    const argsObject_2279 = new LoginApiLoginByAliasArguments(alias_2277, data_2278);
-                    const argsNames_2280: string[] = ["alias", "data"];
-                    const argsValues_2281: any[] = [alias_2277, data_2278];
-                    ctx.invokeLocalMethodBefore("loginByAlias", argsNames_2280, argsValues_2281);
-                    (typeof (localApi as any).loginByAliasArguments === "function" ? (localApi as any).loginByAliasArguments(argsObject_2279) : localApi.loginByAlias(alias_2277, data_2278));
-                    ctx.invokeLocalMethodAfter("loginByAlias", null, argsNames_2280, argsValues_2281);
+                    let alias_2328: UUID;
+                    let data_2329: LoginStream;
+                    alias_2328 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    data_2329 = LoginStream.META.deserialize(ctx, dataIn);
+                    const argsObject_2330 = new LoginApiLoginByAliasArguments(alias_2328, data_2329);
+                    const argsNames_2331: string[] = ["alias", "data"];
+                    const argsValues_2332: any[] = [alias_2328, data_2329];
+                    ctx.invokeLocalMethodBefore("loginByAlias", argsNames_2331, argsValues_2332);
+                    (typeof (localApi as any).loginByAliasArguments === "function" ? (localApi as any).loginByAliasArguments(argsObject_2330) : localApi.loginByAlias(alias_2328, data_2329));
+                    ctx.invokeLocalMethodAfter("loginByAlias", null, argsNames_2331, argsValues_2332);
                     break;
                     
                 }
                 case 6:  {
-                    const reqId_2282 = dataIn.readInt();
-                    const argsObject_2283 = new LoginApiGetMyIpArguments();
-                    const argsNames_2284: string[] = [];
-                    const argsValues_2285: any[] = [];
-                    ctx.invokeLocalMethodBefore("getMyIp", argsNames_2284, argsValues_2285);
+                    const reqId_2333 = dataIn.readInt();
+                    const argsObject_2334 = new LoginApiGetMyIpArguments();
+                    const argsNames_2335: string[] = [];
+                    const argsValues_2336: any[] = [];
+                    ctx.invokeLocalMethodBefore("getMyIp", argsNames_2335, argsValues_2336);
                     ctx.regLocalFuture();
-                    const resultFuture = (typeof (localApi as any).getMyIpArguments === "function" ? (localApi as any).getMyIpArguments(argsObject_2283) : localApi.getMyIp());
-                    ctx.invokeLocalMethodAfter("getMyIp", resultFuture, argsNames_2284, argsValues_2285);
-                    resultFuture.to((v_2287: IpInfo) =>  {
-                        const data_2286 = new DataInOut();
-                        IpInfo.META.serialize(ctx, v_2287, data_2286);
-                        ctx.sendResultToRemote(reqId_2282, data_2286.toArray());
+                    const resultFuture = (typeof (localApi as any).getMyIpArguments === "function" ? (localApi as any).getMyIpArguments(argsObject_2334) : localApi.getMyIp());
+                    ctx.invokeLocalMethodAfter("getMyIp", resultFuture, argsNames_2335, argsValues_2336);
+                    resultFuture.to((v_2338: IpInfo) =>  {
+                        const data_2337 = new DataInOut();
+                        IpInfo.META.serialize(ctx, v_2338, data_2337);
+                        ctx.sendResultToRemote(reqId_2333, data_2337.toArray());
                         
                     }
                     );
@@ -16604,89 +17017,89 @@ export class LoginApiMetaImpl implements FastMetaApi<LoginApi, LoginApiRemote>  
         this.makeLocal_fromDataIn(ctx, new DataInOutStatic(data), localApi);
         
     }
-    makeRemote(sCtx_2288: MetaContext): LoginApiRemote  {
+    makeRemote(sCtx_2339: MetaContext): LoginApiRemote  {
         const remoteApiImpl =  {
             destroy: (_force: boolean): AFuture =>  {
-                sCtx_2288.close();
+                sCtx_2339.close();
                 return AFuture.completed();
                 
             }
             , flush: (): void =>  {
-                sCtx_2288.flush();
+                sCtx_2339.flush();
                 
             }
-            , getFastMetaContext: () => sCtx_2288, as: <T, R extends RemoteApi>(meta: FastMetaApi<T, R>): R => sCtx_2288.makeRemote(meta), getTimeUTC: (): ARFuture<bigint> =>  {
-                const dataOut_2290 = new DataInOut();
-                dataOut_2290.writeByte(3);
-                const argsNames_2292: string[] = [];
-                const argsValues_2293: any[] = [];
-                const result_2291 = ARFuture.of<bigint>();
-                sCtx_2288.invokeRemoteMethodAfter("getTimeUTC", result_2291, argsNames_2292, argsValues_2293);
-                const reqId_2289 = sCtx_2288.regFuture( {
+            , getFastMetaContext: () => sCtx_2339, as: <T, R extends RemoteApi>(meta: FastMetaApi<T, R>): R => sCtx_2339.makeRemote(meta), getTimeUTC: (): ARFuture<bigint> =>  {
+                const dataOut_2341 = new DataInOut();
+                dataOut_2341.writeByte(3);
+                const argsNames_2343: string[] = [];
+                const argsValues_2344: any[] = [];
+                const result_2342 = ARFuture.of<bigint>();
+                sCtx_2339.invokeRemoteMethodAfter("getTimeUTC", result_2342, argsNames_2343, argsValues_2344);
+                const reqId_2340 = sCtx_2339.regFuture( {
                     onDone: (in_: DataIn) =>  {
-                        (result_2291 as ARFuture<bigint>).tryDone(FastMeta.META_LONG.deserialize(sCtx_2288, in_));
+                        (result_2342 as ARFuture<bigint>).tryDone(FastMeta.META_LONG.deserialize(sCtx_2339, in_));
                         
                     }
                     , onError: (_in_: DataIn) =>  {
-                        result_2291.error(new AetherException("Remote call failed without a typed exception"));
+                        result_2342.error(new AetherException("Remote call failed without a typed exception"));
                         
                     }
                     
                 }
                 );
-                dataOut_2290.writeInt(reqId_2289);
-                sCtx_2288.sendToRemote(dataOut_2290.toArray());
-                return result_2291;
+                dataOut_2341.writeInt(reqId_2340);
+                sCtx_2339.sendToRemote(dataOut_2341.toArray());
+                return result_2342;
                 
             }
             , loginByUID: (uid: UUID, data: LoginStream): void =>  {
-                const dataOut_2295 = new DataInOut();
-                dataOut_2295.writeByte(4);
-                const argsNames_2297: string[] = ["uid", "data"];
-                const argsValues_2298: any[] = [uid, data];
-                sCtx_2288.invokeRemoteMethodAfter("loginByUID", null, argsNames_2297, argsValues_2298);
-                FastMeta.META_UUID.serialize(sCtx_2288, uid, dataOut_2295);
-                LoginStream.META.serialize(sCtx_2288, data, dataOut_2295);
-                sCtx_2288.sendToRemote(dataOut_2295.toArray());
+                const dataOut_2346 = new DataInOut();
+                dataOut_2346.writeByte(4);
+                const argsNames_2348: string[] = ["uid", "data"];
+                const argsValues_2349: any[] = [uid, data];
+                sCtx_2339.invokeRemoteMethodAfter("loginByUID", null, argsNames_2348, argsValues_2349);
+                FastMeta.META_UUID.serialize(sCtx_2339, uid, dataOut_2346);
+                LoginStream.META.serialize(sCtx_2339, data, dataOut_2346);
+                sCtx_2339.sendToRemote(dataOut_2346.toArray());
                 
             }
             , loginByAlias: (alias: UUID, data: LoginStream): void =>  {
-                const dataOut_2300 = new DataInOut();
-                dataOut_2300.writeByte(5);
-                const argsNames_2302: string[] = ["alias", "data"];
-                const argsValues_2303: any[] = [alias, data];
-                sCtx_2288.invokeRemoteMethodAfter("loginByAlias", null, argsNames_2302, argsValues_2303);
-                FastMeta.META_UUID.serialize(sCtx_2288, alias, dataOut_2300);
-                LoginStream.META.serialize(sCtx_2288, data, dataOut_2300);
-                sCtx_2288.sendToRemote(dataOut_2300.toArray());
+                const dataOut_2351 = new DataInOut();
+                dataOut_2351.writeByte(5);
+                const argsNames_2353: string[] = ["alias", "data"];
+                const argsValues_2354: any[] = [alias, data];
+                sCtx_2339.invokeRemoteMethodAfter("loginByAlias", null, argsNames_2353, argsValues_2354);
+                FastMeta.META_UUID.serialize(sCtx_2339, alias, dataOut_2351);
+                LoginStream.META.serialize(sCtx_2339, data, dataOut_2351);
+                sCtx_2339.sendToRemote(dataOut_2351.toArray());
                 
             }
             , getMyIp: (): ARFuture<IpInfo> =>  {
-                const dataOut_2305 = new DataInOut();
-                dataOut_2305.writeByte(6);
-                const argsNames_2307: string[] = [];
-                const argsValues_2308: any[] = [];
-                const result_2306 = ARFuture.of<IpInfo>();
-                sCtx_2288.invokeRemoteMethodAfter("getMyIp", result_2306, argsNames_2307, argsValues_2308);
-                const reqId_2304 = sCtx_2288.regFuture( {
+                const dataOut_2356 = new DataInOut();
+                dataOut_2356.writeByte(6);
+                const argsNames_2358: string[] = [];
+                const argsValues_2359: any[] = [];
+                const result_2357 = ARFuture.of<IpInfo>();
+                sCtx_2339.invokeRemoteMethodAfter("getMyIp", result_2357, argsNames_2358, argsValues_2359);
+                const reqId_2355 = sCtx_2339.regFuture( {
                     onDone: (in_: DataIn) =>  {
-                        (result_2306 as ARFuture<IpInfo>).tryDone(IpInfo.META.deserialize(sCtx_2288, in_));
+                        (result_2357 as ARFuture<IpInfo>).tryDone(IpInfo.META.deserialize(sCtx_2339, in_));
                         
                     }
                     , onError: (_in_: DataIn) =>  {
-                        result_2306.error(new AetherException("Remote call failed without a typed exception"));
+                        result_2357.error(new AetherException("Remote call failed without a typed exception"));
                         
                     }
                     
                 }
                 );
-                dataOut_2305.writeInt(reqId_2304);
-                sCtx_2288.sendToRemote(dataOut_2305.toArray());
-                return result_2306;
+                dataOut_2356.writeInt(reqId_2355);
+                sCtx_2339.sendToRemote(dataOut_2356.toArray());
+                return result_2357;
                 
             }
             , openLoginByUID(uid: UUID, factory: (api: AuthorizedApiRemote) => ClientApiSafe, converter: BytesConverter, ...keys: any[]): AuthorizedApiRemote  {
-                return sCtx_2288.findContext(ctx =>  {
+                return sCtx_2339.findContext(ctx =>  {
                     ctx.onFlushData(data => this.loginByUID(uid, LoginStream.Out.send(converter(data))));
                     return factory(ctx.makeRemote((AuthorizedApi as any).META));
                     
@@ -16695,7 +17108,7 @@ export class LoginApiMetaImpl implements FastMetaApi<LoginApi, LoginApiRemote>  
                 
             }
             , openLoginByAlias(alias: UUID, factory: (api: AuthorizedApiRemote) => ClientApiSafe, converter: BytesConverter, ...keys: any[]): AuthorizedApiRemote  {
-                return sCtx_2288.findContext(ctx =>  {
+                return sCtx_2339.findContext(ctx =>  {
                     ctx.onFlushData(data => this.loginByAlias(alias, LoginStream.Out.send(converter(data))));
                     return factory(ctx.makeRemote((AuthorizedApi as any).META));
                     
@@ -16725,15 +17138,15 @@ export class LoginApiMetaImpl implements FastMetaApi<LoginApi, LoginApiRemote>  
     
 }
 export class ServerApiByUidClientSendBalanceArgumentsMetaBodyImpl implements FastMetaType<ServerApiByUidClientSendBalanceArguments>  {
-    serialize(sCtx_2309: MetaContext, obj_2310: ServerApiByUidClientSendBalanceArguments, _out_2311: DataOut): void  {
-        _out_2311.writeLong(obj_2310.balance);
+    serialize(sCtx_2360: MetaContext, obj_2361: ServerApiByUidClientSendBalanceArguments, _out_2362: DataOut): void  {
+        _out_2362.writeLong(obj_2361.balance);
         
     }
-    deserialize(sCtx_2309: MetaContext, in__2312: DataIn): ServerApiByUidClientSendBalanceArguments  {
+    deserialize(sCtx_2360: MetaContext, in__2363: DataIn): ServerApiByUidClientSendBalanceArguments  {
         try  {
-            let balance_2313: bigint;
-            balance_2313 = in__2312.readLong();
-            return new ServerApiByUidClientSendBalanceArguments(balance_2313);
+            let balance_2364: bigint;
+            balance_2364 = in__2363.readLong();
+            return new ServerApiByUidClientSendBalanceArguments(balance_2364);
             
         }
         catch (e)  {
@@ -16788,10 +17201,10 @@ export class ServerApiByUidClientSendBalanceArgumentsMetaBodyImpl implements Fas
     
 }
 export class ServerApiByUidClientSendSetParentAckArgumentsMetaBodyImpl implements FastMetaType<ServerApiByUidClientSendSetParentAckArguments>  {
-    serialize(sCtx_2314: MetaContext, obj_2316: ServerApiByUidClientSendSetParentAckArguments, _out_2317: DataOut): void  {
+    serialize(sCtx_2365: MetaContext, obj_2367: ServerApiByUidClientSendSetParentAckArguments, _out_2368: DataOut): void  {
         
     }
-    deserialize(sCtx_2315: MetaContext, in__2318: DataIn): ServerApiByUidClientSendSetParentAckArguments  {
+    deserialize(sCtx_2366: MetaContext, in__2369: DataIn): ServerApiByUidClientSendSetParentAckArguments  {
         try  {
             return new ServerApiByUidClientSendSetParentAckArguments();
             
@@ -16845,10 +17258,10 @@ export class ServerApiByUidClientSendSetParentAckArgumentsMetaBodyImpl implement
     
 }
 export class ServerApiByUidClientSendBlockAckArgumentsMetaBodyImpl implements FastMetaType<ServerApiByUidClientSendBlockAckArguments>  {
-    serialize(sCtx_2319: MetaContext, obj_2321: ServerApiByUidClientSendBlockAckArguments, _out_2322: DataOut): void  {
+    serialize(sCtx_2370: MetaContext, obj_2372: ServerApiByUidClientSendBlockAckArguments, _out_2373: DataOut): void  {
         
     }
-    deserialize(sCtx_2320: MetaContext, in__2323: DataIn): ServerApiByUidClientSendBlockAckArguments  {
+    deserialize(sCtx_2371: MetaContext, in__2374: DataIn): ServerApiByUidClientSendBlockAckArguments  {
         try  {
             return new ServerApiByUidClientSendBlockAckArguments();
             
@@ -16902,15 +17315,15 @@ export class ServerApiByUidClientSendBlockAckArgumentsMetaBodyImpl implements Fa
     
 }
 export class ServerApiByUidClientSendCloudPositionArgumentsMetaBodyImpl implements FastMetaType<ServerApiByUidClientSendCloudPositionArguments>  {
-    serialize(sCtx_2324: MetaContext, obj_2325: ServerApiByUidClientSendCloudPositionArguments, _out_2326: DataOut): void  {
-        CloudConfig.META.serialize(sCtx_2324, obj_2325.config, _out_2326);
+    serialize(sCtx_2375: MetaContext, obj_2376: ServerApiByUidClientSendCloudPositionArguments, _out_2377: DataOut): void  {
+        CloudConfig.META.serialize(sCtx_2375, obj_2376.config, _out_2377);
         
     }
-    deserialize(sCtx_2324: MetaContext, in__2327: DataIn): ServerApiByUidClientSendCloudPositionArguments  {
+    deserialize(sCtx_2375: MetaContext, in__2378: DataIn): ServerApiByUidClientSendCloudPositionArguments  {
         try  {
-            let config_2328: CloudConfig;
-            config_2328 = CloudConfig.META.deserialize(sCtx_2324, in__2327);
-            return new ServerApiByUidClientSendCloudPositionArguments(config_2328);
+            let config_2379: CloudConfig;
+            config_2379 = CloudConfig.META.deserialize(sCtx_2375, in__2378);
+            return new ServerApiByUidClientSendCloudPositionArguments(config_2379);
             
         }
         catch (e)  {
@@ -16965,15 +17378,15 @@ export class ServerApiByUidClientSendCloudPositionArgumentsMetaBodyImpl implemen
     
 }
 export class ServerApiByUidClientSendParentArgumentsMetaBodyImpl implements FastMetaType<ServerApiByUidClientSendParentArguments>  {
-    serialize(sCtx_2329: MetaContext, obj_2330: ServerApiByUidClientSendParentArguments, _out_2331: DataOut): void  {
-        FastMeta.META_UUID.serialize(sCtx_2329, obj_2330.uid, _out_2331);
+    serialize(sCtx_2380: MetaContext, obj_2381: ServerApiByUidClientSendParentArguments, _out_2382: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_2380, obj_2381.uid, _out_2382);
         
     }
-    deserialize(sCtx_2329: MetaContext, in__2332: DataIn): ServerApiByUidClientSendParentArguments  {
+    deserialize(sCtx_2380: MetaContext, in__2383: DataIn): ServerApiByUidClientSendParentArguments  {
         try  {
-            let uid_2333: UUID;
-            uid_2333 = FastMeta.META_UUID.deserialize(sCtx_2329, in__2332);
-            return new ServerApiByUidClientSendParentArguments(uid_2333);
+            let uid_2384: UUID;
+            uid_2384 = FastMeta.META_UUID.deserialize(sCtx_2380, in__2383);
+            return new ServerApiByUidClientSendParentArguments(uid_2384);
             
         }
         catch (e)  {
@@ -17028,15 +17441,15 @@ export class ServerApiByUidClientSendParentArgumentsMetaBodyImpl implements Fast
     
 }
 export class ServerApiByUidClientSendBeneficiaryArgumentsMetaBodyImpl implements FastMetaType<ServerApiByUidClientSendBeneficiaryArguments>  {
-    serialize(sCtx_2334: MetaContext, obj_2335: ServerApiByUidClientSendBeneficiaryArguments, _out_2336: DataOut): void  {
-        FastMeta.META_UUID.serialize(sCtx_2334, obj_2335.uid, _out_2336);
+    serialize(sCtx_2385: MetaContext, obj_2386: ServerApiByUidClientSendBeneficiaryArguments, _out_2387: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_2385, obj_2386.uid, _out_2387);
         
     }
-    deserialize(sCtx_2334: MetaContext, in__2337: DataIn): ServerApiByUidClientSendBeneficiaryArguments  {
+    deserialize(sCtx_2385: MetaContext, in__2388: DataIn): ServerApiByUidClientSendBeneficiaryArguments  {
         try  {
-            let uid_2338: UUID;
-            uid_2338 = FastMeta.META_UUID.deserialize(sCtx_2334, in__2337);
-            return new ServerApiByUidClientSendBeneficiaryArguments(uid_2338);
+            let uid_2389: UUID;
+            uid_2389 = FastMeta.META_UUID.deserialize(sCtx_2385, in__2388);
+            return new ServerApiByUidClientSendBeneficiaryArguments(uid_2389);
             
         }
         catch (e)  {
@@ -17091,10 +17504,10 @@ export class ServerApiByUidClientSendBeneficiaryArgumentsMetaBodyImpl implements
     
 }
 export class ServerApiByUidClientSendSetBeneficiaryAckArgumentsMetaBodyImpl implements FastMetaType<ServerApiByUidClientSendSetBeneficiaryAckArguments>  {
-    serialize(sCtx_2339: MetaContext, obj_2341: ServerApiByUidClientSendSetBeneficiaryAckArguments, _out_2342: DataOut): void  {
+    serialize(sCtx_2390: MetaContext, obj_2392: ServerApiByUidClientSendSetBeneficiaryAckArguments, _out_2393: DataOut): void  {
         
     }
-    deserialize(sCtx_2340: MetaContext, in__2343: DataIn): ServerApiByUidClientSendSetBeneficiaryAckArguments  {
+    deserialize(sCtx_2391: MetaContext, in__2394: DataIn): ServerApiByUidClientSendSetBeneficiaryAckArguments  {
         try  {
             return new ServerApiByUidClientSendSetBeneficiaryAckArguments();
             
@@ -17148,15 +17561,15 @@ export class ServerApiByUidClientSendSetBeneficiaryAckArgumentsMetaBodyImpl impl
     
 }
 export class ServerApiByUidClientSendBlockTimeArgumentsMetaBodyImpl implements FastMetaType<ServerApiByUidClientSendBlockTimeArguments>  {
-    serialize(sCtx_2344: MetaContext, obj_2345: ServerApiByUidClientSendBlockTimeArguments, _out_2346: DataOut): void  {
-        _out_2346.writeLong(obj_2345.time.getTime());
+    serialize(sCtx_2395: MetaContext, obj_2396: ServerApiByUidClientSendBlockTimeArguments, _out_2397: DataOut): void  {
+        _out_2397.writeLong(obj_2396.time.getTime());
         
     }
-    deserialize(sCtx_2344: MetaContext, in__2347: DataIn): ServerApiByUidClientSendBlockTimeArguments  {
+    deserialize(sCtx_2395: MetaContext, in__2398: DataIn): ServerApiByUidClientSendBlockTimeArguments  {
         try  {
-            let time_2348: Date;
-            time_2348 = new Date(Number(in__2347.readLong()));
-            return new ServerApiByUidClientSendBlockTimeArguments(time_2348);
+            let time_2399: Date;
+            time_2399 = new Date(Number(in__2398.readLong()));
+            return new ServerApiByUidClientSendBlockTimeArguments(time_2399);
             
         }
         catch (e)  {
@@ -17211,10 +17624,10 @@ export class ServerApiByUidClientSendBlockTimeArgumentsMetaBodyImpl implements F
     
 }
 export class ServerApiByUidClientSendUnblockAckArgumentsMetaBodyImpl implements FastMetaType<ServerApiByUidClientSendUnblockAckArguments>  {
-    serialize(sCtx_2349: MetaContext, obj_2351: ServerApiByUidClientSendUnblockAckArguments, _out_2352: DataOut): void  {
+    serialize(sCtx_2400: MetaContext, obj_2402: ServerApiByUidClientSendUnblockAckArguments, _out_2403: DataOut): void  {
         
     }
-    deserialize(sCtx_2350: MetaContext, in__2353: DataIn): ServerApiByUidClientSendUnblockAckArguments  {
+    deserialize(sCtx_2401: MetaContext, in__2404: DataIn): ServerApiByUidClientSendUnblockAckArguments  {
         try  {
             return new ServerApiByUidClientSendUnblockAckArguments();
             
@@ -17268,15 +17681,15 @@ export class ServerApiByUidClientSendUnblockAckArgumentsMetaBodyImpl implements 
     
 }
 export class ServerApiByUidClientSendCreateTimeArgumentsMetaBodyImpl implements FastMetaType<ServerApiByUidClientSendCreateTimeArguments>  {
-    serialize(sCtx_2354: MetaContext, obj_2355: ServerApiByUidClientSendCreateTimeArguments, _out_2356: DataOut): void  {
-        _out_2356.writeLong(obj_2355.time.getTime());
+    serialize(sCtx_2405: MetaContext, obj_2406: ServerApiByUidClientSendCreateTimeArguments, _out_2407: DataOut): void  {
+        _out_2407.writeLong(obj_2406.time.getTime());
         
     }
-    deserialize(sCtx_2354: MetaContext, in__2357: DataIn): ServerApiByUidClientSendCreateTimeArguments  {
+    deserialize(sCtx_2405: MetaContext, in__2408: DataIn): ServerApiByUidClientSendCreateTimeArguments  {
         try  {
-            let time_2358: Date;
-            time_2358 = new Date(Number(in__2357.readLong()));
-            return new ServerApiByUidClientSendCreateTimeArguments(time_2358);
+            let time_2409: Date;
+            time_2409 = new Date(Number(in__2408.readLong()));
+            return new ServerApiByUidClientSendCreateTimeArguments(time_2409);
             
         }
         catch (e)  {
@@ -17331,15 +17744,15 @@ export class ServerApiByUidClientSendCreateTimeArgumentsMetaBodyImpl implements 
     
 }
 export class ServerApiByUidClientSendOnlineTimeArgumentsMetaBodyImpl implements FastMetaType<ServerApiByUidClientSendOnlineTimeArguments>  {
-    serialize(sCtx_2359: MetaContext, obj_2360: ServerApiByUidClientSendOnlineTimeArguments, _out_2361: DataOut): void  {
-        _out_2361.writeLong(obj_2360.time.getTime());
+    serialize(sCtx_2410: MetaContext, obj_2411: ServerApiByUidClientSendOnlineTimeArguments, _out_2412: DataOut): void  {
+        _out_2412.writeLong(obj_2411.time.getTime());
         
     }
-    deserialize(sCtx_2359: MetaContext, in__2362: DataIn): ServerApiByUidClientSendOnlineTimeArguments  {
+    deserialize(sCtx_2410: MetaContext, in__2413: DataIn): ServerApiByUidClientSendOnlineTimeArguments  {
         try  {
-            let time_2363: Date;
-            time_2363 = new Date(Number(in__2362.readLong()));
-            return new ServerApiByUidClientSendOnlineTimeArguments(time_2363);
+            let time_2414: Date;
+            time_2414 = new Date(Number(in__2413.readLong()));
+            return new ServerApiByUidClientSendOnlineTimeArguments(time_2414);
             
         }
         catch (e)  {
@@ -17394,18 +17807,18 @@ export class ServerApiByUidClientSendOnlineTimeArgumentsMetaBodyImpl implements 
     
 }
 export class ServerApiByUidClientSendAddAccessGroupResultArgumentsMetaBodyImpl implements FastMetaType<ServerApiByUidClientSendAddAccessGroupResultArguments>  {
-    serialize(sCtx_2364: MetaContext, obj_2365: ServerApiByUidClientSendAddAccessGroupResultArguments, _out_2366: DataOut): void  {
-        FastMeta.META_UUID.serialize(sCtx_2364, obj_2365.groupId, _out_2366);
-        _out_2366.writeBoolean(obj_2365.ok);
+    serialize(sCtx_2415: MetaContext, obj_2416: ServerApiByUidClientSendAddAccessGroupResultArguments, _out_2417: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_2415, obj_2416.groupId, _out_2417);
+        _out_2417.writeBoolean(obj_2416.ok);
         
     }
-    deserialize(sCtx_2364: MetaContext, in__2367: DataIn): ServerApiByUidClientSendAddAccessGroupResultArguments  {
+    deserialize(sCtx_2415: MetaContext, in__2418: DataIn): ServerApiByUidClientSendAddAccessGroupResultArguments  {
         try  {
-            let groupId_2368: UUID;
-            let ok_2369: boolean;
-            groupId_2368 = FastMeta.META_UUID.deserialize(sCtx_2364, in__2367);
-            ok_2369 = in__2367.readBoolean();
-            return new ServerApiByUidClientSendAddAccessGroupResultArguments(groupId_2368, ok_2369);
+            let groupId_2419: UUID;
+            let ok_2420: boolean;
+            groupId_2419 = FastMeta.META_UUID.deserialize(sCtx_2415, in__2418);
+            ok_2420 = in__2418.readBoolean();
+            return new ServerApiByUidClientSendAddAccessGroupResultArguments(groupId_2419, ok_2420);
             
         }
         catch (e)  {
@@ -17464,18 +17877,18 @@ export class ServerApiByUidClientSendAddAccessGroupResultArgumentsMetaBodyImpl i
     
 }
 export class ServerApiByUidClientSendRemoveAccessGroupResultArgumentsMetaBodyImpl implements FastMetaType<ServerApiByUidClientSendRemoveAccessGroupResultArguments>  {
-    serialize(sCtx_2370: MetaContext, obj_2371: ServerApiByUidClientSendRemoveAccessGroupResultArguments, _out_2372: DataOut): void  {
-        FastMeta.META_UUID.serialize(sCtx_2370, obj_2371.groupId, _out_2372);
-        _out_2372.writeBoolean(obj_2371.ok);
+    serialize(sCtx_2421: MetaContext, obj_2422: ServerApiByUidClientSendRemoveAccessGroupResultArguments, _out_2423: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_2421, obj_2422.groupId, _out_2423);
+        _out_2423.writeBoolean(obj_2422.ok);
         
     }
-    deserialize(sCtx_2370: MetaContext, in__2373: DataIn): ServerApiByUidClientSendRemoveAccessGroupResultArguments  {
+    deserialize(sCtx_2421: MetaContext, in__2424: DataIn): ServerApiByUidClientSendRemoveAccessGroupResultArguments  {
         try  {
-            let groupId_2374: UUID;
-            let ok_2375: boolean;
-            groupId_2374 = FastMeta.META_UUID.deserialize(sCtx_2370, in__2373);
-            ok_2375 = in__2373.readBoolean();
-            return new ServerApiByUidClientSendRemoveAccessGroupResultArguments(groupId_2374, ok_2375);
+            let groupId_2425: UUID;
+            let ok_2426: boolean;
+            groupId_2425 = FastMeta.META_UUID.deserialize(sCtx_2421, in__2424);
+            ok_2426 = in__2424.readBoolean();
+            return new ServerApiByUidClientSendRemoveAccessGroupResultArguments(groupId_2425, ok_2426);
             
         }
         catch (e)  {
@@ -17534,10 +17947,10 @@ export class ServerApiByUidClientSendRemoveAccessGroupResultArgumentsMetaBodyImp
     
 }
 export class ServerApiByUidClientSendSetMsgQueueLimitAckArgumentsMetaBodyImpl implements FastMetaType<ServerApiByUidClientSendSetMsgQueueLimitAckArguments>  {
-    serialize(sCtx_2376: MetaContext, obj_2378: ServerApiByUidClientSendSetMsgQueueLimitAckArguments, _out_2379: DataOut): void  {
+    serialize(sCtx_2427: MetaContext, obj_2429: ServerApiByUidClientSendSetMsgQueueLimitAckArguments, _out_2430: DataOut): void  {
         
     }
-    deserialize(sCtx_2377: MetaContext, in__2380: DataIn): ServerApiByUidClientSendSetMsgQueueLimitAckArguments  {
+    deserialize(sCtx_2428: MetaContext, in__2431: DataIn): ServerApiByUidClientSendSetMsgQueueLimitAckArguments  {
         try  {
             return new ServerApiByUidClientSendSetMsgQueueLimitAckArguments();
             
@@ -17591,10 +18004,10 @@ export class ServerApiByUidClientSendSetMsgQueueLimitAckArgumentsMetaBodyImpl im
     
 }
 export class ServerApiByUidClientSendSetMsgTimeLimitAckArgumentsMetaBodyImpl implements FastMetaType<ServerApiByUidClientSendSetMsgTimeLimitAckArguments>  {
-    serialize(sCtx_2381: MetaContext, obj_2383: ServerApiByUidClientSendSetMsgTimeLimitAckArguments, _out_2384: DataOut): void  {
+    serialize(sCtx_2432: MetaContext, obj_2434: ServerApiByUidClientSendSetMsgTimeLimitAckArguments, _out_2435: DataOut): void  {
         
     }
-    deserialize(sCtx_2382: MetaContext, in__2385: DataIn): ServerApiByUidClientSendSetMsgTimeLimitAckArguments  {
+    deserialize(sCtx_2433: MetaContext, in__2436: DataIn): ServerApiByUidClientSendSetMsgTimeLimitAckArguments  {
         try  {
             return new ServerApiByUidClientSendSetMsgTimeLimitAckArguments();
             
@@ -17648,10 +18061,10 @@ export class ServerApiByUidClientSendSetMsgTimeLimitAckArgumentsMetaBodyImpl imp
     
 }
 export class ServerApiByUidClientSendAddServersToCloudAckArgumentsMetaBodyImpl implements FastMetaType<ServerApiByUidClientSendAddServersToCloudAckArguments>  {
-    serialize(sCtx_2386: MetaContext, obj_2388: ServerApiByUidClientSendAddServersToCloudAckArguments, _out_2389: DataOut): void  {
+    serialize(sCtx_2437: MetaContext, obj_2439: ServerApiByUidClientSendAddServersToCloudAckArguments, _out_2440: DataOut): void  {
         
     }
-    deserialize(sCtx_2387: MetaContext, in__2390: DataIn): ServerApiByUidClientSendAddServersToCloudAckArguments  {
+    deserialize(sCtx_2438: MetaContext, in__2441: DataIn): ServerApiByUidClientSendAddServersToCloudAckArguments  {
         try  {
             return new ServerApiByUidClientSendAddServersToCloudAckArguments();
             
@@ -17705,10 +18118,10 @@ export class ServerApiByUidClientSendAddServersToCloudAckArgumentsMetaBodyImpl i
     
 }
 export class ServerApiByUidClientSendRemoveServersFromCloudAckArgumentsMetaBodyImpl implements FastMetaType<ServerApiByUidClientSendRemoveServersFromCloudAckArguments>  {
-    serialize(sCtx_2391: MetaContext, obj_2393: ServerApiByUidClientSendRemoveServersFromCloudAckArguments, _out_2394: DataOut): void  {
+    serialize(sCtx_2442: MetaContext, obj_2444: ServerApiByUidClientSendRemoveServersFromCloudAckArguments, _out_2445: DataOut): void  {
         
     }
-    deserialize(sCtx_2392: MetaContext, in__2395: DataIn): ServerApiByUidClientSendRemoveServersFromCloudAckArguments  {
+    deserialize(sCtx_2443: MetaContext, in__2446: DataIn): ServerApiByUidClientSendRemoveServersFromCloudAckArguments  {
         try  {
             return new ServerApiByUidClientSendRemoveServersFromCloudAckArguments();
             
@@ -17785,194 +18198,194 @@ export class ServerApiByUidClientMetaImpl implements FastMetaApi<ServerApiByUidC
                     
                 }
                 case 48:  {
-                    let balance_2397: bigint;
-                    balance_2397 = dataIn.readLong();
-                    const argsObject_2398 = new ServerApiByUidClientSendBalanceArguments(balance_2397);
-                    const argsNames_2399: string[] = ["balance"];
-                    const argsValues_2400: any[] = [balance_2397];
-                    ctx.invokeLocalMethodBefore("sendBalance", argsNames_2399, argsValues_2400);
-                    (typeof (localApi as any).sendBalanceArguments === "function" ? (localApi as any).sendBalanceArguments(argsObject_2398) : localApi.sendBalance(balance_2397));
-                    ctx.invokeLocalMethodAfter("sendBalance", null, argsNames_2399, argsValues_2400);
+                    let balance_2448: bigint;
+                    balance_2448 = dataIn.readLong();
+                    const argsObject_2449 = new ServerApiByUidClientSendBalanceArguments(balance_2448);
+                    const argsNames_2450: string[] = ["balance"];
+                    const argsValues_2451: any[] = [balance_2448];
+                    ctx.invokeLocalMethodBefore("sendBalance", argsNames_2450, argsValues_2451);
+                    (typeof (localApi as any).sendBalanceArguments === "function" ? (localApi as any).sendBalanceArguments(argsObject_2449) : localApi.sendBalance(balance_2448));
+                    ctx.invokeLocalMethodAfter("sendBalance", null, argsNames_2450, argsValues_2451);
                     break;
                     
                 }
                 case 49:  {
-                    const argsObject_2402 = new ServerApiByUidClientSendSetParentAckArguments();
-                    const argsNames_2403: string[] = [];
-                    const argsValues_2404: any[] = [];
-                    ctx.invokeLocalMethodBefore("sendSetParentAck", argsNames_2403, argsValues_2404);
-                    (typeof (localApi as any).sendSetParentAckArguments === "function" ? (localApi as any).sendSetParentAckArguments(argsObject_2402) : localApi.sendSetParentAck());
-                    ctx.invokeLocalMethodAfter("sendSetParentAck", null, argsNames_2403, argsValues_2404);
+                    const argsObject_2453 = new ServerApiByUidClientSendSetParentAckArguments();
+                    const argsNames_2454: string[] = [];
+                    const argsValues_2455: any[] = [];
+                    ctx.invokeLocalMethodBefore("sendSetParentAck", argsNames_2454, argsValues_2455);
+                    (typeof (localApi as any).sendSetParentAckArguments === "function" ? (localApi as any).sendSetParentAckArguments(argsObject_2453) : localApi.sendSetParentAck());
+                    ctx.invokeLocalMethodAfter("sendSetParentAck", null, argsNames_2454, argsValues_2455);
                     break;
                     
                 }
                 case 50:  {
-                    const argsObject_2406 = new ServerApiByUidClientSendBlockAckArguments();
-                    const argsNames_2407: string[] = [];
-                    const argsValues_2408: any[] = [];
-                    ctx.invokeLocalMethodBefore("sendBlockAck", argsNames_2407, argsValues_2408);
-                    (typeof (localApi as any).sendBlockAckArguments === "function" ? (localApi as any).sendBlockAckArguments(argsObject_2406) : localApi.sendBlockAck());
-                    ctx.invokeLocalMethodAfter("sendBlockAck", null, argsNames_2407, argsValues_2408);
+                    const argsObject_2457 = new ServerApiByUidClientSendBlockAckArguments();
+                    const argsNames_2458: string[] = [];
+                    const argsValues_2459: any[] = [];
+                    ctx.invokeLocalMethodBefore("sendBlockAck", argsNames_2458, argsValues_2459);
+                    (typeof (localApi as any).sendBlockAckArguments === "function" ? (localApi as any).sendBlockAckArguments(argsObject_2457) : localApi.sendBlockAck());
+                    ctx.invokeLocalMethodAfter("sendBlockAck", null, argsNames_2458, argsValues_2459);
                     break;
                     
                 }
                 case 51:  {
-                    let config_2410: CloudConfig;
-                    config_2410 = CloudConfig.META.deserialize(ctx, dataIn);
-                    const argsObject_2411 = new ServerApiByUidClientSendCloudPositionArguments(config_2410);
-                    const argsNames_2412: string[] = ["config"];
-                    const argsValues_2413: any[] = [config_2410];
-                    ctx.invokeLocalMethodBefore("sendCloudPosition", argsNames_2412, argsValues_2413);
-                    (typeof (localApi as any).sendCloudPositionArguments === "function" ? (localApi as any).sendCloudPositionArguments(argsObject_2411) : localApi.sendCloudPosition(config_2410));
-                    ctx.invokeLocalMethodAfter("sendCloudPosition", null, argsNames_2412, argsValues_2413);
+                    let config_2461: CloudConfig;
+                    config_2461 = CloudConfig.META.deserialize(ctx, dataIn);
+                    const argsObject_2462 = new ServerApiByUidClientSendCloudPositionArguments(config_2461);
+                    const argsNames_2463: string[] = ["config"];
+                    const argsValues_2464: any[] = [config_2461];
+                    ctx.invokeLocalMethodBefore("sendCloudPosition", argsNames_2463, argsValues_2464);
+                    (typeof (localApi as any).sendCloudPositionArguments === "function" ? (localApi as any).sendCloudPositionArguments(argsObject_2462) : localApi.sendCloudPosition(config_2461));
+                    ctx.invokeLocalMethodAfter("sendCloudPosition", null, argsNames_2463, argsValues_2464);
                     break;
                     
                 }
                 case 52:  {
-                    let uid_2415: UUID;
-                    uid_2415 = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    const argsObject_2416 = new ServerApiByUidClientSendParentArguments(uid_2415);
-                    const argsNames_2417: string[] = ["uid"];
-                    const argsValues_2418: any[] = [uid_2415];
-                    ctx.invokeLocalMethodBefore("sendParent", argsNames_2417, argsValues_2418);
-                    (typeof (localApi as any).sendParentArguments === "function" ? (localApi as any).sendParentArguments(argsObject_2416) : localApi.sendParent(uid_2415));
-                    ctx.invokeLocalMethodAfter("sendParent", null, argsNames_2417, argsValues_2418);
+                    let uid_2466: UUID;
+                    uid_2466 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    const argsObject_2467 = new ServerApiByUidClientSendParentArguments(uid_2466);
+                    const argsNames_2468: string[] = ["uid"];
+                    const argsValues_2469: any[] = [uid_2466];
+                    ctx.invokeLocalMethodBefore("sendParent", argsNames_2468, argsValues_2469);
+                    (typeof (localApi as any).sendParentArguments === "function" ? (localApi as any).sendParentArguments(argsObject_2467) : localApi.sendParent(uid_2466));
+                    ctx.invokeLocalMethodAfter("sendParent", null, argsNames_2468, argsValues_2469);
                     break;
                     
                 }
                 case 53:  {
-                    let uid_2420: UUID;
-                    uid_2420 = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    const argsObject_2421 = new ServerApiByUidClientSendBeneficiaryArguments(uid_2420);
-                    const argsNames_2422: string[] = ["uid"];
-                    const argsValues_2423: any[] = [uid_2420];
-                    ctx.invokeLocalMethodBefore("sendBeneficiary", argsNames_2422, argsValues_2423);
-                    (typeof (localApi as any).sendBeneficiaryArguments === "function" ? (localApi as any).sendBeneficiaryArguments(argsObject_2421) : localApi.sendBeneficiary(uid_2420));
-                    ctx.invokeLocalMethodAfter("sendBeneficiary", null, argsNames_2422, argsValues_2423);
+                    let uid_2471: UUID;
+                    uid_2471 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    const argsObject_2472 = new ServerApiByUidClientSendBeneficiaryArguments(uid_2471);
+                    const argsNames_2473: string[] = ["uid"];
+                    const argsValues_2474: any[] = [uid_2471];
+                    ctx.invokeLocalMethodBefore("sendBeneficiary", argsNames_2473, argsValues_2474);
+                    (typeof (localApi as any).sendBeneficiaryArguments === "function" ? (localApi as any).sendBeneficiaryArguments(argsObject_2472) : localApi.sendBeneficiary(uid_2471));
+                    ctx.invokeLocalMethodAfter("sendBeneficiary", null, argsNames_2473, argsValues_2474);
                     break;
                     
                 }
                 case 54:  {
-                    const argsObject_2425 = new ServerApiByUidClientSendSetBeneficiaryAckArguments();
-                    const argsNames_2426: string[] = [];
-                    const argsValues_2427: any[] = [];
-                    ctx.invokeLocalMethodBefore("sendSetBeneficiaryAck", argsNames_2426, argsValues_2427);
-                    (typeof (localApi as any).sendSetBeneficiaryAckArguments === "function" ? (localApi as any).sendSetBeneficiaryAckArguments(argsObject_2425) : localApi.sendSetBeneficiaryAck());
-                    ctx.invokeLocalMethodAfter("sendSetBeneficiaryAck", null, argsNames_2426, argsValues_2427);
+                    const argsObject_2476 = new ServerApiByUidClientSendSetBeneficiaryAckArguments();
+                    const argsNames_2477: string[] = [];
+                    const argsValues_2478: any[] = [];
+                    ctx.invokeLocalMethodBefore("sendSetBeneficiaryAck", argsNames_2477, argsValues_2478);
+                    (typeof (localApi as any).sendSetBeneficiaryAckArguments === "function" ? (localApi as any).sendSetBeneficiaryAckArguments(argsObject_2476) : localApi.sendSetBeneficiaryAck());
+                    ctx.invokeLocalMethodAfter("sendSetBeneficiaryAck", null, argsNames_2477, argsValues_2478);
                     break;
                     
                 }
                 case 55:  {
-                    let time_2429: Date;
-                    time_2429 = new Date(Number(dataIn.readLong()));
-                    const argsObject_2430 = new ServerApiByUidClientSendBlockTimeArguments(time_2429);
-                    const argsNames_2431: string[] = ["time"];
-                    const argsValues_2432: any[] = [time_2429];
-                    ctx.invokeLocalMethodBefore("sendBlockTime", argsNames_2431, argsValues_2432);
-                    (typeof (localApi as any).sendBlockTimeArguments === "function" ? (localApi as any).sendBlockTimeArguments(argsObject_2430) : localApi.sendBlockTime(time_2429));
-                    ctx.invokeLocalMethodAfter("sendBlockTime", null, argsNames_2431, argsValues_2432);
+                    let time_2480: Date;
+                    time_2480 = new Date(Number(dataIn.readLong()));
+                    const argsObject_2481 = new ServerApiByUidClientSendBlockTimeArguments(time_2480);
+                    const argsNames_2482: string[] = ["time"];
+                    const argsValues_2483: any[] = [time_2480];
+                    ctx.invokeLocalMethodBefore("sendBlockTime", argsNames_2482, argsValues_2483);
+                    (typeof (localApi as any).sendBlockTimeArguments === "function" ? (localApi as any).sendBlockTimeArguments(argsObject_2481) : localApi.sendBlockTime(time_2480));
+                    ctx.invokeLocalMethodAfter("sendBlockTime", null, argsNames_2482, argsValues_2483);
                     break;
                     
                 }
                 case 56:  {
-                    const argsObject_2434 = new ServerApiByUidClientSendUnblockAckArguments();
-                    const argsNames_2435: string[] = [];
-                    const argsValues_2436: any[] = [];
-                    ctx.invokeLocalMethodBefore("sendUnblockAck", argsNames_2435, argsValues_2436);
-                    (typeof (localApi as any).sendUnblockAckArguments === "function" ? (localApi as any).sendUnblockAckArguments(argsObject_2434) : localApi.sendUnblockAck());
-                    ctx.invokeLocalMethodAfter("sendUnblockAck", null, argsNames_2435, argsValues_2436);
+                    const argsObject_2485 = new ServerApiByUidClientSendUnblockAckArguments();
+                    const argsNames_2486: string[] = [];
+                    const argsValues_2487: any[] = [];
+                    ctx.invokeLocalMethodBefore("sendUnblockAck", argsNames_2486, argsValues_2487);
+                    (typeof (localApi as any).sendUnblockAckArguments === "function" ? (localApi as any).sendUnblockAckArguments(argsObject_2485) : localApi.sendUnblockAck());
+                    ctx.invokeLocalMethodAfter("sendUnblockAck", null, argsNames_2486, argsValues_2487);
                     break;
                     
                 }
                 case 57:  {
-                    let time_2438: Date;
-                    time_2438 = new Date(Number(dataIn.readLong()));
-                    const argsObject_2439 = new ServerApiByUidClientSendCreateTimeArguments(time_2438);
-                    const argsNames_2440: string[] = ["time"];
-                    const argsValues_2441: any[] = [time_2438];
-                    ctx.invokeLocalMethodBefore("sendCreateTime", argsNames_2440, argsValues_2441);
-                    (typeof (localApi as any).sendCreateTimeArguments === "function" ? (localApi as any).sendCreateTimeArguments(argsObject_2439) : localApi.sendCreateTime(time_2438));
-                    ctx.invokeLocalMethodAfter("sendCreateTime", null, argsNames_2440, argsValues_2441);
+                    let time_2489: Date;
+                    time_2489 = new Date(Number(dataIn.readLong()));
+                    const argsObject_2490 = new ServerApiByUidClientSendCreateTimeArguments(time_2489);
+                    const argsNames_2491: string[] = ["time"];
+                    const argsValues_2492: any[] = [time_2489];
+                    ctx.invokeLocalMethodBefore("sendCreateTime", argsNames_2491, argsValues_2492);
+                    (typeof (localApi as any).sendCreateTimeArguments === "function" ? (localApi as any).sendCreateTimeArguments(argsObject_2490) : localApi.sendCreateTime(time_2489));
+                    ctx.invokeLocalMethodAfter("sendCreateTime", null, argsNames_2491, argsValues_2492);
                     break;
                     
                 }
                 case 58:  {
-                    let time_2443: Date;
-                    time_2443 = new Date(Number(dataIn.readLong()));
-                    const argsObject_2444 = new ServerApiByUidClientSendOnlineTimeArguments(time_2443);
-                    const argsNames_2445: string[] = ["time"];
-                    const argsValues_2446: any[] = [time_2443];
-                    ctx.invokeLocalMethodBefore("sendOnlineTime", argsNames_2445, argsValues_2446);
-                    (typeof (localApi as any).sendOnlineTimeArguments === "function" ? (localApi as any).sendOnlineTimeArguments(argsObject_2444) : localApi.sendOnlineTime(time_2443));
-                    ctx.invokeLocalMethodAfter("sendOnlineTime", null, argsNames_2445, argsValues_2446);
+                    let time_2494: Date;
+                    time_2494 = new Date(Number(dataIn.readLong()));
+                    const argsObject_2495 = new ServerApiByUidClientSendOnlineTimeArguments(time_2494);
+                    const argsNames_2496: string[] = ["time"];
+                    const argsValues_2497: any[] = [time_2494];
+                    ctx.invokeLocalMethodBefore("sendOnlineTime", argsNames_2496, argsValues_2497);
+                    (typeof (localApi as any).sendOnlineTimeArguments === "function" ? (localApi as any).sendOnlineTimeArguments(argsObject_2495) : localApi.sendOnlineTime(time_2494));
+                    ctx.invokeLocalMethodAfter("sendOnlineTime", null, argsNames_2496, argsValues_2497);
                     break;
                     
                 }
                 case 59:  {
-                    let groupId_2448: UUID;
-                    let ok_2449: boolean;
-                    groupId_2448 = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    ok_2449 = dataIn.readBoolean();
-                    const argsObject_2450 = new ServerApiByUidClientSendAddAccessGroupResultArguments(groupId_2448, ok_2449);
-                    const argsNames_2451: string[] = ["groupId", "ok"];
-                    const argsValues_2452: any[] = [groupId_2448, ok_2449];
-                    ctx.invokeLocalMethodBefore("sendAddAccessGroupResult", argsNames_2451, argsValues_2452);
-                    (typeof (localApi as any).sendAddAccessGroupResultArguments === "function" ? (localApi as any).sendAddAccessGroupResultArguments(argsObject_2450) : localApi.sendAddAccessGroupResult(groupId_2448, ok_2449));
-                    ctx.invokeLocalMethodAfter("sendAddAccessGroupResult", null, argsNames_2451, argsValues_2452);
+                    let groupId_2499: UUID;
+                    let ok_2500: boolean;
+                    groupId_2499 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    ok_2500 = dataIn.readBoolean();
+                    const argsObject_2501 = new ServerApiByUidClientSendAddAccessGroupResultArguments(groupId_2499, ok_2500);
+                    const argsNames_2502: string[] = ["groupId", "ok"];
+                    const argsValues_2503: any[] = [groupId_2499, ok_2500];
+                    ctx.invokeLocalMethodBefore("sendAddAccessGroupResult", argsNames_2502, argsValues_2503);
+                    (typeof (localApi as any).sendAddAccessGroupResultArguments === "function" ? (localApi as any).sendAddAccessGroupResultArguments(argsObject_2501) : localApi.sendAddAccessGroupResult(groupId_2499, ok_2500));
+                    ctx.invokeLocalMethodAfter("sendAddAccessGroupResult", null, argsNames_2502, argsValues_2503);
                     break;
                     
                 }
                 case 60:  {
-                    let groupId_2454: UUID;
-                    let ok_2455: boolean;
-                    groupId_2454 = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    ok_2455 = dataIn.readBoolean();
-                    const argsObject_2456 = new ServerApiByUidClientSendRemoveAccessGroupResultArguments(groupId_2454, ok_2455);
-                    const argsNames_2457: string[] = ["groupId", "ok"];
-                    const argsValues_2458: any[] = [groupId_2454, ok_2455];
-                    ctx.invokeLocalMethodBefore("sendRemoveAccessGroupResult", argsNames_2457, argsValues_2458);
-                    (typeof (localApi as any).sendRemoveAccessGroupResultArguments === "function" ? (localApi as any).sendRemoveAccessGroupResultArguments(argsObject_2456) : localApi.sendRemoveAccessGroupResult(groupId_2454, ok_2455));
-                    ctx.invokeLocalMethodAfter("sendRemoveAccessGroupResult", null, argsNames_2457, argsValues_2458);
+                    let groupId_2505: UUID;
+                    let ok_2506: boolean;
+                    groupId_2505 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    ok_2506 = dataIn.readBoolean();
+                    const argsObject_2507 = new ServerApiByUidClientSendRemoveAccessGroupResultArguments(groupId_2505, ok_2506);
+                    const argsNames_2508: string[] = ["groupId", "ok"];
+                    const argsValues_2509: any[] = [groupId_2505, ok_2506];
+                    ctx.invokeLocalMethodBefore("sendRemoveAccessGroupResult", argsNames_2508, argsValues_2509);
+                    (typeof (localApi as any).sendRemoveAccessGroupResultArguments === "function" ? (localApi as any).sendRemoveAccessGroupResultArguments(argsObject_2507) : localApi.sendRemoveAccessGroupResult(groupId_2505, ok_2506));
+                    ctx.invokeLocalMethodAfter("sendRemoveAccessGroupResult", null, argsNames_2508, argsValues_2509);
                     break;
                     
                 }
                 case 61:  {
-                    const argsObject_2460 = new ServerApiByUidClientSendSetMsgQueueLimitAckArguments();
-                    const argsNames_2461: string[] = [];
-                    const argsValues_2462: any[] = [];
-                    ctx.invokeLocalMethodBefore("sendSetMsgQueueLimitAck", argsNames_2461, argsValues_2462);
-                    (typeof (localApi as any).sendSetMsgQueueLimitAckArguments === "function" ? (localApi as any).sendSetMsgQueueLimitAckArguments(argsObject_2460) : localApi.sendSetMsgQueueLimitAck());
-                    ctx.invokeLocalMethodAfter("sendSetMsgQueueLimitAck", null, argsNames_2461, argsValues_2462);
+                    const argsObject_2511 = new ServerApiByUidClientSendSetMsgQueueLimitAckArguments();
+                    const argsNames_2512: string[] = [];
+                    const argsValues_2513: any[] = [];
+                    ctx.invokeLocalMethodBefore("sendSetMsgQueueLimitAck", argsNames_2512, argsValues_2513);
+                    (typeof (localApi as any).sendSetMsgQueueLimitAckArguments === "function" ? (localApi as any).sendSetMsgQueueLimitAckArguments(argsObject_2511) : localApi.sendSetMsgQueueLimitAck());
+                    ctx.invokeLocalMethodAfter("sendSetMsgQueueLimitAck", null, argsNames_2512, argsValues_2513);
                     break;
                     
                 }
                 case 62:  {
-                    const argsObject_2464 = new ServerApiByUidClientSendSetMsgTimeLimitAckArguments();
-                    const argsNames_2465: string[] = [];
-                    const argsValues_2466: any[] = [];
-                    ctx.invokeLocalMethodBefore("sendSetMsgTimeLimitAck", argsNames_2465, argsValues_2466);
-                    (typeof (localApi as any).sendSetMsgTimeLimitAckArguments === "function" ? (localApi as any).sendSetMsgTimeLimitAckArguments(argsObject_2464) : localApi.sendSetMsgTimeLimitAck());
-                    ctx.invokeLocalMethodAfter("sendSetMsgTimeLimitAck", null, argsNames_2465, argsValues_2466);
+                    const argsObject_2515 = new ServerApiByUidClientSendSetMsgTimeLimitAckArguments();
+                    const argsNames_2516: string[] = [];
+                    const argsValues_2517: any[] = [];
+                    ctx.invokeLocalMethodBefore("sendSetMsgTimeLimitAck", argsNames_2516, argsValues_2517);
+                    (typeof (localApi as any).sendSetMsgTimeLimitAckArguments === "function" ? (localApi as any).sendSetMsgTimeLimitAckArguments(argsObject_2515) : localApi.sendSetMsgTimeLimitAck());
+                    ctx.invokeLocalMethodAfter("sendSetMsgTimeLimitAck", null, argsNames_2516, argsValues_2517);
                     break;
                     
                 }
                 case 63:  {
-                    const argsObject_2468 = new ServerApiByUidClientSendAddServersToCloudAckArguments();
-                    const argsNames_2469: string[] = [];
-                    const argsValues_2470: any[] = [];
-                    ctx.invokeLocalMethodBefore("sendAddServersToCloudAck", argsNames_2469, argsValues_2470);
-                    (typeof (localApi as any).sendAddServersToCloudAckArguments === "function" ? (localApi as any).sendAddServersToCloudAckArguments(argsObject_2468) : localApi.sendAddServersToCloudAck());
-                    ctx.invokeLocalMethodAfter("sendAddServersToCloudAck", null, argsNames_2469, argsValues_2470);
+                    const argsObject_2519 = new ServerApiByUidClientSendAddServersToCloudAckArguments();
+                    const argsNames_2520: string[] = [];
+                    const argsValues_2521: any[] = [];
+                    ctx.invokeLocalMethodBefore("sendAddServersToCloudAck", argsNames_2520, argsValues_2521);
+                    (typeof (localApi as any).sendAddServersToCloudAckArguments === "function" ? (localApi as any).sendAddServersToCloudAckArguments(argsObject_2519) : localApi.sendAddServersToCloudAck());
+                    ctx.invokeLocalMethodAfter("sendAddServersToCloudAck", null, argsNames_2520, argsValues_2521);
                     break;
                     
                 }
                 case 64:  {
-                    const argsObject_2472 = new ServerApiByUidClientSendRemoveServersFromCloudAckArguments();
-                    const argsNames_2473: string[] = [];
-                    const argsValues_2474: any[] = [];
-                    ctx.invokeLocalMethodBefore("sendRemoveServersFromCloudAck", argsNames_2473, argsValues_2474);
-                    (typeof (localApi as any).sendRemoveServersFromCloudAckArguments === "function" ? (localApi as any).sendRemoveServersFromCloudAckArguments(argsObject_2472) : localApi.sendRemoveServersFromCloudAck());
-                    ctx.invokeLocalMethodAfter("sendRemoveServersFromCloudAck", null, argsNames_2473, argsValues_2474);
+                    const argsObject_2523 = new ServerApiByUidClientSendRemoveServersFromCloudAckArguments();
+                    const argsNames_2524: string[] = [];
+                    const argsValues_2525: any[] = [];
+                    ctx.invokeLocalMethodBefore("sendRemoveServersFromCloudAck", argsNames_2524, argsValues_2525);
+                    (typeof (localApi as any).sendRemoveServersFromCloudAckArguments === "function" ? (localApi as any).sendRemoveServersFromCloudAckArguments(argsObject_2523) : localApi.sendRemoveServersFromCloudAck());
+                    ctx.invokeLocalMethodAfter("sendRemoveServersFromCloudAck", null, argsNames_2524, argsValues_2525);
                     break;
                     
                 }
@@ -18000,179 +18413,179 @@ export class ServerApiByUidClientMetaImpl implements FastMetaApi<ServerApiByUidC
         this.makeLocal_fromDataIn(ctx, new DataInOutStatic(data), localApi);
         
     }
-    makeRemote(sCtx_2475: MetaContext): ServerApiByUidClientRemote  {
+    makeRemote(sCtx_2526: MetaContext): ServerApiByUidClientRemote  {
         const remoteApiImpl =  {
             destroy: (_force: boolean): AFuture =>  {
-                sCtx_2475.close();
+                sCtx_2526.close();
                 return AFuture.completed();
                 
             }
             , flush: (): void =>  {
-                sCtx_2475.flush();
+                sCtx_2526.flush();
                 
             }
-            , getFastMetaContext: () => sCtx_2475, as: <T, R extends RemoteApi>(meta: FastMetaApi<T, R>): R => sCtx_2475.makeRemote(meta), sendBalance: (balance: bigint): void =>  {
-                const dataOut_2477 = new DataInOut();
-                dataOut_2477.writeByte(48);
-                const argsNames_2479: string[] = ["balance"];
-                const argsValues_2480: any[] = [balance];
-                sCtx_2475.invokeRemoteMethodAfter("sendBalance", null, argsNames_2479, argsValues_2480);
-                dataOut_2477.writeLong(balance);
-                sCtx_2475.sendToRemote(dataOut_2477.toArray());
+            , getFastMetaContext: () => sCtx_2526, as: <T, R extends RemoteApi>(meta: FastMetaApi<T, R>): R => sCtx_2526.makeRemote(meta), sendBalance: (balance: bigint): void =>  {
+                const dataOut_2528 = new DataInOut();
+                dataOut_2528.writeByte(48);
+                const argsNames_2530: string[] = ["balance"];
+                const argsValues_2531: any[] = [balance];
+                sCtx_2526.invokeRemoteMethodAfter("sendBalance", null, argsNames_2530, argsValues_2531);
+                dataOut_2528.writeLong(balance);
+                sCtx_2526.sendToRemote(dataOut_2528.toArray());
                 
             }
             , sendSetParentAck: (): void =>  {
-                const dataOut_2482 = new DataInOut();
-                dataOut_2482.writeByte(49);
-                const argsNames_2484: string[] = [];
-                const argsValues_2485: any[] = [];
-                sCtx_2475.invokeRemoteMethodAfter("sendSetParentAck", null, argsNames_2484, argsValues_2485);
-                sCtx_2475.sendToRemote(dataOut_2482.toArray());
+                const dataOut_2533 = new DataInOut();
+                dataOut_2533.writeByte(49);
+                const argsNames_2535: string[] = [];
+                const argsValues_2536: any[] = [];
+                sCtx_2526.invokeRemoteMethodAfter("sendSetParentAck", null, argsNames_2535, argsValues_2536);
+                sCtx_2526.sendToRemote(dataOut_2533.toArray());
                 
             }
             , sendBlockAck: (): void =>  {
-                const dataOut_2487 = new DataInOut();
-                dataOut_2487.writeByte(50);
-                const argsNames_2489: string[] = [];
-                const argsValues_2490: any[] = [];
-                sCtx_2475.invokeRemoteMethodAfter("sendBlockAck", null, argsNames_2489, argsValues_2490);
-                sCtx_2475.sendToRemote(dataOut_2487.toArray());
+                const dataOut_2538 = new DataInOut();
+                dataOut_2538.writeByte(50);
+                const argsNames_2540: string[] = [];
+                const argsValues_2541: any[] = [];
+                sCtx_2526.invokeRemoteMethodAfter("sendBlockAck", null, argsNames_2540, argsValues_2541);
+                sCtx_2526.sendToRemote(dataOut_2538.toArray());
                 
             }
             , sendCloudPosition: (config: CloudConfig): void =>  {
-                const dataOut_2492 = new DataInOut();
-                dataOut_2492.writeByte(51);
-                const argsNames_2494: string[] = ["config"];
-                const argsValues_2495: any[] = [config];
-                sCtx_2475.invokeRemoteMethodAfter("sendCloudPosition", null, argsNames_2494, argsValues_2495);
-                CloudConfig.META.serialize(sCtx_2475, config, dataOut_2492);
-                sCtx_2475.sendToRemote(dataOut_2492.toArray());
+                const dataOut_2543 = new DataInOut();
+                dataOut_2543.writeByte(51);
+                const argsNames_2545: string[] = ["config"];
+                const argsValues_2546: any[] = [config];
+                sCtx_2526.invokeRemoteMethodAfter("sendCloudPosition", null, argsNames_2545, argsValues_2546);
+                CloudConfig.META.serialize(sCtx_2526, config, dataOut_2543);
+                sCtx_2526.sendToRemote(dataOut_2543.toArray());
                 
             }
             , sendParent: (uid: UUID): void =>  {
-                const dataOut_2497 = new DataInOut();
-                dataOut_2497.writeByte(52);
-                const argsNames_2499: string[] = ["uid"];
-                const argsValues_2500: any[] = [uid];
-                sCtx_2475.invokeRemoteMethodAfter("sendParent", null, argsNames_2499, argsValues_2500);
-                FastMeta.META_UUID.serialize(sCtx_2475, uid, dataOut_2497);
-                sCtx_2475.sendToRemote(dataOut_2497.toArray());
+                const dataOut_2548 = new DataInOut();
+                dataOut_2548.writeByte(52);
+                const argsNames_2550: string[] = ["uid"];
+                const argsValues_2551: any[] = [uid];
+                sCtx_2526.invokeRemoteMethodAfter("sendParent", null, argsNames_2550, argsValues_2551);
+                FastMeta.META_UUID.serialize(sCtx_2526, uid, dataOut_2548);
+                sCtx_2526.sendToRemote(dataOut_2548.toArray());
                 
             }
             , sendBeneficiary: (uid: UUID): void =>  {
-                const dataOut_2502 = new DataInOut();
-                dataOut_2502.writeByte(53);
-                const argsNames_2504: string[] = ["uid"];
-                const argsValues_2505: any[] = [uid];
-                sCtx_2475.invokeRemoteMethodAfter("sendBeneficiary", null, argsNames_2504, argsValues_2505);
-                FastMeta.META_UUID.serialize(sCtx_2475, uid, dataOut_2502);
-                sCtx_2475.sendToRemote(dataOut_2502.toArray());
+                const dataOut_2553 = new DataInOut();
+                dataOut_2553.writeByte(53);
+                const argsNames_2555: string[] = ["uid"];
+                const argsValues_2556: any[] = [uid];
+                sCtx_2526.invokeRemoteMethodAfter("sendBeneficiary", null, argsNames_2555, argsValues_2556);
+                FastMeta.META_UUID.serialize(sCtx_2526, uid, dataOut_2553);
+                sCtx_2526.sendToRemote(dataOut_2553.toArray());
                 
             }
             , sendSetBeneficiaryAck: (): void =>  {
-                const dataOut_2507 = new DataInOut();
-                dataOut_2507.writeByte(54);
-                const argsNames_2509: string[] = [];
-                const argsValues_2510: any[] = [];
-                sCtx_2475.invokeRemoteMethodAfter("sendSetBeneficiaryAck", null, argsNames_2509, argsValues_2510);
-                sCtx_2475.sendToRemote(dataOut_2507.toArray());
+                const dataOut_2558 = new DataInOut();
+                dataOut_2558.writeByte(54);
+                const argsNames_2560: string[] = [];
+                const argsValues_2561: any[] = [];
+                sCtx_2526.invokeRemoteMethodAfter("sendSetBeneficiaryAck", null, argsNames_2560, argsValues_2561);
+                sCtx_2526.sendToRemote(dataOut_2558.toArray());
                 
             }
             , sendBlockTime: (time: Date): void =>  {
-                const dataOut_2512 = new DataInOut();
-                dataOut_2512.writeByte(55);
-                const argsNames_2514: string[] = ["time"];
-                const argsValues_2515: any[] = [time];
-                sCtx_2475.invokeRemoteMethodAfter("sendBlockTime", null, argsNames_2514, argsValues_2515);
-                dataOut_2512.writeLong(time.getTime());
-                sCtx_2475.sendToRemote(dataOut_2512.toArray());
+                const dataOut_2563 = new DataInOut();
+                dataOut_2563.writeByte(55);
+                const argsNames_2565: string[] = ["time"];
+                const argsValues_2566: any[] = [time];
+                sCtx_2526.invokeRemoteMethodAfter("sendBlockTime", null, argsNames_2565, argsValues_2566);
+                dataOut_2563.writeLong(time.getTime());
+                sCtx_2526.sendToRemote(dataOut_2563.toArray());
                 
             }
             , sendUnblockAck: (): void =>  {
-                const dataOut_2517 = new DataInOut();
-                dataOut_2517.writeByte(56);
-                const argsNames_2519: string[] = [];
-                const argsValues_2520: any[] = [];
-                sCtx_2475.invokeRemoteMethodAfter("sendUnblockAck", null, argsNames_2519, argsValues_2520);
-                sCtx_2475.sendToRemote(dataOut_2517.toArray());
+                const dataOut_2568 = new DataInOut();
+                dataOut_2568.writeByte(56);
+                const argsNames_2570: string[] = [];
+                const argsValues_2571: any[] = [];
+                sCtx_2526.invokeRemoteMethodAfter("sendUnblockAck", null, argsNames_2570, argsValues_2571);
+                sCtx_2526.sendToRemote(dataOut_2568.toArray());
                 
             }
             , sendCreateTime: (time: Date): void =>  {
-                const dataOut_2522 = new DataInOut();
-                dataOut_2522.writeByte(57);
-                const argsNames_2524: string[] = ["time"];
-                const argsValues_2525: any[] = [time];
-                sCtx_2475.invokeRemoteMethodAfter("sendCreateTime", null, argsNames_2524, argsValues_2525);
-                dataOut_2522.writeLong(time.getTime());
-                sCtx_2475.sendToRemote(dataOut_2522.toArray());
+                const dataOut_2573 = new DataInOut();
+                dataOut_2573.writeByte(57);
+                const argsNames_2575: string[] = ["time"];
+                const argsValues_2576: any[] = [time];
+                sCtx_2526.invokeRemoteMethodAfter("sendCreateTime", null, argsNames_2575, argsValues_2576);
+                dataOut_2573.writeLong(time.getTime());
+                sCtx_2526.sendToRemote(dataOut_2573.toArray());
                 
             }
             , sendOnlineTime: (time: Date): void =>  {
-                const dataOut_2527 = new DataInOut();
-                dataOut_2527.writeByte(58);
-                const argsNames_2529: string[] = ["time"];
-                const argsValues_2530: any[] = [time];
-                sCtx_2475.invokeRemoteMethodAfter("sendOnlineTime", null, argsNames_2529, argsValues_2530);
-                dataOut_2527.writeLong(time.getTime());
-                sCtx_2475.sendToRemote(dataOut_2527.toArray());
+                const dataOut_2578 = new DataInOut();
+                dataOut_2578.writeByte(58);
+                const argsNames_2580: string[] = ["time"];
+                const argsValues_2581: any[] = [time];
+                sCtx_2526.invokeRemoteMethodAfter("sendOnlineTime", null, argsNames_2580, argsValues_2581);
+                dataOut_2578.writeLong(time.getTime());
+                sCtx_2526.sendToRemote(dataOut_2578.toArray());
                 
             }
             , sendAddAccessGroupResult: (groupId: UUID, ok: boolean): void =>  {
-                const dataOut_2532 = new DataInOut();
-                dataOut_2532.writeByte(59);
-                const argsNames_2534: string[] = ["groupId", "ok"];
-                const argsValues_2535: any[] = [groupId, ok];
-                sCtx_2475.invokeRemoteMethodAfter("sendAddAccessGroupResult", null, argsNames_2534, argsValues_2535);
-                FastMeta.META_UUID.serialize(sCtx_2475, groupId, dataOut_2532);
-                dataOut_2532.writeBoolean(ok);
-                sCtx_2475.sendToRemote(dataOut_2532.toArray());
+                const dataOut_2583 = new DataInOut();
+                dataOut_2583.writeByte(59);
+                const argsNames_2585: string[] = ["groupId", "ok"];
+                const argsValues_2586: any[] = [groupId, ok];
+                sCtx_2526.invokeRemoteMethodAfter("sendAddAccessGroupResult", null, argsNames_2585, argsValues_2586);
+                FastMeta.META_UUID.serialize(sCtx_2526, groupId, dataOut_2583);
+                dataOut_2583.writeBoolean(ok);
+                sCtx_2526.sendToRemote(dataOut_2583.toArray());
                 
             }
             , sendRemoveAccessGroupResult: (groupId: UUID, ok: boolean): void =>  {
-                const dataOut_2537 = new DataInOut();
-                dataOut_2537.writeByte(60);
-                const argsNames_2539: string[] = ["groupId", "ok"];
-                const argsValues_2540: any[] = [groupId, ok];
-                sCtx_2475.invokeRemoteMethodAfter("sendRemoveAccessGroupResult", null, argsNames_2539, argsValues_2540);
-                FastMeta.META_UUID.serialize(sCtx_2475, groupId, dataOut_2537);
-                dataOut_2537.writeBoolean(ok);
-                sCtx_2475.sendToRemote(dataOut_2537.toArray());
+                const dataOut_2588 = new DataInOut();
+                dataOut_2588.writeByte(60);
+                const argsNames_2590: string[] = ["groupId", "ok"];
+                const argsValues_2591: any[] = [groupId, ok];
+                sCtx_2526.invokeRemoteMethodAfter("sendRemoveAccessGroupResult", null, argsNames_2590, argsValues_2591);
+                FastMeta.META_UUID.serialize(sCtx_2526, groupId, dataOut_2588);
+                dataOut_2588.writeBoolean(ok);
+                sCtx_2526.sendToRemote(dataOut_2588.toArray());
                 
             }
             , sendSetMsgQueueLimitAck: (): void =>  {
-                const dataOut_2542 = new DataInOut();
-                dataOut_2542.writeByte(61);
-                const argsNames_2544: string[] = [];
-                const argsValues_2545: any[] = [];
-                sCtx_2475.invokeRemoteMethodAfter("sendSetMsgQueueLimitAck", null, argsNames_2544, argsValues_2545);
-                sCtx_2475.sendToRemote(dataOut_2542.toArray());
+                const dataOut_2593 = new DataInOut();
+                dataOut_2593.writeByte(61);
+                const argsNames_2595: string[] = [];
+                const argsValues_2596: any[] = [];
+                sCtx_2526.invokeRemoteMethodAfter("sendSetMsgQueueLimitAck", null, argsNames_2595, argsValues_2596);
+                sCtx_2526.sendToRemote(dataOut_2593.toArray());
                 
             }
             , sendSetMsgTimeLimitAck: (): void =>  {
-                const dataOut_2547 = new DataInOut();
-                dataOut_2547.writeByte(62);
-                const argsNames_2549: string[] = [];
-                const argsValues_2550: any[] = [];
-                sCtx_2475.invokeRemoteMethodAfter("sendSetMsgTimeLimitAck", null, argsNames_2549, argsValues_2550);
-                sCtx_2475.sendToRemote(dataOut_2547.toArray());
+                const dataOut_2598 = new DataInOut();
+                dataOut_2598.writeByte(62);
+                const argsNames_2600: string[] = [];
+                const argsValues_2601: any[] = [];
+                sCtx_2526.invokeRemoteMethodAfter("sendSetMsgTimeLimitAck", null, argsNames_2600, argsValues_2601);
+                sCtx_2526.sendToRemote(dataOut_2598.toArray());
                 
             }
             , sendAddServersToCloudAck: (): void =>  {
-                const dataOut_2552 = new DataInOut();
-                dataOut_2552.writeByte(63);
-                const argsNames_2554: string[] = [];
-                const argsValues_2555: any[] = [];
-                sCtx_2475.invokeRemoteMethodAfter("sendAddServersToCloudAck", null, argsNames_2554, argsValues_2555);
-                sCtx_2475.sendToRemote(dataOut_2552.toArray());
+                const dataOut_2603 = new DataInOut();
+                dataOut_2603.writeByte(63);
+                const argsNames_2605: string[] = [];
+                const argsValues_2606: any[] = [];
+                sCtx_2526.invokeRemoteMethodAfter("sendAddServersToCloudAck", null, argsNames_2605, argsValues_2606);
+                sCtx_2526.sendToRemote(dataOut_2603.toArray());
                 
             }
             , sendRemoveServersFromCloudAck: (): void =>  {
-                const dataOut_2557 = new DataInOut();
-                dataOut_2557.writeByte(64);
-                const argsNames_2559: string[] = [];
-                const argsValues_2560: any[] = [];
-                sCtx_2475.invokeRemoteMethodAfter("sendRemoveServersFromCloudAck", null, argsNames_2559, argsValues_2560);
-                sCtx_2475.sendToRemote(dataOut_2557.toArray());
+                const dataOut_2608 = new DataInOut();
+                dataOut_2608.writeByte(64);
+                const argsNames_2610: string[] = [];
+                const argsValues_2611: any[] = [];
+                sCtx_2526.invokeRemoteMethodAfter("sendRemoveServersFromCloudAck", null, argsNames_2610, argsValues_2611);
+                sCtx_2526.sendToRemote(dataOut_2608.toArray());
                 
             }
             , 
@@ -18210,10 +18623,10 @@ export class ServerApiByUidClientMetaImpl implements FastMetaApi<ServerApiByUidC
     
 }
 export class ServerApiByUidGetBalanceArgumentsMetaBodyImpl implements FastMetaType<ServerApiByUidGetBalanceArguments>  {
-    serialize(sCtx_2561: MetaContext, obj_2563: ServerApiByUidGetBalanceArguments, _out_2564: DataOut): void  {
+    serialize(sCtx_2612: MetaContext, obj_2614: ServerApiByUidGetBalanceArguments, _out_2615: DataOut): void  {
         
     }
-    deserialize(sCtx_2562: MetaContext, in__2565: DataIn): ServerApiByUidGetBalanceArguments  {
+    deserialize(sCtx_2613: MetaContext, in__2616: DataIn): ServerApiByUidGetBalanceArguments  {
         try  {
             return new ServerApiByUidGetBalanceArguments();
             
@@ -18267,15 +18680,15 @@ export class ServerApiByUidGetBalanceArgumentsMetaBodyImpl implements FastMetaTy
     
 }
 export class ServerApiByUidSetParentArgumentsMetaBodyImpl implements FastMetaType<ServerApiByUidSetParentArguments>  {
-    serialize(sCtx_2566: MetaContext, obj_2567: ServerApiByUidSetParentArguments, _out_2568: DataOut): void  {
-        FastMeta.META_UUID.serialize(sCtx_2566, obj_2567.uid, _out_2568);
+    serialize(sCtx_2617: MetaContext, obj_2618: ServerApiByUidSetParentArguments, _out_2619: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_2617, obj_2618.uid, _out_2619);
         
     }
-    deserialize(sCtx_2566: MetaContext, in__2569: DataIn): ServerApiByUidSetParentArguments  {
+    deserialize(sCtx_2617: MetaContext, in__2620: DataIn): ServerApiByUidSetParentArguments  {
         try  {
-            let uid_2570: UUID;
-            uid_2570 = FastMeta.META_UUID.deserialize(sCtx_2566, in__2569);
-            return new ServerApiByUidSetParentArguments(uid_2570);
+            let uid_2621: UUID;
+            uid_2621 = FastMeta.META_UUID.deserialize(sCtx_2617, in__2620);
+            return new ServerApiByUidSetParentArguments(uid_2621);
             
         }
         catch (e)  {
@@ -18330,10 +18743,10 @@ export class ServerApiByUidSetParentArgumentsMetaBodyImpl implements FastMetaTyp
     
 }
 export class ServerApiByUidBlockArgumentsMetaBodyImpl implements FastMetaType<ServerApiByUidBlockArguments>  {
-    serialize(sCtx_2571: MetaContext, obj_2573: ServerApiByUidBlockArguments, _out_2574: DataOut): void  {
+    serialize(sCtx_2622: MetaContext, obj_2624: ServerApiByUidBlockArguments, _out_2625: DataOut): void  {
         
     }
-    deserialize(sCtx_2572: MetaContext, in__2575: DataIn): ServerApiByUidBlockArguments  {
+    deserialize(sCtx_2623: MetaContext, in__2626: DataIn): ServerApiByUidBlockArguments  {
         try  {
             return new ServerApiByUidBlockArguments();
             
@@ -18387,10 +18800,10 @@ export class ServerApiByUidBlockArgumentsMetaBodyImpl implements FastMetaType<Se
     
 }
 export class ServerApiByUidGetPositionArgumentsMetaBodyImpl implements FastMetaType<ServerApiByUidGetPositionArguments>  {
-    serialize(sCtx_2576: MetaContext, obj_2578: ServerApiByUidGetPositionArguments, _out_2579: DataOut): void  {
+    serialize(sCtx_2627: MetaContext, obj_2629: ServerApiByUidGetPositionArguments, _out_2630: DataOut): void  {
         
     }
-    deserialize(sCtx_2577: MetaContext, in__2580: DataIn): ServerApiByUidGetPositionArguments  {
+    deserialize(sCtx_2628: MetaContext, in__2631: DataIn): ServerApiByUidGetPositionArguments  {
         try  {
             return new ServerApiByUidGetPositionArguments();
             
@@ -18444,10 +18857,10 @@ export class ServerApiByUidGetPositionArgumentsMetaBodyImpl implements FastMetaT
     
 }
 export class ServerApiByUidGetParentArgumentsMetaBodyImpl implements FastMetaType<ServerApiByUidGetParentArguments>  {
-    serialize(sCtx_2581: MetaContext, obj_2583: ServerApiByUidGetParentArguments, _out_2584: DataOut): void  {
+    serialize(sCtx_2632: MetaContext, obj_2634: ServerApiByUidGetParentArguments, _out_2635: DataOut): void  {
         
     }
-    deserialize(sCtx_2582: MetaContext, in__2585: DataIn): ServerApiByUidGetParentArguments  {
+    deserialize(sCtx_2633: MetaContext, in__2636: DataIn): ServerApiByUidGetParentArguments  {
         try  {
             return new ServerApiByUidGetParentArguments();
             
@@ -18501,10 +18914,10 @@ export class ServerApiByUidGetParentArgumentsMetaBodyImpl implements FastMetaTyp
     
 }
 export class ServerApiByUidGetBeneficiaryArgumentsMetaBodyImpl implements FastMetaType<ServerApiByUidGetBeneficiaryArguments>  {
-    serialize(sCtx_2586: MetaContext, obj_2588: ServerApiByUidGetBeneficiaryArguments, _out_2589: DataOut): void  {
+    serialize(sCtx_2637: MetaContext, obj_2639: ServerApiByUidGetBeneficiaryArguments, _out_2640: DataOut): void  {
         
     }
-    deserialize(sCtx_2587: MetaContext, in__2590: DataIn): ServerApiByUidGetBeneficiaryArguments  {
+    deserialize(sCtx_2638: MetaContext, in__2641: DataIn): ServerApiByUidGetBeneficiaryArguments  {
         try  {
             return new ServerApiByUidGetBeneficiaryArguments();
             
@@ -18558,15 +18971,15 @@ export class ServerApiByUidGetBeneficiaryArgumentsMetaBodyImpl implements FastMe
     
 }
 export class ServerApiByUidSetBeneficiaryArgumentsMetaBodyImpl implements FastMetaType<ServerApiByUidSetBeneficiaryArguments>  {
-    serialize(sCtx_2591: MetaContext, obj_2592: ServerApiByUidSetBeneficiaryArguments, _out_2593: DataOut): void  {
-        FastMeta.META_UUID.serialize(sCtx_2591, obj_2592.uid, _out_2593);
+    serialize(sCtx_2642: MetaContext, obj_2643: ServerApiByUidSetBeneficiaryArguments, _out_2644: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_2642, obj_2643.uid, _out_2644);
         
     }
-    deserialize(sCtx_2591: MetaContext, in__2594: DataIn): ServerApiByUidSetBeneficiaryArguments  {
+    deserialize(sCtx_2642: MetaContext, in__2645: DataIn): ServerApiByUidSetBeneficiaryArguments  {
         try  {
-            let uid_2595: UUID;
-            uid_2595 = FastMeta.META_UUID.deserialize(sCtx_2591, in__2594);
-            return new ServerApiByUidSetBeneficiaryArguments(uid_2595);
+            let uid_2646: UUID;
+            uid_2646 = FastMeta.META_UUID.deserialize(sCtx_2642, in__2645);
+            return new ServerApiByUidSetBeneficiaryArguments(uid_2646);
             
         }
         catch (e)  {
@@ -18621,10 +19034,10 @@ export class ServerApiByUidSetBeneficiaryArgumentsMetaBodyImpl implements FastMe
     
 }
 export class ServerApiByUidGetBlockTimeArgumentsMetaBodyImpl implements FastMetaType<ServerApiByUidGetBlockTimeArguments>  {
-    serialize(sCtx_2596: MetaContext, obj_2598: ServerApiByUidGetBlockTimeArguments, _out_2599: DataOut): void  {
+    serialize(sCtx_2647: MetaContext, obj_2649: ServerApiByUidGetBlockTimeArguments, _out_2650: DataOut): void  {
         
     }
-    deserialize(sCtx_2597: MetaContext, in__2600: DataIn): ServerApiByUidGetBlockTimeArguments  {
+    deserialize(sCtx_2648: MetaContext, in__2651: DataIn): ServerApiByUidGetBlockTimeArguments  {
         try  {
             return new ServerApiByUidGetBlockTimeArguments();
             
@@ -18678,10 +19091,10 @@ export class ServerApiByUidGetBlockTimeArgumentsMetaBodyImpl implements FastMeta
     
 }
 export class ServerApiByUidUnblockArgumentsMetaBodyImpl implements FastMetaType<ServerApiByUidUnblockArguments>  {
-    serialize(sCtx_2601: MetaContext, obj_2603: ServerApiByUidUnblockArguments, _out_2604: DataOut): void  {
+    serialize(sCtx_2652: MetaContext, obj_2654: ServerApiByUidUnblockArguments, _out_2655: DataOut): void  {
         
     }
-    deserialize(sCtx_2602: MetaContext, in__2605: DataIn): ServerApiByUidUnblockArguments  {
+    deserialize(sCtx_2653: MetaContext, in__2656: DataIn): ServerApiByUidUnblockArguments  {
         try  {
             return new ServerApiByUidUnblockArguments();
             
@@ -18735,10 +19148,10 @@ export class ServerApiByUidUnblockArgumentsMetaBodyImpl implements FastMetaType<
     
 }
 export class ServerApiByUidCreateTimeArgumentsMetaBodyImpl implements FastMetaType<ServerApiByUidCreateTimeArguments>  {
-    serialize(sCtx_2606: MetaContext, obj_2608: ServerApiByUidCreateTimeArguments, _out_2609: DataOut): void  {
+    serialize(sCtx_2657: MetaContext, obj_2659: ServerApiByUidCreateTimeArguments, _out_2660: DataOut): void  {
         
     }
-    deserialize(sCtx_2607: MetaContext, in__2610: DataIn): ServerApiByUidCreateTimeArguments  {
+    deserialize(sCtx_2658: MetaContext, in__2661: DataIn): ServerApiByUidCreateTimeArguments  {
         try  {
             return new ServerApiByUidCreateTimeArguments();
             
@@ -18792,10 +19205,10 @@ export class ServerApiByUidCreateTimeArgumentsMetaBodyImpl implements FastMetaTy
     
 }
 export class ServerApiByUidOnlineTimeArgumentsMetaBodyImpl implements FastMetaType<ServerApiByUidOnlineTimeArguments>  {
-    serialize(sCtx_2611: MetaContext, obj_2613: ServerApiByUidOnlineTimeArguments, _out_2614: DataOut): void  {
+    serialize(sCtx_2662: MetaContext, obj_2664: ServerApiByUidOnlineTimeArguments, _out_2665: DataOut): void  {
         
     }
-    deserialize(sCtx_2612: MetaContext, in__2615: DataIn): ServerApiByUidOnlineTimeArguments  {
+    deserialize(sCtx_2663: MetaContext, in__2666: DataIn): ServerApiByUidOnlineTimeArguments  {
         try  {
             return new ServerApiByUidOnlineTimeArguments();
             
@@ -18849,15 +19262,15 @@ export class ServerApiByUidOnlineTimeArgumentsMetaBodyImpl implements FastMetaTy
     
 }
 export class ServerApiByUidAddAccessGroupArgumentsMetaBodyImpl implements FastMetaType<ServerApiByUidAddAccessGroupArguments>  {
-    serialize(sCtx_2616: MetaContext, obj_2617: ServerApiByUidAddAccessGroupArguments, _out_2618: DataOut): void  {
-        FastMeta.META_UUID.serialize(sCtx_2616, obj_2617.groupId, _out_2618);
+    serialize(sCtx_2667: MetaContext, obj_2668: ServerApiByUidAddAccessGroupArguments, _out_2669: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_2667, obj_2668.groupId, _out_2669);
         
     }
-    deserialize(sCtx_2616: MetaContext, in__2619: DataIn): ServerApiByUidAddAccessGroupArguments  {
+    deserialize(sCtx_2667: MetaContext, in__2670: DataIn): ServerApiByUidAddAccessGroupArguments  {
         try  {
-            let groupId_2620: UUID;
-            groupId_2620 = FastMeta.META_UUID.deserialize(sCtx_2616, in__2619);
-            return new ServerApiByUidAddAccessGroupArguments(groupId_2620);
+            let groupId_2671: UUID;
+            groupId_2671 = FastMeta.META_UUID.deserialize(sCtx_2667, in__2670);
+            return new ServerApiByUidAddAccessGroupArguments(groupId_2671);
             
         }
         catch (e)  {
@@ -18912,15 +19325,15 @@ export class ServerApiByUidAddAccessGroupArgumentsMetaBodyImpl implements FastMe
     
 }
 export class ServerApiByUidRemoveAccessGroupArgumentsMetaBodyImpl implements FastMetaType<ServerApiByUidRemoveAccessGroupArguments>  {
-    serialize(sCtx_2621: MetaContext, obj_2622: ServerApiByUidRemoveAccessGroupArguments, _out_2623: DataOut): void  {
-        FastMeta.META_UUID.serialize(sCtx_2621, obj_2622.groupId, _out_2623);
+    serialize(sCtx_2672: MetaContext, obj_2673: ServerApiByUidRemoveAccessGroupArguments, _out_2674: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_2672, obj_2673.groupId, _out_2674);
         
     }
-    deserialize(sCtx_2621: MetaContext, in__2624: DataIn): ServerApiByUidRemoveAccessGroupArguments  {
+    deserialize(sCtx_2672: MetaContext, in__2675: DataIn): ServerApiByUidRemoveAccessGroupArguments  {
         try  {
-            let groupId_2625: UUID;
-            groupId_2625 = FastMeta.META_UUID.deserialize(sCtx_2621, in__2624);
-            return new ServerApiByUidRemoveAccessGroupArguments(groupId_2625);
+            let groupId_2676: UUID;
+            groupId_2676 = FastMeta.META_UUID.deserialize(sCtx_2672, in__2675);
+            return new ServerApiByUidRemoveAccessGroupArguments(groupId_2676);
             
         }
         catch (e)  {
@@ -18975,15 +19388,15 @@ export class ServerApiByUidRemoveAccessGroupArgumentsMetaBodyImpl implements Fas
     
 }
 export class ServerApiByUidSetMsgQueueLimitArgumentsMetaBodyImpl implements FastMetaType<ServerApiByUidSetMsgQueueLimitArguments>  {
-    serialize(sCtx_2626: MetaContext, obj_2627: ServerApiByUidSetMsgQueueLimitArguments, _out_2628: DataOut): void  {
-        _out_2628.writeInt(obj_2627.limit);
+    serialize(sCtx_2677: MetaContext, obj_2678: ServerApiByUidSetMsgQueueLimitArguments, _out_2679: DataOut): void  {
+        _out_2679.writeInt(obj_2678.limit);
         
     }
-    deserialize(sCtx_2626: MetaContext, in__2629: DataIn): ServerApiByUidSetMsgQueueLimitArguments  {
+    deserialize(sCtx_2677: MetaContext, in__2680: DataIn): ServerApiByUidSetMsgQueueLimitArguments  {
         try  {
-            let limit_2630: number;
-            limit_2630 = in__2629.readInt();
-            return new ServerApiByUidSetMsgQueueLimitArguments(limit_2630);
+            let limit_2681: number;
+            limit_2681 = in__2680.readInt();
+            return new ServerApiByUidSetMsgQueueLimitArguments(limit_2681);
             
         }
         catch (e)  {
@@ -19038,15 +19451,15 @@ export class ServerApiByUidSetMsgQueueLimitArgumentsMetaBodyImpl implements Fast
     
 }
 export class ServerApiByUidSetMsgTimeLimitArgumentsMetaBodyImpl implements FastMetaType<ServerApiByUidSetMsgTimeLimitArguments>  {
-    serialize(sCtx_2631: MetaContext, obj_2632: ServerApiByUidSetMsgTimeLimitArguments, _out_2633: DataOut): void  {
-        _out_2633.writeInt(obj_2632.seconds);
+    serialize(sCtx_2682: MetaContext, obj_2683: ServerApiByUidSetMsgTimeLimitArguments, _out_2684: DataOut): void  {
+        _out_2684.writeInt(obj_2683.seconds);
         
     }
-    deserialize(sCtx_2631: MetaContext, in__2634: DataIn): ServerApiByUidSetMsgTimeLimitArguments  {
+    deserialize(sCtx_2682: MetaContext, in__2685: DataIn): ServerApiByUidSetMsgTimeLimitArguments  {
         try  {
-            let seconds_2635: number;
-            seconds_2635 = in__2634.readInt();
-            return new ServerApiByUidSetMsgTimeLimitArguments(seconds_2635);
+            let seconds_2686: number;
+            seconds_2686 = in__2685.readInt();
+            return new ServerApiByUidSetMsgTimeLimitArguments(seconds_2686);
             
         }
         catch (e)  {
@@ -19101,26 +19514,26 @@ export class ServerApiByUidSetMsgTimeLimitArgumentsMetaBodyImpl implements FastM
     
 }
 export class ServerApiByUidAddServersToCloudArgumentsMetaBodyImpl implements FastMetaType<ServerApiByUidAddServersToCloudArguments>  {
-    serialize(sCtx_2636: MetaContext, obj_2637: ServerApiByUidAddServersToCloudArguments, _out_2638: DataOut): void  {
-        SerializerPackNumber.INSTANCE.put(_out_2638, obj_2637.sids.length);
-        for (const el_2640 of obj_2637.sids)  {
-            _out_2638.writeShort(el_2640);
+    serialize(sCtx_2687: MetaContext, obj_2688: ServerApiByUidAddServersToCloudArguments, _out_2689: DataOut): void  {
+        SerializerPackNumber.INSTANCE.put(_out_2689, obj_2688.sids.length);
+        for (const el_2691 of obj_2688.sids)  {
+            _out_2689.writeShort(el_2691);
             
         }
         
     }
-    deserialize(sCtx_2636: MetaContext, in__2639: DataIn): ServerApiByUidAddServersToCloudArguments  {
+    deserialize(sCtx_2687: MetaContext, in__2690: DataIn): ServerApiByUidAddServersToCloudArguments  {
         try  {
-            let sids_2641: number[];
-            const len_2643 = Number(DeserializerPackNumber.INSTANCE.put(in__2639));
-            sids_2641 = new Array<number>(len_2643);
-            for (let idx_2642 = 0;
-            idx_2642 < len_2643;
-            idx_2642++)  {
-                sids_2641[idx_2642] = in__2639.readShort();
+            let sids_2692: number[];
+            const len_2694 = Number(DeserializerPackNumber.INSTANCE.put(in__2690));
+            sids_2692 = new Array<number>(len_2694);
+            for (let idx_2693 = 0;
+            idx_2693 < len_2694;
+            idx_2693++)  {
+                sids_2692[idx_2693] = in__2690.readShort();
                 
             }
-            return new ServerApiByUidAddServersToCloudArguments(sids_2641);
+            return new ServerApiByUidAddServersToCloudArguments(sids_2692);
             
         }
         catch (e)  {
@@ -19175,26 +19588,26 @@ export class ServerApiByUidAddServersToCloudArgumentsMetaBodyImpl implements Fas
     
 }
 export class ServerApiByUidRemoveServersFromCloudArgumentsMetaBodyImpl implements FastMetaType<ServerApiByUidRemoveServersFromCloudArguments>  {
-    serialize(sCtx_2644: MetaContext, obj_2645: ServerApiByUidRemoveServersFromCloudArguments, _out_2646: DataOut): void  {
-        SerializerPackNumber.INSTANCE.put(_out_2646, obj_2645.sids.length);
-        for (const el_2648 of obj_2645.sids)  {
-            _out_2646.writeShort(el_2648);
+    serialize(sCtx_2695: MetaContext, obj_2696: ServerApiByUidRemoveServersFromCloudArguments, _out_2697: DataOut): void  {
+        SerializerPackNumber.INSTANCE.put(_out_2697, obj_2696.sids.length);
+        for (const el_2699 of obj_2696.sids)  {
+            _out_2697.writeShort(el_2699);
             
         }
         
     }
-    deserialize(sCtx_2644: MetaContext, in__2647: DataIn): ServerApiByUidRemoveServersFromCloudArguments  {
+    deserialize(sCtx_2695: MetaContext, in__2698: DataIn): ServerApiByUidRemoveServersFromCloudArguments  {
         try  {
-            let sids_2649: number[];
-            const len_2651 = Number(DeserializerPackNumber.INSTANCE.put(in__2647));
-            sids_2649 = new Array<number>(len_2651);
-            for (let idx_2650 = 0;
-            idx_2650 < len_2651;
-            idx_2650++)  {
-                sids_2649[idx_2650] = in__2647.readShort();
+            let sids_2700: number[];
+            const len_2702 = Number(DeserializerPackNumber.INSTANCE.put(in__2698));
+            sids_2700 = new Array<number>(len_2702);
+            for (let idx_2701 = 0;
+            idx_2701 < len_2702;
+            idx_2701++)  {
+                sids_2700[idx_2701] = in__2698.readShort();
                 
             }
-            return new ServerApiByUidRemoveServersFromCloudArguments(sids_2649);
+            return new ServerApiByUidRemoveServersFromCloudArguments(sids_2700);
             
         }
         catch (e)  {
@@ -19272,28 +19685,28 @@ export class ServerApiByUidMetaImpl implements FastMetaApi<ServerApiByUid, Serve
                     
                 }
                 case 3:  {
-                    const argsObject_2653 = new ServerApiByUidGetBalanceArguments();
-                    const argsNames_2654: string[] = [];
-                    const argsValues_2655: any[] = [];
-                    ctx.invokeLocalMethodBefore("getBalance", argsNames_2654, argsValues_2655);
-                    (typeof (localApi as any).getBalanceArguments === "function" ? (localApi as any).getBalanceArguments(argsObject_2653) : localApi.getBalance());
-                    ctx.invokeLocalMethodAfter("getBalance", null, argsNames_2654, argsValues_2655);
+                    const argsObject_2704 = new ServerApiByUidGetBalanceArguments();
+                    const argsNames_2705: string[] = [];
+                    const argsValues_2706: any[] = [];
+                    ctx.invokeLocalMethodBefore("getBalance", argsNames_2705, argsValues_2706);
+                    (typeof (localApi as any).getBalanceArguments === "function" ? (localApi as any).getBalanceArguments(argsObject_2704) : localApi.getBalance());
+                    ctx.invokeLocalMethodAfter("getBalance", null, argsNames_2705, argsValues_2706);
                     break;
                     
                 }
                 case 4:  {
-                    const reqId_2656 = dataIn.readInt();
-                    let uid_2657: UUID;
-                    uid_2657 = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    const argsObject_2658 = new ServerApiByUidSetParentArguments(uid_2657);
-                    const argsNames_2659: string[] = ["uid"];
-                    const argsValues_2660: any[] = [uid_2657];
-                    ctx.invokeLocalMethodBefore("setParent", argsNames_2659, argsValues_2660);
+                    const reqId_2707 = dataIn.readInt();
+                    let uid_2708: UUID;
+                    uid_2708 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    const argsObject_2709 = new ServerApiByUidSetParentArguments(uid_2708);
+                    const argsNames_2710: string[] = ["uid"];
+                    const argsValues_2711: any[] = [uid_2708];
+                    ctx.invokeLocalMethodBefore("setParent", argsNames_2710, argsValues_2711);
                     ctx.regLocalFuture();
-                    const resultFuture = (typeof (localApi as any).setParentArguments === "function" ? (localApi as any).setParentArguments(argsObject_2658) : localApi.setParent(uid_2657));
-                    ctx.invokeLocalMethodAfter("setParent", resultFuture, argsNames_2659, argsValues_2660);
+                    const resultFuture = (typeof (localApi as any).setParentArguments === "function" ? (localApi as any).setParentArguments(argsObject_2709) : localApi.setParent(uid_2708));
+                    ctx.invokeLocalMethodAfter("setParent", resultFuture, argsNames_2710, argsValues_2711);
                     resultFuture.to(() =>  {
-                        ctx.sendResultToRemoteNoData(reqId_2656);
+                        ctx.sendResultToRemoteNoData(reqId_2707);
                         
                     }
                     );
@@ -19301,16 +19714,16 @@ export class ServerApiByUidMetaImpl implements FastMetaApi<ServerApiByUid, Serve
                     
                 }
                 case 5:  {
-                    const reqId_2661 = dataIn.readInt();
-                    const argsObject_2662 = new ServerApiByUidBlockArguments();
-                    const argsNames_2663: string[] = [];
-                    const argsValues_2664: any[] = [];
-                    ctx.invokeLocalMethodBefore("block", argsNames_2663, argsValues_2664);
+                    const reqId_2712 = dataIn.readInt();
+                    const argsObject_2713 = new ServerApiByUidBlockArguments();
+                    const argsNames_2714: string[] = [];
+                    const argsValues_2715: any[] = [];
+                    ctx.invokeLocalMethodBefore("block", argsNames_2714, argsValues_2715);
                     ctx.regLocalFuture();
-                    const resultFuture = (typeof (localApi as any).blockArguments === "function" ? (localApi as any).blockArguments(argsObject_2662) : localApi.block());
-                    ctx.invokeLocalMethodAfter("block", resultFuture, argsNames_2663, argsValues_2664);
+                    const resultFuture = (typeof (localApi as any).blockArguments === "function" ? (localApi as any).blockArguments(argsObject_2713) : localApi.block());
+                    ctx.invokeLocalMethodAfter("block", resultFuture, argsNames_2714, argsValues_2715);
                     resultFuture.to(() =>  {
-                        ctx.sendResultToRemoteNoData(reqId_2661);
+                        ctx.sendResultToRemoteNoData(reqId_2712);
                         
                     }
                     );
@@ -19318,18 +19731,18 @@ export class ServerApiByUidMetaImpl implements FastMetaApi<ServerApiByUid, Serve
                     
                 }
                 case 6:  {
-                    const reqId_2665 = dataIn.readInt();
-                    const argsObject_2666 = new ServerApiByUidGetPositionArguments();
-                    const argsNames_2667: string[] = [];
-                    const argsValues_2668: any[] = [];
-                    ctx.invokeLocalMethodBefore("getPosition", argsNames_2667, argsValues_2668);
+                    const reqId_2716 = dataIn.readInt();
+                    const argsObject_2717 = new ServerApiByUidGetPositionArguments();
+                    const argsNames_2718: string[] = [];
+                    const argsValues_2719: any[] = [];
+                    ctx.invokeLocalMethodBefore("getPosition", argsNames_2718, argsValues_2719);
                     ctx.regLocalFuture();
-                    const resultFuture = (typeof (localApi as any).getPositionArguments === "function" ? (localApi as any).getPositionArguments(argsObject_2666) : localApi.getPosition());
-                    ctx.invokeLocalMethodAfter("getPosition", resultFuture, argsNames_2667, argsValues_2668);
-                    resultFuture.to((v_2670: CloudConfig) =>  {
-                        const data_2669 = new DataInOut();
-                        CloudConfig.META.serialize(ctx, v_2670, data_2669);
-                        ctx.sendResultToRemote(reqId_2665, data_2669.toArray());
+                    const resultFuture = (typeof (localApi as any).getPositionArguments === "function" ? (localApi as any).getPositionArguments(argsObject_2717) : localApi.getPosition());
+                    ctx.invokeLocalMethodAfter("getPosition", resultFuture, argsNames_2718, argsValues_2719);
+                    resultFuture.to((v_2721: CloudConfig) =>  {
+                        const data_2720 = new DataInOut();
+                        CloudConfig.META.serialize(ctx, v_2721, data_2720);
+                        ctx.sendResultToRemote(reqId_2716, data_2720.toArray());
                         
                     }
                     );
@@ -19337,50 +19750,50 @@ export class ServerApiByUidMetaImpl implements FastMetaApi<ServerApiByUid, Serve
                     
                 }
                 case 7:  {
-                    const argsObject_2672 = new ServerApiByUidGetParentArguments();
-                    const argsNames_2673: string[] = [];
-                    const argsValues_2674: any[] = [];
-                    ctx.invokeLocalMethodBefore("getParent", argsNames_2673, argsValues_2674);
-                    (typeof (localApi as any).getParentArguments === "function" ? (localApi as any).getParentArguments(argsObject_2672) : localApi.getParent());
-                    ctx.invokeLocalMethodAfter("getParent", null, argsNames_2673, argsValues_2674);
+                    const argsObject_2723 = new ServerApiByUidGetParentArguments();
+                    const argsNames_2724: string[] = [];
+                    const argsValues_2725: any[] = [];
+                    ctx.invokeLocalMethodBefore("getParent", argsNames_2724, argsValues_2725);
+                    (typeof (localApi as any).getParentArguments === "function" ? (localApi as any).getParentArguments(argsObject_2723) : localApi.getParent());
+                    ctx.invokeLocalMethodAfter("getParent", null, argsNames_2724, argsValues_2725);
                     break;
                     
                 }
                 case 8:  {
-                    const argsObject_2676 = new ServerApiByUidGetBeneficiaryArguments();
-                    const argsNames_2677: string[] = [];
-                    const argsValues_2678: any[] = [];
-                    ctx.invokeLocalMethodBefore("getBeneficiary", argsNames_2677, argsValues_2678);
-                    (typeof (localApi as any).getBeneficiaryArguments === "function" ? (localApi as any).getBeneficiaryArguments(argsObject_2676) : localApi.getBeneficiary());
-                    ctx.invokeLocalMethodAfter("getBeneficiary", null, argsNames_2677, argsValues_2678);
+                    const argsObject_2727 = new ServerApiByUidGetBeneficiaryArguments();
+                    const argsNames_2728: string[] = [];
+                    const argsValues_2729: any[] = [];
+                    ctx.invokeLocalMethodBefore("getBeneficiary", argsNames_2728, argsValues_2729);
+                    (typeof (localApi as any).getBeneficiaryArguments === "function" ? (localApi as any).getBeneficiaryArguments(argsObject_2727) : localApi.getBeneficiary());
+                    ctx.invokeLocalMethodAfter("getBeneficiary", null, argsNames_2728, argsValues_2729);
                     break;
                     
                 }
                 case 9:  {
-                    let uid_2680: UUID;
-                    uid_2680 = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    const argsObject_2681 = new ServerApiByUidSetBeneficiaryArguments(uid_2680);
-                    const argsNames_2682: string[] = ["uid"];
-                    const argsValues_2683: any[] = [uid_2680];
-                    ctx.invokeLocalMethodBefore("setBeneficiary", argsNames_2682, argsValues_2683);
-                    (typeof (localApi as any).setBeneficiaryArguments === "function" ? (localApi as any).setBeneficiaryArguments(argsObject_2681) : localApi.setBeneficiary(uid_2680));
-                    ctx.invokeLocalMethodAfter("setBeneficiary", null, argsNames_2682, argsValues_2683);
+                    let uid_2731: UUID;
+                    uid_2731 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    const argsObject_2732 = new ServerApiByUidSetBeneficiaryArguments(uid_2731);
+                    const argsNames_2733: string[] = ["uid"];
+                    const argsValues_2734: any[] = [uid_2731];
+                    ctx.invokeLocalMethodBefore("setBeneficiary", argsNames_2733, argsValues_2734);
+                    (typeof (localApi as any).setBeneficiaryArguments === "function" ? (localApi as any).setBeneficiaryArguments(argsObject_2732) : localApi.setBeneficiary(uid_2731));
+                    ctx.invokeLocalMethodAfter("setBeneficiary", null, argsNames_2733, argsValues_2734);
                     break;
                     
                 }
                 case 10:  {
-                    const reqId_2684 = dataIn.readInt();
-                    const argsObject_2685 = new ServerApiByUidGetBlockTimeArguments();
-                    const argsNames_2686: string[] = [];
-                    const argsValues_2687: any[] = [];
-                    ctx.invokeLocalMethodBefore("getBlockTime", argsNames_2686, argsValues_2687);
+                    const reqId_2735 = dataIn.readInt();
+                    const argsObject_2736 = new ServerApiByUidGetBlockTimeArguments();
+                    const argsNames_2737: string[] = [];
+                    const argsValues_2738: any[] = [];
+                    ctx.invokeLocalMethodBefore("getBlockTime", argsNames_2737, argsValues_2738);
                     ctx.regLocalFuture();
-                    const resultFuture = (typeof (localApi as any).getBlockTimeArguments === "function" ? (localApi as any).getBlockTimeArguments(argsObject_2685) : localApi.getBlockTime());
-                    ctx.invokeLocalMethodAfter("getBlockTime", resultFuture, argsNames_2686, argsValues_2687);
-                    resultFuture.to((v_2689: Date) =>  {
-                        const data_2688 = new DataInOut();
-                        data_2688.writeLong(v_2689.getTime());
-                        ctx.sendResultToRemote(reqId_2684, data_2688.toArray());
+                    const resultFuture = (typeof (localApi as any).getBlockTimeArguments === "function" ? (localApi as any).getBlockTimeArguments(argsObject_2736) : localApi.getBlockTime());
+                    ctx.invokeLocalMethodAfter("getBlockTime", resultFuture, argsNames_2737, argsValues_2738);
+                    resultFuture.to((v_2740: Date) =>  {
+                        const data_2739 = new DataInOut();
+                        data_2739.writeLong(v_2740.getTime());
+                        ctx.sendResultToRemote(reqId_2735, data_2739.toArray());
                         
                     }
                     );
@@ -19388,16 +19801,16 @@ export class ServerApiByUidMetaImpl implements FastMetaApi<ServerApiByUid, Serve
                     
                 }
                 case 11:  {
-                    const reqId_2690 = dataIn.readInt();
-                    const argsObject_2691 = new ServerApiByUidUnblockArguments();
-                    const argsNames_2692: string[] = [];
-                    const argsValues_2693: any[] = [];
-                    ctx.invokeLocalMethodBefore("unblock", argsNames_2692, argsValues_2693);
+                    const reqId_2741 = dataIn.readInt();
+                    const argsObject_2742 = new ServerApiByUidUnblockArguments();
+                    const argsNames_2743: string[] = [];
+                    const argsValues_2744: any[] = [];
+                    ctx.invokeLocalMethodBefore("unblock", argsNames_2743, argsValues_2744);
                     ctx.regLocalFuture();
-                    const resultFuture = (typeof (localApi as any).unblockArguments === "function" ? (localApi as any).unblockArguments(argsObject_2691) : localApi.unblock());
-                    ctx.invokeLocalMethodAfter("unblock", resultFuture, argsNames_2692, argsValues_2693);
+                    const resultFuture = (typeof (localApi as any).unblockArguments === "function" ? (localApi as any).unblockArguments(argsObject_2742) : localApi.unblock());
+                    ctx.invokeLocalMethodAfter("unblock", resultFuture, argsNames_2743, argsValues_2744);
                     resultFuture.to(() =>  {
-                        ctx.sendResultToRemoteNoData(reqId_2690);
+                        ctx.sendResultToRemoteNoData(reqId_2741);
                         
                     }
                     );
@@ -19405,18 +19818,18 @@ export class ServerApiByUidMetaImpl implements FastMetaApi<ServerApiByUid, Serve
                     
                 }
                 case 12:  {
-                    const reqId_2694 = dataIn.readInt();
-                    const argsObject_2695 = new ServerApiByUidCreateTimeArguments();
-                    const argsNames_2696: string[] = [];
-                    const argsValues_2697: any[] = [];
-                    ctx.invokeLocalMethodBefore("createTime", argsNames_2696, argsValues_2697);
+                    const reqId_2745 = dataIn.readInt();
+                    const argsObject_2746 = new ServerApiByUidCreateTimeArguments();
+                    const argsNames_2747: string[] = [];
+                    const argsValues_2748: any[] = [];
+                    ctx.invokeLocalMethodBefore("createTime", argsNames_2747, argsValues_2748);
                     ctx.regLocalFuture();
-                    const resultFuture = (typeof (localApi as any).createTimeArguments === "function" ? (localApi as any).createTimeArguments(argsObject_2695) : localApi.createTime());
-                    ctx.invokeLocalMethodAfter("createTime", resultFuture, argsNames_2696, argsValues_2697);
-                    resultFuture.to((v_2699: Date) =>  {
-                        const data_2698 = new DataInOut();
-                        data_2698.writeLong(v_2699.getTime());
-                        ctx.sendResultToRemote(reqId_2694, data_2698.toArray());
+                    const resultFuture = (typeof (localApi as any).createTimeArguments === "function" ? (localApi as any).createTimeArguments(argsObject_2746) : localApi.createTime());
+                    ctx.invokeLocalMethodAfter("createTime", resultFuture, argsNames_2747, argsValues_2748);
+                    resultFuture.to((v_2750: Date) =>  {
+                        const data_2749 = new DataInOut();
+                        data_2749.writeLong(v_2750.getTime());
+                        ctx.sendResultToRemote(reqId_2745, data_2749.toArray());
                         
                     }
                     );
@@ -19424,18 +19837,18 @@ export class ServerApiByUidMetaImpl implements FastMetaApi<ServerApiByUid, Serve
                     
                 }
                 case 13:  {
-                    const reqId_2700 = dataIn.readInt();
-                    const argsObject_2701 = new ServerApiByUidOnlineTimeArguments();
-                    const argsNames_2702: string[] = [];
-                    const argsValues_2703: any[] = [];
-                    ctx.invokeLocalMethodBefore("onlineTime", argsNames_2702, argsValues_2703);
+                    const reqId_2751 = dataIn.readInt();
+                    const argsObject_2752 = new ServerApiByUidOnlineTimeArguments();
+                    const argsNames_2753: string[] = [];
+                    const argsValues_2754: any[] = [];
+                    ctx.invokeLocalMethodBefore("onlineTime", argsNames_2753, argsValues_2754);
                     ctx.regLocalFuture();
-                    const resultFuture = (typeof (localApi as any).onlineTimeArguments === "function" ? (localApi as any).onlineTimeArguments(argsObject_2701) : localApi.onlineTime());
-                    ctx.invokeLocalMethodAfter("onlineTime", resultFuture, argsNames_2702, argsValues_2703);
-                    resultFuture.to((v_2705: Date) =>  {
-                        const data_2704 = new DataInOut();
-                        data_2704.writeLong(v_2705.getTime());
-                        ctx.sendResultToRemote(reqId_2700, data_2704.toArray());
+                    const resultFuture = (typeof (localApi as any).onlineTimeArguments === "function" ? (localApi as any).onlineTimeArguments(argsObject_2752) : localApi.onlineTime());
+                    ctx.invokeLocalMethodAfter("onlineTime", resultFuture, argsNames_2753, argsValues_2754);
+                    resultFuture.to((v_2756: Date) =>  {
+                        const data_2755 = new DataInOut();
+                        data_2755.writeLong(v_2756.getTime());
+                        ctx.sendResultToRemote(reqId_2751, data_2755.toArray());
                         
                     }
                     );
@@ -19443,20 +19856,20 @@ export class ServerApiByUidMetaImpl implements FastMetaApi<ServerApiByUid, Serve
                     
                 }
                 case 14:  {
-                    const reqId_2706 = dataIn.readInt();
-                    let groupId_2707: UUID;
-                    groupId_2707 = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    const argsObject_2708 = new ServerApiByUidAddAccessGroupArguments(groupId_2707);
-                    const argsNames_2709: string[] = ["groupId"];
-                    const argsValues_2710: any[] = [groupId_2707];
-                    ctx.invokeLocalMethodBefore("addAccessGroup", argsNames_2709, argsValues_2710);
+                    const reqId_2757 = dataIn.readInt();
+                    let groupId_2758: UUID;
+                    groupId_2758 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    const argsObject_2759 = new ServerApiByUidAddAccessGroupArguments(groupId_2758);
+                    const argsNames_2760: string[] = ["groupId"];
+                    const argsValues_2761: any[] = [groupId_2758];
+                    ctx.invokeLocalMethodBefore("addAccessGroup", argsNames_2760, argsValues_2761);
                     ctx.regLocalFuture();
-                    const resultFuture = (typeof (localApi as any).addAccessGroupArguments === "function" ? (localApi as any).addAccessGroupArguments(argsObject_2708) : localApi.addAccessGroup(groupId_2707));
-                    ctx.invokeLocalMethodAfter("addAccessGroup", resultFuture, argsNames_2709, argsValues_2710);
-                    resultFuture.to((v_2712: boolean) =>  {
-                        const data_2711 = new DataInOut();
-                        data_2711.writeBoolean(v_2712);
-                        ctx.sendResultToRemote(reqId_2706, data_2711.toArray());
+                    const resultFuture = (typeof (localApi as any).addAccessGroupArguments === "function" ? (localApi as any).addAccessGroupArguments(argsObject_2759) : localApi.addAccessGroup(groupId_2758));
+                    ctx.invokeLocalMethodAfter("addAccessGroup", resultFuture, argsNames_2760, argsValues_2761);
+                    resultFuture.to((v_2763: boolean) =>  {
+                        const data_2762 = new DataInOut();
+                        data_2762.writeBoolean(v_2763);
+                        ctx.sendResultToRemote(reqId_2757, data_2762.toArray());
                         
                     }
                     );
@@ -19464,20 +19877,20 @@ export class ServerApiByUidMetaImpl implements FastMetaApi<ServerApiByUid, Serve
                     
                 }
                 case 15:  {
-                    const reqId_2713 = dataIn.readInt();
-                    let groupId_2714: UUID;
-                    groupId_2714 = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    const argsObject_2715 = new ServerApiByUidRemoveAccessGroupArguments(groupId_2714);
-                    const argsNames_2716: string[] = ["groupId"];
-                    const argsValues_2717: any[] = [groupId_2714];
-                    ctx.invokeLocalMethodBefore("removeAccessGroup", argsNames_2716, argsValues_2717);
+                    const reqId_2764 = dataIn.readInt();
+                    let groupId_2765: UUID;
+                    groupId_2765 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    const argsObject_2766 = new ServerApiByUidRemoveAccessGroupArguments(groupId_2765);
+                    const argsNames_2767: string[] = ["groupId"];
+                    const argsValues_2768: any[] = [groupId_2765];
+                    ctx.invokeLocalMethodBefore("removeAccessGroup", argsNames_2767, argsValues_2768);
                     ctx.regLocalFuture();
-                    const resultFuture = (typeof (localApi as any).removeAccessGroupArguments === "function" ? (localApi as any).removeAccessGroupArguments(argsObject_2715) : localApi.removeAccessGroup(groupId_2714));
-                    ctx.invokeLocalMethodAfter("removeAccessGroup", resultFuture, argsNames_2716, argsValues_2717);
-                    resultFuture.to((v_2719: boolean) =>  {
-                        const data_2718 = new DataInOut();
-                        data_2718.writeBoolean(v_2719);
-                        ctx.sendResultToRemote(reqId_2713, data_2718.toArray());
+                    const resultFuture = (typeof (localApi as any).removeAccessGroupArguments === "function" ? (localApi as any).removeAccessGroupArguments(argsObject_2766) : localApi.removeAccessGroup(groupId_2765));
+                    ctx.invokeLocalMethodAfter("removeAccessGroup", resultFuture, argsNames_2767, argsValues_2768);
+                    resultFuture.to((v_2770: boolean) =>  {
+                        const data_2769 = new DataInOut();
+                        data_2769.writeBoolean(v_2770);
+                        ctx.sendResultToRemote(reqId_2764, data_2769.toArray());
                         
                     }
                     );
@@ -19485,18 +19898,18 @@ export class ServerApiByUidMetaImpl implements FastMetaApi<ServerApiByUid, Serve
                     
                 }
                 case 16:  {
-                    const reqId_2720 = dataIn.readInt();
-                    let limit_2721: number;
-                    limit_2721 = dataIn.readInt();
-                    const argsObject_2722 = new ServerApiByUidSetMsgQueueLimitArguments(limit_2721);
-                    const argsNames_2723: string[] = ["limit"];
-                    const argsValues_2724: any[] = [limit_2721];
-                    ctx.invokeLocalMethodBefore("setMsgQueueLimit", argsNames_2723, argsValues_2724);
+                    const reqId_2771 = dataIn.readInt();
+                    let limit_2772: number;
+                    limit_2772 = dataIn.readInt();
+                    const argsObject_2773 = new ServerApiByUidSetMsgQueueLimitArguments(limit_2772);
+                    const argsNames_2774: string[] = ["limit"];
+                    const argsValues_2775: any[] = [limit_2772];
+                    ctx.invokeLocalMethodBefore("setMsgQueueLimit", argsNames_2774, argsValues_2775);
                     ctx.regLocalFuture();
-                    const resultFuture = (typeof (localApi as any).setMsgQueueLimitArguments === "function" ? (localApi as any).setMsgQueueLimitArguments(argsObject_2722) : localApi.setMsgQueueLimit(limit_2721));
-                    ctx.invokeLocalMethodAfter("setMsgQueueLimit", resultFuture, argsNames_2723, argsValues_2724);
+                    const resultFuture = (typeof (localApi as any).setMsgQueueLimitArguments === "function" ? (localApi as any).setMsgQueueLimitArguments(argsObject_2773) : localApi.setMsgQueueLimit(limit_2772));
+                    ctx.invokeLocalMethodAfter("setMsgQueueLimit", resultFuture, argsNames_2774, argsValues_2775);
                     resultFuture.to(() =>  {
-                        ctx.sendResultToRemoteNoData(reqId_2720);
+                        ctx.sendResultToRemoteNoData(reqId_2771);
                         
                     }
                     );
@@ -19504,18 +19917,18 @@ export class ServerApiByUidMetaImpl implements FastMetaApi<ServerApiByUid, Serve
                     
                 }
                 case 17:  {
-                    const reqId_2725 = dataIn.readInt();
-                    let seconds_2726: number;
-                    seconds_2726 = dataIn.readInt();
-                    const argsObject_2727 = new ServerApiByUidSetMsgTimeLimitArguments(seconds_2726);
-                    const argsNames_2728: string[] = ["seconds"];
-                    const argsValues_2729: any[] = [seconds_2726];
-                    ctx.invokeLocalMethodBefore("setMsgTimeLimit", argsNames_2728, argsValues_2729);
+                    const reqId_2776 = dataIn.readInt();
+                    let seconds_2777: number;
+                    seconds_2777 = dataIn.readInt();
+                    const argsObject_2778 = new ServerApiByUidSetMsgTimeLimitArguments(seconds_2777);
+                    const argsNames_2779: string[] = ["seconds"];
+                    const argsValues_2780: any[] = [seconds_2777];
+                    ctx.invokeLocalMethodBefore("setMsgTimeLimit", argsNames_2779, argsValues_2780);
                     ctx.regLocalFuture();
-                    const resultFuture = (typeof (localApi as any).setMsgTimeLimitArguments === "function" ? (localApi as any).setMsgTimeLimitArguments(argsObject_2727) : localApi.setMsgTimeLimit(seconds_2726));
-                    ctx.invokeLocalMethodAfter("setMsgTimeLimit", resultFuture, argsNames_2728, argsValues_2729);
+                    const resultFuture = (typeof (localApi as any).setMsgTimeLimitArguments === "function" ? (localApi as any).setMsgTimeLimitArguments(argsObject_2778) : localApi.setMsgTimeLimit(seconds_2777));
+                    ctx.invokeLocalMethodAfter("setMsgTimeLimit", resultFuture, argsNames_2779, argsValues_2780);
                     resultFuture.to(() =>  {
-                        ctx.sendResultToRemoteNoData(reqId_2725);
+                        ctx.sendResultToRemoteNoData(reqId_2776);
                         
                     }
                     );
@@ -19523,25 +19936,25 @@ export class ServerApiByUidMetaImpl implements FastMetaApi<ServerApiByUid, Serve
                     
                 }
                 case 18:  {
-                    const reqId_2730 = dataIn.readInt();
-                    let sids_2731: number[];
-                    const len_2733 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
-                    sids_2731 = new Array<number>(len_2733);
-                    for (let idx_2732 = 0;
-                    idx_2732 < len_2733;
-                    idx_2732++)  {
-                        sids_2731[idx_2732] = dataIn.readShort();
+                    const reqId_2781 = dataIn.readInt();
+                    let sids_2782: number[];
+                    const len_2784 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
+                    sids_2782 = new Array<number>(len_2784);
+                    for (let idx_2783 = 0;
+                    idx_2783 < len_2784;
+                    idx_2783++)  {
+                        sids_2782[idx_2783] = dataIn.readShort();
                         
                     }
-                    const argsObject_2734 = new ServerApiByUidAddServersToCloudArguments(sids_2731);
-                    const argsNames_2735: string[] = ["sids"];
-                    const argsValues_2736: any[] = [sids_2731];
-                    ctx.invokeLocalMethodBefore("addServersToCloud", argsNames_2735, argsValues_2736);
+                    const argsObject_2785 = new ServerApiByUidAddServersToCloudArguments(sids_2782);
+                    const argsNames_2786: string[] = ["sids"];
+                    const argsValues_2787: any[] = [sids_2782];
+                    ctx.invokeLocalMethodBefore("addServersToCloud", argsNames_2786, argsValues_2787);
                     ctx.regLocalFuture();
-                    const resultFuture = (typeof (localApi as any).addServersToCloudArguments === "function" ? (localApi as any).addServersToCloudArguments(argsObject_2734) : localApi.addServersToCloud(sids_2731));
-                    ctx.invokeLocalMethodAfter("addServersToCloud", resultFuture, argsNames_2735, argsValues_2736);
+                    const resultFuture = (typeof (localApi as any).addServersToCloudArguments === "function" ? (localApi as any).addServersToCloudArguments(argsObject_2785) : localApi.addServersToCloud(sids_2782));
+                    ctx.invokeLocalMethodAfter("addServersToCloud", resultFuture, argsNames_2786, argsValues_2787);
                     resultFuture.to(() =>  {
-                        ctx.sendResultToRemoteNoData(reqId_2730);
+                        ctx.sendResultToRemoteNoData(reqId_2781);
                         
                     }
                     );
@@ -19549,25 +19962,25 @@ export class ServerApiByUidMetaImpl implements FastMetaApi<ServerApiByUid, Serve
                     
                 }
                 case 19:  {
-                    const reqId_2737 = dataIn.readInt();
-                    let sids_2738: number[];
-                    const len_2740 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
-                    sids_2738 = new Array<number>(len_2740);
-                    for (let idx_2739 = 0;
-                    idx_2739 < len_2740;
-                    idx_2739++)  {
-                        sids_2738[idx_2739] = dataIn.readShort();
+                    const reqId_2788 = dataIn.readInt();
+                    let sids_2789: number[];
+                    const len_2791 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
+                    sids_2789 = new Array<number>(len_2791);
+                    for (let idx_2790 = 0;
+                    idx_2790 < len_2791;
+                    idx_2790++)  {
+                        sids_2789[idx_2790] = dataIn.readShort();
                         
                     }
-                    const argsObject_2741 = new ServerApiByUidRemoveServersFromCloudArguments(sids_2738);
-                    const argsNames_2742: string[] = ["sids"];
-                    const argsValues_2743: any[] = [sids_2738];
-                    ctx.invokeLocalMethodBefore("removeServersFromCloud", argsNames_2742, argsValues_2743);
+                    const argsObject_2792 = new ServerApiByUidRemoveServersFromCloudArguments(sids_2789);
+                    const argsNames_2793: string[] = ["sids"];
+                    const argsValues_2794: any[] = [sids_2789];
+                    ctx.invokeLocalMethodBefore("removeServersFromCloud", argsNames_2793, argsValues_2794);
                     ctx.regLocalFuture();
-                    const resultFuture = (typeof (localApi as any).removeServersFromCloudArguments === "function" ? (localApi as any).removeServersFromCloudArguments(argsObject_2741) : localApi.removeServersFromCloud(sids_2738));
-                    ctx.invokeLocalMethodAfter("removeServersFromCloud", resultFuture, argsNames_2742, argsValues_2743);
+                    const resultFuture = (typeof (localApi as any).removeServersFromCloudArguments === "function" ? (localApi as any).removeServersFromCloudArguments(argsObject_2792) : localApi.removeServersFromCloud(sids_2789));
+                    ctx.invokeLocalMethodAfter("removeServersFromCloud", resultFuture, argsNames_2793, argsValues_2794);
                     resultFuture.to(() =>  {
-                        ctx.sendResultToRemoteNoData(reqId_2737);
+                        ctx.sendResultToRemoteNoData(reqId_2788);
                         
                     }
                     );
@@ -19598,379 +20011,379 @@ export class ServerApiByUidMetaImpl implements FastMetaApi<ServerApiByUid, Serve
         this.makeLocal_fromDataIn(ctx, new DataInOutStatic(data), localApi);
         
     }
-    makeRemote(sCtx_2744: MetaContext): ServerApiByUidRemote  {
+    makeRemote(sCtx_2795: MetaContext): ServerApiByUidRemote  {
         const remoteApiImpl =  {
             destroy: (_force: boolean): AFuture =>  {
-                sCtx_2744.close();
+                sCtx_2795.close();
                 return AFuture.completed();
                 
             }
             , flush: (): void =>  {
-                sCtx_2744.flush();
+                sCtx_2795.flush();
                 
             }
-            , getFastMetaContext: () => sCtx_2744, as: <T, R extends RemoteApi>(meta: FastMetaApi<T, R>): R => sCtx_2744.makeRemote(meta), getBalance: (): void =>  {
-                const dataOut_2746 = new DataInOut();
-                dataOut_2746.writeByte(3);
-                const argsNames_2748: string[] = [];
-                const argsValues_2749: any[] = [];
-                sCtx_2744.invokeRemoteMethodAfter("getBalance", null, argsNames_2748, argsValues_2749);
-                sCtx_2744.sendToRemote(dataOut_2746.toArray());
+            , getFastMetaContext: () => sCtx_2795, as: <T, R extends RemoteApi>(meta: FastMetaApi<T, R>): R => sCtx_2795.makeRemote(meta), getBalance: (): void =>  {
+                const dataOut_2797 = new DataInOut();
+                dataOut_2797.writeByte(3);
+                const argsNames_2799: string[] = [];
+                const argsValues_2800: any[] = [];
+                sCtx_2795.invokeRemoteMethodAfter("getBalance", null, argsNames_2799, argsValues_2800);
+                sCtx_2795.sendToRemote(dataOut_2797.toArray());
                 
             }
             , setParent: (uid: UUID): AFuture =>  {
-                const dataOut_2751 = new DataInOut();
-                dataOut_2751.writeByte(4);
-                const argsNames_2753: string[] = ["uid"];
-                const argsValues_2754: any[] = [uid];
-                const result_2752 = AFuture.make();
-                sCtx_2744.invokeRemoteMethodAfter("setParent", result_2752, argsNames_2753, argsValues_2754);
-                const reqId_2750 = sCtx_2744.regFuture( {
+                const dataOut_2802 = new DataInOut();
+                dataOut_2802.writeByte(4);
+                const argsNames_2804: string[] = ["uid"];
+                const argsValues_2805: any[] = [uid];
+                const result_2803 = AFuture.make();
+                sCtx_2795.invokeRemoteMethodAfter("setParent", result_2803, argsNames_2804, argsValues_2805);
+                const reqId_2801 = sCtx_2795.regFuture( {
                     onDone: (in_: DataIn) =>  {
-                        (result_2752 as AFuture).tryDone();
+                        (result_2803 as AFuture).tryDone();
                         
                     }
                     , onError: (_in_: DataIn) =>  {
-                        result_2752.error(new AetherException("Remote call failed without a typed exception"));
+                        result_2803.error(new AetherException("Remote call failed without a typed exception"));
                         
                     }
                     
                 }
                 );
-                dataOut_2751.writeInt(reqId_2750);
-                FastMeta.META_UUID.serialize(sCtx_2744, uid, dataOut_2751);
-                sCtx_2744.sendToRemote(dataOut_2751.toArray());
-                return result_2752;
+                dataOut_2802.writeInt(reqId_2801);
+                FastMeta.META_UUID.serialize(sCtx_2795, uid, dataOut_2802);
+                sCtx_2795.sendToRemote(dataOut_2802.toArray());
+                return result_2803;
                 
             }
             , block: (): AFuture =>  {
-                const dataOut_2756 = new DataInOut();
-                dataOut_2756.writeByte(5);
-                const argsNames_2758: string[] = [];
-                const argsValues_2759: any[] = [];
-                const result_2757 = AFuture.make();
-                sCtx_2744.invokeRemoteMethodAfter("block", result_2757, argsNames_2758, argsValues_2759);
-                const reqId_2755 = sCtx_2744.regFuture( {
+                const dataOut_2807 = new DataInOut();
+                dataOut_2807.writeByte(5);
+                const argsNames_2809: string[] = [];
+                const argsValues_2810: any[] = [];
+                const result_2808 = AFuture.make();
+                sCtx_2795.invokeRemoteMethodAfter("block", result_2808, argsNames_2809, argsValues_2810);
+                const reqId_2806 = sCtx_2795.regFuture( {
                     onDone: (in_: DataIn) =>  {
-                        (result_2757 as AFuture).tryDone();
+                        (result_2808 as AFuture).tryDone();
                         
                     }
                     , onError: (_in_: DataIn) =>  {
-                        result_2757.error(new AetherException("Remote call failed without a typed exception"));
+                        result_2808.error(new AetherException("Remote call failed without a typed exception"));
                         
                     }
                     
                 }
                 );
-                dataOut_2756.writeInt(reqId_2755);
-                sCtx_2744.sendToRemote(dataOut_2756.toArray());
-                return result_2757;
+                dataOut_2807.writeInt(reqId_2806);
+                sCtx_2795.sendToRemote(dataOut_2807.toArray());
+                return result_2808;
                 
             }
             , getPosition: (): ARFuture<CloudConfig> =>  {
-                const dataOut_2761 = new DataInOut();
-                dataOut_2761.writeByte(6);
-                const argsNames_2763: string[] = [];
-                const argsValues_2764: any[] = [];
-                const result_2762 = ARFuture.of<CloudConfig>();
-                sCtx_2744.invokeRemoteMethodAfter("getPosition", result_2762, argsNames_2763, argsValues_2764);
-                const reqId_2760 = sCtx_2744.regFuture( {
+                const dataOut_2812 = new DataInOut();
+                dataOut_2812.writeByte(6);
+                const argsNames_2814: string[] = [];
+                const argsValues_2815: any[] = [];
+                const result_2813 = ARFuture.of<CloudConfig>();
+                sCtx_2795.invokeRemoteMethodAfter("getPosition", result_2813, argsNames_2814, argsValues_2815);
+                const reqId_2811 = sCtx_2795.regFuture( {
                     onDone: (in_: DataIn) =>  {
-                        (result_2762 as ARFuture<CloudConfig>).tryDone(CloudConfig.META.deserialize(sCtx_2744, in_));
+                        (result_2813 as ARFuture<CloudConfig>).tryDone(CloudConfig.META.deserialize(sCtx_2795, in_));
                         
                     }
                     , onError: (_in_: DataIn) =>  {
-                        result_2762.error(new AetherException("Remote call failed without a typed exception"));
+                        result_2813.error(new AetherException("Remote call failed without a typed exception"));
                         
                     }
                     
                 }
                 );
-                dataOut_2761.writeInt(reqId_2760);
-                sCtx_2744.sendToRemote(dataOut_2761.toArray());
-                return result_2762;
+                dataOut_2812.writeInt(reqId_2811);
+                sCtx_2795.sendToRemote(dataOut_2812.toArray());
+                return result_2813;
                 
             }
             , getParent: (): void =>  {
-                const dataOut_2766 = new DataInOut();
-                dataOut_2766.writeByte(7);
-                const argsNames_2768: string[] = [];
-                const argsValues_2769: any[] = [];
-                sCtx_2744.invokeRemoteMethodAfter("getParent", null, argsNames_2768, argsValues_2769);
-                sCtx_2744.sendToRemote(dataOut_2766.toArray());
+                const dataOut_2817 = new DataInOut();
+                dataOut_2817.writeByte(7);
+                const argsNames_2819: string[] = [];
+                const argsValues_2820: any[] = [];
+                sCtx_2795.invokeRemoteMethodAfter("getParent", null, argsNames_2819, argsValues_2820);
+                sCtx_2795.sendToRemote(dataOut_2817.toArray());
                 
             }
             , getBeneficiary: (): void =>  {
-                const dataOut_2771 = new DataInOut();
-                dataOut_2771.writeByte(8);
-                const argsNames_2773: string[] = [];
-                const argsValues_2774: any[] = [];
-                sCtx_2744.invokeRemoteMethodAfter("getBeneficiary", null, argsNames_2773, argsValues_2774);
-                sCtx_2744.sendToRemote(dataOut_2771.toArray());
+                const dataOut_2822 = new DataInOut();
+                dataOut_2822.writeByte(8);
+                const argsNames_2824: string[] = [];
+                const argsValues_2825: any[] = [];
+                sCtx_2795.invokeRemoteMethodAfter("getBeneficiary", null, argsNames_2824, argsValues_2825);
+                sCtx_2795.sendToRemote(dataOut_2822.toArray());
                 
             }
             , setBeneficiary: (uid: UUID): void =>  {
-                const dataOut_2776 = new DataInOut();
-                dataOut_2776.writeByte(9);
-                const argsNames_2778: string[] = ["uid"];
-                const argsValues_2779: any[] = [uid];
-                sCtx_2744.invokeRemoteMethodAfter("setBeneficiary", null, argsNames_2778, argsValues_2779);
-                FastMeta.META_UUID.serialize(sCtx_2744, uid, dataOut_2776);
-                sCtx_2744.sendToRemote(dataOut_2776.toArray());
+                const dataOut_2827 = new DataInOut();
+                dataOut_2827.writeByte(9);
+                const argsNames_2829: string[] = ["uid"];
+                const argsValues_2830: any[] = [uid];
+                sCtx_2795.invokeRemoteMethodAfter("setBeneficiary", null, argsNames_2829, argsValues_2830);
+                FastMeta.META_UUID.serialize(sCtx_2795, uid, dataOut_2827);
+                sCtx_2795.sendToRemote(dataOut_2827.toArray());
                 
             }
             , getBlockTime: (): ARFuture<Date> =>  {
-                const dataOut_2781 = new DataInOut();
-                dataOut_2781.writeByte(10);
-                const argsNames_2783: string[] = [];
-                const argsValues_2784: any[] = [];
-                const result_2782 = ARFuture.of<Date>();
-                sCtx_2744.invokeRemoteMethodAfter("getBlockTime", result_2782, argsNames_2783, argsValues_2784);
-                const reqId_2780 = sCtx_2744.regFuture( {
+                const dataOut_2832 = new DataInOut();
+                dataOut_2832.writeByte(10);
+                const argsNames_2834: string[] = [];
+                const argsValues_2835: any[] = [];
+                const result_2833 = ARFuture.of<Date>();
+                sCtx_2795.invokeRemoteMethodAfter("getBlockTime", result_2833, argsNames_2834, argsValues_2835);
+                const reqId_2831 = sCtx_2795.regFuture( {
                     onDone: (in_: DataIn) =>  {
-                        (result_2782 as ARFuture<Date>).tryDone(FastMeta.META_DATE.deserialize(sCtx_2744, in_));
+                        (result_2833 as ARFuture<Date>).tryDone(FastMeta.META_DATE.deserialize(sCtx_2795, in_));
                         
                     }
                     , onError: (_in_: DataIn) =>  {
-                        result_2782.error(new AetherException("Remote call failed without a typed exception"));
+                        result_2833.error(new AetherException("Remote call failed without a typed exception"));
                         
                     }
                     
                 }
                 );
-                dataOut_2781.writeInt(reqId_2780);
-                sCtx_2744.sendToRemote(dataOut_2781.toArray());
-                return result_2782;
+                dataOut_2832.writeInt(reqId_2831);
+                sCtx_2795.sendToRemote(dataOut_2832.toArray());
+                return result_2833;
                 
             }
             , unblock: (): AFuture =>  {
-                const dataOut_2786 = new DataInOut();
-                dataOut_2786.writeByte(11);
-                const argsNames_2788: string[] = [];
-                const argsValues_2789: any[] = [];
-                const result_2787 = AFuture.make();
-                sCtx_2744.invokeRemoteMethodAfter("unblock", result_2787, argsNames_2788, argsValues_2789);
-                const reqId_2785 = sCtx_2744.regFuture( {
+                const dataOut_2837 = new DataInOut();
+                dataOut_2837.writeByte(11);
+                const argsNames_2839: string[] = [];
+                const argsValues_2840: any[] = [];
+                const result_2838 = AFuture.make();
+                sCtx_2795.invokeRemoteMethodAfter("unblock", result_2838, argsNames_2839, argsValues_2840);
+                const reqId_2836 = sCtx_2795.regFuture( {
                     onDone: (in_: DataIn) =>  {
-                        (result_2787 as AFuture).tryDone();
+                        (result_2838 as AFuture).tryDone();
                         
                     }
                     , onError: (_in_: DataIn) =>  {
-                        result_2787.error(new AetherException("Remote call failed without a typed exception"));
+                        result_2838.error(new AetherException("Remote call failed without a typed exception"));
                         
                     }
                     
                 }
                 );
-                dataOut_2786.writeInt(reqId_2785);
-                sCtx_2744.sendToRemote(dataOut_2786.toArray());
-                return result_2787;
+                dataOut_2837.writeInt(reqId_2836);
+                sCtx_2795.sendToRemote(dataOut_2837.toArray());
+                return result_2838;
                 
             }
             , createTime: (): ARFuture<Date> =>  {
-                const dataOut_2791 = new DataInOut();
-                dataOut_2791.writeByte(12);
-                const argsNames_2793: string[] = [];
-                const argsValues_2794: any[] = [];
-                const result_2792 = ARFuture.of<Date>();
-                sCtx_2744.invokeRemoteMethodAfter("createTime", result_2792, argsNames_2793, argsValues_2794);
-                const reqId_2790 = sCtx_2744.regFuture( {
+                const dataOut_2842 = new DataInOut();
+                dataOut_2842.writeByte(12);
+                const argsNames_2844: string[] = [];
+                const argsValues_2845: any[] = [];
+                const result_2843 = ARFuture.of<Date>();
+                sCtx_2795.invokeRemoteMethodAfter("createTime", result_2843, argsNames_2844, argsValues_2845);
+                const reqId_2841 = sCtx_2795.regFuture( {
                     onDone: (in_: DataIn) =>  {
-                        (result_2792 as ARFuture<Date>).tryDone(FastMeta.META_DATE.deserialize(sCtx_2744, in_));
+                        (result_2843 as ARFuture<Date>).tryDone(FastMeta.META_DATE.deserialize(sCtx_2795, in_));
                         
                     }
                     , onError: (_in_: DataIn) =>  {
-                        result_2792.error(new AetherException("Remote call failed without a typed exception"));
+                        result_2843.error(new AetherException("Remote call failed without a typed exception"));
                         
                     }
                     
                 }
                 );
-                dataOut_2791.writeInt(reqId_2790);
-                sCtx_2744.sendToRemote(dataOut_2791.toArray());
-                return result_2792;
+                dataOut_2842.writeInt(reqId_2841);
+                sCtx_2795.sendToRemote(dataOut_2842.toArray());
+                return result_2843;
                 
             }
             , onlineTime: (): ARFuture<Date> =>  {
-                const dataOut_2796 = new DataInOut();
-                dataOut_2796.writeByte(13);
-                const argsNames_2798: string[] = [];
-                const argsValues_2799: any[] = [];
-                const result_2797 = ARFuture.of<Date>();
-                sCtx_2744.invokeRemoteMethodAfter("onlineTime", result_2797, argsNames_2798, argsValues_2799);
-                const reqId_2795 = sCtx_2744.regFuture( {
+                const dataOut_2847 = new DataInOut();
+                dataOut_2847.writeByte(13);
+                const argsNames_2849: string[] = [];
+                const argsValues_2850: any[] = [];
+                const result_2848 = ARFuture.of<Date>();
+                sCtx_2795.invokeRemoteMethodAfter("onlineTime", result_2848, argsNames_2849, argsValues_2850);
+                const reqId_2846 = sCtx_2795.regFuture( {
                     onDone: (in_: DataIn) =>  {
-                        (result_2797 as ARFuture<Date>).tryDone(FastMeta.META_DATE.deserialize(sCtx_2744, in_));
+                        (result_2848 as ARFuture<Date>).tryDone(FastMeta.META_DATE.deserialize(sCtx_2795, in_));
                         
                     }
                     , onError: (_in_: DataIn) =>  {
-                        result_2797.error(new AetherException("Remote call failed without a typed exception"));
+                        result_2848.error(new AetherException("Remote call failed without a typed exception"));
                         
                     }
                     
                 }
                 );
-                dataOut_2796.writeInt(reqId_2795);
-                sCtx_2744.sendToRemote(dataOut_2796.toArray());
-                return result_2797;
+                dataOut_2847.writeInt(reqId_2846);
+                sCtx_2795.sendToRemote(dataOut_2847.toArray());
+                return result_2848;
                 
             }
             , addAccessGroup: (groupId: UUID): ARFuture<boolean> =>  {
-                const dataOut_2801 = new DataInOut();
-                dataOut_2801.writeByte(14);
-                const argsNames_2803: string[] = ["groupId"];
-                const argsValues_2804: any[] = [groupId];
-                const result_2802 = ARFuture.of<boolean>();
-                sCtx_2744.invokeRemoteMethodAfter("addAccessGroup", result_2802, argsNames_2803, argsValues_2804);
-                const reqId_2800 = sCtx_2744.regFuture( {
+                const dataOut_2852 = new DataInOut();
+                dataOut_2852.writeByte(14);
+                const argsNames_2854: string[] = ["groupId"];
+                const argsValues_2855: any[] = [groupId];
+                const result_2853 = ARFuture.of<boolean>();
+                sCtx_2795.invokeRemoteMethodAfter("addAccessGroup", result_2853, argsNames_2854, argsValues_2855);
+                const reqId_2851 = sCtx_2795.regFuture( {
                     onDone: (in_: DataIn) =>  {
-                        (result_2802 as ARFuture<boolean>).tryDone(FastMeta.META_BOOLEAN.deserialize(sCtx_2744, in_));
+                        (result_2853 as ARFuture<boolean>).tryDone(FastMeta.META_BOOLEAN.deserialize(sCtx_2795, in_));
                         
                     }
                     , onError: (_in_: DataIn) =>  {
-                        result_2802.error(new AetherException("Remote call failed without a typed exception"));
+                        result_2853.error(new AetherException("Remote call failed without a typed exception"));
                         
                     }
                     
                 }
                 );
-                dataOut_2801.writeInt(reqId_2800);
-                FastMeta.META_UUID.serialize(sCtx_2744, groupId, dataOut_2801);
-                sCtx_2744.sendToRemote(dataOut_2801.toArray());
-                return result_2802;
+                dataOut_2852.writeInt(reqId_2851);
+                FastMeta.META_UUID.serialize(sCtx_2795, groupId, dataOut_2852);
+                sCtx_2795.sendToRemote(dataOut_2852.toArray());
+                return result_2853;
                 
             }
             , removeAccessGroup: (groupId: UUID): ARFuture<boolean> =>  {
-                const dataOut_2806 = new DataInOut();
-                dataOut_2806.writeByte(15);
-                const argsNames_2808: string[] = ["groupId"];
-                const argsValues_2809: any[] = [groupId];
-                const result_2807 = ARFuture.of<boolean>();
-                sCtx_2744.invokeRemoteMethodAfter("removeAccessGroup", result_2807, argsNames_2808, argsValues_2809);
-                const reqId_2805 = sCtx_2744.regFuture( {
+                const dataOut_2857 = new DataInOut();
+                dataOut_2857.writeByte(15);
+                const argsNames_2859: string[] = ["groupId"];
+                const argsValues_2860: any[] = [groupId];
+                const result_2858 = ARFuture.of<boolean>();
+                sCtx_2795.invokeRemoteMethodAfter("removeAccessGroup", result_2858, argsNames_2859, argsValues_2860);
+                const reqId_2856 = sCtx_2795.regFuture( {
                     onDone: (in_: DataIn) =>  {
-                        (result_2807 as ARFuture<boolean>).tryDone(FastMeta.META_BOOLEAN.deserialize(sCtx_2744, in_));
+                        (result_2858 as ARFuture<boolean>).tryDone(FastMeta.META_BOOLEAN.deserialize(sCtx_2795, in_));
                         
                     }
                     , onError: (_in_: DataIn) =>  {
-                        result_2807.error(new AetherException("Remote call failed without a typed exception"));
+                        result_2858.error(new AetherException("Remote call failed without a typed exception"));
                         
                     }
                     
                 }
                 );
-                dataOut_2806.writeInt(reqId_2805);
-                FastMeta.META_UUID.serialize(sCtx_2744, groupId, dataOut_2806);
-                sCtx_2744.sendToRemote(dataOut_2806.toArray());
-                return result_2807;
+                dataOut_2857.writeInt(reqId_2856);
+                FastMeta.META_UUID.serialize(sCtx_2795, groupId, dataOut_2857);
+                sCtx_2795.sendToRemote(dataOut_2857.toArray());
+                return result_2858;
                 
             }
             , setMsgQueueLimit: (limit: number): AFuture =>  {
-                const dataOut_2811 = new DataInOut();
-                dataOut_2811.writeByte(16);
-                const argsNames_2813: string[] = ["limit"];
-                const argsValues_2814: any[] = [limit];
-                const result_2812 = AFuture.make();
-                sCtx_2744.invokeRemoteMethodAfter("setMsgQueueLimit", result_2812, argsNames_2813, argsValues_2814);
-                const reqId_2810 = sCtx_2744.regFuture( {
+                const dataOut_2862 = new DataInOut();
+                dataOut_2862.writeByte(16);
+                const argsNames_2864: string[] = ["limit"];
+                const argsValues_2865: any[] = [limit];
+                const result_2863 = AFuture.make();
+                sCtx_2795.invokeRemoteMethodAfter("setMsgQueueLimit", result_2863, argsNames_2864, argsValues_2865);
+                const reqId_2861 = sCtx_2795.regFuture( {
                     onDone: (in_: DataIn) =>  {
-                        (result_2812 as AFuture).tryDone();
+                        (result_2863 as AFuture).tryDone();
                         
                     }
                     , onError: (_in_: DataIn) =>  {
-                        result_2812.error(new AetherException("Remote call failed without a typed exception"));
+                        result_2863.error(new AetherException("Remote call failed without a typed exception"));
                         
                     }
                     
                 }
                 );
-                dataOut_2811.writeInt(reqId_2810);
-                dataOut_2811.writeInt(limit);
-                sCtx_2744.sendToRemote(dataOut_2811.toArray());
-                return result_2812;
+                dataOut_2862.writeInt(reqId_2861);
+                dataOut_2862.writeInt(limit);
+                sCtx_2795.sendToRemote(dataOut_2862.toArray());
+                return result_2863;
                 
             }
             , setMsgTimeLimit: (seconds: number): AFuture =>  {
-                const dataOut_2816 = new DataInOut();
-                dataOut_2816.writeByte(17);
-                const argsNames_2818: string[] = ["seconds"];
-                const argsValues_2819: any[] = [seconds];
-                const result_2817 = AFuture.make();
-                sCtx_2744.invokeRemoteMethodAfter("setMsgTimeLimit", result_2817, argsNames_2818, argsValues_2819);
-                const reqId_2815 = sCtx_2744.regFuture( {
+                const dataOut_2867 = new DataInOut();
+                dataOut_2867.writeByte(17);
+                const argsNames_2869: string[] = ["seconds"];
+                const argsValues_2870: any[] = [seconds];
+                const result_2868 = AFuture.make();
+                sCtx_2795.invokeRemoteMethodAfter("setMsgTimeLimit", result_2868, argsNames_2869, argsValues_2870);
+                const reqId_2866 = sCtx_2795.regFuture( {
                     onDone: (in_: DataIn) =>  {
-                        (result_2817 as AFuture).tryDone();
+                        (result_2868 as AFuture).tryDone();
                         
                     }
                     , onError: (_in_: DataIn) =>  {
-                        result_2817.error(new AetherException("Remote call failed without a typed exception"));
+                        result_2868.error(new AetherException("Remote call failed without a typed exception"));
                         
                     }
                     
                 }
                 );
-                dataOut_2816.writeInt(reqId_2815);
-                dataOut_2816.writeInt(seconds);
-                sCtx_2744.sendToRemote(dataOut_2816.toArray());
-                return result_2817;
+                dataOut_2867.writeInt(reqId_2866);
+                dataOut_2867.writeInt(seconds);
+                sCtx_2795.sendToRemote(dataOut_2867.toArray());
+                return result_2868;
                 
             }
             , addServersToCloud: (sids: number[]): AFuture =>  {
-                const dataOut_2821 = new DataInOut();
-                dataOut_2821.writeByte(18);
-                const argsNames_2823: string[] = ["sids"];
-                const argsValues_2824: any[] = [sids];
-                const result_2822 = AFuture.make();
-                sCtx_2744.invokeRemoteMethodAfter("addServersToCloud", result_2822, argsNames_2823, argsValues_2824);
-                const reqId_2820 = sCtx_2744.regFuture( {
+                const dataOut_2872 = new DataInOut();
+                dataOut_2872.writeByte(18);
+                const argsNames_2874: string[] = ["sids"];
+                const argsValues_2875: any[] = [sids];
+                const result_2873 = AFuture.make();
+                sCtx_2795.invokeRemoteMethodAfter("addServersToCloud", result_2873, argsNames_2874, argsValues_2875);
+                const reqId_2871 = sCtx_2795.regFuture( {
                     onDone: (in_: DataIn) =>  {
-                        (result_2822 as AFuture).tryDone();
+                        (result_2873 as AFuture).tryDone();
                         
                     }
                     , onError: (_in_: DataIn) =>  {
-                        result_2822.error(new AetherException("Remote call failed without a typed exception"));
+                        result_2873.error(new AetherException("Remote call failed without a typed exception"));
                         
                     }
                     
                 }
                 );
-                dataOut_2821.writeInt(reqId_2820);
-                SerializerPackNumber.INSTANCE.put(dataOut_2821, sids.length);
-                for (const el_2825 of sids)  {
-                    dataOut_2821.writeShort(el_2825);
+                dataOut_2872.writeInt(reqId_2871);
+                SerializerPackNumber.INSTANCE.put(dataOut_2872, sids.length);
+                for (const el_2876 of sids)  {
+                    dataOut_2872.writeShort(el_2876);
                     
                 }
-                sCtx_2744.sendToRemote(dataOut_2821.toArray());
-                return result_2822;
+                sCtx_2795.sendToRemote(dataOut_2872.toArray());
+                return result_2873;
                 
             }
             , removeServersFromCloud: (sids: number[]): AFuture =>  {
-                const dataOut_2827 = new DataInOut();
-                dataOut_2827.writeByte(19);
-                const argsNames_2829: string[] = ["sids"];
-                const argsValues_2830: any[] = [sids];
-                const result_2828 = AFuture.make();
-                sCtx_2744.invokeRemoteMethodAfter("removeServersFromCloud", result_2828, argsNames_2829, argsValues_2830);
-                const reqId_2826 = sCtx_2744.regFuture( {
+                const dataOut_2878 = new DataInOut();
+                dataOut_2878.writeByte(19);
+                const argsNames_2880: string[] = ["sids"];
+                const argsValues_2881: any[] = [sids];
+                const result_2879 = AFuture.make();
+                sCtx_2795.invokeRemoteMethodAfter("removeServersFromCloud", result_2879, argsNames_2880, argsValues_2881);
+                const reqId_2877 = sCtx_2795.regFuture( {
                     onDone: (in_: DataIn) =>  {
-                        (result_2828 as AFuture).tryDone();
+                        (result_2879 as AFuture).tryDone();
                         
                     }
                     , onError: (_in_: DataIn) =>  {
-                        result_2828.error(new AetherException("Remote call failed without a typed exception"));
+                        result_2879.error(new AetherException("Remote call failed without a typed exception"));
                         
                     }
                     
                 }
                 );
-                dataOut_2827.writeInt(reqId_2826);
-                SerializerPackNumber.INSTANCE.put(dataOut_2827, sids.length);
-                for (const el_2831 of sids)  {
-                    dataOut_2827.writeShort(el_2831);
+                dataOut_2878.writeInt(reqId_2877);
+                SerializerPackNumber.INSTANCE.put(dataOut_2878, sids.length);
+                for (const el_2882 of sids)  {
+                    dataOut_2878.writeShort(el_2882);
                     
                 }
-                sCtx_2744.sendToRemote(dataOut_2827.toArray());
-                return result_2828;
+                sCtx_2795.sendToRemote(dataOut_2878.toArray());
+                return result_2879;
                 
             }
             , 
@@ -20008,15 +20421,15 @@ export class ServerApiByUidMetaImpl implements FastMetaApi<ServerApiByUid, Serve
     
 }
 export class ClientApiRegUnsafeEnterArgumentsMetaBodyImpl implements FastMetaType<ClientApiRegUnsafeEnterArguments>  {
-    serialize(sCtx_2832: MetaContext, obj_2833: ClientApiRegUnsafeEnterArguments, _out_2834: DataOut): void  {
-        ClientApiRegSafeStream.META.serialize(sCtx_2832, obj_2833.stream, _out_2834);
+    serialize(sCtx_2883: MetaContext, obj_2884: ClientApiRegUnsafeEnterArguments, _out_2885: DataOut): void  {
+        ClientApiRegSafeStream.META.serialize(sCtx_2883, obj_2884.stream, _out_2885);
         
     }
-    deserialize(sCtx_2832: MetaContext, in__2835: DataIn): ClientApiRegUnsafeEnterArguments  {
+    deserialize(sCtx_2883: MetaContext, in__2886: DataIn): ClientApiRegUnsafeEnterArguments  {
         try  {
-            let stream_2836: ClientApiRegSafeStream;
-            stream_2836 = ClientApiRegSafeStream.META.deserialize(sCtx_2832, in__2835);
-            return new ClientApiRegUnsafeEnterArguments(stream_2836);
+            let stream_2887: ClientApiRegSafeStream;
+            stream_2887 = ClientApiRegSafeStream.META.deserialize(sCtx_2883, in__2886);
+            return new ClientApiRegUnsafeEnterArguments(stream_2887);
             
         }
         catch (e)  {
@@ -20071,15 +20484,15 @@ export class ClientApiRegUnsafeEnterArgumentsMetaBodyImpl implements FastMetaTyp
     
 }
 export class ClientApiRegUnsafeEnterGlobalArgumentsMetaBodyImpl implements FastMetaType<ClientApiRegUnsafeEnterGlobalArguments>  {
-    serialize(sCtx_2837: MetaContext, obj_2838: ClientApiRegUnsafeEnterGlobalArguments, _out_2839: DataOut): void  {
-        GlobalRegClientApiStream.META.serialize(sCtx_2837, obj_2838.stream, _out_2839);
+    serialize(sCtx_2888: MetaContext, obj_2889: ClientApiRegUnsafeEnterGlobalArguments, _out_2890: DataOut): void  {
+        GlobalRegClientApiStream.META.serialize(sCtx_2888, obj_2889.stream, _out_2890);
         
     }
-    deserialize(sCtx_2837: MetaContext, in__2840: DataIn): ClientApiRegUnsafeEnterGlobalArguments  {
+    deserialize(sCtx_2888: MetaContext, in__2891: DataIn): ClientApiRegUnsafeEnterGlobalArguments  {
         try  {
-            let stream_2841: GlobalRegClientApiStream;
-            stream_2841 = GlobalRegClientApiStream.META.deserialize(sCtx_2837, in__2840);
-            return new ClientApiRegUnsafeEnterGlobalArguments(stream_2841);
+            let stream_2892: GlobalRegClientApiStream;
+            stream_2892 = GlobalRegClientApiStream.META.deserialize(sCtx_2888, in__2891);
+            return new ClientApiRegUnsafeEnterGlobalArguments(stream_2892);
             
         }
         catch (e)  {
@@ -20157,26 +20570,26 @@ export class ClientApiRegUnsafeMetaImpl implements FastMetaApi<ClientApiRegUnsaf
                     
                 }
                 case 3:  {
-                    let stream_2843: ClientApiRegSafeStream;
-                    stream_2843 = ClientApiRegSafeStream.META.deserialize(ctx, dataIn);
-                    const argsObject_2844 = new ClientApiRegUnsafeEnterArguments(stream_2843);
-                    const argsNames_2845: string[] = ["stream"];
-                    const argsValues_2846: any[] = [stream_2843];
-                    ctx.invokeLocalMethodBefore("enter", argsNames_2845, argsValues_2846);
-                    (typeof (localApi as any).enterArguments === "function" ? (localApi as any).enterArguments(argsObject_2844) : localApi.enter(stream_2843));
-                    ctx.invokeLocalMethodAfter("enter", null, argsNames_2845, argsValues_2846);
+                    let stream_2894: ClientApiRegSafeStream;
+                    stream_2894 = ClientApiRegSafeStream.META.deserialize(ctx, dataIn);
+                    const argsObject_2895 = new ClientApiRegUnsafeEnterArguments(stream_2894);
+                    const argsNames_2896: string[] = ["stream"];
+                    const argsValues_2897: any[] = [stream_2894];
+                    ctx.invokeLocalMethodBefore("enter", argsNames_2896, argsValues_2897);
+                    (typeof (localApi as any).enterArguments === "function" ? (localApi as any).enterArguments(argsObject_2895) : localApi.enter(stream_2894));
+                    ctx.invokeLocalMethodAfter("enter", null, argsNames_2896, argsValues_2897);
                     break;
                     
                 }
                 case 4:  {
-                    let stream_2848: GlobalRegClientApiStream;
-                    stream_2848 = GlobalRegClientApiStream.META.deserialize(ctx, dataIn);
-                    const argsObject_2849 = new ClientApiRegUnsafeEnterGlobalArguments(stream_2848);
-                    const argsNames_2850: string[] = ["stream"];
-                    const argsValues_2851: any[] = [stream_2848];
-                    ctx.invokeLocalMethodBefore("enterGlobal", argsNames_2850, argsValues_2851);
-                    (typeof (localApi as any).enterGlobalArguments === "function" ? (localApi as any).enterGlobalArguments(argsObject_2849) : localApi.enterGlobal(stream_2848));
-                    ctx.invokeLocalMethodAfter("enterGlobal", null, argsNames_2850, argsValues_2851);
+                    let stream_2899: GlobalRegClientApiStream;
+                    stream_2899 = GlobalRegClientApiStream.META.deserialize(ctx, dataIn);
+                    const argsObject_2900 = new ClientApiRegUnsafeEnterGlobalArguments(stream_2899);
+                    const argsNames_2901: string[] = ["stream"];
+                    const argsValues_2902: any[] = [stream_2899];
+                    ctx.invokeLocalMethodBefore("enterGlobal", argsNames_2901, argsValues_2902);
+                    (typeof (localApi as any).enterGlobalArguments === "function" ? (localApi as any).enterGlobalArguments(argsObject_2900) : localApi.enterGlobal(stream_2899));
+                    ctx.invokeLocalMethodAfter("enterGlobal", null, argsNames_2901, argsValues_2902);
                     break;
                     
                 }
@@ -20204,39 +20617,39 @@ export class ClientApiRegUnsafeMetaImpl implements FastMetaApi<ClientApiRegUnsaf
         this.makeLocal_fromDataIn(ctx, new DataInOutStatic(data), localApi);
         
     }
-    makeRemote(sCtx_2852: MetaContext): ClientApiRegUnsafeRemote  {
+    makeRemote(sCtx_2903: MetaContext): ClientApiRegUnsafeRemote  {
         const remoteApiImpl =  {
             destroy: (_force: boolean): AFuture =>  {
-                sCtx_2852.close();
+                sCtx_2903.close();
                 return AFuture.completed();
                 
             }
             , flush: (): void =>  {
-                sCtx_2852.flush();
+                sCtx_2903.flush();
                 
             }
-            , getFastMetaContext: () => sCtx_2852, as: <T, R extends RemoteApi>(meta: FastMetaApi<T, R>): R => sCtx_2852.makeRemote(meta), enter: (stream: ClientApiRegSafeStream): void =>  {
-                const dataOut_2854 = new DataInOut();
-                dataOut_2854.writeByte(3);
-                const argsNames_2856: string[] = ["stream"];
-                const argsValues_2857: any[] = [stream];
-                sCtx_2852.invokeRemoteMethodAfter("enter", null, argsNames_2856, argsValues_2857);
-                ClientApiRegSafeStream.META.serialize(sCtx_2852, stream, dataOut_2854);
-                sCtx_2852.sendToRemote(dataOut_2854.toArray());
+            , getFastMetaContext: () => sCtx_2903, as: <T, R extends RemoteApi>(meta: FastMetaApi<T, R>): R => sCtx_2903.makeRemote(meta), enter: (stream: ClientApiRegSafeStream): void =>  {
+                const dataOut_2905 = new DataInOut();
+                dataOut_2905.writeByte(3);
+                const argsNames_2907: string[] = ["stream"];
+                const argsValues_2908: any[] = [stream];
+                sCtx_2903.invokeRemoteMethodAfter("enter", null, argsNames_2907, argsValues_2908);
+                ClientApiRegSafeStream.META.serialize(sCtx_2903, stream, dataOut_2905);
+                sCtx_2903.sendToRemote(dataOut_2905.toArray());
                 
             }
             , enterGlobal: (stream: GlobalRegClientApiStream): void =>  {
-                const dataOut_2859 = new DataInOut();
-                dataOut_2859.writeByte(4);
-                const argsNames_2861: string[] = ["stream"];
-                const argsValues_2862: any[] = [stream];
-                sCtx_2852.invokeRemoteMethodAfter("enterGlobal", null, argsNames_2861, argsValues_2862);
-                GlobalRegClientApiStream.META.serialize(sCtx_2852, stream, dataOut_2859);
-                sCtx_2852.sendToRemote(dataOut_2859.toArray());
+                const dataOut_2910 = new DataInOut();
+                dataOut_2910.writeByte(4);
+                const argsNames_2912: string[] = ["stream"];
+                const argsValues_2913: any[] = [stream];
+                sCtx_2903.invokeRemoteMethodAfter("enterGlobal", null, argsNames_2912, argsValues_2913);
+                GlobalRegClientApiStream.META.serialize(sCtx_2903, stream, dataOut_2910);
+                sCtx_2903.sendToRemote(dataOut_2910.toArray());
                 
             }
             , openEnter(factory: (api: ClientApiRegSafeRemote) => any, converter: BytesConverter, ...keys: any[]): ClientApiRegSafeRemote  {
-                return sCtx_2852.findContext(ctx =>  {
+                return sCtx_2903.findContext(ctx =>  {
                     ctx.onFlushData(data => this.enter(ClientApiRegSafeStream.Out.send(converter(data))));
                     return factory(ctx.makeRemote((ClientApiRegSafe as any).META));
                     
@@ -20245,7 +20658,7 @@ export class ClientApiRegUnsafeMetaImpl implements FastMetaApi<ClientApiRegUnsaf
                 
             }
             , openEnterGlobal(factory: (api: GlobalRegClientApiRemote) => any, converter: BytesConverter, ...keys: any[]): GlobalRegClientApiRemote  {
-                return sCtx_2852.findContext(ctx =>  {
+                return sCtx_2903.findContext(ctx =>  {
                     ctx.onFlushData(data => this.enterGlobal(GlobalRegClientApiStream.Out.send(converter(data))));
                     return factory(ctx.makeRemote((GlobalRegClientApi as any).META));
                     
@@ -20273,15 +20686,15 @@ export class ClientApiRegUnsafeMetaImpl implements FastMetaApi<ClientApiRegUnsaf
     
 }
 export class GlobalRegServerApiSetMasterKeyArgumentsMetaBodyImpl implements FastMetaType<GlobalRegServerApiSetMasterKeyArguments>  {
-    serialize(sCtx_2863: MetaContext, obj_2864: GlobalRegServerApiSetMasterKeyArguments, _out_2865: DataOut): void  {
-        Key.META.serialize(sCtx_2863, obj_2864.key, _out_2865);
+    serialize(sCtx_2914: MetaContext, obj_2915: GlobalRegServerApiSetMasterKeyArguments, _out_2916: DataOut): void  {
+        Key.META.serialize(sCtx_2914, obj_2915.key, _out_2916);
         
     }
-    deserialize(sCtx_2863: MetaContext, in__2866: DataIn): GlobalRegServerApiSetMasterKeyArguments  {
+    deserialize(sCtx_2914: MetaContext, in__2917: DataIn): GlobalRegServerApiSetMasterKeyArguments  {
         try  {
-            let _key_2867: Key;
-            _key_2867 = Key.META.deserialize(sCtx_2863, in__2866);
-            return new GlobalRegServerApiSetMasterKeyArguments(_key_2867);
+            let _key_2918: Key;
+            _key_2918 = Key.META.deserialize(sCtx_2914, in__2917);
+            return new GlobalRegServerApiSetMasterKeyArguments(_key_2918);
             
         }
         catch (e)  {
@@ -20336,10 +20749,10 @@ export class GlobalRegServerApiSetMasterKeyArgumentsMetaBodyImpl implements Fast
     
 }
 export class GlobalRegServerApiFinishArgumentsMetaBodyImpl implements FastMetaType<GlobalRegServerApiFinishArguments>  {
-    serialize(sCtx_2868: MetaContext, obj_2870: GlobalRegServerApiFinishArguments, _out_2871: DataOut): void  {
+    serialize(sCtx_2919: MetaContext, obj_2921: GlobalRegServerApiFinishArguments, _out_2922: DataOut): void  {
         
     }
-    deserialize(sCtx_2869: MetaContext, in__2872: DataIn): GlobalRegServerApiFinishArguments  {
+    deserialize(sCtx_2920: MetaContext, in__2923: DataIn): GlobalRegServerApiFinishArguments  {
         try  {
             return new GlobalRegServerApiFinishArguments();
             
@@ -20416,30 +20829,30 @@ export class GlobalRegServerApiMetaImpl implements FastMetaApi<GlobalRegServerAp
                     
                 }
                 case 3:  {
-                    let _key_2874: Key;
-                    _key_2874 = Key.META.deserialize(ctx, dataIn);
-                    const argsObject_2875 = new GlobalRegServerApiSetMasterKeyArguments(_key_2874);
-                    const argsNames_2876: string[] = ["key"];
-                    const argsValues_2877: any[] = [_key_2874];
-                    ctx.invokeLocalMethodBefore("setMasterKey", argsNames_2876, argsValues_2877);
-                    (typeof (localApi as any).setMasterKeyArguments === "function" ? (localApi as any).setMasterKeyArguments(argsObject_2875) : localApi.setMasterKey(_key_2874));
-                    ctx.invokeLocalMethodAfter("setMasterKey", null, argsNames_2876, argsValues_2877);
+                    let _key_2925: Key;
+                    _key_2925 = Key.META.deserialize(ctx, dataIn);
+                    const argsObject_2926 = new GlobalRegServerApiSetMasterKeyArguments(_key_2925);
+                    const argsNames_2927: string[] = ["key"];
+                    const argsValues_2928: any[] = [_key_2925];
+                    ctx.invokeLocalMethodBefore("setMasterKey", argsNames_2927, argsValues_2928);
+                    (typeof (localApi as any).setMasterKeyArguments === "function" ? (localApi as any).setMasterKeyArguments(argsObject_2926) : localApi.setMasterKey(_key_2925));
+                    ctx.invokeLocalMethodAfter("setMasterKey", null, argsNames_2927, argsValues_2928);
                     break;
                     
                 }
                 case 4:  {
-                    const reqId_2878 = dataIn.readInt();
-                    const argsObject_2879 = new GlobalRegServerApiFinishArguments();
-                    const argsNames_2880: string[] = [];
-                    const argsValues_2881: any[] = [];
-                    ctx.invokeLocalMethodBefore("finish", argsNames_2880, argsValues_2881);
+                    const reqId_2929 = dataIn.readInt();
+                    const argsObject_2930 = new GlobalRegServerApiFinishArguments();
+                    const argsNames_2931: string[] = [];
+                    const argsValues_2932: any[] = [];
+                    ctx.invokeLocalMethodBefore("finish", argsNames_2931, argsValues_2932);
                     ctx.regLocalFuture();
-                    const resultFuture = (typeof (localApi as any).finishArguments === "function" ? (localApi as any).finishArguments(argsObject_2879) : localApi.finish());
-                    ctx.invokeLocalMethodAfter("finish", resultFuture, argsNames_2880, argsValues_2881);
-                    resultFuture.to((v_2883: FinishResult) =>  {
-                        const data_2882 = new DataInOut();
-                        FinishResult.META.serialize(ctx, v_2883, data_2882);
-                        ctx.sendResultToRemote(reqId_2878, data_2882.toArray());
+                    const resultFuture = (typeof (localApi as any).finishArguments === "function" ? (localApi as any).finishArguments(argsObject_2930) : localApi.finish());
+                    ctx.invokeLocalMethodAfter("finish", resultFuture, argsNames_2931, argsValues_2932);
+                    resultFuture.to((v_2934: FinishResult) =>  {
+                        const data_2933 = new DataInOut();
+                        FinishResult.META.serialize(ctx, v_2934, data_2933);
+                        ctx.sendResultToRemote(reqId_2929, data_2933.toArray());
                         
                     }
                     );
@@ -20470,49 +20883,49 @@ export class GlobalRegServerApiMetaImpl implements FastMetaApi<GlobalRegServerAp
         this.makeLocal_fromDataIn(ctx, new DataInOutStatic(data), localApi);
         
     }
-    makeRemote(sCtx_2884: MetaContext): GlobalRegServerApiRemote  {
+    makeRemote(sCtx_2935: MetaContext): GlobalRegServerApiRemote  {
         const remoteApiImpl =  {
             destroy: (_force: boolean): AFuture =>  {
-                sCtx_2884.close();
+                sCtx_2935.close();
                 return AFuture.completed();
                 
             }
             , flush: (): void =>  {
-                sCtx_2884.flush();
+                sCtx_2935.flush();
                 
             }
-            , getFastMetaContext: () => sCtx_2884, as: <T, R extends RemoteApi>(meta: FastMetaApi<T, R>): R => sCtx_2884.makeRemote(meta), setMasterKey: (key: Key): void =>  {
-                const dataOut_2886 = new DataInOut();
-                dataOut_2886.writeByte(3);
-                const argsNames_2888: string[] = ["key"];
-                const argsValues_2889: any[] = [key];
-                sCtx_2884.invokeRemoteMethodAfter("setMasterKey", null, argsNames_2888, argsValues_2889);
-                Key.META.serialize(sCtx_2884, key, dataOut_2886);
-                sCtx_2884.sendToRemote(dataOut_2886.toArray());
+            , getFastMetaContext: () => sCtx_2935, as: <T, R extends RemoteApi>(meta: FastMetaApi<T, R>): R => sCtx_2935.makeRemote(meta), setMasterKey: (key: Key): void =>  {
+                const dataOut_2937 = new DataInOut();
+                dataOut_2937.writeByte(3);
+                const argsNames_2939: string[] = ["key"];
+                const argsValues_2940: any[] = [key];
+                sCtx_2935.invokeRemoteMethodAfter("setMasterKey", null, argsNames_2939, argsValues_2940);
+                Key.META.serialize(sCtx_2935, key, dataOut_2937);
+                sCtx_2935.sendToRemote(dataOut_2937.toArray());
                 
             }
             , finish: (): ARFuture<FinishResult> =>  {
-                const dataOut_2891 = new DataInOut();
-                dataOut_2891.writeByte(4);
-                const argsNames_2893: string[] = [];
-                const argsValues_2894: any[] = [];
-                const result_2892 = ARFuture.of<FinishResult>();
-                sCtx_2884.invokeRemoteMethodAfter("finish", result_2892, argsNames_2893, argsValues_2894);
-                const reqId_2890 = sCtx_2884.regFuture( {
+                const dataOut_2942 = new DataInOut();
+                dataOut_2942.writeByte(4);
+                const argsNames_2944: string[] = [];
+                const argsValues_2945: any[] = [];
+                const result_2943 = ARFuture.of<FinishResult>();
+                sCtx_2935.invokeRemoteMethodAfter("finish", result_2943, argsNames_2944, argsValues_2945);
+                const reqId_2941 = sCtx_2935.regFuture( {
                     onDone: (in_: DataIn) =>  {
-                        (result_2892 as ARFuture<FinishResult>).tryDone(FinishResult.META.deserialize(sCtx_2884, in_));
+                        (result_2943 as ARFuture<FinishResult>).tryDone(FinishResult.META.deserialize(sCtx_2935, in_));
                         
                     }
                     , onError: (_in_: DataIn) =>  {
-                        result_2892.error(new AetherException("Remote call failed without a typed exception"));
+                        result_2943.error(new AetherException("Remote call failed without a typed exception"));
                         
                     }
                     
                 }
                 );
-                dataOut_2891.writeInt(reqId_2890);
-                sCtx_2884.sendToRemote(dataOut_2891.toArray());
-                return result_2892;
+                dataOut_2942.writeInt(reqId_2941);
+                sCtx_2935.sendToRemote(dataOut_2942.toArray());
+                return result_2943;
                 
             }
             , 
@@ -20535,50 +20948,50 @@ export class GlobalRegServerApiMetaImpl implements FastMetaApi<GlobalRegServerAp
     
 }
 export class ServerRegistrationApiRegistrationDirectArgumentsMetaBodyImpl implements FastMetaType<ServerRegistrationApiRegistrationDirectArguments>  {
-    serialize(sCtx_2895: MetaContext, obj_2896: ServerRegistrationApiRegistrationDirectArguments, _out_2897: DataOut): void  {
-        const stringBytes_2899 = new TextEncoder().encode(obj_2896.salt);
-        SerializerPackNumber.INSTANCE.put(_out_2897, stringBytes_2899.length);
-        _out_2897.write(stringBytes_2899);
-        const stringBytes_2901 = new TextEncoder().encode(obj_2896.suffix);
-        SerializerPackNumber.INSTANCE.put(_out_2897, stringBytes_2901.length);
-        _out_2897.write(stringBytes_2901);
-        SerializerPackNumber.INSTANCE.put(_out_2897, obj_2896.passwords.length);
-        for (const el_2903 of obj_2896.passwords)  {
-            _out_2897.writeInt(el_2903);
+    serialize(sCtx_2946: MetaContext, obj_2947: ServerRegistrationApiRegistrationDirectArguments, _out_2948: DataOut): void  {
+        const stringBytes_2950 = new TextEncoder().encode(obj_2947.salt);
+        SerializerPackNumber.INSTANCE.put(_out_2948, stringBytes_2950.length);
+        _out_2948.write(stringBytes_2950);
+        const stringBytes_2952 = new TextEncoder().encode(obj_2947.suffix);
+        SerializerPackNumber.INSTANCE.put(_out_2948, stringBytes_2952.length);
+        _out_2948.write(stringBytes_2952);
+        SerializerPackNumber.INSTANCE.put(_out_2948, obj_2947.passwords.length);
+        for (const el_2954 of obj_2947.passwords)  {
+            _out_2948.writeInt(el_2954);
             
         }
-        FastMeta.META_UUID.serialize(sCtx_2895, obj_2896.parent, _out_2897);
-        Key.META.serialize(sCtx_2895, obj_2896.masterKey, _out_2897);
+        FastMeta.META_UUID.serialize(sCtx_2946, obj_2947.parent, _out_2948);
+        Key.META.serialize(sCtx_2946, obj_2947.masterKey, _out_2948);
         
     }
-    deserialize(sCtx_2895: MetaContext, in__2898: DataIn): ServerRegistrationApiRegistrationDirectArguments  {
+    deserialize(sCtx_2946: MetaContext, in__2949: DataIn): ServerRegistrationApiRegistrationDirectArguments  {
         try  {
-            let salt_2904: string;
-            let suffix_2905: string;
-            let passwords_2906: number[];
-            let parent_2907: UUID;
-            let masterKey_2908: Key;
-            let stringBytes_2909: Uint8Array;
-            const len_2911 = Number(DeserializerPackNumber.INSTANCE.put(in__2898));
-            const bytes_2912 = in__2898.readBytes(len_2911);
-            stringBytes_2909 = bytes_2912;
-            salt_2904 = new TextDecoder('utf-8').decode(stringBytes_2909);
-            let stringBytes_2913: Uint8Array;
-            const len_2915 = Number(DeserializerPackNumber.INSTANCE.put(in__2898));
-            const bytes_2916 = in__2898.readBytes(len_2915);
-            stringBytes_2913 = bytes_2916;
-            suffix_2905 = new TextDecoder('utf-8').decode(stringBytes_2913);
-            const len_2918 = Number(DeserializerPackNumber.INSTANCE.put(in__2898));
-            passwords_2906 = new Array<number>(len_2918);
-            for (let idx_2917 = 0;
-            idx_2917 < len_2918;
-            idx_2917++)  {
-                passwords_2906[idx_2917] = in__2898.readInt();
+            let salt_2955: string;
+            let suffix_2956: string;
+            let passwords_2957: number[];
+            let parent_2958: UUID;
+            let masterKey_2959: Key;
+            let stringBytes_2960: Uint8Array;
+            const len_2962 = Number(DeserializerPackNumber.INSTANCE.put(in__2949));
+            const bytes_2963 = in__2949.readBytes(len_2962);
+            stringBytes_2960 = bytes_2963;
+            salt_2955 = new TextDecoder('utf-8').decode(stringBytes_2960);
+            let stringBytes_2964: Uint8Array;
+            const len_2966 = Number(DeserializerPackNumber.INSTANCE.put(in__2949));
+            const bytes_2967 = in__2949.readBytes(len_2966);
+            stringBytes_2964 = bytes_2967;
+            suffix_2956 = new TextDecoder('utf-8').decode(stringBytes_2964);
+            const len_2969 = Number(DeserializerPackNumber.INSTANCE.put(in__2949));
+            passwords_2957 = new Array<number>(len_2969);
+            for (let idx_2968 = 0;
+            idx_2968 < len_2969;
+            idx_2968++)  {
+                passwords_2957[idx_2968] = in__2949.readInt();
                 
             }
-            parent_2907 = FastMeta.META_UUID.deserialize(sCtx_2895, in__2898);
-            masterKey_2908 = Key.META.deserialize(sCtx_2895, in__2898);
-            return new ServerRegistrationApiRegistrationDirectArguments(salt_2904, suffix_2905, passwords_2906, parent_2907, masterKey_2908);
+            parent_2958 = FastMeta.META_UUID.deserialize(sCtx_2946, in__2949);
+            masterKey_2959 = Key.META.deserialize(sCtx_2946, in__2949);
+            return new ServerRegistrationApiRegistrationDirectArguments(salt_2955, suffix_2956, passwords_2957, parent_2958, masterKey_2959);
             
         }
         catch (e)  {
@@ -20649,18 +21062,18 @@ export class ServerRegistrationApiRegistrationDirectArgumentsMetaBodyImpl implem
     
 }
 export class ServerRegistrationApiRequestWorkProofDataArgumentsMetaBodyImpl implements FastMetaType<ServerRegistrationApiRequestWorkProofDataArguments>  {
-    serialize(sCtx_2919: MetaContext, obj_2920: ServerRegistrationApiRequestWorkProofDataArguments, _out_2921: DataOut): void  {
-        FastMeta.META_UUID.serialize(sCtx_2919, obj_2920.parent, _out_2921);
-        PowMethod.META.serialize(sCtx_2919, obj_2920.powMethods, _out_2921);
+    serialize(sCtx_2970: MetaContext, obj_2971: ServerRegistrationApiRequestWorkProofDataArguments, _out_2972: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_2970, obj_2971.parent, _out_2972);
+        PowMethod.META.serialize(sCtx_2970, obj_2971.powMethods, _out_2972);
         
     }
-    deserialize(sCtx_2919: MetaContext, in__2922: DataIn): ServerRegistrationApiRequestWorkProofDataArguments  {
+    deserialize(sCtx_2970: MetaContext, in__2973: DataIn): ServerRegistrationApiRequestWorkProofDataArguments  {
         try  {
-            let parent_2923: UUID;
-            let powMethods_2924: PowMethod;
-            parent_2923 = FastMeta.META_UUID.deserialize(sCtx_2919, in__2922);
-            powMethods_2924 = PowMethod.META.deserialize(sCtx_2919, in__2922);
-            return new ServerRegistrationApiRequestWorkProofDataArguments(parent_2923, powMethods_2924);
+            let parent_2974: UUID;
+            let powMethods_2975: PowMethod;
+            parent_2974 = FastMeta.META_UUID.deserialize(sCtx_2970, in__2973);
+            powMethods_2975 = PowMethod.META.deserialize(sCtx_2970, in__2973);
+            return new ServerRegistrationApiRequestWorkProofDataArguments(parent_2974, powMethods_2975);
             
         }
         catch (e)  {
@@ -20719,15 +21132,15 @@ export class ServerRegistrationApiRequestWorkProofDataArgumentsMetaBodyImpl impl
     
 }
 export class ServerRegistrationApiResolveServersArgumentsMetaBodyImpl implements FastMetaType<ServerRegistrationApiResolveServersArguments>  {
-    serialize(sCtx_2925: MetaContext, obj_2926: ServerRegistrationApiResolveServersArguments, _out_2927: DataOut): void  {
-        Cloud.META.serialize(sCtx_2925, obj_2926.serverIds, _out_2927);
+    serialize(sCtx_2976: MetaContext, obj_2977: ServerRegistrationApiResolveServersArguments, _out_2978: DataOut): void  {
+        Cloud.META.serialize(sCtx_2976, obj_2977.serverIds, _out_2978);
         
     }
-    deserialize(sCtx_2925: MetaContext, in__2928: DataIn): ServerRegistrationApiResolveServersArguments  {
+    deserialize(sCtx_2976: MetaContext, in__2979: DataIn): ServerRegistrationApiResolveServersArguments  {
         try  {
-            let serverIds_2929: Cloud;
-            serverIds_2929 = Cloud.META.deserialize(sCtx_2925, in__2928);
-            return new ServerRegistrationApiResolveServersArguments(serverIds_2929);
+            let serverIds_2980: Cloud;
+            serverIds_2980 = Cloud.META.deserialize(sCtx_2976, in__2979);
+            return new ServerRegistrationApiResolveServersArguments(serverIds_2980);
             
         }
         catch (e)  {
@@ -20782,15 +21195,15 @@ export class ServerRegistrationApiResolveServersArgumentsMetaBodyImpl implements
     
 }
 export class ServerRegistrationApiSetReturnKeyArgumentsMetaBodyImpl implements FastMetaType<ServerRegistrationApiSetReturnKeyArguments>  {
-    serialize(sCtx_2930: MetaContext, obj_2931: ServerRegistrationApiSetReturnKeyArguments, _out_2932: DataOut): void  {
-        Key.META.serialize(sCtx_2930, obj_2931.key, _out_2932);
+    serialize(sCtx_2981: MetaContext, obj_2982: ServerRegistrationApiSetReturnKeyArguments, _out_2983: DataOut): void  {
+        Key.META.serialize(sCtx_2981, obj_2982.key, _out_2983);
         
     }
-    deserialize(sCtx_2930: MetaContext, in__2933: DataIn): ServerRegistrationApiSetReturnKeyArguments  {
+    deserialize(sCtx_2981: MetaContext, in__2984: DataIn): ServerRegistrationApiSetReturnKeyArguments  {
         try  {
-            let _key_2934: Key;
-            _key_2934 = Key.META.deserialize(sCtx_2930, in__2933);
-            return new ServerRegistrationApiSetReturnKeyArguments(_key_2934);
+            let _key_2985: Key;
+            _key_2985 = Key.META.deserialize(sCtx_2981, in__2984);
+            return new ServerRegistrationApiSetReturnKeyArguments(_key_2985);
             
         }
         catch (e)  {
@@ -20845,21 +21258,21 @@ export class ServerRegistrationApiSetReturnKeyArgumentsMetaBodyImpl implements F
     
 }
 export class ServerRegistrationApiRecoveryArgumentsMetaBodyImpl implements FastMetaType<ServerRegistrationApiRecoveryArguments>  {
-    serialize(sCtx_2935: MetaContext, obj_2936: ServerRegistrationApiRecoveryArguments, _out_2937: DataOut): void  {
-        FastMeta.META_UUID.serialize(sCtx_2935, obj_2936.uid, _out_2937);
-        Key.META.serialize(sCtx_2935, obj_2936.oldMasterKey, _out_2937);
-        Key.META.serialize(sCtx_2935, obj_2936.newMasterKey, _out_2937);
+    serialize(sCtx_2986: MetaContext, obj_2987: ServerRegistrationApiRecoveryArguments, _out_2988: DataOut): void  {
+        FastMeta.META_UUID.serialize(sCtx_2986, obj_2987.uid, _out_2988);
+        Key.META.serialize(sCtx_2986, obj_2987.oldMasterKey, _out_2988);
+        Key.META.serialize(sCtx_2986, obj_2987.newMasterKey, _out_2988);
         
     }
-    deserialize(sCtx_2935: MetaContext, in__2938: DataIn): ServerRegistrationApiRecoveryArguments  {
+    deserialize(sCtx_2986: MetaContext, in__2989: DataIn): ServerRegistrationApiRecoveryArguments  {
         try  {
-            let uid_2939: UUID;
-            let oldMasterKey_2940: Key;
-            let newMasterKey_2941: Key;
-            uid_2939 = FastMeta.META_UUID.deserialize(sCtx_2935, in__2938);
-            oldMasterKey_2940 = Key.META.deserialize(sCtx_2935, in__2938);
-            newMasterKey_2941 = Key.META.deserialize(sCtx_2935, in__2938);
-            return new ServerRegistrationApiRecoveryArguments(uid_2939, oldMasterKey_2940, newMasterKey_2941);
+            let uid_2990: UUID;
+            let oldMasterKey_2991: Key;
+            let newMasterKey_2992: Key;
+            uid_2990 = FastMeta.META_UUID.deserialize(sCtx_2986, in__2989);
+            oldMasterKey_2991 = Key.META.deserialize(sCtx_2986, in__2989);
+            newMasterKey_2992 = Key.META.deserialize(sCtx_2986, in__2989);
+            return new ServerRegistrationApiRecoveryArguments(uid_2990, oldMasterKey_2991, newMasterKey_2992);
             
         }
         catch (e)  {
@@ -20945,91 +21358,91 @@ export class ServerRegistrationApiMetaImpl implements FastMetaApi<ServerRegistra
                     
                 }
                 case 7:  {
-                    let salt_2943: string;
-                    let suffix_2944: string;
-                    let passwords_2945: number[];
-                    let parent_2946: UUID;
-                    let masterKey_2947: Key;
-                    let stringBytes_2948: Uint8Array;
-                    const len_2950 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
-                    const bytes_2951 = dataIn.readBytes(len_2950);
-                    stringBytes_2948 = bytes_2951;
-                    salt_2943 = new TextDecoder('utf-8').decode(stringBytes_2948);
-                    let stringBytes_2952: Uint8Array;
-                    const len_2954 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
-                    const bytes_2955 = dataIn.readBytes(len_2954);
-                    stringBytes_2952 = bytes_2955;
-                    suffix_2944 = new TextDecoder('utf-8').decode(stringBytes_2952);
-                    const len_2957 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
-                    passwords_2945 = new Array<number>(len_2957);
-                    for (let idx_2956 = 0;
-                    idx_2956 < len_2957;
-                    idx_2956++)  {
-                        passwords_2945[idx_2956] = dataIn.readInt();
+                    let salt_2994: string;
+                    let suffix_2995: string;
+                    let passwords_2996: number[];
+                    let parent_2997: UUID;
+                    let masterKey_2998: Key;
+                    let stringBytes_2999: Uint8Array;
+                    const len_3001 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
+                    const bytes_3002 = dataIn.readBytes(len_3001);
+                    stringBytes_2999 = bytes_3002;
+                    salt_2994 = new TextDecoder('utf-8').decode(stringBytes_2999);
+                    let stringBytes_3003: Uint8Array;
+                    const len_3005 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
+                    const bytes_3006 = dataIn.readBytes(len_3005);
+                    stringBytes_3003 = bytes_3006;
+                    suffix_2995 = new TextDecoder('utf-8').decode(stringBytes_3003);
+                    const len_3008 = Number(DeserializerPackNumber.INSTANCE.put(dataIn));
+                    passwords_2996 = new Array<number>(len_3008);
+                    for (let idx_3007 = 0;
+                    idx_3007 < len_3008;
+                    idx_3007++)  {
+                        passwords_2996[idx_3007] = dataIn.readInt();
                         
                     }
-                    parent_2946 = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    masterKey_2947 = Key.META.deserialize(ctx, dataIn);
-                    const argsObject_2958 = new ServerRegistrationApiRegistrationDirectArguments(salt_2943, suffix_2944, passwords_2945, parent_2946, masterKey_2947);
-                    const argsNames_2959: string[] = ["salt", "suffix", "passwords", "parent", "masterKey"];
-                    const argsValues_2960: any[] = [salt_2943, suffix_2944, passwords_2945, parent_2946, masterKey_2947];
-                    ctx.invokeLocalMethodBefore("registrationDirect", argsNames_2959, argsValues_2960);
-                    (typeof (localApi as any).registrationDirectArguments === "function" ? (localApi as any).registrationDirectArguments(argsObject_2958) : localApi.registrationDirect(salt_2943, suffix_2944, passwords_2945, parent_2946, masterKey_2947));
-                    ctx.invokeLocalMethodAfter("registrationDirect", null, argsNames_2959, argsValues_2960);
+                    parent_2997 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    masterKey_2998 = Key.META.deserialize(ctx, dataIn);
+                    const argsObject_3009 = new ServerRegistrationApiRegistrationDirectArguments(salt_2994, suffix_2995, passwords_2996, parent_2997, masterKey_2998);
+                    const argsNames_3010: string[] = ["salt", "suffix", "passwords", "parent", "masterKey"];
+                    const argsValues_3011: any[] = [salt_2994, suffix_2995, passwords_2996, parent_2997, masterKey_2998];
+                    ctx.invokeLocalMethodBefore("registrationDirect", argsNames_3010, argsValues_3011);
+                    (typeof (localApi as any).registrationDirectArguments === "function" ? (localApi as any).registrationDirectArguments(argsObject_3009) : localApi.registrationDirect(salt_2994, suffix_2995, passwords_2996, parent_2997, masterKey_2998));
+                    ctx.invokeLocalMethodAfter("registrationDirect", null, argsNames_3010, argsValues_3011);
                     break;
                     
                 }
                 case 4:  {
-                    let parent_2962: UUID;
-                    let powMethods_2963: PowMethod;
-                    parent_2962 = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    powMethods_2963 = PowMethod.META.deserialize(ctx, dataIn);
-                    const argsObject_2964 = new ServerRegistrationApiRequestWorkProofDataArguments(parent_2962, powMethods_2963);
-                    const argsNames_2965: string[] = ["parent", "powMethods"];
-                    const argsValues_2966: any[] = [parent_2962, powMethods_2963];
-                    ctx.invokeLocalMethodBefore("requestWorkProofData", argsNames_2965, argsValues_2966);
-                    (typeof (localApi as any).requestWorkProofDataArguments === "function" ? (localApi as any).requestWorkProofDataArguments(argsObject_2964) : localApi.requestWorkProofData(parent_2962, powMethods_2963));
-                    ctx.invokeLocalMethodAfter("requestWorkProofData", null, argsNames_2965, argsValues_2966);
+                    let parent_3013: UUID;
+                    let powMethods_3014: PowMethod;
+                    parent_3013 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    powMethods_3014 = PowMethod.META.deserialize(ctx, dataIn);
+                    const argsObject_3015 = new ServerRegistrationApiRequestWorkProofDataArguments(parent_3013, powMethods_3014);
+                    const argsNames_3016: string[] = ["parent", "powMethods"];
+                    const argsValues_3017: any[] = [parent_3013, powMethods_3014];
+                    ctx.invokeLocalMethodBefore("requestWorkProofData", argsNames_3016, argsValues_3017);
+                    (typeof (localApi as any).requestWorkProofDataArguments === "function" ? (localApi as any).requestWorkProofDataArguments(argsObject_3015) : localApi.requestWorkProofData(parent_3013, powMethods_3014));
+                    ctx.invokeLocalMethodAfter("requestWorkProofData", null, argsNames_3016, argsValues_3017);
                     break;
                     
                 }
                 case 5:  {
-                    let serverIds_2968: Cloud;
-                    serverIds_2968 = Cloud.META.deserialize(ctx, dataIn);
-                    const argsObject_2969 = new ServerRegistrationApiResolveServersArguments(serverIds_2968);
-                    const argsNames_2970: string[] = ["serverIds"];
-                    const argsValues_2971: any[] = [serverIds_2968];
-                    ctx.invokeLocalMethodBefore("resolveServers", argsNames_2970, argsValues_2971);
-                    (typeof (localApi as any).resolveServersArguments === "function" ? (localApi as any).resolveServersArguments(argsObject_2969) : localApi.resolveServers(serverIds_2968));
-                    ctx.invokeLocalMethodAfter("resolveServers", null, argsNames_2970, argsValues_2971);
+                    let serverIds_3019: Cloud;
+                    serverIds_3019 = Cloud.META.deserialize(ctx, dataIn);
+                    const argsObject_3020 = new ServerRegistrationApiResolveServersArguments(serverIds_3019);
+                    const argsNames_3021: string[] = ["serverIds"];
+                    const argsValues_3022: any[] = [serverIds_3019];
+                    ctx.invokeLocalMethodBefore("resolveServers", argsNames_3021, argsValues_3022);
+                    (typeof (localApi as any).resolveServersArguments === "function" ? (localApi as any).resolveServersArguments(argsObject_3020) : localApi.resolveServers(serverIds_3019));
+                    ctx.invokeLocalMethodAfter("resolveServers", null, argsNames_3021, argsValues_3022);
                     break;
                     
                 }
                 case 6:  {
-                    let _key_2973: Key;
-                    _key_2973 = Key.META.deserialize(ctx, dataIn);
-                    const argsObject_2974 = new ServerRegistrationApiSetReturnKeyArguments(_key_2973);
-                    const argsNames_2975: string[] = ["key"];
-                    const argsValues_2976: any[] = [_key_2973];
-                    ctx.invokeLocalMethodBefore("setReturnKey", argsNames_2975, argsValues_2976);
-                    (typeof (localApi as any).setReturnKeyArguments === "function" ? (localApi as any).setReturnKeyArguments(argsObject_2974) : localApi.setReturnKey(_key_2973));
-                    ctx.invokeLocalMethodAfter("setReturnKey", null, argsNames_2975, argsValues_2976);
+                    let _key_3024: Key;
+                    _key_3024 = Key.META.deserialize(ctx, dataIn);
+                    const argsObject_3025 = new ServerRegistrationApiSetReturnKeyArguments(_key_3024);
+                    const argsNames_3026: string[] = ["key"];
+                    const argsValues_3027: any[] = [_key_3024];
+                    ctx.invokeLocalMethodBefore("setReturnKey", argsNames_3026, argsValues_3027);
+                    (typeof (localApi as any).setReturnKeyArguments === "function" ? (localApi as any).setReturnKeyArguments(argsObject_3025) : localApi.setReturnKey(_key_3024));
+                    ctx.invokeLocalMethodAfter("setReturnKey", null, argsNames_3026, argsValues_3027);
                     break;
                     
                 }
                 case 8:  {
-                    let uid_2978: UUID;
-                    let oldMasterKey_2979: Key;
-                    let newMasterKey_2980: Key;
-                    uid_2978 = FastMeta.META_UUID.deserialize(ctx, dataIn);
-                    oldMasterKey_2979 = Key.META.deserialize(ctx, dataIn);
-                    newMasterKey_2980 = Key.META.deserialize(ctx, dataIn);
-                    const argsObject_2981 = new ServerRegistrationApiRecoveryArguments(uid_2978, oldMasterKey_2979, newMasterKey_2980);
-                    const argsNames_2982: string[] = ["uid", "oldMasterKey", "newMasterKey"];
-                    const argsValues_2983: any[] = [uid_2978, oldMasterKey_2979, newMasterKey_2980];
-                    ctx.invokeLocalMethodBefore("recovery", argsNames_2982, argsValues_2983);
-                    (typeof (localApi as any).recoveryArguments === "function" ? (localApi as any).recoveryArguments(argsObject_2981) : localApi.recovery(uid_2978, oldMasterKey_2979, newMasterKey_2980));
-                    ctx.invokeLocalMethodAfter("recovery", null, argsNames_2982, argsValues_2983);
+                    let uid_3029: UUID;
+                    let oldMasterKey_3030: Key;
+                    let newMasterKey_3031: Key;
+                    uid_3029 = FastMeta.META_UUID.deserialize(ctx, dataIn);
+                    oldMasterKey_3030 = Key.META.deserialize(ctx, dataIn);
+                    newMasterKey_3031 = Key.META.deserialize(ctx, dataIn);
+                    const argsObject_3032 = new ServerRegistrationApiRecoveryArguments(uid_3029, oldMasterKey_3030, newMasterKey_3031);
+                    const argsNames_3033: string[] = ["uid", "oldMasterKey", "newMasterKey"];
+                    const argsValues_3034: any[] = [uid_3029, oldMasterKey_3030, newMasterKey_3031];
+                    ctx.invokeLocalMethodBefore("recovery", argsNames_3033, argsValues_3034);
+                    (typeof (localApi as any).recoveryArguments === "function" ? (localApi as any).recoveryArguments(argsObject_3032) : localApi.recovery(uid_3029, oldMasterKey_3030, newMasterKey_3031));
+                    ctx.invokeLocalMethodAfter("recovery", null, argsNames_3033, argsValues_3034);
                     break;
                     
                 }
@@ -21057,80 +21470,80 @@ export class ServerRegistrationApiMetaImpl implements FastMetaApi<ServerRegistra
         this.makeLocal_fromDataIn(ctx, new DataInOutStatic(data), localApi);
         
     }
-    makeRemote(sCtx_2984: MetaContext): ServerRegistrationApiRemote  {
+    makeRemote(sCtx_3035: MetaContext): ServerRegistrationApiRemote  {
         const remoteApiImpl =  {
             destroy: (_force: boolean): AFuture =>  {
-                sCtx_2984.close();
+                sCtx_3035.close();
                 return AFuture.completed();
                 
             }
             , flush: (): void =>  {
-                sCtx_2984.flush();
+                sCtx_3035.flush();
                 
             }
-            , getFastMetaContext: () => sCtx_2984, as: <T, R extends RemoteApi>(meta: FastMetaApi<T, R>): R => sCtx_2984.makeRemote(meta), registrationDirect: (salt: string, suffix: string, passwords: number[], parent: UUID, masterKey: Key): void =>  {
-                const dataOut_2986 = new DataInOut();
-                dataOut_2986.writeByte(7);
-                const argsNames_2988: string[] = ["salt", "suffix", "passwords", "parent", "masterKey"];
-                const argsValues_2989: any[] = [salt, suffix, passwords, parent, masterKey];
-                sCtx_2984.invokeRemoteMethodAfter("registrationDirect", null, argsNames_2988, argsValues_2989);
-                const stringBytes_2990 = new TextEncoder().encode(salt);
-                SerializerPackNumber.INSTANCE.put(dataOut_2986, stringBytes_2990.length);
-                dataOut_2986.write(stringBytes_2990);
-                const stringBytes_2992 = new TextEncoder().encode(suffix);
-                SerializerPackNumber.INSTANCE.put(dataOut_2986, stringBytes_2992.length);
-                dataOut_2986.write(stringBytes_2992);
-                SerializerPackNumber.INSTANCE.put(dataOut_2986, passwords.length);
-                for (const el_2994 of passwords)  {
-                    dataOut_2986.writeInt(el_2994);
+            , getFastMetaContext: () => sCtx_3035, as: <T, R extends RemoteApi>(meta: FastMetaApi<T, R>): R => sCtx_3035.makeRemote(meta), registrationDirect: (salt: string, suffix: string, passwords: number[], parent: UUID, masterKey: Key): void =>  {
+                const dataOut_3037 = new DataInOut();
+                dataOut_3037.writeByte(7);
+                const argsNames_3039: string[] = ["salt", "suffix", "passwords", "parent", "masterKey"];
+                const argsValues_3040: any[] = [salt, suffix, passwords, parent, masterKey];
+                sCtx_3035.invokeRemoteMethodAfter("registrationDirect", null, argsNames_3039, argsValues_3040);
+                const stringBytes_3041 = new TextEncoder().encode(salt);
+                SerializerPackNumber.INSTANCE.put(dataOut_3037, stringBytes_3041.length);
+                dataOut_3037.write(stringBytes_3041);
+                const stringBytes_3043 = new TextEncoder().encode(suffix);
+                SerializerPackNumber.INSTANCE.put(dataOut_3037, stringBytes_3043.length);
+                dataOut_3037.write(stringBytes_3043);
+                SerializerPackNumber.INSTANCE.put(dataOut_3037, passwords.length);
+                for (const el_3045 of passwords)  {
+                    dataOut_3037.writeInt(el_3045);
                     
                 }
-                FastMeta.META_UUID.serialize(sCtx_2984, parent, dataOut_2986);
-                Key.META.serialize(sCtx_2984, masterKey, dataOut_2986);
-                sCtx_2984.sendToRemote(dataOut_2986.toArray());
+                FastMeta.META_UUID.serialize(sCtx_3035, parent, dataOut_3037);
+                Key.META.serialize(sCtx_3035, masterKey, dataOut_3037);
+                sCtx_3035.sendToRemote(dataOut_3037.toArray());
                 
             }
             , requestWorkProofData: (parent: UUID, powMethods: PowMethod): void =>  {
-                const dataOut_2996 = new DataInOut();
-                dataOut_2996.writeByte(4);
-                const argsNames_2998: string[] = ["parent", "powMethods"];
-                const argsValues_2999: any[] = [parent, powMethods];
-                sCtx_2984.invokeRemoteMethodAfter("requestWorkProofData", null, argsNames_2998, argsValues_2999);
-                FastMeta.META_UUID.serialize(sCtx_2984, parent, dataOut_2996);
-                PowMethod.META.serialize(sCtx_2984, powMethods, dataOut_2996);
-                sCtx_2984.sendToRemote(dataOut_2996.toArray());
+                const dataOut_3047 = new DataInOut();
+                dataOut_3047.writeByte(4);
+                const argsNames_3049: string[] = ["parent", "powMethods"];
+                const argsValues_3050: any[] = [parent, powMethods];
+                sCtx_3035.invokeRemoteMethodAfter("requestWorkProofData", null, argsNames_3049, argsValues_3050);
+                FastMeta.META_UUID.serialize(sCtx_3035, parent, dataOut_3047);
+                PowMethod.META.serialize(sCtx_3035, powMethods, dataOut_3047);
+                sCtx_3035.sendToRemote(dataOut_3047.toArray());
                 
             }
             , resolveServers: (serverIds: Cloud): void =>  {
-                const dataOut_3001 = new DataInOut();
-                dataOut_3001.writeByte(5);
-                const argsNames_3003: string[] = ["serverIds"];
-                const argsValues_3004: any[] = [serverIds];
-                sCtx_2984.invokeRemoteMethodAfter("resolveServers", null, argsNames_3003, argsValues_3004);
-                Cloud.META.serialize(sCtx_2984, serverIds, dataOut_3001);
-                sCtx_2984.sendToRemote(dataOut_3001.toArray());
+                const dataOut_3052 = new DataInOut();
+                dataOut_3052.writeByte(5);
+                const argsNames_3054: string[] = ["serverIds"];
+                const argsValues_3055: any[] = [serverIds];
+                sCtx_3035.invokeRemoteMethodAfter("resolveServers", null, argsNames_3054, argsValues_3055);
+                Cloud.META.serialize(sCtx_3035, serverIds, dataOut_3052);
+                sCtx_3035.sendToRemote(dataOut_3052.toArray());
                 
             }
             , setReturnKey: (key: Key): void =>  {
-                const dataOut_3006 = new DataInOut();
-                dataOut_3006.writeByte(6);
-                const argsNames_3008: string[] = ["key"];
-                const argsValues_3009: any[] = [key];
-                sCtx_2984.invokeRemoteMethodAfter("setReturnKey", null, argsNames_3008, argsValues_3009);
-                Key.META.serialize(sCtx_2984, key, dataOut_3006);
-                sCtx_2984.sendToRemote(dataOut_3006.toArray());
+                const dataOut_3057 = new DataInOut();
+                dataOut_3057.writeByte(6);
+                const argsNames_3059: string[] = ["key"];
+                const argsValues_3060: any[] = [key];
+                sCtx_3035.invokeRemoteMethodAfter("setReturnKey", null, argsNames_3059, argsValues_3060);
+                Key.META.serialize(sCtx_3035, key, dataOut_3057);
+                sCtx_3035.sendToRemote(dataOut_3057.toArray());
                 
             }
             , recovery: (uid: UUID, oldMasterKey: Key, newMasterKey: Key): void =>  {
-                const dataOut_3011 = new DataInOut();
-                dataOut_3011.writeByte(8);
-                const argsNames_3013: string[] = ["uid", "oldMasterKey", "newMasterKey"];
-                const argsValues_3014: any[] = [uid, oldMasterKey, newMasterKey];
-                sCtx_2984.invokeRemoteMethodAfter("recovery", null, argsNames_3013, argsValues_3014);
-                FastMeta.META_UUID.serialize(sCtx_2984, uid, dataOut_3011);
-                Key.META.serialize(sCtx_2984, oldMasterKey, dataOut_3011);
-                Key.META.serialize(sCtx_2984, newMasterKey, dataOut_3011);
-                sCtx_2984.sendToRemote(dataOut_3011.toArray());
+                const dataOut_3062 = new DataInOut();
+                dataOut_3062.writeByte(8);
+                const argsNames_3064: string[] = ["uid", "oldMasterKey", "newMasterKey"];
+                const argsValues_3065: any[] = [uid, oldMasterKey, newMasterKey];
+                sCtx_3035.invokeRemoteMethodAfter("recovery", null, argsNames_3064, argsValues_3065);
+                FastMeta.META_UUID.serialize(sCtx_3035, uid, dataOut_3062);
+                Key.META.serialize(sCtx_3035, oldMasterKey, dataOut_3062);
+                Key.META.serialize(sCtx_3035, newMasterKey, dataOut_3062);
+                sCtx_3035.sendToRemote(dataOut_3062.toArray());
                 
             }
             , 
@@ -21156,15 +21569,15 @@ export class ServerRegistrationApiMetaImpl implements FastMetaApi<ServerRegistra
     
 }
 export class RegistrationRootApiGetAsymmetricPublicKeyArgumentsMetaBodyImpl implements FastMetaType<RegistrationRootApiGetAsymmetricPublicKeyArguments>  {
-    serialize(sCtx_3015: MetaContext, obj_3016: RegistrationRootApiGetAsymmetricPublicKeyArguments, _out_3017: DataOut): void  {
-        CryptoLib.META.serialize(sCtx_3015, obj_3016.cryptoLib, _out_3017);
+    serialize(sCtx_3066: MetaContext, obj_3067: RegistrationRootApiGetAsymmetricPublicKeyArguments, _out_3068: DataOut): void  {
+        CryptoLib.META.serialize(sCtx_3066, obj_3067.cryptoLib, _out_3068);
         
     }
-    deserialize(sCtx_3015: MetaContext, in__3018: DataIn): RegistrationRootApiGetAsymmetricPublicKeyArguments  {
+    deserialize(sCtx_3066: MetaContext, in__3069: DataIn): RegistrationRootApiGetAsymmetricPublicKeyArguments  {
         try  {
-            let cryptoLib_3019: CryptoLib;
-            cryptoLib_3019 = CryptoLib.META.deserialize(sCtx_3015, in__3018);
-            return new RegistrationRootApiGetAsymmetricPublicKeyArguments(cryptoLib_3019);
+            let cryptoLib_3070: CryptoLib;
+            cryptoLib_3070 = CryptoLib.META.deserialize(sCtx_3066, in__3069);
+            return new RegistrationRootApiGetAsymmetricPublicKeyArguments(cryptoLib_3070);
             
         }
         catch (e)  {
@@ -21219,18 +21632,18 @@ export class RegistrationRootApiGetAsymmetricPublicKeyArgumentsMetaBodyImpl impl
     
 }
 export class RegistrationRootApiEnterArgumentsMetaBodyImpl implements FastMetaType<RegistrationRootApiEnterArguments>  {
-    serialize(sCtx_3020: MetaContext, obj_3021: RegistrationRootApiEnterArguments, _out_3022: DataOut): void  {
-        CryptoLib.META.serialize(sCtx_3020, obj_3021.cryptoLib, _out_3022);
-        ServerRegistrationApiStream.META.serialize(sCtx_3020, obj_3021.stream, _out_3022);
+    serialize(sCtx_3071: MetaContext, obj_3072: RegistrationRootApiEnterArguments, _out_3073: DataOut): void  {
+        CryptoLib.META.serialize(sCtx_3071, obj_3072.cryptoLib, _out_3073);
+        ServerRegistrationApiStream.META.serialize(sCtx_3071, obj_3072.stream, _out_3073);
         
     }
-    deserialize(sCtx_3020: MetaContext, in__3023: DataIn): RegistrationRootApiEnterArguments  {
+    deserialize(sCtx_3071: MetaContext, in__3074: DataIn): RegistrationRootApiEnterArguments  {
         try  {
-            let cryptoLib_3024: CryptoLib;
-            let stream_3025: ServerRegistrationApiStream;
-            cryptoLib_3024 = CryptoLib.META.deserialize(sCtx_3020, in__3023);
-            stream_3025 = ServerRegistrationApiStream.META.deserialize(sCtx_3020, in__3023);
-            return new RegistrationRootApiEnterArguments(cryptoLib_3024, stream_3025);
+            let cryptoLib_3075: CryptoLib;
+            let stream_3076: ServerRegistrationApiStream;
+            cryptoLib_3075 = CryptoLib.META.deserialize(sCtx_3071, in__3074);
+            stream_3076 = ServerRegistrationApiStream.META.deserialize(sCtx_3071, in__3074);
+            return new RegistrationRootApiEnterArguments(cryptoLib_3075, stream_3076);
             
         }
         catch (e)  {
@@ -21289,10 +21702,10 @@ export class RegistrationRootApiEnterArgumentsMetaBodyImpl implements FastMetaTy
     
 }
 export class RegistrationRootApiGetMyIpArgumentsMetaBodyImpl implements FastMetaType<RegistrationRootApiGetMyIpArguments>  {
-    serialize(sCtx_3026: MetaContext, obj_3028: RegistrationRootApiGetMyIpArguments, _out_3029: DataOut): void  {
+    serialize(sCtx_3077: MetaContext, obj_3079: RegistrationRootApiGetMyIpArguments, _out_3080: DataOut): void  {
         
     }
-    deserialize(sCtx_3027: MetaContext, in__3030: DataIn): RegistrationRootApiGetMyIpArguments  {
+    deserialize(sCtx_3078: MetaContext, in__3081: DataIn): RegistrationRootApiGetMyIpArguments  {
         try  {
             return new RegistrationRootApiGetMyIpArguments();
             
@@ -21369,38 +21782,38 @@ export class RegistrationRootApiMetaImpl implements FastMetaApi<RegistrationRoot
                     
                 }
                 case 3:  {
-                    let cryptoLib_3032: CryptoLib;
-                    cryptoLib_3032 = CryptoLib.META.deserialize(ctx, dataIn);
-                    const argsObject_3033 = new RegistrationRootApiGetAsymmetricPublicKeyArguments(cryptoLib_3032);
-                    const argsNames_3034: string[] = ["cryptoLib"];
-                    const argsValues_3035: any[] = [cryptoLib_3032];
-                    ctx.invokeLocalMethodBefore("getAsymmetricPublicKey", argsNames_3034, argsValues_3035);
-                    (typeof (localApi as any).getAsymmetricPublicKeyArguments === "function" ? (localApi as any).getAsymmetricPublicKeyArguments(argsObject_3033) : localApi.getAsymmetricPublicKey(cryptoLib_3032));
-                    ctx.invokeLocalMethodAfter("getAsymmetricPublicKey", null, argsNames_3034, argsValues_3035);
+                    let cryptoLib_3083: CryptoLib;
+                    cryptoLib_3083 = CryptoLib.META.deserialize(ctx, dataIn);
+                    const argsObject_3084 = new RegistrationRootApiGetAsymmetricPublicKeyArguments(cryptoLib_3083);
+                    const argsNames_3085: string[] = ["cryptoLib"];
+                    const argsValues_3086: any[] = [cryptoLib_3083];
+                    ctx.invokeLocalMethodBefore("getAsymmetricPublicKey", argsNames_3085, argsValues_3086);
+                    (typeof (localApi as any).getAsymmetricPublicKeyArguments === "function" ? (localApi as any).getAsymmetricPublicKeyArguments(argsObject_3084) : localApi.getAsymmetricPublicKey(cryptoLib_3083));
+                    ctx.invokeLocalMethodAfter("getAsymmetricPublicKey", null, argsNames_3085, argsValues_3086);
                     break;
                     
                 }
                 case 4:  {
-                    let cryptoLib_3037: CryptoLib;
-                    let stream_3038: ServerRegistrationApiStream;
-                    cryptoLib_3037 = CryptoLib.META.deserialize(ctx, dataIn);
-                    stream_3038 = ServerRegistrationApiStream.META.deserialize(ctx, dataIn);
-                    const argsObject_3039 = new RegistrationRootApiEnterArguments(cryptoLib_3037, stream_3038);
-                    const argsNames_3040: string[] = ["cryptoLib", "stream"];
-                    const argsValues_3041: any[] = [cryptoLib_3037, stream_3038];
-                    ctx.invokeLocalMethodBefore("enter", argsNames_3040, argsValues_3041);
-                    (typeof (localApi as any).enterArguments === "function" ? (localApi as any).enterArguments(argsObject_3039) : localApi.enter(cryptoLib_3037, stream_3038));
-                    ctx.invokeLocalMethodAfter("enter", null, argsNames_3040, argsValues_3041);
+                    let cryptoLib_3088: CryptoLib;
+                    let stream_3089: ServerRegistrationApiStream;
+                    cryptoLib_3088 = CryptoLib.META.deserialize(ctx, dataIn);
+                    stream_3089 = ServerRegistrationApiStream.META.deserialize(ctx, dataIn);
+                    const argsObject_3090 = new RegistrationRootApiEnterArguments(cryptoLib_3088, stream_3089);
+                    const argsNames_3091: string[] = ["cryptoLib", "stream"];
+                    const argsValues_3092: any[] = [cryptoLib_3088, stream_3089];
+                    ctx.invokeLocalMethodBefore("enter", argsNames_3091, argsValues_3092);
+                    (typeof (localApi as any).enterArguments === "function" ? (localApi as any).enterArguments(argsObject_3090) : localApi.enter(cryptoLib_3088, stream_3089));
+                    ctx.invokeLocalMethodAfter("enter", null, argsNames_3091, argsValues_3092);
                     break;
                     
                 }
                 case 6:  {
-                    const argsObject_3043 = new RegistrationRootApiGetMyIpArguments();
-                    const argsNames_3044: string[] = [];
-                    const argsValues_3045: any[] = [];
-                    ctx.invokeLocalMethodBefore("getMyIp", argsNames_3044, argsValues_3045);
-                    (typeof (localApi as any).getMyIpArguments === "function" ? (localApi as any).getMyIpArguments(argsObject_3043) : localApi.getMyIp());
-                    ctx.invokeLocalMethodAfter("getMyIp", null, argsNames_3044, argsValues_3045);
+                    const argsObject_3094 = new RegistrationRootApiGetMyIpArguments();
+                    const argsNames_3095: string[] = [];
+                    const argsValues_3096: any[] = [];
+                    ctx.invokeLocalMethodBefore("getMyIp", argsNames_3095, argsValues_3096);
+                    (typeof (localApi as any).getMyIpArguments === "function" ? (localApi as any).getMyIpArguments(argsObject_3094) : localApi.getMyIp());
+                    ctx.invokeLocalMethodAfter("getMyIp", null, argsNames_3095, argsValues_3096);
                     break;
                     
                 }
@@ -21428,49 +21841,49 @@ export class RegistrationRootApiMetaImpl implements FastMetaApi<RegistrationRoot
         this.makeLocal_fromDataIn(ctx, new DataInOutStatic(data), localApi);
         
     }
-    makeRemote(sCtx_3046: MetaContext): RegistrationRootApiRemote  {
+    makeRemote(sCtx_3097: MetaContext): RegistrationRootApiRemote  {
         const remoteApiImpl =  {
             destroy: (_force: boolean): AFuture =>  {
-                sCtx_3046.close();
+                sCtx_3097.close();
                 return AFuture.completed();
                 
             }
             , flush: (): void =>  {
-                sCtx_3046.flush();
+                sCtx_3097.flush();
                 
             }
-            , getFastMetaContext: () => sCtx_3046, as: <T, R extends RemoteApi>(meta: FastMetaApi<T, R>): R => sCtx_3046.makeRemote(meta), getAsymmetricPublicKey: (cryptoLib: CryptoLib): void =>  {
-                const dataOut_3048 = new DataInOut();
-                dataOut_3048.writeByte(3);
-                const argsNames_3050: string[] = ["cryptoLib"];
-                const argsValues_3051: any[] = [cryptoLib];
-                sCtx_3046.invokeRemoteMethodAfter("getAsymmetricPublicKey", null, argsNames_3050, argsValues_3051);
-                CryptoLib.META.serialize(sCtx_3046, cryptoLib, dataOut_3048);
-                sCtx_3046.sendToRemote(dataOut_3048.toArray());
+            , getFastMetaContext: () => sCtx_3097, as: <T, R extends RemoteApi>(meta: FastMetaApi<T, R>): R => sCtx_3097.makeRemote(meta), getAsymmetricPublicKey: (cryptoLib: CryptoLib): void =>  {
+                const dataOut_3099 = new DataInOut();
+                dataOut_3099.writeByte(3);
+                const argsNames_3101: string[] = ["cryptoLib"];
+                const argsValues_3102: any[] = [cryptoLib];
+                sCtx_3097.invokeRemoteMethodAfter("getAsymmetricPublicKey", null, argsNames_3101, argsValues_3102);
+                CryptoLib.META.serialize(sCtx_3097, cryptoLib, dataOut_3099);
+                sCtx_3097.sendToRemote(dataOut_3099.toArray());
                 
             }
             , enter: (cryptoLib: CryptoLib, stream: ServerRegistrationApiStream): void =>  {
-                const dataOut_3053 = new DataInOut();
-                dataOut_3053.writeByte(4);
-                const argsNames_3055: string[] = ["cryptoLib", "stream"];
-                const argsValues_3056: any[] = [cryptoLib, stream];
-                sCtx_3046.invokeRemoteMethodAfter("enter", null, argsNames_3055, argsValues_3056);
-                CryptoLib.META.serialize(sCtx_3046, cryptoLib, dataOut_3053);
-                ServerRegistrationApiStream.META.serialize(sCtx_3046, stream, dataOut_3053);
-                sCtx_3046.sendToRemote(dataOut_3053.toArray());
+                const dataOut_3104 = new DataInOut();
+                dataOut_3104.writeByte(4);
+                const argsNames_3106: string[] = ["cryptoLib", "stream"];
+                const argsValues_3107: any[] = [cryptoLib, stream];
+                sCtx_3097.invokeRemoteMethodAfter("enter", null, argsNames_3106, argsValues_3107);
+                CryptoLib.META.serialize(sCtx_3097, cryptoLib, dataOut_3104);
+                ServerRegistrationApiStream.META.serialize(sCtx_3097, stream, dataOut_3104);
+                sCtx_3097.sendToRemote(dataOut_3104.toArray());
                 
             }
             , getMyIp: (): void =>  {
-                const dataOut_3058 = new DataInOut();
-                dataOut_3058.writeByte(6);
-                const argsNames_3060: string[] = [];
-                const argsValues_3061: any[] = [];
-                sCtx_3046.invokeRemoteMethodAfter("getMyIp", null, argsNames_3060, argsValues_3061);
-                sCtx_3046.sendToRemote(dataOut_3058.toArray());
+                const dataOut_3109 = new DataInOut();
+                dataOut_3109.writeByte(6);
+                const argsNames_3111: string[] = [];
+                const argsValues_3112: any[] = [];
+                sCtx_3097.invokeRemoteMethodAfter("getMyIp", null, argsNames_3111, argsValues_3112);
+                sCtx_3097.sendToRemote(dataOut_3109.toArray());
                 
             }
             , openEnter(cryptoLib: CryptoLib, factory: (api: ServerRegistrationApiRemote) => any, converter: BytesConverter, ...keys: any[]): ServerRegistrationApiRemote  {
-                return sCtx_3046.findContext(ctx =>  {
+                return sCtx_3097.findContext(ctx =>  {
                     ctx.onFlushData(data => this.enter(cryptoLib, ServerRegistrationApiStream.Out.send(converter(data))));
                     return factory(ctx.makeRemote((ServerRegistrationApi as any).META));
                     
@@ -21545,18 +21958,18 @@ export class ClientApiRegSafeMetaImpl implements FastMetaApi<ClientApiRegSafe, C
         this.makeLocal_fromDataIn(ctx, new DataInOutStatic(data), localApi);
         
     }
-    makeRemote(sCtx_3062: MetaContext): ClientApiRegSafeRemote  {
+    makeRemote(sCtx_3113: MetaContext): ClientApiRegSafeRemote  {
         const remoteApiImpl =  {
             destroy: (_force: boolean): AFuture =>  {
-                sCtx_3062.close();
+                sCtx_3113.close();
                 return AFuture.completed();
                 
             }
             , flush: (): void =>  {
-                sCtx_3062.flush();
+                sCtx_3113.flush();
                 
             }
-            , getFastMetaContext: () => sCtx_3062, as: <T, R extends RemoteApi>(meta: FastMetaApi<T, R>): R => sCtx_3062.makeRemote(meta), 
+            , getFastMetaContext: () => sCtx_3113, as: <T, R extends RemoteApi>(meta: FastMetaApi<T, R>): R => sCtx_3113.makeRemote(meta), 
         };
         return remoteApiImpl as ClientApiRegSafeRemote;
         
@@ -21620,18 +22033,18 @@ export class GlobalRegClientApiMetaImpl implements FastMetaApi<GlobalRegClientAp
         this.makeLocal_fromDataIn(ctx, new DataInOutStatic(data), localApi);
         
     }
-    makeRemote(sCtx_3063: MetaContext): GlobalRegClientApiRemote  {
+    makeRemote(sCtx_3114: MetaContext): GlobalRegClientApiRemote  {
         const remoteApiImpl =  {
             destroy: (_force: boolean): AFuture =>  {
-                sCtx_3063.close();
+                sCtx_3114.close();
                 return AFuture.completed();
                 
             }
             , flush: (): void =>  {
-                sCtx_3063.flush();
+                sCtx_3114.flush();
                 
             }
-            , getFastMetaContext: () => sCtx_3063, as: <T, R extends RemoteApi>(meta: FastMetaApi<T, R>): R => sCtx_3063.makeRemote(meta), 
+            , getFastMetaContext: () => sCtx_3114, as: <T, R extends RemoteApi>(meta: FastMetaApi<T, R>): R => sCtx_3114.makeRemote(meta), 
         };
         return remoteApiImpl as GlobalRegClientApiRemote;
         
