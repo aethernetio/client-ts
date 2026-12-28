@@ -40,13 +40,13 @@ function checkWorks(delayMs: number, timeoutMs?: number) {
 beforeEach(() => jest.useFakeTimers());
 afterEach(() => jest.useRealTimers());
 
-test("WORK 24 can answer after eight seconds with an explicit parent timeout", async () => {
-    const result = checkWorks(12000, 20000);
-    jest.advanceTimersByTime(12000);
+test.each([8206, 19476, 34999])("accepts a WORK parent reply after %i ms", async delay => {
+    const result = checkWorks(delay);
+    jest.advanceTimersByTime(delay);
     await expect(result).resolves.toBeUndefined();
 });
 
-test.each([[undefined, 8000], [20000, 20000]])("rejects a late WORK 24 reply", async (limit, deadline) => {
+test.each([[undefined, 35000], [8000, 8000]])("rejects a late WORK 24 reply", async (limit, deadline) => {
     const result = checkWorks(deadline + 1, limit);
     jest.advanceTimersByTime(deadline);
     await expect(result).rejects.toThrow("Timed out waiting for client API reply");
@@ -56,11 +56,11 @@ test("a parent timeout cannot extend balance requests or reopen an unanswered sl
     const replies = new ClientByUidReplies();
     const remote = { getParent: jest.fn(), getBalance: jest.fn() } as unknown as ServerApiByUidRemote;
     const api = replies.api(remote);
-    const pending = api.getParent(20000).toPromise();
+    const pending = api.getParent().toPromise();
     const balance = api.getBalance().toPromise();
     jest.advanceTimersByTime(8000);
     await expect(balance).rejects.toThrow("Timed out waiting for client API reply");
-    jest.advanceTimersByTime(12000);
+    jest.advanceTimersByTime(27000);
     await expect(pending).rejects.toThrow("Timed out waiting for client API reply");
     await expect(api.getParent().toPromise()).rejects.toThrow("already outstanding");
     expect(remote.getParent).toHaveBeenCalledTimes(1);

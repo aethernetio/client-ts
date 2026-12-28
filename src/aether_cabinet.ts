@@ -279,7 +279,7 @@ export class CabinetIdentity {
         const current = await this.accounts.session();
         if (!sameProfile(this.profile, current) || current.admin !== this.uid) throw new Error("Permission revoked");
         const api = await this.client.getClientApi(UUID.fromString(this.uid)).toPromise(8000);
-        const parent = uidText(await api.getParent().toPromise(8000));
+        const parent = uidText(await api.getParent().toPromise());
         if (parent !== current.root) throw new Error("Parent verification failed");
         return parent;
     }

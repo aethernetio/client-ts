@@ -2,6 +2,8 @@ import { ServerApiByUid, ServerApiByUidRemote } from "./aether_api";
 import { AFuture, ARFuture } from "./aether_future";
 import { UUID } from "./aether_types";
 
+export const PARENT_REPLY_TIMEOUT_MS = 35_000;
+
 export type ClientByUidApi = Omit<ServerApiByUid, "getBalance" | "getParent" | "getBeneficiary" | "setBeneficiary"> & {
     getBalance(): ARFuture<bigint>;
     getParent(timeoutMs?: number): ARFuture<UUID>;
@@ -50,7 +52,8 @@ export class ClientByUidReplies {
     api(remote: ServerApiByUidRemote): ClientByUidApi {
         return Object.assign(Object.create(remote), {
             getBalance: () => this.balance.request(() => remote.getBalance()),
-            getParent: (timeoutMs?: number) => this.parent.request(() => remote.getParent(), timeoutMs),
+            getParent: (timeoutMs = PARENT_REPLY_TIMEOUT_MS) =>
+                this.parent.request(() => remote.getParent(), timeoutMs),
             getBeneficiary: () => this.beneficiary.request(() => remote.getBeneficiary()),
             setBeneficiary: (uid: UUID) => this.setBeneficiaryAck.request(() => remote.setBeneficiary(uid)),
         });

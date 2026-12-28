@@ -69,7 +69,7 @@ export async function verifyServiceProfile(client: AetherCloudClient, uid: UUID,
     await client.connect().toPromise(25000);
     if (!client.getUid()?.equals(uid) || !client.getParent().equals(parent)) throw new Error("Unexpected service identity");
     const api = await client.getClientApi(uid).toPromise(8000);
-    if (!(await api.getParent().toPromise(8000)).equals(parent)) throw new Error("Unexpected service parent");
+    if (!(await api.getParent().toPromise()).equals(parent)) throw new Error("Unexpected service parent");
     await client.forceUpdateStateFromCache().toPromise(8000);
     return client.state.save();
 }

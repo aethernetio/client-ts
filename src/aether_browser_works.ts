@@ -1,6 +1,6 @@
 import type { AetherCloudClient } from "./aether_client";
 import type { ConnectionWork } from "./aether_client_connection_work";
-import { ClientByUidReplies } from "./aether_client_by_uid";
+import { ClientByUidReplies, PARENT_REPLY_TIMEOUT_MS } from "./aether_client_by_uid";
 import { getUriFromServerDescriptor } from "./aether_client_connection_base";
 import { AetherCodec } from "./aether_api";
 import { UUID } from "./aether_types";
@@ -23,7 +23,7 @@ export function validateBrowserWorkMap(endpoints: BrowserWorkMap): Map<number, s
 /** The caller supplies the trusted deployment map, independently of REG's advertised descriptors. */
 export async function verifyBrowserWorks(
     client: AetherCloudClient, subject: string, parent: string, endpoints: BrowserWorkMap,
-    parentTimeoutMs = 8000,
+    parentTimeoutMs = PARENT_REPLY_TIMEOUT_MS,
 ): Promise<void> {
     const expected = validateBrowserWorkMap(endpoints);
     const uid = UUID.of(subject);
